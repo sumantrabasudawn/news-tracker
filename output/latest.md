@@ -1,5 +1,17 @@
 # AION Intelligence
 
+## Netanyahu offers Eisenkot first turn as prime minister in grand coalition bid
+Israeli premier presents rival with a potential compromise as he attempts to cling to power after inconclusive election results
+
+## Police target Le Pen aide in probe over judicial leaks
+French far-right leader has denied involvement in allegations that her party received confidential government information
+
+## UK Department for Work and Pensions hit by cyber attack
+Agency says it has taken most of its online services down while it investigates
+
+## China-friendly candidate clings on to power in Taipei mayoral race
+The ruling Democratic Progressive Party failed to oust Kuomintang incumbent in blow to Taiwan president’s re-election hopes
+
 ## The outsider from Cannes shaking up France’s presidential race
 Rightwing mayor David Lisnard has surged in polls with punchy attacks on the bloated state and promises of radical spending cuts
 
@@ -12,8 +24,14 @@ Medical charity calls for accountability as Israeli military claims men were inv
 ## Iran hitting same ships twice to deter traffic from Strait of Hormuz
 At least six vessels have been victims of ‘double tapping’ in the past two months
 
-## Row erupts over plan to make next NHS chief one of highest-paid civil servants
-NHS England says it has not been able to advertise the role amid finger-pointing in government departments
+## The Russian billionaire with a secret stake in Tether
+Little-known venture capitalist Vitaly Bezrodnykh was an early investor in the private crypto giant
+
+## Argentina loses bid to halt Falklands oil drilling
+UN-backed court rejects Javier Milei’s attempt to stymie the islands’ nascent offshore oil industry
+
+## The NBA sets sights on Europe’s arenas
+Plus, the executive trying to heal French football, and more
 
 ## England’s post-Brexit fishing windfall swept up by Dutch tycoon
 Smaller operators initially won a quarter of quotas, but their share dwindled to less than 1 per cent in 2025
@@ -21,47 +39,32 @@ Smaller operators initially won a quarter of quotas, but their share dwindled to
 ## US military repelled drones at RAF base
 New details emerge about incident at RAF Lakenheath in Suffolk earlier this month
 
-## How to get more UK money into UK equity markets
-A run of US outperformance hasn’t helped, but over five years, the FTSE 100 is up 80 per cent versus 68 per cent for the S&P 500
-
-## The NBA sets sights on Europe’s arenas
-Plus, the executive trying to heal French football, and more
-
 ## Why Jensen Huang’s daily therapy sets a healthy example
 Seeking to alleviate mental health problems is one more global challenge tech innovators could take on
 
-## Sadiq Khan backs plan to pedestrianise London’s Regent Street
-The success of the Oxford Street traffic ban has led to calls for the wider transformation of the West End
+## Nvidia, Oracle and the Neoclouds: Bond markets remain wary, while stock markets soothe on Jensen Huang’s return
+Credit markets are demanding 15 per cent from some AI borrowers, even as the Nasdaq claws back its worst week since Covid
 
-## Falling student numbers will hit property markets all over the UK
-The student boom helped transform housing in university towns and cities — now the tide is turning
+## What should investors do about Lumax Auto Technologies after the recent rally?
+At 44x earnings, a growing order-book and ambitions for FY31 seem to be priced in
 
-## Millions of pension scheme members eye growing UK plan surpluses
-Defined benefit scheme trustees to be given new options
+## Tata Steel-APL Apollo: Reading between the deal lines
+APL Apollo's PAT can fall up to 85 per cent in first year of consolidation due to interest costs
 
-## ‘Difficult to unseat Swiss wealth management’
-Political stability, strong rule of law, trust, expertise and quality service underpin Switzerland’s appeal
+## Who Am I? November 29, 2026
+Are you an avid investor? How well do you know corporate India?
 
-## Upcoming Inflation prints may face upside risks due to base effect, El Nino, wedding demands: FinMin report
-Continued conflict in West Asian crisis may keep oil import bills and maritime freight rates subject to sustained volatility
+## Taking the adviser route to managing personal finance
+Choosing the right investment adviser is an important personal financial decision, and is not about choosing a fund or stock to earn better returns
 
-## “We don’t use external headwinds as an excuse to slow down,” says Air India Director Sanjiv Mehta
-Mehta highlighted continuing reforms—fleet renewal, enhanced operations, digital upgrades, and a strengthened customer experience under new CEO Tewolde Gebremariam
+## Why you should consider investing in HDFC Focused Fund
+Top-quartile performance strengthens the investment case as portfolio changes take shape
 
-## OIL, Arunachal institute ink MoU for critical mineral exploration
-The agreement aims to combine OIL's technical expertise in mineral exploration, mining and processing with the scientific knowledge and institutional support of CES&HS
+## Bonds at your fingertips, details beneath the surface
+A closer look at online bond platforms, their offerings, transaction mechanisms, hidden costs and safeguards for retail investors
 
-## A tale of two Bills: Why the proposed Constitutional Amendment is winning over allies
-businessline decodes the 131st and 132nd Constitution Amendment Bills to illustrate crucial differences
-
-## AI adoption in India will be voice-first, more multi-lingual and Android-heavy: Prabhjeet Singh, Managing Director, OpenAI India
-Having assumed the role of Managing Director starting September, Singh viewed his own role to assist Open AI understand India and deploy the technology with the right context
-
-## Devyani International gets NCLT nod to merge 3 wholly-owned subsidiaries with itself
-Devyani International operates brands such as KFC, Pizza Hut and Costa Coffee in India
-
-## Nifty and Nifty Bank Prediction for the week 30 Nov’26 to 04 Dec’26 by BL GURU
-
+## Indian equities among most exposed to FPI mood swings
+In last 5 years, Nifty 500 declined an average 1% in months when FPIs were net sellers and gained an average 3.2% when they were net buyers
 
 ## Iraq becomes India's No. 2 oil supplier; Gulf provides 41% supply, but Russia remains largest
 Energy analytics firm Kpler estimates show that India imported 5.04 million barrels per day (mbd) between November 1 and 26. India's overall crude imports in November have remained largely at last year's level, with Russia, Iraq and Saudi Arabia continuing to rank as the country's three biggest supp
@@ -87,29 +90,29 @@ A woman was working with an insurance company while also claiming to run a cocon
 ## Sensex falls 989 points as investors book profits
 
 
-## CJP asks opposition to unite against Delimitation Bill, flags gerrymandering concerns
-The Delimitation Bill was introduced in April 2026. The amendment sought to raise the constitutional ceiling on Lok Sabha seats from 550 to 850
+## Pakistani intruder arrested along LoC in J-K's Poonch
+Mohd Jamil (40), a resident of Kakuta village in Pakistan-occupied Kashmir (PoK), was intercepted near Sarla post around 6 pm.
 
-## ‘Session must run’: Kiren Rijiju urges MPs to ensure smooth Parliament sitting
-Rijiju dismissed the Opposition's suggestion that the government had disregarded parliamentary rules in convening the special session.
+## Backing Delimitation doesn't mean tie-up with BJP, says DMK's Kanimozhi
+Speaking to reporters in Delhi after meeting Union Home Minister Amit Shah, Kanimozhi rejected suggestions that her party was warming up to the BJP.
 
-## Karnataka CM Shivakumar warns of 'Delhi Chalo' protest over pending drought relief
-The CM said he had also written to PM Narendra Modi seeking an appointment for an all-party delegation from Karnataka to discuss the drought situation.
+## ‘EC captured, now Delimitation Commission’: Rahul Gandhi targets Gyanesh Kumar as bill proposes CEC role
+The proposed delimitation commission will have three members and one of them could be the CEC, a post currently held by Gyanesh Kumar.
 
-## Karthigai Deepam row: Ceremonial lamp lit atop Tirupparankundram Hill
-Devotees chanted slogans of “Vetrivel Veeravel, Veeravel Vettri Vel” (Victorious Spear! Courageous Spear!), and burst firecrackers
+## ‘Is this not betrayal’: Prakash Raj urges DMK chief Stalin to rethink delimitation stance
+Prakash Raj said that the stand went against the principles that DMK had long championed, while claiming that the party was “aiding communalism.”
 
-## 543 to 816: Govt reveals what India’s redrawn electoral map could look like after delimitation
-Union minister of state (MoS) for Parliamentary Affairs, Arjun Ram Meghwal, shared a map of the redrawn Lok Sabha on Saturday.
+## DMK gets separate Lok Sabha seating after support to delimitation bill, moves away from Congress
+The DMK snapped its ties with the Congress after the latter joined hands with the TVK and became a party to the new Tamil Nadu government.
 
-## Rajasthan HC orders probe into drug planting case; grants bail to accused
-The court directed the SP to examine the entire investigation, covering the period from February 22, 2025, a day before the FIR was registered
+## School principal in MP allegedly threatens to fail student for complaining about faulty fan on CM helpline
+Principal Devendra Ramish, however, claimed his remarks had been taken out of context and distorted, and that he did not intend to harm the student.
 
-## India, Denmark adopt five-year action plan, agree to deepen green strategic partnership
-Jaishankar and Danish foreign minister Lars Løkke Rasmussen agree to expand cooperation in defence, maritime affairs, renewable energy and emerging technologies.
+## Withdrawal of April bills, tabling of fresh delimitation, 132nd amendment: Lok Sabha agenda for Monday
+Issued by Lok Sabha Secretary General Utpal Kumar Singh, the agenda maps out a fast-tracked legislative sequence on the very first day of the sitting.
 
-## Ceremonial lamp lit atop Deepathoon pillar in presence of SC-appointed judges; devotees celebrate
-Along with the two temple priests, the two retired judges lit the ceremonial lamp atop the Deepathoon (stone pillar), located 50 metres away from the Dargah.
+## AITC issues three-line whip ahead of debate on Delimitation Bill
+It was issued in the absence of party chief whip Kalyan Banerjee, whose suspension from the House remains in force
 
 ## Chinese heavy-machinery giants XCMG, Sany deploy driverless, electric fleets in global push
 China’s two largest construction machinery makers, XCMG and Sany, have doubled down on automation technologies to expand their overseas sales in an effort to disrupt the global pecking order. Banking on China’s complete supply chain and technological advancements in robotics, both industrial juggern
@@ -231,29 +234,29 @@ Statesmen's Forum: The Right Honourable Theresa May, MP, Home Secretary, United 
 ## Strategic Opportunities in the Indo-Asia-Pacific with Admiral Harry B. Harris
 Strategic Opportunities in the Indo-Asia-Pacific with Admiral Harry B. Harris Listing Summary Please join us for a discussion with Admiral Harry B. Harris, Commander, U.S. Pacific Command, on the Strategic Opportunities in the Indo-Asia-Pacific. Drupal Admin Tue, 01/26/2016 - 11:20 Featured Image Im
 
-## Court rejects Argentina’s request to stop UK oil activity near Falklands
-An international tribunal refuses Buenos Aires's application, giving the green light to the project off the disputed region.
+## Will Spain vote in the right wing for the first time in 50 years?
+Snap elections held in one of the last bastions of left-wing politics in Europe.
 
-## Bootleg alcohol poisonings in Iran see dozens dead and badly injured
-A spate of alcohol poisonings in Iran has led to deaths and serious injuries including blindness.
+## Afghan school rocked by deadly blast
+At least 10 students killed and 110 injured in blast beside school in Afghanistan’s Kunar.
 
-## Norse Atlantic ends flights: How Iran war continues to batter aviation
-The Norwegian budget carrier is the latest airline to fold under fuel costs driven by the Strait of Hormuz crisis.
+## Former minister arrested in Paraguay’s latest Ueno Bank failure fallout
+A former economy minister has been detained, accused of financial crimes linked to Paraguay's collapsed Ueno Bank.
 
-## Taiwan opposition party wins re-election in Taipei mayoral race
-Voters across Taiwan have cast ballots for mayors, council members and other local leaders.
+## Netanyahu offers to rotate Israeli premiership with Gadi Eisenkot
+Prime ministerial hopeful Eisenkot and caretaker leader Netanyahu agree to meet for coalition talks on Sunday.
 
-## Tarantulas, scorpions and more found in luggage at Peru airport
-Tarantulas, scorpions and more found in luggage at Peru airport
+## US civil rights group challenges ICE subpoenas as attack on speech
+The ACLU lawsuit claims subpoenas violate First Amendment rights by targeting anonymous dissenters of ICE policies.
 
-## Manchester United vs Brentford LIVE: Premier League
-Follow updates with build-up and team news coverage from our live text commentary stream as Bruno Fernandes headlines.
+## Russia and Ukraine strike energy infrastructure, as attacks kill 10
+Russia-Ukraine attacks have become more regular and hybrid, as the fifth anniversary of invasion approaches.
 
-## India fumble chances as New Zealand finish day two on top in Christchurch
-India limp to 116-6 at stumps on day two of the second Test, in reply to the Black Caps' first innings 356.
+## Dozens reported killed in series of Myanmar air attacks
+A wedding party, school, monastery, market and camp for displaced people were bombed.
 
-## Security tries to remove Palestinian flag at Selfridges on Black Friday
-Pro-Palestinian protesters demonstrated in a Selfridges department store in London on Black Friday.
+## Pakistan vs Sri Lanka: ACC Men’s Asia Cup Rising Stars 2026 – teams, start time
+Holders and record three-time winners Pakistan face two-time winners Sri Lanka in the ACC Asia Cup Rising Stars final.
 
 ## Adani group's FY27 capex to jump 41 pc to Rs 2.2 lakh cr, constrained by execution challenges: CFO
 The group aims to raise 70-75 per cent of its total capital requirements through domestic capital markets on a stable basis, Singh said, adding that at present, domestic funding accounts for around 56 per cent of the group's debt.
