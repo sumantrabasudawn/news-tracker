@@ -1,5 +1,8 @@
 # AION Intelligence
 
+## China-friendly candidate clings on to power in Taipei mayoral race
+The ruling Democratic Progressive Party failed to oust Kuomintang incumbent in blow to Taiwan president’s re-election bid
+
 ## Netanyahu offers Eisenkot first turn as prime minister in grand coalition bid
 Israeli premier presents rival with a potential compromise as he attempts to cling to power after inconclusive election results
 
@@ -8,9 +11,6 @@ French far-right leader has denied involvement in allegations that her party rec
 
 ## UK Department for Work and Pensions hit by cyber attack
 Agency says it has taken most of its online services down while it investigates
-
-## China-friendly candidate clings on to power in Taipei mayoral race
-The ruling Democratic Progressive Party failed to oust Kuomintang incumbent in blow to Taiwan president’s re-election hopes
 
 ## The outsider from Cannes shaking up France’s presidential race
 Rightwing mayor David Lisnard has surged in polls with punchy attacks on the bloated state and promises of radical spending cuts
@@ -23,6 +23,9 @@ Medical charity calls for accountability as Israeli military claims men were inv
 
 ## Iran hitting same ships twice to deter traffic from Strait of Hormuz
 At least six vessels have been victims of ‘double tapping’ in the past two months
+
+## China’s green energy trading revolution
+Beijing is building a national market to trade solar and wind power in real time and cut coal consumption
 
 ## The Russian billionaire with a secret stake in Tether
 Little-known venture capitalist Vitaly Bezrodnykh was an early investor in the private crypto giant
@@ -39,8 +42,8 @@ Smaller operators initially won a quarter of quotas, but their share dwindled to
 ## US military repelled drones at RAF base
 New details emerge about incident at RAF Lakenheath in Suffolk earlier this month
 
-## Why Jensen Huang’s daily therapy sets a healthy example
-Seeking to alleviate mental health problems is one more global challenge tech innovators could take on
+## India’s Nifty 500 among most exposed to FPI mood swings
+In last 5 years, Nifty 500 declined an average 1% in months when FPIs were net sellers and gained an average 3.2% when they were net buyers
 
 ## Nvidia, Oracle and the Neoclouds: Bond markets remain wary, while stock markets soothe on Jensen Huang’s return
 Credit markets are demanding 15 per cent from some AI borrowers, even as the Nasdaq claws back its worst week since Covid
@@ -63,8 +66,14 @@ Top-quartile performance strengthens the investment case as portfolio changes ta
 ## Bonds at your fingertips, details beneath the surface
 A closer look at online bond platforms, their offerings, transaction mechanisms, hidden costs and safeguards for retail investors
 
-## Indian equities among most exposed to FPI mood swings
-In last 5 years, Nifty 500 declined an average 1% in months when FPIs were net sellers and gained an average 3.2% when they were net buyers
+## Gold price crash wipes $4 billion off gold reserves value, dragging India’s forex to 16-week low
+The RBI's Weekly Statistical Supplement showed that the value of gold reserves fell by $4.095 billion to $94.519 billion during the reporting period. This is due to the crash in gold prices in the last few weeks. Foreign currency assets (FCAs), which make up the largest share of India's foreign exch
+
+## Tata Sons files caveats in Bombay high court, Supreme Court
+Tata Sons has submitted caveats to the Bombay High Court and the Supreme Court regarding Tata Trusts. These measures ensure Tata Sons can present its case if appeals arise. An interim order permits a board meeting while making sure that all decisions abide by court directives. Interestingly, Tata Tr
+
+## Daily essentials may get costlier as festive, wedding demand fuels inflation: FinMin
+Retail inflation in India has surpassed the Reserve Bank of India's target, reaching 6.1% in October. The increase is attributed to rising food prices and ongoing demand from festivals and weddings. While domestic economic activity appears strong, oil prices and imported inflation remain concerns fo
 
 ## Iraq becomes India's No. 2 oil supplier; Gulf provides 41% supply, but Russia remains largest
 Energy analytics firm Kpler estimates show that India imported 5.04 million barrels per day (mbd) between November 1 and 26. India's overall crude imports in November have remained largely at last year's level, with Russia, Iraq and Saudi Arabia continuing to rank as the country's three biggest supp
@@ -81,38 +90,32 @@ MLFF is an electronic toll collection system also commonly called the barrier-fr
 ## Indian markets rebounded in Nov, but sustaining gains in 2027 will depend on growth: report
 
 
-## Salaried woman deposits Rs 1.17 crore from coconut business, gets notice; what ITAT ruled
-A woman was working with an insurance company while also claiming to run a coconut procurement, harvesting and trading business in Tamil Nadu’s Kanyakumari district. As part of this activity, she took coconut-bearing gardens on lease from agriculturists and engaged labourers to harvest the produce. 
+## Three killed as ‘speeding’ dumper overturns on auto-rickshaw in Mirzapur: Police
+The force of the collision crushed the auto-rickshaw under the dumper, trapping all those inside, the police added.
 
-## Retailers pitch big buys on Black Friday
+## DMK, NCP (SP) MPs move closer to NDA benches as Lok Sabha secretariat rejigs seating plan ahead of special Parliament session
+Parliament will meet on Monday for the session. The only agenda is the passage of the 132nd Constitution amendment bill and the related delimitation bill.
 
+## Come and play on our pitch: Yogi to Akhilesh
+Calling Hindutva the BJP’s “home ground”, Uttar Pradesh Chief Minister Yogi Adityanath on Saturday challenged Samajwadi Party (SP) chief Akhilesh Yadav to visit Ayodhya, saying he wanted him to “come and play on our pitch”
 
-## Sensex falls 989 points as investors book profits
+## Modi not going anywhere, Cong must pack up and leave: Rajnath
+Defence minister Rajnath Singh on Saturday accused the Congress and its allies of trying to destabilise the country and remove Prime Minister Narendra Modi through political agitation, asserting that only the people of India could decide when he should leave office
 
+## Can name NCP (SP) MPs who don’t want to back delimitation bill: Shiv Sena (UBT)'s Sanjay Raut
+In an interview with HT, he said Sharad Pawar is too unwell to make any decisions and alleged MPs are being bought at a “national horse-trading stock exchange”.
 
-## Pakistani intruder arrested along LoC in J-K's Poonch
-Mohd Jamil (40), a resident of Kakuta village in Pakistan-occupied Kashmir (PoK), was intercepted near Sarla post around 6 pm.
+## SC stays contentious Goa township project, marking win for protesting activists
+The Supreme Court has granted a stay on a contentious 130-acre township project being executed at Carapur village in north Goa via an interim order, following a petition that was filed alleging that licenses were granted for the project despite an earlier order of the Supreme Court ordering status q
 
-## Backing Delimitation doesn't mean tie-up with BJP, says DMK's Kanimozhi
-Speaking to reporters in Delhi after meeting Union Home Minister Amit Shah, Kanimozhi rejected suggestions that her party was warming up to the BJP.
+## Elevated inflation key concern: Finance ministry report
+Wholesale price index (WPI) inflation has stayed close to or above 10% since April and reached 12.3% in October, the highest in the 2022-23 base series.
 
-## ‘EC captured, now Delimitation Commission’: Rahul Gandhi targets Gyanesh Kumar as bill proposes CEC role
-The proposed delimitation commission will have three members and one of them could be the CEC, a post currently held by Gyanesh Kumar.
+## 13 killed as ‘speeding’ SUV rams into another vehicle in Jharkhand’s Ramgarh
+The vehicle was travelling from Bihar's Nalanda district when around 2am the accident took place at Painki in Ramgarh district.
 
-## ‘Is this not betrayal’: Prakash Raj urges DMK chief Stalin to rethink delimitation stance
-Prakash Raj said that the stand went against the principles that DMK had long championed, while claiming that the party was “aiding communalism.”
-
-## DMK gets separate Lok Sabha seating after support to delimitation bill, moves away from Congress
-The DMK snapped its ties with the Congress after the latter joined hands with the TVK and became a party to the new Tamil Nadu government.
-
-## School principal in MP allegedly threatens to fail student for complaining about faulty fan on CM helpline
-Principal Devendra Ramish, however, claimed his remarks had been taken out of context and distorted, and that he did not intend to harm the student.
-
-## Withdrawal of April bills, tabling of fresh delimitation, 132nd amendment: Lok Sabha agenda for Monday
-Issued by Lok Sabha Secretary General Utpal Kumar Singh, the agenda maps out a fast-tracked legislative sequence on the very first day of the sitting.
-
-## AITC issues three-line whip ahead of debate on Delimitation Bill
-It was issued in the absence of party chief whip Kalyan Banerjee, whose suspension from the House remains in force
+## Why did the latest URA project tender come in at least 22% below market valuation?
+The Urban Renewal Authority (URA) awarded its To Kwa Wan Road/Wing Kwong Street Development Scheme earlier this month at 22 per cent below market valuation, reflecting a diverging market in which prime locations still command high prices but other areas often struggle to do so, according to analysts
 
 ## Chinese heavy-machinery giants XCMG, Sany deploy driverless, electric fleets in global push
 China’s two largest construction machinery makers, XCMG and Sany, have doubled down on automation technologies to expand their overseas sales in an effort to disrupt the global pecking order. Banking on China’s complete supply chain and technological advancements in robotics, both industrial juggern
@@ -134,9 +137,6 @@ Jensen Huang is back at Nvidia, and investors have delivered their verdict. Afte
 
 ## Hong Kong gold imports surge 24.4% in October to 4-month high on lower bullion prices
 Hong Kong’s gold imports surged in October to a four-month high, riding the momentum of lower prices and adding weight to the city’s push to establish itself as an international gold trading hub. The city imported 139.6 tonnes of unwrought, non-monetary gold last month, up 24.4 per cent from 112.3 t
-
-## How Chinese tech firms can leverage Qianhai and Hong Kong’s advantages to achieve growth
-Government officials at this month’s 33rd Asia-Pacific Economic Cooperation (Apec) Economic Leaders’ Meeting in Shenzhen were keen to continue their business collaboration efforts amid ongoing global uncertainty and the rapid adoption of artificial intelligence-driven technology. Southern China’s mo
 
 ## Big Tech Has Undermined Democracy. Here’s How to Reverse the Trend.
 The answer begins with restoring trust among citizens at the local level.
@@ -234,29 +234,29 @@ Statesmen's Forum: The Right Honourable Theresa May, MP, Home Secretary, United 
 ## Strategic Opportunities in the Indo-Asia-Pacific with Admiral Harry B. Harris
 Strategic Opportunities in the Indo-Asia-Pacific with Admiral Harry B. Harris Listing Summary Please join us for a discussion with Admiral Harry B. Harris, Commander, U.S. Pacific Command, on the Strategic Opportunities in the Indo-Asia-Pacific. Drupal Admin Tue, 01/26/2016 - 11:20 Featured Image Im
 
-## Will Spain vote in the right wing for the first time in 50 years?
-Snap elections held in one of the last bastions of left-wing politics in Europe.
+## Australia’s Labor suffers landslide defeat in Victoria state election
+The opposition Liberal-National coalition wins at least 49 seats in the 88-member lower house in a Labor stronghold.
 
-## Afghan school rocked by deadly blast
-At least 10 students killed and 110 injured in blast beside school in Afghanistan’s Kunar.
+## Police officer set on fire during Albania protests
+Student-led anti-government protests in Albania escalated into violence, with demonstrators clashing with police.
 
-## Former minister arrested in Paraguay’s latest Ueno Bank failure fallout
-A former economy minister has been detained, accused of financial crimes linked to Paraguay's collapsed Ueno Bank.
+## Electric scooter interrupts Polish football match
+A pitch invader, riding an electric scooter, interrupted a third tier football match in Stalowa Wola, Poland.
 
-## Netanyahu offers to rotate Israeli premiership with Gadi Eisenkot
-Prime ministerial hopeful Eisenkot and caretaker leader Netanyahu agree to meet for coalition talks on Sunday.
+## Men in Vienna rally against violence towards women
+Organisers say 2,500 people joined the rally, Austria's second male-led protest against gender-based violence this year.
 
-## US civil rights group challenges ICE subpoenas as attack on speech
-The ACLU lawsuit claims subpoenas violate First Amendment rights by targeting anonymous dissenters of ICE policies.
+## Can the US regain influence in the Sahel?
+Washington seeks to rebuild ties with military-led governments amid growing Russian and Chinese influence.
 
-## Russia and Ukraine strike energy infrastructure, as attacks kill 10
-Russia-Ukraine attacks have become more regular and hybrid, as the fifth anniversary of invasion approaches.
+## Pilot ordered to abort landing as earthquake shakes LAX
+Air traffic controllers ordered a Delta Airlines plane to abort its landing at Los Angeles International Airport.
 
-## Dozens reported killed in series of Myanmar air attacks
-A wedding party, school, monastery, market and camp for displaced people were bombed.
+## Iran war live: Tanker on fire in Hormuz as fighting in Yemen continues
+Iran's navy has said an oil tanker caught fire after hitting a naval mine east of the Strait of Hormuz.
 
-## Pakistan vs Sri Lanka: ACC Men’s Asia Cup Rising Stars 2026 – teams, start time
-Holders and record three-time winners Pakistan face two-time winners Sri Lanka in the ACC Asia Cup Rising Stars final.
+## Iran warns Iraq against becoming Trump’s ‘instrument’ amid border crackdown
+Iraq's unofficial border crossings are part of a broader campaign to combat oil smuggling.
 
 ## Adani group's FY27 capex to jump 41 pc to Rs 2.2 lakh cr, constrained by execution challenges: CFO
 The group aims to raise 70-75 per cent of its total capital requirements through domestic capital markets on a stable basis, Singh said, adding that at present, domestic funding accounts for around 56 per cent of the group's debt.
