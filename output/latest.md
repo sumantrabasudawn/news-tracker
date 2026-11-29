@@ -1,70 +1,76 @@
 # AION Intelligence
 
-## China-friendly candidate clings on to power in Taipei mayoral race
-The ruling Democratic Progressive Party failed to oust Kuomintang incumbent in blow to Taiwan president’s re-election bid
+## Albanese under pressure after Labor wiped out in Australian state election
+Result in Victoria makes 36-year-old Liberal leader Jess Wilson country’s first ‘millennial’ premier
 
-## Netanyahu offers Eisenkot first turn as prime minister in grand coalition bid
-Israeli premier presents rival with a potential compromise as he attempts to cling to power after inconclusive election results
+## AI disruption prompts US law firms to delay private equity deals
+Investors seek assurance that firms will adapt to the technology with new billing practices
 
-## Police target Le Pen aide in probe over judicial leaks
-French far-right leader has denied involvement in allegations that her party received confidential government information
+## EU weighs rollover of pandemic-era debt to secure budget deal
+Brussels looks at delaying repayments of debt taken on as part of the EU’s landmark Covid-19 recovery fund
 
-## UK Department for Work and Pensions hit by cyber attack
-Agency says it has taken most of its online services down while it investigates
+## Spain’s far right edges towards power as voters go to the polls
+Vox party likely to emerge as the junior partner in a People’s Party-led government
 
-## The outsider from Cannes shaking up France’s presidential race
-Rightwing mayor David Lisnard has surged in polls with punchy attacks on the bloated state and promises of radical spending cuts
+## Geely aims to more than double UK sales despite trade barrier threat
+Chinese conglomerate aims to increase dealerships to 140 in Britain by mid-2027 as it rolls out new models
 
-## El Guapo’s last gasp?
-The polls look grim for Pedro Sánchez — but a rightwing coalition won’t be smooth sailing if his opponents triumph
+## ‘Get on the AI train or get hit by it’: The chase is on for a UK productivity revival
+Spending on software and research is part of a broader jump in corporate investment that has wrongfooted economists and stoked longer-term hopes of a productivity revival
 
-## Israeli strike kills two Médecins Sans Frontières workers in Gaza
-Medical charity calls for accountability as Israeli military claims men were involved in Hamas
+## Russian attacks on Ukraine’s steel plants prompt fears of ‘zombie cities’
+Bombings halt production in Ukraine for first time in the country’s post-Soviet history
 
-## Iran hitting same ships twice to deter traffic from Strait of Hormuz
-At least six vessels have been victims of ‘double tapping’ in the past two months
+## Legal regulator ‘looking at’ conduct of solicitors linked to Walliams and Brand
+Watchdog says it will pursue allegations of ‘abuse of power’ despite suffering court defeats in other cases involving similar charges
 
-## China’s green energy trading revolution
-Beijing is building a national market to trade solar and wind power in real time and cut coal consumption
+## UK housebuilders embark on share buyback spree
+Sector hit hard by economic uncertainty, higher interest rates and lower consumer confidence
 
-## The Russian billionaire with a secret stake in Tether
-Little-known venture capitalist Vitaly Bezrodnykh was an early investor in the private crypto giant
+## Eli Lilly spends obesity windfall on $34bn dealmaking spree
+US drugmaker acquires a diverse array of assets as it seeks to secure its future beyond weight-loss treatments
 
-## Argentina loses bid to halt Falklands oil drilling
-UN-backed court rejects Javier Milei’s attempt to stymie the islands’ nascent offshore oil industry
+## Google DeepMind chief says recent leap in AI capabilities is from self-improvement
+Kavukcuoglu tells the FT the success of its latest models has put the group back on the map as a leader in frontier AI
 
-## The NBA sets sights on Europe’s arenas
-Plus, the executive trying to heal French football, and more
+## Forget fintechs: it’s Victorian building societies driving UK competition
+It is not surprising that challengers have found it hard to catch up with big banks established generations before them
 
-## England’s post-Brexit fishing windfall swept up by Dutch tycoon
-Smaller operators initially won a quarter of quotas, but their share dwindled to less than 1 per cent in 2025
+## Uttar Pradesh first state to cross ₹3 lakh crore in tax revenue in FY27
+Maharashtra and Karnataka follow; Haryana records highest growth at 23% y-o-y
 
-## US military repelled drones at RAF base
-New details emerge about incident at RAF Lakenheath in Suffolk earlier this month
+## Four states account for three-fourth of RE capacity additions in July-September 2026
+The installations were concentrated in key states, with Gujarat, Rajasthan, Uttar Pradesh and Karnataka together contributing roughly 74% of the total additions
 
-## India’s Nifty 500 among most exposed to FPI mood swings
-In last 5 years, Nifty 500 declined an average 1% in months when FPIs were net sellers and gained an average 3.2% when they were net buyers
+## Indian economy likely to have grown between 7.4-7.8% in July-September quarter
+Growth rate in Q2 FY26 was 8.1%, while it was 7.8% in Q1 FY27
 
-## Nvidia, Oracle and the Neoclouds: Bond markets remain wary, while stock markets soothe on Jensen Huang’s return
-Credit markets are demanding 15 per cent from some AI borrowers, even as the Nasdaq claws back its worst week since Covid
+## India to weigh political costs before taking call on US trade deal
+The limited tariff advantage that India could get against some Asian competitors needs to be compared to the market access Americans gain, especially in agriculture, sources said
 
-## What should investors do about Lumax Auto Technologies after the recent rally?
-At 44x earnings, a growing order-book and ambitions for FY31 seem to be priced in
+## BSE, NSE fine JSW Dulux ₹5.8 lakh over alleged non-compliance with board composition rules
+The bourses have fined ₹2,90,000 each, according to a regulatory filing by JSW Dulux, part of the $23 billion JSW Group
 
-## Tata Steel-APL Apollo: Reading between the deal lines
-APL Apollo's PAT can fall up to 85 per cent in first year of consolidation due to interest costs
+## Vedanta Resources profit jumps nearly fourfold to $2,139 million in Apr-Sep period
+Strong cash generation and disciplined capital allocation enables Vedanta Resources to reduce its net debt by $1.7 billion within six months to $8.84 billion
 
-## Who Am I? November 29, 2026
-Are you an avid investor? How well do you know corporate India?
+## AP CM Naidu asks State NDA MPs to reach Delhi ahead of key Bills
+‘The Bill’s passage will give women a greater voice in politics’
 
-## Taking the adviser route to managing personal finance
-Choosing the right investment adviser is an important personal financial decision, and is not about choosing a fund or stock to earn better returns
+## Jai Raj Ispat to invest ₹3,378 crore in second phase of Kurnool steel plant
+The expansion at the Orvakal Mega Industrial Hub will be in 600 acres and create 934 jobs, says AP Minister Nara Lokesh
 
-## Why you should consider investing in HDFC Focused Fund
-Top-quartile performance strengthens the investment case as portfolio changes take shape
+## Stock market outlook: RBI policy, GDP data & oil to drive Dalal Street this week
+Domestic equity markets are on high alert, watching closely for movements from foreign investors and crude oil prices. The Reserve Bank of India is set to hold an important Monetary Policy Committee meeting from December 2 to 4, which is expected to attract considerable interest. Additionally, inves
 
-## Bonds at your fingertips, details beneath the surface
-A closer look at online bond platforms, their offerings, transaction mechanisms, hidden costs and safeguards for retail investors
+## India has world's most vibrant capital market after US, says Jefferies report
+India's capital market has become increasingly vibrant, now ranked second globally after the United States. This growth has been supported by a relatively closed capital account, protecting local exchanges from foreign outflows. The report suggests that India's equity market is healthier than the US
+
+## Power utilities of several states mulling IPOs: Government
+
+
+## Husband’s WhatsApp chats trigger Rs 40.5 crore tax case against wife; ITAT Delhi gives relief
+A woman received an income tax notice over alleged unexplained cash after the Income Tax Assessing Officer (AO) came across a WhatsApp conversation on her husband's phone containing a coded message from a person. The AO interpreted the code as evidence that the woman had advanced Rs 40.5 crore in ca
 
 ## Gold price crash wipes $4 billion off gold reserves value, dragging India’s forex to 16-week low
 The RBI's Weekly Statistical Supplement showed that the value of gold reserves fell by $4.095 billion to $94.519 billion during the reporting period. This is due to the crash in gold prices in the last few weeks. Foreign currency assets (FCAs), which make up the largest share of India's foreign exch
@@ -78,41 +84,38 @@ Retail inflation in India has surpassed the Reserve Bank of India's target, reac
 ## Iraq becomes India's No. 2 oil supplier; Gulf provides 41% supply, but Russia remains largest
 Energy analytics firm Kpler estimates show that India imported 5.04 million barrels per day (mbd) between November 1 and 26. India's overall crude imports in November have remained largely at last year's level, with Russia, Iraq and Saudi Arabia continuing to rank as the country's three biggest supp
 
-## US shuts United Fidelity Bank, marks biggest lender failure in over 2 years
-United Fidelity Bank faced closure by U.S. regulators due to significant financial instability and failure to fulfill obligations. First Citizens Bank successfully bid for the majority of United Fidelity's loans and deposits, including around 20 branches spread across various states and subsidiaries
+## Abhishek Banerjee writes to Speaker over seating for 20 rebel TMC MPs, voting tomorrow in House
+Banerjee said the 20 lawmakers have been given separate seats in the House even though petitions seeking their disqualification are pending.
 
-## Festive & wedding season demand may push India's retail inflation higher, warns govt
-Retail inflation in India is projected to increase in upcoming months due to higher demand during the festive and wedding seasons. The finance ministry highlighted concerns over food and non-food item prices amid weather uncertainties. Additionally, geopolitical tensions and oil price volatility cou
+## AAP to oppose Delimitation Bills; issues three-line whip to Lok Sabha MPs
+This is the government’s second attempt. An earlier version, the Constitution (131st Amendment) Bill, was defeated in the Lok Sabha in April
 
-## Masked number plate or skipped FASTag to dodge toll? Pay 5 times penalty
-MLFF is an electronic toll collection system also commonly called the barrier-free tolling that allows vehicles to pass through toll points without encountering physical barriers. Readers installed on overhead gantries detect FASTags, while Automatic Number Plate Recognition (ANPR) cameras capture v
+## BJD to weigh Odisha’s interests before deciding on Delimitation Bill
+The Bill requires a majority of the total strength of each House and a two-thirds majority of members present and voting
 
-## Indian markets rebounded in Nov, but sustaining gains in 2027 will depend on growth: report
+## AAP issues 3-line whip to Lok Sabha MPs ahead of key parliamentary business
+AAP issues 3-line whip to Lok Sabha MPs ahead of key parliamentary business
 
+## Fire breaks out in clothing shop, warehouse in Delhi's Gandhi Nagar market
+The incident was reported around 2 pm in Bhature Wali Gali, which falls under the Geeta Colony police station area.
 
-## Three killed as ‘speeding’ dumper overturns on auto-rickshaw in Mirzapur: Police
-The force of the collision crushed the auto-rickshaw under the dumper, trapping all those inside, the police added.
+## One Lok Sabha MP represents over 26 lakh citizens in India, nearly 3.3 times the US figure
+One Lok Sabha MP represents over 26 lakh citizens in India, nearly 3.3 times the US figure
 
-## DMK, NCP (SP) MPs move closer to NDA benches as Lok Sabha secretariat rejigs seating plan ahead of special Parliament session
-Parliament will meet on Monday for the session. The only agenda is the passage of the 132nd Constitution amendment bill and the related delimitation bill.
+## Air India Express to resume Jeddah flights from Dec 2, Riyadh and Dammam services remain suspended
+The phased resumption comes as Air India Express continues to adjust its Saudi Arabia operations.
 
-## Come and play on our pitch: Yogi to Akhilesh
-Calling Hindutva the BJP’s “home ground”, Uttar Pradesh Chief Minister Yogi Adityanath on Saturday challenged Samajwadi Party (SP) chief Akhilesh Yadav to visit Ayodhya, saying he wanted him to “come and play on our pitch”
+## Kattabomman, Ettappan and delimitation: In Stalin's Rahul reply, a leaf from 18th century Tamil history
+Stalin on Sunday said every party decision has always been made “keeping the interests of Tamil Nadu and our Tamil people as the foremost consideration”.
 
-## Modi not going anywhere, Cong must pack up and leave: Rajnath
-Defence minister Rajnath Singh on Saturday accused the Congress and its allies of trying to destabilise the country and remove Prime Minister Narendra Modi through political agitation, asserting that only the people of India could decide when he should leave office
+## China’s corporate scions are concentrated in Hong Kong and Shenzhen: report
+Hong Kong and Shenzhen are the most popular bases for China’s next generation of corporate leaders, according to a new report on the vast succession wave that is about to hit the country’s private sector. The report by AXA and Hurun China, released on Sunday, lists 150 corporate scions working insid
 
-## Can name NCP (SP) MPs who don’t want to back delimitation bill: Shiv Sena (UBT)'s Sanjay Raut
-In an interview with HT, he said Sharad Pawar is too unwell to make any decisions and alleged MPs are being bought at a “national horse-trading stock exchange”.
+## Hong Kong homebuyers snap up all 128 new flats at The Atlas in Yau Tong
+Hong Kong homebuyers flocked to the sale of 128 flats at a new project in Yau Tong on Saturday, as the developer offered prices that were lower than many used homes in nearby areas. All the new flats in The Atlas by Yuexiu Property found buyers on the day, which marked the first release of propertie
 
-## SC stays contentious Goa township project, marking win for protesting activists
-The Supreme Court has granted a stay on a contentious 130-acre township project being executed at Carapur village in north Goa via an interim order, following a petition that was filed alleging that licenses were granted for the project despite an earlier order of the Supreme Court ordering status q
-
-## Elevated inflation key concern: Finance ministry report
-Wholesale price index (WPI) inflation has stayed close to or above 10% since April and reached 12.3% in October, the highest in the 2022-23 base series.
-
-## 13 killed as ‘speeding’ SUV rams into another vehicle in Jharkhand’s Ramgarh
-The vehicle was travelling from Bihar's Nalanda district when around 2am the accident took place at Painki in Ramgarh district.
+## Finance executives are driving Hong Kong’s luxury homes market. Can it last?
+Hong Kong’s growing pool of finance executives is helping support the luxury homes market, particularly in the leasing segment, although analysts are divided over whether demand can be sustained next year amid tighter capital control measures from Beijing. Assets managed by the city’s financial sect
 
 ## Why did the latest URA project tender come in at least 22% below market valuation?
 The Urban Renewal Authority (URA) awarded its To Kwa Wan Road/Wing Kwong Street Development Scheme earlier this month at 22 per cent below market valuation, reflecting a diverging market in which prime locations still command high prices but other areas often struggle to do so, according to analysts
@@ -128,15 +131,6 @@ Chinese pilot Wang Zheng has been promoted to captain at American Airlines, 10 y
 
 ## Failed California billionaire tax proposal gets close look in China tax circles
 The failure of a billionaire tax proposal in California is drawing attention in Chinese tax circles, with a former senior tax official dissecting the vote and implications in a state-run newspaper as Beijing steps up its own scrutiny of the super-rich. Zhang Zhiyong, a former deputy head of the Stat
-
-## Will exit of key executive cloud WuXi Biologics’ US outlook?
-The planned departure of a top executive at WuXi Biologics’ US arm has sparked debate over the geopolitical pressures facing the Chinese biotech services giant, although analysts remain upbeat about the company’s outlook in the American market. Nuno Fontes, president of WuXi Biologics’ US subsidiary
-
-## Jensen Huang is back at Nvidia, but the US still needs a plan B
-Jensen Huang is back at Nvidia, and investors have delivered their verdict. After the board reinstated him on November 23, shares rose 31.5 per cent. US President Donald Trump welcomed the decision, linking Huang’s leadership to the prosperity of the American economy. The board said meetings with Hu
-
-## Hong Kong gold imports surge 24.4% in October to 4-month high on lower bullion prices
-Hong Kong’s gold imports surged in October to a four-month high, riding the momentum of lower prices and adding weight to the city’s push to establish itself as an international gold trading hub. The city imported 139.6 tonnes of unwrought, non-monetary gold last month, up 24.4 per cent from 112.3 t
 
 ## Big Tech Has Undermined Democracy. Here’s How to Reverse the Trend.
 The answer begins with restoring trust among citizens at the local level.
@@ -234,29 +228,29 @@ Statesmen's Forum: The Right Honourable Theresa May, MP, Home Secretary, United 
 ## Strategic Opportunities in the Indo-Asia-Pacific with Admiral Harry B. Harris
 Strategic Opportunities in the Indo-Asia-Pacific with Admiral Harry B. Harris Listing Summary Please join us for a discussion with Admiral Harry B. Harris, Commander, U.S. Pacific Command, on the Strategic Opportunities in the Indo-Asia-Pacific. Drupal Admin Tue, 01/26/2016 - 11:20 Featured Image Im
 
-## Australia’s Labor suffers landslide defeat in Victoria state election
-The opposition Liberal-National coalition wins at least 49 seats in the 88-member lower house in a Labor stronghold.
+## Russian strikes on Ukraine kill three as Moscow claims to capture village
+A woman was killed when Russian aerial bombs hit Zaporizhzhia's city centre, says local governor.
 
-## Police officer set on fire during Albania protests
-Student-led anti-government protests in Albania escalated into violence, with demonstrators clashing with police.
+## Bondi Beach attack hero receives Australia’s highest bravery award
+Governor-General Sam Mostyn says Ahmed al-Ahmed awarded Cross of Valour for displaying 'the most conspicuous courage'.
 
-## Electric scooter interrupts Polish football match
-A pitch invader, riding an electric scooter, interrupted a third tier football match in Stalowa Wola, Poland.
+## Myanmar nationalists protest ICJ ruling on Rohingya genocide
+Myanmar nationalists protest ICJ ruling on Rohingya genocide
 
-## Men in Vienna rally against violence towards women
-Organisers say 2,500 people joined the rally, Austria's second male-led protest against gender-based violence this year.
+## Israeli West Bank settler industries are strangling the Palestinian economy
+Settler industrial zones in the occupied West Bank are crippling Palestinian business and farming.
 
-## Can the US regain influence in the Sahel?
-Washington seeks to rebuild ties with military-led governments amid growing Russian and Chinese influence.
+## Pakistan sends troops to Saudi Arabia to boost defences against Houthis
+A send-off ceremony was held for the departing troops, with Pakistan defence minister and Saudi ambassador attending.
 
-## Pilot ordered to abort landing as earthquake shakes LAX
-Air traffic controllers ordered a Delta Airlines plane to abort its landing at Los Angeles International Airport.
+## Philippine families seek justice as Duterte’s ICC trial set to open
+Ex-president due in court for first day of trial for crimes against humanity in relation to deadly crackdown on drugs.
 
-## Iran war live: Tanker on fire in Hormuz as fighting in Yemen continues
-Iran's navy has said an oil tanker caught fire after hitting a naval mine east of the Strait of Hormuz.
+## Spain elections live: Polls open as Sanchez, Feijoo seek to become PM
+Voters across Spain are heading to the polls to decide future of PM Sanchez's government.
 
-## Iran warns Iraq against becoming Trump’s ‘instrument’ amid border crackdown
-Iraq's unofficial border crossings are part of a broader campaign to combat oil smuggling.
+## Pakistan’s donkey trade to China puts rural livelihoods at risk
+As demand for donkey hides and meat grows, Balochistan's poor families struggle to replace the animals they depend on.
 
 ## Adani group's FY27 capex to jump 41 pc to Rs 2.2 lakh cr, constrained by execution challenges: CFO
 The group aims to raise 70-75 per cent of its total capital requirements through domestic capital markets on a stable basis, Singh said, adding that at present, domestic funding accounts for around 56 per cent of the group's debt.
