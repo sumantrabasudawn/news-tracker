@@ -1,64 +1,85 @@
 # AION Intelligence
 
-## Albanese under pressure after Labor wiped out in Australian state election
-Result in Victoria makes 36-year-old Liberal leader Jess Wilson country’s first ‘millennial’ premier
+## Unpaid internships erect barriers for the young. Ban them
+If Burnham is serious about improving opportunities, his government must ensure everyone gets a pay cheque
 
-## AI disruption prompts US law firms to delay private equity deals
-Investors seek assurance that firms will adapt to the technology with new billing practices
+## US corn farmers’ push for ethanol ‘lifeline’ rankles oil refiners
+Growers urge Congress to approve year-round sales of E15 as producers struggle to cover farm input costs
 
-## EU weighs rollover of pandemic-era debt to secure budget deal
-Brussels looks at delaying repayments of debt taken on as part of the EU’s landmark Covid-19 recovery fund
+## Margaret Atwood takes on trading titan in flap over ‘bird sushi’ radio tower
+Author says Donald Wilson’s plan to speed up data transmission threatens a key migratory habitat on Canadian island
+
+## No breakthrough in Israel unity government talks
+Benjamin Netanyahu and Gadi Eisenkot reach no agreement at meeting on Sunday as rival parties battle to cobble together a parliamentary majority
+
+## Switzerland votes to ease strict arms export laws
+More than 54% vote to relax rules on where weapons can be sold and how buyers can use them
 
 ## Spain’s far right edges towards power as voters go to the polls
 Vox party likely to emerge as the junior partner in a People’s Party-led government
 
-## Geely aims to more than double UK sales despite trade barrier threat
-Chinese conglomerate aims to increase dealerships to 140 in Britain by mid-2027 as it rolls out new models
+## Europe needs to learn to choose greed over fear
+Both China and the US demonstrate how eminently possible it is to break new ground in industry and technology
 
-## ‘Get on the AI train or get hit by it’: The chase is on for a UK productivity revival
-Spending on software and research is part of a broader jump in corporate investment that has wrongfooted economists and stoked longer-term hopes of a productivity revival
+## The new ECB team could quickly be tested
+Pablo Hernández de Cos and his colleagues have no time to be complacent
 
-## Russian attacks on Ukraine’s steel plants prompt fears of ‘zombie cities’
-Bombings halt production in Ukraine for first time in the country’s post-Soviet history
+## Democrats to target tax loophole beloved by US tech billionaires
+Jensen Huang, Elon Musk, Satya Nadella and Lisa Su have all used the ‘grantor retained annuity trusts’ that could be shut down
 
-## Legal regulator ‘looking at’ conduct of solicitors linked to Walliams and Brand
-Watchdog says it will pursue allegations of ‘abuse of power’ despite suffering court defeats in other cases involving similar charges
+## AI disruption prompts US law firms to delay private equity deals
+Investors seek assurance that firms will adapt to the technology with new billing practices
 
 ## UK housebuilders embark on share buyback spree
 Sector hit hard by economic uncertainty, higher interest rates and lower consumer confidence
 
+## Geely aims to more than double UK sales despite trade barrier threat
+Chinese conglomerate aims to increase dealerships to 140 in Britain by mid-2027 as it rolls out new models
+
 ## Eli Lilly spends obesity windfall on $34bn dealmaking spree
 US drugmaker acquires a diverse array of assets as it seeks to secure its future beyond weight-loss treatments
 
-## Google DeepMind chief says recent leap in AI capabilities is from self-improvement
-Kavukcuoglu tells the FT the success of its latest models has put the group back on the map as a leader in frontier AI
+## BAT to sell remaining 6.28% stake in ITC Hotels through block deal
+For the proposed block deal, the floor price is set at ₹175 per share, which is a 5.2 per cent discount to ITC Hotels’ closing price of ₹184.60 on NSE on Friday
 
-## Forget fintechs: it’s Victorian building societies driving UK competition
-It is not surprising that challengers have found it hard to catch up with big banks established generations before them
+## Tata Steel board to review stakeholder feedback on APL Apollo deal on Dec 1
+Company evaluating measures to address investor concerns; SEBI extends open offer deadline to December 8
 
-## Uttar Pradesh first state to cross ₹3 lakh crore in tax revenue in FY27
-Maharashtra and Karnataka follow; Haryana records highest growth at 23% y-o-y
+## SP Group backs share buyback for liquidity, opposes capital reduction plan
+SP Group holds 18 per cent stake in Tata Sons, and is seeking urgent liquidity support to meet its debt commitments
 
-## Four states account for three-fourth of RE capacity additions in July-September 2026
-The installations were concentrated in key states, with Gujarat, Rajasthan, Uttar Pradesh and Karnataka together contributing roughly 74% of the total additions
+## Something has changed in India-US relations: Former Foreign Secretary Shyam Saran
+India’s economic growth trajectory in the early 2000s was an indication of it narrowing its gap with China, but since the global financial crisis, this changed
 
-## Indian economy likely to have grown between 7.4-7.8% in July-September quarter
-Growth rate in Q2 FY26 was 8.1%, while it was 7.8% in Q1 FY27
+## Continuity of policy, stability to investments are unique selling points of Telangana: Minister Uttam Reddy
+Telangana’s Irrigation Minister highlights infrastructure and stability at inaugural The Hindu Huddle in Hyderabad
 
-## India to weigh political costs before taking call on US trade deal
-The limited tariff advantage that India could get against some Asian competitors needs to be compared to the market access Americans gain, especially in agriculture, sources said
+## BMC seeks retail investors for municipal bond issue
+Mumbai will join peers like Pimpri-Chinchwad, Nashik, and Pune in using municipal bonds to boost development
 
-## BSE, NSE fine JSW Dulux ₹5.8 lakh over alleged non-compliance with board composition rules
-The bourses have fined ₹2,90,000 each, according to a regulatory filing by JSW Dulux, part of the $23 billion JSW Group
+## Decks stacked for Delimitation Bills as DMK rebuffs Congress
+NCP(SP) faces internal pressure; Congress takes the extra mile to convince DMK President MK Stalin to vote against the Bills
 
-## Vedanta Resources profit jumps nearly fourfold to $2,139 million in Apr-Sep period
-Strong cash generation and disciplined capital allocation enables Vedanta Resources to reduce its net debt by $1.7 billion within six months to $8.84 billion
+## businessline poll: RBI seen raising repo rate by 25 bps on Dec 4 as inflation breaches comfort zone
+A businessline poll of 11 bank economists found that nine expect a 25 bps increase, which would take the repo rate to 5.75%, while two respondents see a more aggressive 50 bps hike
 
-## AP CM Naidu asks State NDA MPs to reach Delhi ahead of key Bills
-‘The Bill’s passage will give women a greater voice in politics’
+## Opec+ delays review of members' oil output capacity, defers 2027 quota decision to June
+Opec+ has decided to postpone the evaluation of its members' oil production capacities amid disagreements, particularly from Iraq and Kazakhstan. The organization aims to finalize output targets for 2027 by June, contingent on market conditions. Current output targets will remain unchanged through t
 
-## Jai Raj Ispat to invest ₹3,378 crore in second phase of Kurnool steel plant
-The expansion at the Orvakal Mega Industrial Hub will be in 600 acres and create 934 jobs, says AP Minister Nara Lokesh
+## Amid Tata Sons listing row, SP Group proposes Rs 25,000 crore share buyback
+Shapoorji Pallonji Group is urging Tata Sons to expedite a buyback of its stake to raise funds. The group, holding over 18 percent in Tata Sons, needs liquidity for debt repayment obligations. They specifically requested that this process avoid delays involving the National Company Law Tribunal. The
+
+## Emerging economies to drive 53% of global GDP by 2034; India among top gainers: Report
+By the year 2034, emerging economies are poised to represent more than half of global GDP. This remarkable growth will be fueled by diminishing productivity disparities and enhanced currency strength. India is projected to ascend the economic ladder, potentially reaching a staggering $19.5 trillion 
+
+## AI stock turmoil, Fed rate fears: What investors are watching on Wall Street next week
+US equities are set for a bumpy ride as they await pivotal labor statistics and critical Federal Reserve announcements. The November jobs report is anticipated to shed light on the labor market's vitality, potentially swaying interest rate decisions. Investors remain wary of the Fed's possible rate 
+
+## After sharp depreciation, rupee sees big turnaround: Will India’s ‘challenge next year be its strength’?
+Rupee has given up its losses in the ongoing financial year 2026-27, and has appreciated sharply from its all time low level of almost 97 versus the US dollar. At Friday’s closing of 92.9, it is now down over 3% since the start of the year. The appreciation has been so rapid that the rupee has becom
+
+## Tata Sons board meeting tomorrow: Here's what's on agenda amid ongoing dispute with Tata Trusts
+Tata Sons is set for a crucial board meeting where pivotal matters will be debated, including leadership appointments and structural changes. The agenda also includes the potential listing of Tata Sons as required by the Reserve Bank of India. Furthermore, strategies for offering liquidity support t
 
 ## Stock market outlook: RBI policy, GDP data & oil to drive Dalal Street this week
 Domestic equity markets are on high alert, watching closely for movements from foreign investors and crude oil prices. The Reserve Bank of India is set to hold an important Monetary Policy Committee meeting from December 2 to 4, which is expected to attract considerable interest. Additionally, inves
@@ -66,47 +87,32 @@ Domestic equity markets are on high alert, watching closely for movements from f
 ## India has world's most vibrant capital market after US, says Jefferies report
 India's capital market has become increasingly vibrant, now ranked second globally after the United States. This growth has been supported by a relatively closed capital account, protecting local exchanges from foreign outflows. The report suggests that India's equity market is healthier than the US
 
-## Power utilities of several states mulling IPOs: Government
+## Bangladesh seeks renewal of Ganga water treaty, says ‘issues will be resolved’ with talks
+The Ganga water treaty was signed to divide Ganga River water at the Farakka Barrage in West Bengal during the dry season (January 1 to May 31).
 
+## IRCTC imposes fine on catering firm after passenger complains about metal bolt in Vande Bharat food
+A senior Railway Ministry official told PTI that immediately after the issue was flagged, the IRCTC imposed a ₹2 lakh fine on the licensee for the lapse.
 
-## Husband’s WhatsApp chats trigger Rs 40.5 crore tax case against wife; ITAT Delhi gives relief
-A woman received an income tax notice over alleged unexplained cash after the Income Tax Assessing Officer (AO) came across a WhatsApp conversation on her husband's phone containing a coded message from a person. The AO interpreted the code as evidence that the woman had advanced Rs 40.5 crore in ca
+## Delimitation bill returns to Parliament: Govt eyes 371 votes, Oppn makes last-ditch push to stall bills
+The government will introduce the Constitution (132nd Amendment) Bill, 2026, and the Delimitation (Second) Bill, 2026, in the Lok Sabha on Monday.
 
-## Gold price crash wipes $4 billion off gold reserves value, dragging India’s forex to 16-week low
-The RBI's Weekly Statistical Supplement showed that the value of gold reserves fell by $4.095 billion to $94.519 billion during the reporting period. This is due to the crash in gold prices in the last few weeks. Foreign currency assets (FCAs), which make up the largest share of India's foreign exch
+## Land dispute suspected in killing of 55-year-old disabled widow in UP's Bhadohi
+The body of Gudia Devi was found on a cot inside her room in Gopepur village under the Gopiganj police station area along National Highway 19.
 
-## Tata Sons files caveats in Bombay high court, Supreme Court
-Tata Sons has submitted caveats to the Bombay High Court and the Supreme Court regarding Tata Trusts. These measures ensure Tata Sons can present its case if appeals arise. An interim order permits a board meeting while making sure that all decisions abide by court directives. Interestingly, Tata Tr
+## Man mows down parents after property dispute in UP’s Mainpuri; sister critically injured
+While the three were returning home, Armaan allegedly arrived in a car near Gapkapur crossing, rammed their motorcycle and fled, the sources said.
 
-## Daily essentials may get costlier as festive, wedding demand fuels inflation: FinMin
-Retail inflation in India has surpassed the Reserve Bank of India's target, reaching 6.1% in October. The increase is attributed to rising food prices and ongoing demand from festivals and weddings. While domestic economic activity appears strong, oil prices and imported inflation remain concerns fo
+## Pawar, Mhatre likely to miss Parliament’s special session on health grounds
+The NCP (SP) has eight MPs in the Lok Sabha and one in the Rajya Sabha, with Pawar being its sole representative in the Upper House
 
-## Iraq becomes India's No. 2 oil supplier; Gulf provides 41% supply, but Russia remains largest
-Energy analytics firm Kpler estimates show that India imported 5.04 million barrels per day (mbd) between November 1 and 26. India's overall crude imports in November have remained largely at last year's level, with Russia, Iraq and Saudi Arabia continuing to rank as the country's three biggest supp
+## RBI may hike repo rate by 50 bps to 6% in December, pause rate changes through FY28: SBI Research
+SBI Research expects the RBI to raise the repo rate to 6% in December before pausing through FY28 as inflation moves towards the 4% target.
 
-## Abhishek Banerjee writes to Speaker over seating for 20 rebel TMC MPs, voting tomorrow in House
-Banerjee said the 20 lawmakers have been given separate seats in the House even though petitions seeking their disqualification are pending.
+## Punjab Police busts Pakistan's ISI-sponsored terror module, arrests two operatives with grenades
+The accused were allegedly tasked with attacking a security establishment or public place to disrupt peace in Punjab.
 
-## AAP to oppose Delimitation Bills; issues three-line whip to Lok Sabha MPs
-This is the government’s second attempt. An earlier version, the Constitution (131st Amendment) Bill, was defeated in the Lok Sabha in April
-
-## BJD to weigh Odisha’s interests before deciding on Delimitation Bill
-The Bill requires a majority of the total strength of each House and a two-thirds majority of members present and voting
-
-## AAP issues 3-line whip to Lok Sabha MPs ahead of key parliamentary business
-AAP issues 3-line whip to Lok Sabha MPs ahead of key parliamentary business
-
-## Fire breaks out in clothing shop, warehouse in Delhi's Gandhi Nagar market
-The incident was reported around 2 pm in Bhature Wali Gali, which falls under the Geeta Colony police station area.
-
-## One Lok Sabha MP represents over 26 lakh citizens in India, nearly 3.3 times the US figure
-One Lok Sabha MP represents over 26 lakh citizens in India, nearly 3.3 times the US figure
-
-## Air India Express to resume Jeddah flights from Dec 2, Riyadh and Dammam services remain suspended
-The phased resumption comes as Air India Express continues to adjust its Saudi Arabia operations.
-
-## Kattabomman, Ettappan and delimitation: In Stalin's Rahul reply, a leaf from 18th century Tamil history
-Stalin on Sunday said every party decision has always been made “keeping the interests of Tamil Nadu and our Tamil people as the foremost consideration”.
+## Mainland Chinese chip packager Xinde banks on US curbs, AI boom to narrow Taiwan tech gap
+Fresh off a strong Hong Kong trading debut, mainland Chinese chip packaging specialist Xinde Semiconductor is betting that tightening US export controls and booming artificial intelligence hardware demand will help it close the technological gap with Taiwanese market leaders. Xinde’s shares surged m
 
 ## China’s corporate scions are concentrated in Hong Kong and Shenzhen: report
 Hong Kong and Shenzhen are the most popular bases for China’s next generation of corporate leaders, according to a new report on the vast succession wave that is about to hit the country’s private sector. The report by AXA and Hurun China, released on Sunday, lists 150 corporate scions working insid
@@ -128,9 +134,6 @@ Convenience store giant 7-Eleven is expected to open its biggest outlet in China
 
 ## Sky’s the limit: Chinese woman pilot rises to airline captain decade after historic flight
 Chinese pilot Wang Zheng has been promoted to captain at American Airlines, 10 years after being widely recognised as the first Asian woman to fly solo around the world. “From the solitary courage of flying solo around the world in a single-engine aircraft a decade ago, to putting on the four stripe
-
-## Failed California billionaire tax proposal gets close look in China tax circles
-The failure of a billionaire tax proposal in California is drawing attention in Chinese tax circles, with a former senior tax official dissecting the vote and implications in a state-run newspaper as Beijing steps up its own scrutiny of the super-rich. Zhang Zhiyong, a former deputy head of the Stat
 
 ## Big Tech Has Undermined Democracy. Here’s How to Reverse the Trend.
 The answer begins with restoring trust among citizens at the local level.
@@ -228,29 +231,29 @@ Statesmen's Forum: The Right Honourable Theresa May, MP, Home Secretary, United 
 ## Strategic Opportunities in the Indo-Asia-Pacific with Admiral Harry B. Harris
 Strategic Opportunities in the Indo-Asia-Pacific with Admiral Harry B. Harris Listing Summary Please join us for a discussion with Admiral Harry B. Harris, Commander, U.S. Pacific Command, on the Strategic Opportunities in the Indo-Asia-Pacific. Drupal Admin Tue, 01/26/2016 - 11:20 Featured Image Im
 
-## Russian strikes on Ukraine kill three as Moscow claims to capture village
-A woman was killed when Russian aerial bombs hit Zaporizhzhia's city centre, says local governor.
+## Over 1,000 migrants rescued off Greek coast
+More than 1,000 rescued migrants have arrived to the Greek island of Crete in 48 hours.
 
-## Bondi Beach attack hero receives Australia’s highest bravery award
-Governor-General Sam Mostyn says Ahmed al-Ahmed awarded Cross of Valour for displaying 'the most conspicuous courage'.
+## Exit poll puts Spain’s conservatives and far right within reach of majority
+Socialist Prime Minister Pedro Sanchez's party was projected to finish second.
 
-## Myanmar nationalists protest ICJ ruling on Rohingya genocide
-Myanmar nationalists protest ICJ ruling on Rohingya genocide
+## Saudi-led coalition urges Houthis to return to negotiations
+Saudi-led coalition spokesperson Turki al-Maliki says Yemen’s war could end “tomorrow” if the Houthis return to talks.
 
-## Israeli West Bank settler industries are strangling the Palestinian economy
-Settler industrial zones in the occupied West Bank are crippling Palestinian business and farming.
+## Arsenal survive VAR controversy to rescue stormy 2-2 draw with Man City
+Timber levels with just seven minutes left as Arsenal defender's goal survives VAR check for handball and possible foul.
 
-## Pakistan sends troops to Saudi Arabia to boost defences against Houthis
-A send-off ceremony was held for the departing troops, with Pakistan defence minister and Saudi ambassador attending.
+## Spain election results live: Exit polls project People’s Party win
+Millions of people have cast ballots in snap general election called by Prime Minister Pedro Sanchez.
 
-## Philippine families seek justice as Duterte’s ICC trial set to open
-Ex-president due in court for first day of trial for crimes against humanity in relation to deadly crackdown on drugs.
+## F1 champ Antonelli wins dramatic Qatar GP as debris dashes Russell’s hopes
+World champ finishes ahead of Mercedes teammate George Russell, who led for most of the race but was unlucky in the end.
 
-## Spain elections live: Polls open as Sanchez, Feijoo seek to become PM
-Voters across Spain are heading to the polls to decide future of PM Sanchez's government.
+## Sri Lanka A beat Pakistan A by one wicket to clinch Rising Stars Asia Cup
+Sri Lanka A claim last-wicket win in a low-scoring final against Pakistan A to secure their third Asian title.
 
-## Pakistan’s donkey trade to China puts rural livelihoods at risk
-As demand for donkey hides and meat grows, Balochistan's poor families struggle to replace the animals they depend on.
+## Rescuers save over 1,000 refugees and migrants off Greece’s Crete
+Two die in a shipwreck as hundreds shelter outdoors ahead of heavy rain and gale-force winds.
 
 ## Adani group's FY27 capex to jump 41 pc to Rs 2.2 lakh cr, constrained by execution challenges: CFO
 The group aims to raise 70-75 per cent of its total capital requirements through domestic capital markets on a stable basis, Singh said, adding that at present, domestic funding accounts for around 56 per cent of the group's debt.
