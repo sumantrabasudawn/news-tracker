@@ -1,7 +1,28 @@
 # AION Intelligence
 
-## Unpaid internships erect barriers for the young. Ban them
-If Burnham is serious about improving opportunities, his government must ensure everyone gets a pay cheque
+## Tech stocks climb as South Korea prepares $15bn backstop fund
+Gains spurred by renewed optimism over AI trades followed rebound in US shares on Friday
+
+## Spain’s far right wins chance to govern as Sánchez defeated
+Populist Vox and conservative People’s Party secure parliamentary majority in election that ends eight years of Socialist rule
+
+## Spanish rightward shift sets tone for Europe’s election supercycle
+Rightwing victory in general election will embolden nationalists and conservatives elsewhere in EU
+
+## UK homes set to become most affordable in 25 years
+Ratio between house prices and disposable income on track to fall to lowest level since 2002 amid weak value growth, says Zoopla
+
+## UK government to unveil plans for more vocational GCSEs in curriculum overhaul
+Reforms to put practical skills on equal footing with academic subjects draw criticism of ‘dumbing down’
+
+## FirstFT: Far right poised to join Spanish government as Sánchez faces defeat
+Also in today’s newsletter: Japan’s cyber security crisis and Australia’s PM under pressure after election catastrophe
+
+## British official’s consultancy worked with fake C4 supplier
+FT investigation found the UK continued to buy explosives after testing detected no RDX, the key chemical ingredient in C4
+
+## Japanese companies hit by surge in cyber attacks
+Hundreds of AI-enhanced data breaches take popular apps and websites offline as per capita rate eclipses US
 
 ## US corn farmers’ push for ethanol ‘lifeline’ rankles oil refiners
 Growers urge Congress to approve year-round sales of E15 as producers struggle to cover farm input costs
@@ -9,20 +30,8 @@ Growers urge Congress to approve year-round sales of E15 as producers struggle t
 ## Margaret Atwood takes on trading titan in flap over ‘bird sushi’ radio tower
 Author says Donald Wilson’s plan to speed up data transmission threatens a key migratory habitat on Canadian island
 
-## No breakthrough in Israel unity government talks
-Benjamin Netanyahu and Gadi Eisenkot reach no agreement at meeting on Sunday as rival parties battle to cobble together a parliamentary majority
-
 ## Switzerland votes to ease strict arms export laws
 More than 54% vote to relax rules on where weapons can be sold and how buyers can use them
-
-## Spain’s far right edges towards power as voters go to the polls
-Vox party likely to emerge as the junior partner in a People’s Party-led government
-
-## Europe needs to learn to choose greed over fear
-Both China and the US demonstrate how eminently possible it is to break new ground in industry and technology
-
-## The new ECB team could quickly be tested
-Pablo Hernández de Cos and his colleagues have no time to be complacent
 
 ## Democrats to target tax loophole beloved by US tech billionaires
 Jensen Huang, Elon Musk, Satya Nadella and Lisa Su have all used the ‘grantor retained annuity trusts’ that could be shut down
@@ -36,56 +45,65 @@ Sector hit hard by economic uncertainty, higher interest rates and lower consume
 ## Geely aims to more than double UK sales despite trade barrier threat
 Chinese conglomerate aims to increase dealerships to 140 in Britain by mid-2027 as it rolls out new models
 
-## Eli Lilly spends obesity windfall on $34bn dealmaking spree
-US drugmaker acquires a diverse array of assets as it seeks to secure its future beyond weight-loss treatments
+## Sensex today | Stock Market Live: Stock to buy today: TCS
+Sensex, Nifty, Share Prices Live: The stock of TCS (Tata Consultancy Services) has been in a downtrend since early last year. But the price action since June this year shows that the bears have lost momentum. The chart shows the formation of a double-bottom chart pattern with its base at ₹2,030 and 
 
-## BAT to sell remaining 6.28% stake in ITC Hotels through block deal
-For the proposed block deal, the floor price is set at ₹175 per share, which is a 5.2 per cent discount to ITC Hotels’ closing price of ₹184.60 on NSE on Friday
+## Medicine and engineering: Where the twain do meet
+IITs are creating a pipeline of researchers to innovate for healthcare solutions
 
-## Tata Steel board to review stakeholder feedback on APL Apollo deal on Dec 1
-Company evaluating measures to address investor concerns; SEBI extends open offer deadline to December 8
+## Squash, gym and yoga, and seven years of journalling
+Diary of daily fitness
 
-## SP Group backs share buyback for liquidity, opposes capital reduction plan
-SP Group holds 18 per cent stake in Tata Sons, and is seeking urgent liquidity support to meet its debt commitments
+## Medical emergency: Cities need first responders, not just more ambulances
 
-## Something has changed in India-US relations: Former Foreign Secretary Shyam Saran
-India’s economic growth trajectory in the early 2000s was an indication of it narrowing its gap with China, but since the global financial crisis, this changed
 
-## Continuity of policy, stability to investments are unique selling points of Telangana: Minister Uttam Reddy
-Telangana’s Irrigation Minister highlights infrastructure and stability at inaugural The Hindu Huddle in Hyderabad
+## Breast cancer: First new hormone therapy in 20 years
+FDA approves Wilserdly oral hormone therapy for early-stage breast cancer
 
-## BMC seeks retail investors for municipal bond issue
-Mumbai will join peers like Pimpri-Chinchwad, Nashik, and Pune in using municipal bonds to boost development
+## Ireland as base for Indian life science companies
+Ireland’s collaborative model can help Indian pharma companies translate breakthroughs into globally competitive products
 
-## Decks stacked for Delimitation Bills as DMK rebuffs Congress
-NCP(SP) faces internal pressure; Congress takes the extra mile to convince DMK President MK Stalin to vote against the Bills
+## Equitable access is vital to ending AIDS
+World AIDS Day — December 1
 
-## businessline poll: RBI seen raising repo rate by 25 bps on Dec 4 as inflation breaches comfort zone
-A businessline poll of 11 bank economists found that nine expect a 25 bps increase, which would take the repo rate to 5.75%, while two respondents see a more aggressive 50 bps hike
+## US loses measles elimination status
+Pharma trade body calls for clear policy decision on measles prevention
 
-## Opec+ delays review of members' oil output capacity, defers 2027 quota decision to June
-Opec+ has decided to postpone the evaluation of its members' oil production capacities amid disagreements, particularly from Iraq and Kazakhstan. The organization aims to finalize output targets for 2027 by June, contingent on market conditions. Current output targets will remain unchanged through t
+## Rate hike certain; but will it be 25 or 50 bps?
 
-## Amid Tata Sons listing row, SP Group proposes Rs 25,000 crore share buyback
-Shapoorji Pallonji Group is urging Tata Sons to expedite a buyback of its stake to raise funds. The group, holding over 18 percent in Tata Sons, needs liquidity for debt repayment obligations. They specifically requested that this process avoid delays involving the National Company Law Tribunal. The
 
-## Emerging economies to drive 53% of global GDP by 2034; India among top gainers: Report
-By the year 2034, emerging economies are poised to represent more than half of global GDP. This remarkable growth will be fueled by diminishing productivity disparities and enhanced currency strength. India is projected to ascend the economic ladder, potentially reaching a staggering $19.5 trillion 
+## BAT arm to exit ITC Hotels through Rs 2.3k crore block deal
 
-## AI stock turmoil, Fed rate fears: What investors are watching on Wall Street next week
-US equities are set for a bumpy ride as they await pivotal labor statistics and critical Federal Reserve announcements. The November jobs report is anticipated to shed light on the labor market's vitality, potentially swaying interest rate decisions. Investors remain wary of the Fed's possible rate 
 
-## After sharp depreciation, rupee sees big turnaround: Will India’s ‘challenge next year be its strength’?
-Rupee has given up its losses in the ongoing financial year 2026-27, and has appreciated sharply from its all time low level of almost 97 versus the US dollar. At Friday’s closing of 92.9, it is now down over 3% since the start of the year. The appreciation has been so rapid that the rupee has becom
+## SpiceJet seeks 5,500 crore. Will investors bail out airline?
 
-## Tata Sons board meeting tomorrow: Here's what's on agenda amid ongoing dispute with Tata Trusts
-Tata Sons is set for a crucial board meeting where pivotal matters will be debated, including leadership appointments and structural changes. The agenda also includes the potential listing of Tata Sons as required by the Reserve Bank of India. Furthermore, strategies for offering liquidity support t
 
-## Stock market outlook: RBI policy, GDP data & oil to drive Dalal Street this week
-Domestic equity markets are on high alert, watching closely for movements from foreign investors and crude oil prices. The Reserve Bank of India is set to hold an important Monetary Policy Committee meeting from December 2 to 4, which is expected to attract considerable interest. Additionally, inves
+## Buyers yet to benefit from scotch duty cut
 
-## India has world's most vibrant capital market after US, says Jefferies report
-India's capital market has become increasingly vibrant, now ranked second globally after the United States. This growth has been supported by a relatively closed capital account, protecting local exchanges from foreign outflows. The report suggests that India's equity market is healthier than the US
+
+## E-vehicle growth driven almost totally by SUVs
+
+
+## IIT: RBI should regulate UPI MDR to protect consumers
+
+
+## Early stage gold loan defaults up, Kerala sees highest rise
+
+
+## Sarvam AI's tn-parameter model may cost up to $200 million
+
+
+## People of all faiths are respected in India, feel safe here: RSS chief Mohan Bhagwat
+Mohan Bhagwat said India has always maintained friendly ties with other nations and helps everybody, including those who do not reciprocate the sentiment.
+
+## Too much promotion harms the film: Farhan Akhtar at IFFI
+Akhtar said people used to come up to filmmakers after a release and talk about what they had felt watching the film, even if they hadn’t liked a song
+
+## DU to introduce entrance-test for one-year PG courses from 2027-2028
+The University has proposed to enhance the intake capacity of its Master’s programmes by 10% over the existing sanctioned intake for two-year PG programmes
+
+## INDIA blocked? Opposition makes little headway in late scramble to oppose delimitation bill
+Opposition leaders failed to persuade the DMK’s MK Stalin or NCP (SP) leader Sharad Pawar to oppose the legislation.
 
 ## Bangladesh seeks renewal of Ganga water treaty, says ‘issues will be resolved’ with talks
 The Ganga water treaty was signed to divide Ganga River water at the Farakka Barrage in West Bengal during the dry season (January 1 to May 31).
@@ -99,17 +117,8 @@ The government will introduce the Constitution (132nd Amendment) Bill, 2026, and
 ## Land dispute suspected in killing of 55-year-old disabled widow in UP's Bhadohi
 The body of Gudia Devi was found on a cot inside her room in Gopepur village under the Gopiganj police station area along National Highway 19.
 
-## Man mows down parents after property dispute in UP’s Mainpuri; sister critically injured
-While the three were returning home, Armaan allegedly arrived in a car near Gapkapur crossing, rammed their motorcycle and fled, the sources said.
-
-## Pawar, Mhatre likely to miss Parliament’s special session on health grounds
-The NCP (SP) has eight MPs in the Lok Sabha and one in the Rajya Sabha, with Pawar being its sole representative in the Upper House
-
-## RBI may hike repo rate by 50 bps to 6% in December, pause rate changes through FY28: SBI Research
-SBI Research expects the RBI to raise the repo rate to 6% in December before pausing through FY28 as inflation moves towards the 4% target.
-
-## Punjab Police busts Pakistan's ISI-sponsored terror module, arrests two operatives with grenades
-The accused were allegedly tasked with attacking a security establishment or public place to disrupt peace in Punjab.
+## Northern Metropolis to boost housing supply, success relies on university towns
+The success of Hong Kong’s ambitious Northern Metropolis project might ultimately rest on the development of university towns in the nearly 30,000-hectare district, which is expected to house 500,000 new residences, boosting the city’s housing supply, according to CBRE. While infrastructure such as 
 
 ## Mainland Chinese chip packager Xinde banks on US curbs, AI boom to narrow Taiwan tech gap
 Fresh off a strong Hong Kong trading debut, mainland Chinese chip packaging specialist Xinde Semiconductor is betting that tightening US export controls and booming artificial intelligence hardware demand will help it close the technological gap with Taiwanese market leaders. Xinde’s shares surged m
@@ -131,9 +140,6 @@ China’s two largest construction machinery makers, XCMG and Sany, have doubled
 
 ## As convenience stores face pressure, 7-Eleven set to open largest China outlet in Kunming
 Convenience store giant 7-Eleven is expected to open its biggest outlet in China in Kunming, the capital of southwestern Yunnan province, next month. About 20 times larger than one of its regular shops, the 1,800 square metre (19,375 square foot) 7-Market store near the Dianchi Convention and Exhibi
-
-## Sky’s the limit: Chinese woman pilot rises to airline captain decade after historic flight
-Chinese pilot Wang Zheng has been promoted to captain at American Airlines, 10 years after being widely recognised as the first Asian woman to fly solo around the world. “From the solitary courage of flying solo around the world in a single-engine aircraft a decade ago, to putting on the four stripe
 
 ## Big Tech Has Undermined Democracy. Here’s How to Reverse the Trend.
 The answer begins with restoring trust among citizens at the local level.
@@ -231,29 +237,29 @@ Statesmen's Forum: The Right Honourable Theresa May, MP, Home Secretary, United 
 ## Strategic Opportunities in the Indo-Asia-Pacific with Admiral Harry B. Harris
 Strategic Opportunities in the Indo-Asia-Pacific with Admiral Harry B. Harris Listing Summary Please join us for a discussion with Admiral Harry B. Harris, Commander, U.S. Pacific Command, on the Strategic Opportunities in the Indo-Asia-Pacific. Drupal Admin Tue, 01/26/2016 - 11:20 Featured Image Im
 
-## Over 1,000 migrants rescued off Greek coast
-More than 1,000 rescued migrants have arrived to the Greek island of Crete in 48 hours.
+## Hundreds of Myanmar nationalists protest UN court’s genocide ruling
+Demonstrators led by Buddhist monks accuse the ICJ's ruling on Rohingya genocide of being anti-Buddhist.
 
-## Exit poll puts Spain’s conservatives and far right within reach of majority
-Socialist Prime Minister Pedro Sanchez's party was projected to finish second.
+## Why Argentina’s Congress passed gambling restrictions after years of delay
+Political insiders say a recent visit from Pope Leo XIV helped propel a long-stagnant bill to unanimous Senate approval.
 
-## Saudi-led coalition urges Houthis to return to negotiations
-Saudi-led coalition spokesperson Turki al-Maliki says Yemen’s war could end “tomorrow” if the Houthis return to talks.
+## Spain’s far-right Vox leader celebrates Sanchez defeat
+Far-right Vox leader Santiago Abascal hailed Pedro Sanchez’s election defeat shortly after the prime minister conceded.
 
-## Arsenal survive VAR controversy to rescue stormy 2-2 draw with Man City
-Timber levels with just seven minutes left as Arsenal defender's goal survives VAR check for handball and possible foul.
+## How Gambian women turn plastic waste into livelihoods
+From discarded bags to handmade goods, women are finding value in what others throw away.
 
-## Spain election results live: Exit polls project People’s Party win
-Millions of people have cast ballots in snap general election called by Prime Minister Pedro Sanchez.
+## Israel approves pilot entry of foreign force in Gaza for ‘disarming Hamas’
+Israeli cabinet clears first contingent of the US-backed International Stabilization Force into Palestinian territory.
 
-## F1 champ Antonelli wins dramatic Qatar GP as debris dashes Russell’s hopes
-World champ finishes ahead of Mercedes teammate George Russell, who led for most of the race but was unlucky in the end.
+## Iran war live: Tehran says no progress in US talks; Yemen’s Ras Isa hit
+Araghchi says 'no new development' in indirect talks with the US, as Saudi-led coalition and Houthis trade attacks.
 
-## Sri Lanka A beat Pakistan A by one wicket to clinch Rising Stars Asia Cup
-Sri Lanka A claim last-wicket win in a low-scoring final against Pakistan A to secure their third Asian title.
+## Pedro Sanchez concedes defeat in Spanish election
+Spanish Prime Minister Pedro Sanchez has conceded defeat.
 
-## Rescuers save over 1,000 refugees and migrants off Greece’s Crete
-Two die in a shipwreck as hundreds shelter outdoors ahead of heavy rain and gale-force winds.
+## Spain’s conservative People’s Party celebrates election victory
+Supporters of Spain’s conservative People’s Party celebrate in Madrid, who along with the far-right Vox secured victory.
 
 ## Adani group's FY27 capex to jump 41 pc to Rs 2.2 lakh cr, constrained by execution challenges: CFO
 The group aims to raise 70-75 per cent of its total capital requirements through domestic capital markets on a stable basis, Singh said, adding that at present, domestic funding accounts for around 56 per cent of the group's debt.
