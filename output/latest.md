@@ -1,73 +1,85 @@
 # AION Intelligence
 
-## Tech stocks climb as South Korea prepares $15bn backstop fund
-Gains spurred by renewed optimism over AI trades followed rebound in US shares on Friday
+## Spain’s far right wins chance to govern as Sánchez is defeated
+Outgoing premier quits as Socialist leader after populist Vox and conservative People’s Party secure parliamentary majority in election
 
-## Spain’s far right wins chance to govern as Sánchez defeated
-Populist Vox and conservative People’s Party secure parliamentary majority in election that ends eight years of Socialist rule
+## US tech stocks set to rise at end of bruising month
+November has been marked by volatile trading as conviction in AI trade comes under strain
 
-## Spanish rightward shift sets tone for Europe’s election supercycle
-Rightwing victory in general election will embolden nationalists and conservatives elsewhere in EU
+## Europe can beat US and China in industrial AI race, says EU envoy
+Siemens chair Jim Snabe points to continent’s manufacturing expertise as an advantage for practical application of AI
 
-## UK homes set to become most affordable in 25 years
-Ratio between house prices and disposable income on track to fall to lowest level since 2002 amid weak value growth, says Zoopla
+## Pakistan sends first troops to Saudi Arabia under defence pact
+Deployment comes as Yemen-based Houthi militants step up missile and drone attacks
 
-## UK government to unveil plans for more vocational GCSEs in curriculum overhaul
-Reforms to put practical skills on equal footing with academic subjects draw criticism of ‘dumbing down’
+## DWP cyber attack will only make politics of AI more fraught
+Breaches by malign AI-assisted actors come as public fears about the technology rise
 
-## FirstFT: Far right poised to join Spanish government as Sánchez faces defeat
-Also in today’s newsletter: Japan’s cyber security crisis and Australia’s PM under pressure after election catastrophe
+## Markets threaten to force hand of policymakers and companies
+The just ‘hold it together’ approach risks a disorderly reset in 2027
 
-## British official’s consultancy worked with fake C4 supplier
-FT investigation found the UK continued to buy explosives after testing detected no RDX, the key chemical ingredient in C4
+## Copenhagen Infrastructure Partners bets on big Mexican solar and battery projects
+Country’s most significant private greenfield renewables projects in years as investors look to ‘middle economies’
 
-## Japanese companies hit by surge in cyber attacks
-Hundreds of AI-enhanced data breaches take popular apps and websites offline as per capita rate eclipses US
+## Whatever happened to the Japan repatriation trade?
+Still not happening
 
-## US corn farmers’ push for ethanol ‘lifeline’ rankles oil refiners
-Growers urge Congress to approve year-round sales of E15 as producers struggle to cover farm input costs
+## Vistry shares plummet 67% as housebuilder turns to shareholders for cash
+Struggling group plans to use funds to reduce debt and fund operations as UK house market stagnates
 
-## Margaret Atwood takes on trading titan in flap over ‘bird sushi’ radio tower
-Author says Donald Wilson’s plan to speed up data transmission threatens a key migratory habitat on Canadian island
+## Scottish Mortgage warns of ‘fraudulent’ liquidation notice
+UK’s largest investment trust targeted by false claims online
 
-## Switzerland votes to ease strict arms export laws
-More than 54% vote to relax rules on where weapons can be sold and how buyers can use them
+## Ex-McKinsey partner’s $500bn empire
+Plus, Qube seeks options, China’s debt paydown and a new collection in Florence honours Renaissance arts patron Lorenzo de’ Medici
 
-## Democrats to target tax loophole beloved by US tech billionaires
-Jensen Huang, Elon Musk, Satya Nadella and Lisa Su have all used the ‘grantor retained annuity trusts’ that could be shut down
+## Congratulations to Citi for winning ‘QIS house of the year’
+We’re not saying it’s an omen of the apocalypse, but . . .
 
-## AI disruption prompts US law firms to delay private equity deals
-Investors seek assurance that firms will adapt to the technology with new billing practices
+## FirstFT: Far right set to join Spanish government as Sánchez defeated
+Also in today’s newsletter: petrol prices and illicit gold trade
 
-## UK housebuilders embark on share buyback spree
-Sector hit hard by economic uncertainty, higher interest rates and lower consumer confidence
+## Broker’s call: HEG (Buy)
+Emkay Global
 
-## Geely aims to more than double UK sales despite trade barrier threat
-Chinese conglomerate aims to increase dealerships to 140 in Britain by mid-2027 as it rolls out new models
+## Parliament Delimitation Bill LIVE: Akilesh Yadav: You are using the 2011 Census data. Why can’t you wait?
+The Monsoon session is being resumed with special sittings of Lok Sabha on Monday, followed by those of Rajya Sabha
 
-## Sensex today | Stock Market Live: Stock to buy today: TCS
-Sensex, Nifty, Share Prices Live: The stock of TCS (Tata Consultancy Services) has been in a downtrend since early last year. But the price action since June this year shows that the bears have lost momentum. The chart shows the formation of a double-bottom chart pattern with its base at ₹2,030 and 
+## India steps up Internet sovereignty push with domestic root server cluster, SSL certification
+Root server cluster to be installed in the next 6 months or so, said Devesh Tyagi, CEO, National Internet Exchange of India
 
-## Medicine and engineering: Where the twain do meet
-IITs are creating a pipeline of researchers to innovate for healthcare solutions
+## Economy grows 7.9% in Q2 FY27
+Manufacturing and financial services played an important role in growth, data from Statistics Ministry showed
 
-## Squash, gym and yoga, and seven years of journalling
-Diary of daily fitness
+## India’s 5G subscriptions to reach 1.2 billion by 2032: Ericsson report
+The India region continues to have the highest average monthly consumption of mobile data traffic per active smartphone
 
-## Medical emergency: Cities need first responders, not just more ambulances
+## Sensex today | Stock Market Live: Sensex jumps 1,682 pts, Nifty crosses 26,150 to hit 10-month high
+Sensex, Nifty, Share Prices Live: Sensex soars 1,681 pts, Nifty jumps 543 pts to close at 26,150 as IT, banks, metals lead broad-based rally
+
+## Broker’s call: L&T (Buy)
+Motilal Oswal
+
+## Bank of India targets ₹31 lakh crore business by 2031; eyes larger RAM, cards franchise
+The bank, which reported total business of ₹18.92 lakh crore as of September-end, expects to comfortably surpass its FY27 business target of ₹19.4 lakh crore, aided by healthy credit demand across sectors
+
+## Rs 25.95 lakh cash found at home; wife’s savings help businessman win tax relief
+In one such case, an Income Tax Department search led to Rs 25 lakh being discovered at the home of a businessman. While part of that was related to his business, over Rs 11 lakh were savings that his wife and other family members had accumulated. A tax notice was issued and the man subsequently won
+
+## US team in Delhi for trade talks amid proposed 25% tariffs on Indian goods
 
 
-## Breast cancer: First new hormone therapy in 20 years
-FDA approves Wilserdly oral hormone therapy for early-stage breast cancer
+## What's the gold and silver price outlook for November 30, 2026 week?
+Gold price prediction today: The recent sharp sell-off pushed prices close to the lower Bollinger Band near Rs 1,16,598, highlighting the extent of the correction. Immediate support is placed around Rs 1,24,000-Rs 1,23,000, followed by Rs 1,20,000, while a sustained break below this zone could expos
 
-## Ireland as base for Indian life science companies
-Ireland’s collaborative model can help Indian pharma companies translate breakthroughs into globally competitive products
+## Top stocks to buy: Stock recommendations for November 30, 2026 week - check list
+Stock market recommendations: Arvind Ltd, and Bajaj Finance are the top stocks to buy today for the week starting November 30, 2026 as recommended by Motilal Oswal Wealth Management Research.
 
-## Equitable access is vital to ending AIDS
-World AIDS Day — December 1
+## Stock market today: BSE Sensex rallies over 700 pts, Nifty50 above 25,700
 
-## US loses measles elimination status
-Pharma trade body calls for clear policy decision on measles prevention
+
+## Opec+ fails to agree on 2027 oil output plan: What is driving the rift
+Opec+ postponed key decisions on its 2027 oil production policy following disputes from member countries Iraq and Kazakhstan, which challenged assessments. Iraq warned of potentially leaving the alliance if its production quota was not raised, causing complications in discussions. The group maintain
 
 ## Rate hike certain; but will it be 25 or 50 bps?
 
@@ -75,71 +87,56 @@ Pharma trade body calls for clear policy decision on measles prevention
 ## BAT arm to exit ITC Hotels through Rs 2.3k crore block deal
 
 
-## SpiceJet seeks 5,500 crore. Will investors bail out airline?
+## ‘Razia stuck between goons’: Owaisi's reply after Amit Shah's ‘Abdul’ jibe at Congress
+Amit Shah said Congress was responsible for “wasting 92 per cent” of Parliament's time, alleging that Owaisi does not get time to speak because of this.
 
+## 'DMK cannot work the same way as Congress': Kanimozhi on support for delimitation bills
+"Even when we discussed the bill last time in Parliament, our stand was very clear that we did not want Tamil Nadu to lose any seats,” Kanimozhi said.
 
-## Buyers yet to benefit from scotch duty cut
+## Kerala HC allows tribal woman to apply for lawyer enrolment after deadline
+Kerala HC allows tribal woman to apply for lawyer enrolment after deadline
 
+## ‘If Congress knew friendship, we’d be on treasury benches’: Akhilesh Yadav’s swipe at ally
+Samajwadi Party chief Akhilesh Yadav’s swipe at the Congress comes against the backdrop of negotiations for the seat-sharing pact for the 2027 UP elections
 
-## E-vehicle growth driven almost totally by SUVs
+## IndiGo aircraft suffers minor damage after landing at Srinagar airport, runway undergoes maintenance
+According to the incident report, the aircraft reportedly touched down before the designated touchdown zone near the runway threshold.
 
+## Delimitation bill: Venugopal raises risks to SC, ST representation; Shah rejects claim
+Union home minister Amit Shah said the representation of Scheduled Castes and Scheduled Tribes STs would increase
 
-## IIT: RBI should regulate UPI MDR to protect consumers
+## PM Modi meets women MPs over lunch at Parliament canteen amid debate over reservation, delimitation bills
+“Canteen conversations continue,” Modi said on X.
 
+## NCP (SP) spokesperson Sunil Mane quits over party stand on delimitation bill
+Mane’s exit comes a day after two party functionaries quit and MLA Rohit Pawar issued a public statement asked the leadership to vote against the legislation
 
-## Early stage gold loan defaults up, Kerala sees highest rise
+## Why monetisation remains the missing piece in AI growth story
+Amid the artificial intelligence race between the US and China, the monetisation of AI – rather than infrastructure buildout or adoption – will be the key focus for markets in 2027, according to asset manager Amundi. “The world doesn’t have a problem with AI adoption, the world has a problem with AI
 
+## As gold’s strategic appeal grows, China’s SOEs look deeper into Africa
+A major Chinese state-owned enterprise (SOE) is preparing to pour hundreds of millions of dollars into gold mining projects in Africa, bringing cutting-edge artificial intelligence-powered technology to the operations as Beijing steps up efforts to secure strategic resources. The overseas push into 
 
-## Sarvam AI's tn-parameter model may cost up to $200 million
+## Why mixed-asset funds are Hong Kong investors’ answer to AI, geopolitical risks
+Hong Kong’s sales of mixed-asset funds are on track to reach a recent full-year high as retail investors remain wary of global geopolitical tensions and volatility surrounding the artificial intelligence trade, according to the Hong Kong Investment Funds Association (HKIFA). The association issued t
 
+## China stocks rally on market support as economic woes linger
+Chinese stocks extended gains after State Council support on Friday spurred the biggest market jump in more than two years. The CSI 300 index rose 1.3 per cent on Monday, following a 4.2 per cent gain in the previous trading session. The chip-heavy Star 50 gauge added 5.6 per cent, after surging 15 
 
-## People of all faiths are respected in India, feel safe here: RSS chief Mohan Bhagwat
-Mohan Bhagwat said India has always maintained friendly ties with other nations and helps everybody, including those who do not reciprocate the sentiment.
+## Chinese-language brain-computer interface helps ALS patient ‘speak’ in real time
+China’s best-known amyotrophic lateral sclerosis (ALS) patient, Cai Lei, former vice-president of e-commerce giant JD.com, has lived with the disease for seven years since his diagnosis. Now paralysed and unable to speak, he has become one of the country’s most prominent advocates for advances in re
 
-## Too much promotion harms the film: Farhan Akhtar at IFFI
-Akhtar said people used to come up to filmmakers after a release and talk about what they had felt watching the film, even if they hadn’t liked a song
+## Liquid metal: HSBC completes Hong Kong’s first warehouse-finance transaction
+HSBC has completed the first warehouse-finance transaction in Hong Kong, marking the latest upgrade to the city’s commodity trading capabilities. The largest lender in Hong Kong said on Monday that it had granted Lee Kee Group an undisclosed credit line using metal stored in a London Metal Exchange 
 
-## DU to introduce entrance-test for one-year PG courses from 2027-2028
-The University has proposed to enhance the intake capacity of its Master’s programmes by 10% over the existing sanctioned intake for two-year PG programmes
+## As Hong Kong’s Central rents rise, firms eye Kowloon business districts for space
+The robust office property rental recovery in Hong Kong’s main business zone of Central is strengthening the case for corporate tenants to consider Tsim Sha Tsui and other business districts in the city as alternative locations, according to analysts. In October, Hong Kong’s overall prime office vac
 
-## INDIA blocked? Opposition makes little headway in late scramble to oppose delimitation bill
-Opposition leaders failed to persuade the DMK’s MK Stalin or NCP (SP) leader Sharad Pawar to oppose the legislation.
+## China seeks to boost stable bank funding, vows to guard against financial ‘blow-ups’
+China’s central bank has pledged to prevent financial “blow-ups” and highlighted easing risks across the banking system, as it moves to lower the entry threshold for large-denomination certificates of deposit to help commercial banks secure more stable funding. “[We will] strictly control new risks,
 
-## Bangladesh seeks renewal of Ganga water treaty, says ‘issues will be resolved’ with talks
-The Ganga water treaty was signed to divide Ganga River water at the Farakka Barrage in West Bengal during the dry season (January 1 to May 31).
-
-## IRCTC imposes fine on catering firm after passenger complains about metal bolt in Vande Bharat food
-A senior Railway Ministry official told PTI that immediately after the issue was flagged, the IRCTC imposed a ₹2 lakh fine on the licensee for the lapse.
-
-## Delimitation bill returns to Parliament: Govt eyes 371 votes, Oppn makes last-ditch push to stall bills
-The government will introduce the Constitution (132nd Amendment) Bill, 2026, and the Delimitation (Second) Bill, 2026, in the Lok Sabha on Monday.
-
-## Land dispute suspected in killing of 55-year-old disabled widow in UP's Bhadohi
-The body of Gudia Devi was found on a cot inside her room in Gopepur village under the Gopiganj police station area along National Highway 19.
-
-## Northern Metropolis to boost housing supply, success relies on university towns
-The success of Hong Kong’s ambitious Northern Metropolis project might ultimately rest on the development of university towns in the nearly 30,000-hectare district, which is expected to house 500,000 new residences, boosting the city’s housing supply, according to CBRE. While infrastructure such as 
-
-## Mainland Chinese chip packager Xinde banks on US curbs, AI boom to narrow Taiwan tech gap
-Fresh off a strong Hong Kong trading debut, mainland Chinese chip packaging specialist Xinde Semiconductor is betting that tightening US export controls and booming artificial intelligence hardware demand will help it close the technological gap with Taiwanese market leaders. Xinde’s shares surged m
-
-## China’s corporate scions are concentrated in Hong Kong and Shenzhen: report
-Hong Kong and Shenzhen are the most popular bases for China’s next generation of corporate leaders, according to a new report on the vast succession wave that is about to hit the country’s private sector. The report by AXA and Hurun China, released on Sunday, lists 150 corporate scions working insid
-
-## Hong Kong homebuyers snap up all 128 new flats at The Atlas in Yau Tong
-Hong Kong homebuyers flocked to the sale of 128 flats at a new project in Yau Tong on Saturday, as the developer offered prices that were lower than many used homes in nearby areas. All the new flats in The Atlas by Yuexiu Property found buyers on the day, which marked the first release of propertie
-
-## Finance executives are driving Hong Kong’s luxury homes market. Can it last?
-Hong Kong’s growing pool of finance executives is helping support the luxury homes market, particularly in the leasing segment, although analysts are divided over whether demand can be sustained next year amid tighter capital control measures from Beijing. Assets managed by the city’s financial sect
-
-## Why did the latest URA project tender come in at least 22% below market valuation?
-The Urban Renewal Authority (URA) awarded its To Kwa Wan Road/Wing Kwong Street Development Scheme earlier this month at 22 per cent below market valuation, reflecting a diverging market in which prime locations still command high prices but other areas often struggle to do so, according to analysts
-
-## Chinese heavy-machinery giants XCMG, Sany deploy driverless, electric fleets in global push
-China’s two largest construction machinery makers, XCMG and Sany, have doubled down on automation technologies to expand their overseas sales in an effort to disrupt the global pecking order. Banking on China’s complete supply chain and technological advancements in robotics, both industrial juggern
-
-## As convenience stores face pressure, 7-Eleven set to open largest China outlet in Kunming
-Convenience store giant 7-Eleven is expected to open its biggest outlet in China in Kunming, the capital of southwestern Yunnan province, next month. About 20 times larger than one of its regular shops, the 1,800 square metre (19,375 square foot) 7-Market store near the Dianchi Convention and Exhibi
+## Is Jon Ossoff Following in JFK’s Footsteps?
+How the 1958 midterms launched a presidency—and 2026 could do the same.
 
 ## Big Tech Has Undermined Democracy. Here’s How to Reverse the Trend.
 The answer begins with restoring trust among citizens at the local level.
@@ -162,8 +159,11 @@ The continent’s reliance on the United States has surged despite all promises 
 ## Pedro Sánchez’s Big Bet
 Spain’s prime minister presided over a housing crisis. Now it might help him win reelection.
 
-## Against an Axis of Anything
-China and Russia are getting closer, but their alignment is hardly inevitable.
+## What Donald Trump Really Got from His Trip to the Philippines
+The president said that he brokered deals that will benefit U.S. farmers and the energy business, but concrete details are lacking.
+
+## What Indonesia’s Choice of ASEAN Secretary-General Will Signal
+Under Prabowo Subianto, Indonesia has placed less emphasis on ASEAN at a challenging time for the organization.
 
 ## Chen Jining: The Tragedy of the ‘Potential Successor’ in Chinese Politics
 The Shanghai party secretary was widely regarded as a possible successor to Xi Jinping – until an investigation was announced.
@@ -183,11 +183,11 @@ The Kim family has always rejected economic opening, but it’s becoming unavoid
 ## Morocco’s Royal Industrial Vision: A Global Strategic Opportunity
 One of the few African countries operating without the constraints of Chinese influence.
 
-## Is the Philippines Isolated Within ASEAN?
-Contention and accommodation with China, and a subtly different stance from Japan
+## The Anatomy of a Near Miss in the AI Era: When and How Algorithms Will Go Wrong in National Security
+In spring 2026, during hostilities with Iran, an erroneous AI-assisted assessment brought U.S. forces close to boarding a Chinese ship in the Middle East. According to CNN‘s reporting, an analyst used a chatbot to combine open-source and classified intelligence, then used AI to format a report incor
 
-## South Korean Chief Justice’s Impending Impeachment
-The public discourse – and understanding – on the separation of powers splutters.
+## Robot Scaling Needs Allied Industrial Cooperation, Not Just Onshoring
+On Oct. 28, the White House announced the long-awaited results of last year’s Section 232 investigation into robotics and industrial machinery. Finding that the United States relies on imports for most of its robots and machine tools, the investigation determined that reliance “poses risks to the Un
 
 ## Where Soldiers Enjoyed Thanksgiving
 Today, I’m slicing turkey. Grease dots my pinks and greens. Scuffs mar my jump boots. As I serve, soldiers feast: smoked turkey, honey-glazed ham, a steamship round of beef, smoked flank steak, and a whole smoked pig. Alongside those entrees, they’re enjoying collard greens, cornbread twice over, ba
@@ -206,12 +206,6 @@ Congress wants its war powers back. At least, that is the message that the legis
 
 ## Winners and Losers from the Shenzhen Summit
 On Nov. 19, while attending the Asia-Pacific Economic Cooperation meeting, U.S. President Donald Trump, Chinese General Secretary Xi Jinping, and Russian President Vladimir Putin gathered in Shenzhen for a historic summit. The final statement from the three leaders included four points: reforming th
-
-## Battlefield Power Is Running Short
-Drones, counter-drone systems, electronic warfare, and edge computing all run on power. Soldiers need more of it, in more places, farther from their supply lines than ever before. How will the Army get it to them? Alex Miller (U.S. Army), Ben Kesling (Chariot Defense), Julie Bush (Valinor Enterprise
-
-## The Game Is the Easy Part: Measuring Military Strategic Judgment
-If a colonel and a Navy captain made the same decisions for the same reasons in a graded wargame, would they get the same score? This question stopped being an academic thought experiment on Nov. 9, 2026. Speaking at the Naval War College, Secretary of Defense Pete Hegseth announced that “competitiv
 
 ## The Bio-Pharma Industry and Society
 The Bio-Pharma Industry and Society Listing Summary Please join the CSIS Global Health Policy Center on March 17, from 10:00am – 11:30am, for an exploration of how private bio-pharmaceutical firms can better support the critically important societal goals of improved affordability, access, quality, 
@@ -237,29 +231,47 @@ Statesmen's Forum: The Right Honourable Theresa May, MP, Home Secretary, United 
 ## Strategic Opportunities in the Indo-Asia-Pacific with Admiral Harry B. Harris
 Strategic Opportunities in the Indo-Asia-Pacific with Admiral Harry B. Harris Listing Summary Please join us for a discussion with Admiral Harry B. Harris, Commander, U.S. Pacific Command, on the Strategic Opportunities in the Indo-Asia-Pacific. Drupal Admin Tue, 01/26/2016 - 11:20 Featured Image Im
 
-## Hundreds of Myanmar nationalists protest UN court’s genocide ruling
-Demonstrators led by Buddhist monks accuse the ICJ's ruling on Rohingya genocide of being anti-Buddhist.
+## Is Israel trying to spoil any post-UNIFIL peacekeeping force in Lebanon?
+Israel, with US support, pushes to end UNIFIL's mandate, but officials worry about vacuum in southern Lebanon.
 
-## Why Argentina’s Congress passed gambling restrictions after years of delay
-Political insiders say a recent visit from Pope Leo XIV helped propel a long-stagnant bill to unanimous Senate approval.
+## Bus carrying students and school staff crashes in Myanmar, killing 24
+Bus veers off a mountain road and plunges into a ravine as students return to Mandalay.
 
-## Spain’s far-right Vox leader celebrates Sanchez defeat
-Far-right Vox leader Santiago Abascal hailed Pedro Sanchez’s election defeat shortly after the prime minister conceded.
+## Ex-Philippine leader Duterte pleads not guilty at ICC trial
+The former president is accused of orchestrating years-long 'war on drugs' that rights groups say killed 30,000 people.
 
-## How Gambian women turn plastic waste into livelihoods
-From discarded bags to handmade goods, women are finding value in what others throw away.
+## Pakistan sends troops to Saudi Arabia to help defend against Houthis
+Pakistan’s military says it is sending troops to support Saudi Arabia as it continues to be attacked by Yemen’s Houthis.
 
-## Israel approves pilot entry of foreign force in Gaza for ‘disarming Hamas’
-Israeli cabinet clears first contingent of the US-backed International Stabilization Force into Palestinian territory.
+## How likely are Manchester United to be relegated from the Premier League?
+The Red Devils currently sit at 19th place with eight points from 12 matches after a 4-0 thrashing from Brentford.
 
-## Iran war live: Tehran says no progress in US talks; Yemen’s Ras Isa hit
-Araghchi says 'no new development' in indirect talks with the US, as Saudi-led coalition and Houthis trade attacks.
+## What was the Arsenal vs Man City handball controversy in the Premier League?
+Man City demand an apology and answers after VAR rejected their handball appeal during their draw against Arsenal.
 
-## Pedro Sanchez concedes defeat in Spanish election
-Spanish Prime Minister Pedro Sanchez has conceded defeat.
+## Record-breaking dos Santos, Russell named World Athletes of the Year
+American Cooper Lutkenhaus and China’s Yan Ziyi received the men's and women's Rising Star awards.
 
-## Spain’s conservative People’s Party celebrates election victory
-Supporters of Spain’s conservative People’s Party celebrate in Madrid, who along with the far-right Vox secured victory.
+## Trump hails Sanchez’s defeat as world reacts to Spain’s shift to the right
+Spain's election results are being watched as PM Sanchez was the last remaining left-wing leader of a major EU country.
+
+## Explained: How will the new Ind AS rules change corporate financial reporting from FY27?
+From sustainability-linked loans and electronic payment settlements to renewable electricity contracts, MCA’s amendments introduce changes in financial instrument classification, hedge accounting and disclosures, requiring companies to review relevant contracts and accounting policies from April 1, 
+
+## Institutional investors oppose 1,514 resolutions, but 98% sail through on promoter backing
+Despite opposition from institutional shareholders, 1,480 resolutions secure approval in H1 FY27; PRIME Database says high promoter shareholding limits the influence of minority investors.
+
+## Tata Sons board to discuss way ahead on listing, Chandra reappointment amid Noel concerns
+The Tata Sons board is set to meet on Monday to address significant issues regarding TSPL's listing and N Chandrasekaran's reappointment. Noel Tata is expected to dissent on key proposals during the discussion. A three-month deadline for reporting compliance to the Reserve Bank of India will be pres
+
+## Web of EU regulations to hurt small Indian exporters despite FTA: GTRI
+The India-European Union free trade agreement is expected to facilitate duty-free access for Indian goods. However, a set of EU regulations will pose compliance challenges for small exporters. These regulations focus on sustainability, traceability, and human rights compliance, leading to increased 
+
+## Tata Steel board to meet on Dec 1 to discuss shareholders' feedback on APL Apollo deal
+Tata Steel will conduct a meeting on December 1 to discuss feedback regarding its acquisition of APL Apollo Tubes. The proposed transaction involves acquiring a 26.6 percent stake at a cost of Rs 15,510 crore. Concerns have been raised by shareholders regarding the implications of this transaction. 
+
+## RBI likely to raise rates by 50 bps in December policy: SBI Research
+A jumbo 50 bps rate hike call for December policy by the Reserve Bank of India (RBI) now looks certain and a 25 bps rate hike is an outlier amid inflation hitting 6 per cent - irrespective of the strong GDP growth in Q2 - a report by SBI Research said on Sunday.
 
 ## Adani group's FY27 capex to jump 41 pc to Rs 2.2 lakh cr, constrained by execution challenges: CFO
 The group aims to raise 70-75 per cent of its total capital requirements through domestic capital markets on a stable basis, Singh said, adding that at present, domestic funding accounts for around 56 per cent of the group's debt.
@@ -267,23 +279,11 @@ The group aims to raise 70-75 per cent of its total capital requirements through
 ## Tata Sons plans to take Chandra reappointment to EGM, Noel challenges
 Tata Sons is looking to make changes to its articles of association in anticipation of an upcoming initial public offering. Additionally, N Chandrasekaran's reappointment as executive chairman will be proposed at an extraordinary general meeting. However, Noel Tata, leading the Tata Trusts, is conte
 
-## ITAT backs Tata Sons' investment-holding business claim, allows interest deduction in tax case
-The Income Tax Appellate Tribunal ruled in favor of Tata Sons regarding interest deductions for investments. The tribunal dismissed the Income Tax Department's appeal for the assessment year 2014-15. Tata Sons argued that its investments were essential to its role beyond merely earning dividends. Th
+## Experts poll: Majority feels RBI to tighten repo by 25 bps, some expect 50 bps hike
+The Reserve Bank of India plans to announce a likely increase in the benchmark repo rate this December. Economists anticipate a rise of at least 25 basis points to combat inflationary pressures. While the Central Bank had previously increased rates in October, expectations vary regarding the magnitu
 
-## Insolvency framework should be responsive to dynamic needs of economy: Official
-Regarding the Insolvency and Bankruptcy Code (IBC), Corporate Affairs Secretary Pallavi Jain Govil also said that further reforms and processes are on the way.
-
-## Maruti, Coca-Cola, Wipro CFOs outline blueprint for future-ready finance teams
-At the inaugural ETCFO Annual Conclave 2026, CFOs from Maruti Suzuki, Coca-Cola and Wipro Enterprises discussed how digital skills, continuous learning and cross-functional expertise are reshaping finance teams.
-
-## CBIC's draft GST proposal aims to protect genuine buyers from input tax credit loss
-In a bid to protect genuine buyers from losing input tax credit (ITC) owing to invalid credit claims by suppliers, the Central Board of Indirect Taxes and Customs (CBIC) is proposing draft amendments in the Goods and Services Tax (GST) law.
-
-## CII lists 15 priority reforms to finance $26.5 trillion economy in 2047
-Leading industry chamber CII on Sunday called for 15 priority reforms across banking, non-banking finance, capital markets, insurance and financial technology, ahead of the Union Budget 2027-28 and help build a $26.5 trillion economy in 2047.
-
-## IPO readiness must begin before listing, with governance and investor trust at the core, say newgen firm CFOs
-At the inaugural ETCFO Annual Conclave 2026 finance leaders from Ather Energy, PhysicsWallah and FirstCry said companies must establish robust controls, simplify capital structures and build credible investor narratives well before approaching the capital markets.
+## Centre to introduce Constitution (132nd Amendment) Bill tied to delimitation, women's quota in Lok Sabha today
+The Centre is set to introduce the Delimitation (Second) Bill, 2026, the Constitution (One Hundred and Thirty-Second Amendment) Bill, 2026, and the Union Territories Laws (Amendment) Second Bill, 2026, in the Lok Sabha on Monday, according to the House's revised list of business.
 
 ## SEBI examining Tata Steel-APL Apollo deal amid shareholder concerns: Chairman Pandey
 The Securities and Exchange Board of India (SEBI) is examining the proposed Tata Steel-APL Apollo transaction and giving high priority to the interests of minority shareholders, Chairman Tuhin Kanta Pandey said on Friday.
@@ -299,13 +299,4 @@ Securities and Exchange Board of India is examining an AI sandbox to test applic
 
 ## SEBI retains BSE 200, Nifty CPSE in list of significant indices despite not meeting AUM threshold
 The Securities and Exchange Board of India (SEBI) on Wednesday retained the BSE 200 and Nifty CPSE indices in its list of 'Significant Indices', despite both indices failing to meet the prescribed assets under management (AUM) threshold during the half-yearly review period from January to June 2026.
-
-## RBI proposes new safeguards for digital payments to protect bank customers from fraud
-The Reserve Bank of India has proposed new safeguards aimed at enhancing customer control over digital payment transactions. Customers would be able to disable payment channels, set transaction limits, and implement a Stop Switch feature. Additionally, a Trusted Person Mechanism would require approv
-
-## SEBI seeks caps on chiefs' tenures at exchanges, depositories
-The Securities and Exchange Board of India (SEBI) has proposed sweeping changes to the governance framework of stock exchanges, depositories and clearing corporations, including shorter tenures for managing directors and senior executives, as part of efforts to reduce concentration of authority and 
-
-## SEBI Chairman urges financial institutions, digital platforms to prioritise informed investing over product sales
-Securities and Exchange Board of India (SEBI) Chairman Tuhin Kanta Pandey urged financial institutions and digital investment platforms to prioritise informed investment decisions over product sales, emphasising the need for greater transparency in investment costs and risks amid growing retail part
 
