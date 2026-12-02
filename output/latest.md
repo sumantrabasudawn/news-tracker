@@ -1,145 +1,145 @@
 # AION Intelligence
 
-## Modi wins vote to expand India’s parliament as opposition cries foul
-Contentious plan to redraw constituency boundaries sparks fears of gerrymandering
+## ‘I will miss him terribly’: Bill Gates and Jamie Dimon lead tributes
+America’s most influential business and political leaders reflect on the investor’s legacy
 
-## The Tories must remember that London doesn’t always lean Labour
-Boris Johnson’s success as the capital’s mayor holds valuable lessons for James Cleverly
+## UK Supreme Court overturns Apple’s $500mn patent bill
+Judgment is latest twist in bitter dispute over standards that underpin key mobile technologies
 
-## The three key questions facing Jensen Huang on Capitol Hill
-Nvidia chief to be grilled on his extramarital relationship with alleged Chinese spy
+## Healey’s defence plan is too reliant on other people’s war chests
+Constraints over long-term procurement pose a big pitfall for the UK’s spending strategy
 
-## UK summons Chinese ambassador over guards’ apparent use of stun guns
-Police forced to drop investigation into security officers seeming to brandish illegal weapons
+## US tech futures fall after Huang’s testimony in Washington
+Nvidia shares lower in pre-market following CEO’s admission that chips had been smuggled into China
 
-## ‘Andy has gripped this now’: how Burnham learnt to start worrying about AI
-Prime minister’s latest moves in effect acknowledge the flaws in his government’s initial approach to the technology
+## How did Warren Buffett stack up against the world’s mightiest hedge funds?
+RIP the Oracle of Omaha
 
-## First Citizens Bank strikes it lucky in the post-Thanksgiving bargain hunt
-Rescuing troubled banks has been a good bet for the US lender, whose shares have almost tripled in five years
+## Revolut backer Glade Brook raises fresh funds to capitalise on AI ‘shake-out’
+US firm expects rising infrastructure spending, combined with higher interest rates, to open up investment opportunities
 
-## Huang says he did not give sensitive information to suspected Chinese spy
-Nvidia chief to tell US Congress he did not believe the woman he had an affair with was an intelligence asset
+## What remains of Trumpism?
+Not opposition to wars of choice, not economic populism and now not China hawkishness either
 
-## French far left strikes deal with Greens
-Agreement is a sign of growing momentum behind Jean-Luc Mélenchon’s La France Insoumise as his far-right rival leads polls for 2027 election
+## Dozens die in Iran from alcohol poisoning
+Alcohol ban has fuelled a lucrative and dangerous black market
 
-## Huang to be grilled by Congress over affair with suspected spy
-Also in today’s newsletter, is America’s fracking boom over?
+## Don’t be fooled by this year’s clean power slowdown
+Renewables continue to gain market share even as capacity additions fall from last year’s record level
 
-## Panama aligns with Saudi Arabia and US to hold out on global shipping carbon tax
-One of the biggest industry players resists ‘disproportionate costs’ despite being vocal on climate change
+## Lack of AI stocks helps London’s FTSE 100 outpace Wall Street
+UK index beats S&P 500 and Nasdaq 100 over five years thanks to high dividend yields and low weighting in tech
 
-## ECB warns Giorgia Meloni’s government over bank tax plans
-Prime minister’s ruling coalition wants to increase the corporation tax rate for financial institutions in its final budget before next year’s general election
+## Broker’s Call: InterGlobe Aviation (Sell)
+Elara Securities
 
-## The real challenge for Hernández de Cos at ECB
-Eurozone’s new central bank president has opportunity to transform euro
+## Customer complaints at offices of RBI Ombudsman rise 24% to 3.68 lakh during FY26
+Complaints related to loans and advances against banks, NBFC dominate grievances
 
-## Indonesian sovereign wealth fund’s investment boss steps down suddenly
-Move adds to uncertainty over a fund that has quickly become a fixture of the largest economy in south-east Asia
+## MTF book declines 1.45% in October as mid- and small-cap correction triggers deleveraging
+Industry MTF book falls to ₹1.54 lakh crore despite 37 per cent annual growth, while derivatives activity recovers and cash-market turnover remains weak
 
-## Colombia’s oil and gas revival faces stiff competition
-Attracting companies may prove difficult in a region where Venezuela, Guyana and Brazil are increasing production
+## Labour shortage pushes Tiruppur garment makers to explore expansion beyond Tamil Nadu
+With nearly eight lakh people employed in Tiruppur’s textile industry, manufacturers are seeking better access to workers and competitive incentives
 
-## Ford to end German car production after 100-year history
-US carmaker will stop making cars in Cologne from mid-2028, leading to loss of 2,300 jobs
+## “APL Apollo acquisition logic remains intact; leverage to stay below 2.5 times”
 
-## Banks’ accumulated 64.8% of incremental deposits from ‘Rest of the World’ sector in Q2 FY27
-The share of term deposits held by ‘Rest ‘of the World’ sector increased to 13.1 per cent in SCBs deposits in September 2026 from 7.2 per cent a quarter ago
 
-## Share of revenue from top clients dips for Indian IT services players
-HCLTech reported the sharpest correction with top ten clients accounting for 18.4 per cent in Q2FY27
+## Broker’s Call: Thermax (Buy)
+Jefferies Equity Research
 
-## Ola Electric’s registrations slide 28% to 8,771 units in November; Ather and Ampere gain ground
-In Q2 FY27, Ola Electric narrowed its net loss by 13% year-on-year to ₹362 crore, but revenue fell 39% to ₹421 crore
+## NEET-UG Protests: Complaints, appearances from police personnel outnumber protestors at HPEC, amicus tells SC
+The amicus said complaints from the protestors alleging police brutality and sexual abuse, have not made their way to the HPEC despite confidentiality assurances
 
-## 15% fall in gold prices could trigger panic, warn lenders
-Gold loan stress seen easing in two quarters, but rising delinquencies signal near-term pressure
+## Pernod takes India to court over bulk Scotch imports amid India-UK standoff
+Pernod says customs release terms are ‘harsh, arbitrary, and onerous’
 
-## India enters high human development category for first time, ranks 127 in UNDP report
-Its HDI value has risen from 0.436 in 1990 to 0.700 in 2025, taking it into the high human development category
+## Builder challenges Rs 29.10 lakh refund over delayed flat; Bombay HC rules for homebuyer
+The dispute concerned a delay in handing over possession of a property. The agreement between a real estate developer and the allottees specified June 30, 2018, as the possession date. The developer challenged the MahaRERA order before the Maharashtra Real Estate Appellate Tribunal. The tribunal als
 
-## Delimitation could raise annual MPLADS burden by ₹1,360 crore
-Under the Members of Parliament Local Area Development Scheme, every MP is entitled to recommend development works worth ₹5 crore annually
+## More loans, more borrowers: India's retail, MSME credit may double by FY30
+India's borrowing from households and small businesses is expected to reach Rs 308 lakh crore by FY30. This represents over twice the Rs 147 lakh crore outstanding by FY25 and suggests rapid growth. The growth rate is driven by rising incomes and better access to formal credit. MSME credit demand is
 
-## Editorial. Bigger House
-Credibility of delimitation will hinge on fairness of process
+## India's GCC boom: 800 new centres, 1 million jobs; what will change by 2030
+India's global capability centre industry is on track to launch 800 new centres and create nearly 1 million jobs by 2030. With many multinational corporations ramping up their tech presence in the region, existing centres are pivoting to offer diverse services. Interestingly, numerous Fortune Global
 
-## Parliament Delimitation Bill Highlights: Delimitation Bill passed in Lok Sabha
-With 363 Ayes and 166 Noes, Lok Sabha passes The Delimitation (Second) Bill, 2026
+## Apple to Dexter Shoe: A look at Warren Buffett's best and worst investments
+Warren Buffett transformed Berkshire Hathaway into a colossal business empire through decades of strategic investments, including massive stakes in Apple and Coca-Cola that drove impressive profits. Nonetheless, he faced pitfalls, notably with the ill-fated acquisition of Dexter Shoe Co., which he l
 
-## India's current account deficit narrows to 2% of GDP in Q2 FY27 despite higher outflows
-India's current account deficit in the July-September quarter narrowed to 2 percent of GDP. The merchandise trade deficit decreased slightly to $88.6 billion, compared to $89 billion a year earlier. Net services receipts increased to $53.9 billion, indicating growth in various service sectors. Forei
+## Sold Rs 1.31 crore property, took Rs 41.91 lakh cash to repay debt; ITAT cancels penalty
+A man had reported a total income of Rs 24.46 lakh for the relevant assessment year, including earnings from house property, business, long-term capital gains and other sources. He later sold a property for approximately Rs 1.32 crore. Of this amount, Rs 41.91 lakh was received in cash, while the re
 
-## GDP beats estimates, Sensex erases war losses, rupee hits 8-month high: Is India past the worst?
-Clocking around almost 8% growth in the second quarter, India continues to be the fastest growing major economy. The performance of India’s stock markets and the rupee were stress points that have repeatedly spoken of in the last two years, as signs of external headwinds. November has seen a sudden 
+## China’s AI giants rethink Nvidia dependence as US tightens chip curbs
+Chinese technology companies like Tencent and Alibaba are planning to shift budgets to domestic AI chipmakers. This decision arises from new US restrictions on access to Nvidia's computing power. The firms are evaluating how much budget to redirect amid these tightened rules. Domestic chipmakers lik
 
-## Sons denied access to late father’s bank locker; they approach court and win LoAs
-A man died in January 2013 and his wife had already passed away earlier in December 2000. According to the man’s sons, they were their father's only surviving legal heirs. The immediate problem was that the bank did not permit the bank locker to be opened without Letters of Administration from a com
+## What is the gold price prediction on December 2, 2026? Check outlook
+Gold price prediction today: Gold had a volatile week but ended on a positive note. It fell to a 15-month low near $3,427 on Wednesday after slipping below $3,500 for the first time in over a year. Then dip-buyers stepped in, and it closed at $3,654, up about 3% on the week.
 
-## RBI plans e-cheques for deferred payments, retaining features of paper cheques
-According to the RBI, electronic cheques would preserve the core characteristics of traditional cheques while removing the requirement for customers to visit bank branches. The proposed system is also expected to improve fraud prevention and lower cheque-clearing costs. The central bank clarified th
+## Which are the top stocks to buy on December 2, 2026?
+Stock market recommendations: Infosys, TCS, and Tata Technologies are the top stocks to buy today on December 2, 2026 as picked by Mehul Kothari, DVP of Technical Research at Anand Rathi Shares.
 
-## GST changes from today: Automatic registration cancellation, new refund rules explained
-Starting December 1, the latest Goods and Services Tax regulations will streamline the process for businesses by providing automated cancellation of registration and handling of refund claims. Upon clearing dues and submitting necessary returns, businesses will automatically receive approval for can
+## ‘We never called anyone traitor’: PM Modi's swipe at Congress amid delimitation bill row
+"We never called anyone traitor. Those born in palaces can't respect others," PM Modi said in Rajya Sabha.
 
-## 8th Pay Commission may add Rs 3 lakh crore to Centre’s spending in FY28: Report
-8th Pay Commission news: Although the 8th Pay Commission could add to the government’s spending burden, the report noted that higher salaries and wages for government employees could also stimulate domestic consumption and economic expansion. The recommendations of the 8th Central Pay Commission are
+## ‘We are not naamdaars, don't shy away from challenges’: PM Modi on delimitation vote
+He made the remarks while participating in the delimitation debate in the Rajya Sabha on Wednesday.
 
-## RBI asks state-owned oil refineries to buy half their dollar needs from forex market
-The Reserve Bank of India has revamped its dollar sourcing protocol for state-run oil refiners, mandating that they secure 50% of their dollar requirements from the foreign currency market. Meanwhile, the rupee has surged to an eight-month peak, bolstered by a rise in foreign investments. Despite es
+## PM Modi appeals to all parties to back delimitation bills in Rajya Sabha
+PM Modi also thanked leaders who had set aside political differences to support the delimitation bills in Lok Sabha.
 
-## Tata Sons clears Rs 29,000 cr funding for group firms; Air India gets Rs 23,000 crore
-Tata Sons is set to invest over Rs 29,000 crore across four of its subsidiaries, focusing primarily on Air India, which will receive half of this amount in the fiscal years 2027 and 2028. Other companies like Agratas, Tejas Networks, and Tata AIG will also access new funds, each on a different timel
+## ‘Tamil Nadu knows who the real traitors are’: DMK MP Kanimozhi hits back after house defaced
+Reacting to the protest, Kanimozhi accused the Congress of changing its language towards the DMK depending on its political requirements.
 
-## President Murmu inaugurates Nagaland’s 27th Hornbill Festival
-She pointed out that Nagaland, which is home to several tribes, is a “living centre” of rich traditions and culture
+## Congress thanks JMM for voting against Delimitation Bill, rejects cross-voting claims
+After the Lok Sabha passed the delimitation-linked Women’s Reservation Bill on Tuesday, the JMM called it “a dark day in the history of Indian democracy
 
-## Police identify car involved in hit-and-run that killed Air India crew member
-The ACP said the car was captured on multiple CCTV cameras, but its registration number could not be seen due to the camera angles
+## Pappu Yadav denies voting for delimitation bill, says will resign if recording system shows 'Aye'
+“If my vote appears under ‘AYES’ in the Automatic Vote Recording System (AVR), I will resign,” Pappu Yadav said in Delhi.
 
-## No offence made against ACP Bhagat: Cops tell court
-The woman, through advocate Saimon Farooqui, had approached the court seeking an FIR against Bhagat, who has repeatedly denied the allegations.
+## HT Evening Brief December 2: Kharge's allegation on delimitation vote, Rohit Pawar quits party posts, Gavaskar responds to Gambhir and more
+Here's a quick recap of the day's top headlines from India, the world and the field of sports and entertainment.
 
-## BJP says democracy won, Opposition cries foul as Lok Sabha passes delimitation-linked bills
-While some Opposition parties alleged attempts by the ruling to NDA to sway MPs in favour of the bill, others claimed cross-voting by some Parliamentarians.
+## The four lessons Warren Buffett taught me: Gaurav Dalmia
+In 2010, Buffett co-founded The Giving Pledge with other philanthropists like Gates.
 
-## ‘Dark day for Indian democracy’: JMM on Lok Sabha passing Constitution amendment bill
-JMM had announced its opposition to the Bill. Soren directed the lawmakers to vote against the bills linked to delimitation
+## Defying headwinds: Embraer sees room to grow in China despite rise of C909 jet
+Brazil-based Embraer, the world’s largest regional jet maker, sees room to add 720 planes to its China fleet even as Beijing prioritises a small home-grown aircraft, the C909, and the country’s expanding high-speed rail network draws passengers away from short-haul flights. Fernando Grau, director o
 
-## ‘Prevented our MPs from voting’: Kharge slams govt as LS votes on delimitation bills
-Passing a bill by breaking up political parties in this way is good neither for the country nor for its democracy,” Mallikarjun Kharge said in a post on X
+## Hong Kong urges public to adopt ‘zero-trust’ mindset after huge personal data leak
+Hong Kong’s major financial regulators have issued a joint statement urging the public to beware of potential scams, after at least seven major insurance firms in the city suffered data leaks amid a wave of cyberattacks. “The public and the banks need to adopt a ‘zero-trust’ attitude to handle their
 
-## ‘Rightfully done so’: Tejashwi backs RJD MPs tearing copies of delimitation bills
-During the debate, two RJD MPs, Abhay Kushwaha and Surendra Yadav, tore copies of the bills inside the Lok Sabha
+## Despite slowing market, number of estate agents in Hong Kong grows for fourth month in a row
+Even though Hong Kong’s property market has slowed in the second half of the year, the number of licensed real estate agents remains high. Analysts said the sluggish performance in other sectors of the economy had prompted many people to switch to real estate, a field with a low barrier to entry and
 
-## 61-year-old French tourist dies in elephant attack in Guwahati: Police
-The woman, identified as Nadia Bernadtte Guendouz, had been living in Assam for several years and her visa was valid until 2030
+## New look for Prada as company changes name amid shift in global strategy
+Italian luxury giant Prada Group has renamed itself after its founding year, shifting focus to global multi-brand expansion amid ongoing downsizing in China. The new name, 1913 Group, “reflects the evolution and expansion of its global portfolio”, the company said in an exchange filing in Milan on T
 
-## Hong Kong stocks face bumpy start to 2027 before gains speed up, Goldman says
-Goldman Sachs expects Hong Kong stocks to face a choppy start to 2027 before gaining momentum later in the year as near-term liquidity pressures ease and corporate earnings improve. “The market will be low first and high later,” Kinger Lau, Goldman’s chief China equity strategist, told a media brief
+## Two-horse race? US and China lead global drug development while Europe lags
+China has nearly tripled its share of global clinical trials since 2018, marking a “monumental geographical shift” in healthcare research and development, according to a new study by European and American researchers. The country accounted for about 22.5 per cent of commercial clinical trials worldw
 
-## Mainland Chinese firms boost business, lift sentiment in Hong Kong, Australian survey says
-The continued global expansion of Chinese enterprises would create new business opportunities in the city and help lift investor sentiment, according to CPA Australia’s annual Hong Kong Economic and Business Sentiment Survey. Almost half of respondents in a survey of 291 accounting and finance profe
+## Tencent, Alibaba, ByteDance shift Nvidia budgets to domestic chips after US curbs: sources
+Tencent, Alibaba and ByteDance are redirecting part of their 2027 budgets for Nvidia chips and computing services to domestic alternatives as new US restrictions threaten a key source of processing power for their artificial intelligence ambitions, according to four people familiar with the matter. 
 
-## China’s WuXi AppTec opens largest US factory as geopolitical risks loom for biotech
-Chinese biopharmaceutical service giant WuXi AppTec has pledged to double down on the US market as it launches its largest manufacturing site in the country, even as Washington eyes tighter scrutiny of Chinese biotech. The Shanghai-based company said it started operations at a new pharmaceutical man
+## When artificial intelligence meets programmable finance
+[The content of this article has been produced by our advertising partner.] For years, artificial intelligence and digital assets have largely developed on separate tracks, but that is starting to change. AI introduces intelligence and agency. Tokenisation, where real-world assets such as cash, bond
 
-## Cyberport launches HK$500,000-per-project digital asset scheme as pilots reach commercial use
-[The content of this article has been produced by our advertising partner.] Cyberport has opened phase two of the Digital Asset Pilot Subsidy Scheme, with grants worth up to HK$500,000 per project to support the commercial adoption of blockchain and digital asset technologies, building on an earlier
+## Why Japan may wait before stepping in as yen weakens beyond key level
+As the Japanese yen weakened beyond the closely watched level of 160 per US dollar – its lowest since late July – analysts say Tokyo is unlikely to intervene immediately, unlike in previous episodes, and may wait until after next week’s Federal Open Market Committee (FOMC) meeting. The yen touched a
 
-## Citi to hire up to 40 in Shanghai after winning approval for wholly owned securities unit
-Citigroup is expanding its securities business by opening close to 40 positions in Shanghai, deepening its footprint in the country with the world’s second-largest stock market amid China’s ambitious financial opening up. The US bank posted the openings in the past two months after winning regulator
+## Duterte in the Dock
+On trial at the ICC, the former Philippine president remains a popular figure at home.
 
-## Dual listings power Hong Kong’s US$52 billion IPO haul in bid for global No 2 spot
-Driven by a wave of A+H dual listings, total funds raised through initial public offerings (IPOs) in Hong Kong surged more than 56.6 per cent year on year to HK$407.8 billion (US$52 billion) in the first 11 months of the year, according to financial data provider Wind. New listings on the Hong Kong 
+## Xi Is Caught in a Cycle of Paranoia
+The Chinese leader’s purges reflect a common trend among autocrats.
 
-## Cruise boom lifts Ocean Terminal passenger numbers by 50% amid Hong Kong tourism recovery
-Hong Kong’s Ocean Terminal recorded a 50 per cent surge in passenger numbers in the first three quarters of the year on the back of a booming cruise business and broader recovery in the tourism sector. From January to September, the terminal recorded 89 cruise calls over 114 berthing days and more t
+## Jensen Huang’s Washington Split Screen
+The Nvidia CEO was grilled by lawmakers while the company’s big conference proceeded down the road without him.
 
-## New Beijing gambling rules lead investors to rethink stock bets
-Shares of major Macau casino operators fell on Tuesday as China’s new regulations on cross-border gambling raised investor concerns that tighter scrutiny of mainland Chinese gamblers could weigh on the world’s largest gaming market. On the Hong Kong exchange, Galaxy Entertainment Group dropped 0.8 p
+## China Rolls Out the Red Carpet for Kim Jong Un
+Beijing wants to cement its No. 1 partner status. Pyongyang wants global leverage.
+
+## Pakistan Must Prepare for Melting Glaciers
+The deadly Nepal-Tibet floods are a grim warning.
 
 ## Giving Birth in Ukraine Has Become a Disaster
 With winter’s arrival and Russian attacks unabating, Ukraine’s maternity wards are in an unprecedented crisis.
@@ -150,44 +150,38 @@ The first lady oversaw a local cease-fire agreement that quickly became disastro
 ## It’s Time for Rubio to Resign
 Nvidia represents a final warning for anyone hoping to leave Trump’s world with a modicum of credibility intact.
 
-## The U.S. Can Work With Small Powers to Counter China
-Smartly targeting aid can stymie Beijing’s influence.
+## Is Canada India’s New Best Friend?
+The strategic turn around in Canada-India relations has been extraordinary.
 
-## Spain Lurches Right in Snap Elections
-The far right could co-hold national power in Spain for the first time since the Franco dictatorship.
+## From СOP28 to СOP31: How Hаs Uzbekistаn’s Climаte Diplomасy Chаnged?
+Tashkent’s engagement on climate change has advanced on the international stage, but the time will come when pledges won’t be enough and concrete progress must be made.
 
-## Inside Ukraine’s Underground War
-A months-long operation saw Ukrainian troops smash through Russian defenses within a former gas pipeline measuring just four feet in diameter.
+## In the US Debate on Tariffs, Workers’ Rights Would Like a Word
+U.S. policymakers are overlooking a powerful tool that could help level the playing field for American labor while advancing other strategic goals.
 
-## The Inevitability of (Worrying Way Too Much About) American Decline
-Hand-wringing over the end of U.S. power is now a 50-year tradition.
+## BJP Government’s Controversial Delimitation Bill Clears Major Hurdle on Way to Becoming Law
+Over six months after the bill failed to get the Lok Sabha’s approval, the government managed to get it passed today with a comfortable majority.
 
-## Spain’s Rightward Turn Will Mean a Very Different Foreign Policy
-If far-right Vox joins the new government as expected, Spain will go from leftist icon to right-wing poster child.
+## Australia, Solomon Islands Sign New Security Treaty
+Solomon Islands Prime Minister Matthew Wale has indicated that the country will let its 2022 security pact with China lapse, making Australia its primary security partner once more.
 
-## The Long Road Ahead for Vietnam’s High-Speed Rail
-The planned 1,541-kilometer high-speed rail line symbolizes the Vietnamese government's progress and ambition. But when will it actually get built?
+## Baiterek Powered? Kazakhstan’s State Holdings Pump New Business Networks
+Former state and quasi-government officials are heading into business with the country’s fastest-rising magnates as the public-private boundary blurs.
 
-## Malaysia National Art Gallery Opens Exhibition of Art Recovered in 1MDB Investigation
-The four artworks were repatriated in April as part of the government's ongoing efforts to recover billions of dollars in 1MDB-linked assets.
+## Could New Tensions Between China and the US Destabilize Asia’s AI Buildout?
+The growing prospect of tighter restrictions on AI exports from the United States has already sent shockwaves through markets.
 
-## Brunei’s Diplomatic Balancing Act: Staying Clear of the Elephants
-Recent engagements with the United States and Russia reflect the Sultanate's pursuit of strategic autonomy in an increasingly volatile world.
+## Japan’s Defense AI Vision Puts Human Judgment to the Test
+Japan wants AI to speed up military decisions. Can commanders check what AI tells them and intervene when time is short?
 
-## ‘It Will Not Be Easy’: Anwar Ibrahim’s Fight for a Second Term
-Pakatan Harapan has “not done enough” to address Malaysia’s racial and religious divisions, says Melaka PKR acting chairman Adam Adli.
+## How to Phase Out Chinese Information Technology Infrastructure Without Stalling American AI
+In August, Reuters revealed that the Federal Communications Commission was preparing restrictions on new Chinese optical transceivers. Subsequent reporting in November alleged that Microsoft and other tech companies were pressuring the administration to drop the proposal, warning that U.S. suppliers
 
-## Keith Richburg on President Trump, the US Midterms, and Southeast Asia
-The veteran foreign correspondent warns that Trump’s radical policy shifts could be here to stay.
+## Mapping the Nvidia Scandal
+A growing smuggling and intelligence controversy has engulfed American politics and industry.On Oct. 29, the New York Times reported allegations of a romantic affair between Jensen Huang, the co-founder and chief executive officer of Nvidia, and Alice Huang (no relation), who is suspected of having 
 
-## Former Philippine President Duterte Pleads Not Guilty as ICC Trial Opens
-Prosecutors said that Duterte was “criminally responsible" for thousands of murders carried out during his flagship anti-drug campaign.
-
-## Cultivating Indian Army-Navy Jointness on the Philippine Archipelago
-The incorporation of the BrahMos system into a mainstay Philippines-U.S. armed forces exercise offers the Indian armed forces a unique opportunity.
-
-## How Australia Can Address the Starlink Vulnerability
-Rather than simply purchasing access to foreign satellite networks, Australia should seek partnerships that provide opportunities for technology transfer, local manufacturing, research and the development of specialized expertise.
+## The Cyber Conflict We See and the One We Miss
+On Aug. 26, 2026, freezers at a U.S. Army base in Arizona suddenly switched into defrost mode for no apparent reason. The same day, a naval station in Newport, Rhode Island, reported unusual problems with its refrigerator systems. This was just the beginning. In October, a cyber attack hit refrigera
 
 ## Bold Abroad, Guarded at Home: Understanding the Two Zelenskys
 Welcome to The Ukraine Compass, a weekly digest of Ukrainian commentary and analysis from across the political spectrum, only for War on the Rocks members. Each week, we bring you a curated selection of articles from Ukrainian media offering insight into how Ukrainians themselves debate the issues s
@@ -203,15 +197,6 @@ Today, I’m slicing turkey. Grease dots my pinks and greens. Scuffs mar my jump
 
 ## George Washington’s Thanksgiving Proclamation
 Editor’s note: Congressional representatives asked George Washington to designate a national day of thanksgiving in honor of the new United States Constitution, which had come into operation in 1789. Washington observed the day “by attending services at St. Paul’s Chapel in New York City, and by don
-
-## Britain’s Balancing Act Between Washington and Brussels
-In 2025, Emma Salisbury wrote, “British Grand Strategy Without America,” where she explained the United Kingdom’s strategic calculus in aligning itself closer with the United States or Europe. A year later, we asked her to revisit her arguments.Image: Number 10 via Wikimedia CommonsIn your 2025 arti
-
-## The Contract Was the Easy Part: How Accelerator Day Put the Pentagon on the Clock
-The Pentagon demands urgency from industry while allowing its own decisions to drift. On July 24, we ran an accelerator day to put the government under a deadline and make it responsible for what followed. We led the inaugural event for the Office of the Assistant Secretary of Defense for Special Op
-
-## Does Congress Really Want Its War Powers Back?
-Congress wants its war powers back. At least, that is the message that the legislature has communicated to the public numerous times over the past decade. Members of Congress have forced an astonishing number of votes on resolutions challenging unauthorized presidential warmaking, with some achievin
 
 ## The Bio-Pharma Industry and Society
 The Bio-Pharma Industry and Society Listing Summary Please join the CSIS Global Health Policy Center on March 17, from 10:00am – 11:30am, for an exploration of how private bio-pharmaceutical firms can better support the critically important societal goals of improved affordability, access, quality, 
@@ -237,29 +222,38 @@ Statesmen's Forum: The Right Honourable Theresa May, MP, Home Secretary, United 
 ## Strategic Opportunities in the Indo-Asia-Pacific with Admiral Harry B. Harris
 Strategic Opportunities in the Indo-Asia-Pacific with Admiral Harry B. Harris Listing Summary Please join us for a discussion with Admiral Harry B. Harris, Commander, U.S. Pacific Command, on the Strategic Opportunities in the Indo-Asia-Pacific. Drupal Admin Tue, 01/26/2016 - 11:20 Featured Image Im
 
-## Nvidia CEO faces congressional grilling after affair with alleged spy
-Jensen Huang faces congressional scrutiny over alleged ties to Alice Huang, a suspected Chinese spy.
+## As Spain’s far right eyes power, millions of migrants fear for their future
+Vox’s gains leave migrants on edge about their right to stay and their children’s future.
 
-## Democrats pick ‘old guard’ Schumer in Senate majority leader race
-Schumer will continue decade-long leadership of Senate Democrats, in defeat over party's progressive flank.
+## ‘It’s humiliating’: Common Iranians bear the brunt of US siege
+Iranian economy is projected to take more blows, while US sanctions also isolate people, ostensibly to hurt the state.
 
-## When are the 2026 CAF Awards, who are the favourites and how to watch them?
-Achraf Hakimi and Sadio Mane are favourites for the men's award and Cameroon’s Monique Ngock leads the women's nominations.
+## UNESCO recognises Jerusalem bagel as Palestinian cultural heritage
+Palestinian Foreign Ministry says the decision affirms the 'tangible and intangible Palestinian heritage of Jerusalem'.
 
-## ‘Intolerable’: Settler attacks on West Bank churches prompt condemnations
-The pogroms see fires set to St George Melkite Greek Catholic Church in Taybeh and the Latin Convent ⁠Church in Aboud.
+## Floods in Gaza leave families facing harsh tent conditions
+Severe rainstorms have caused deep flooding among the tents of displaced Palestinians in Gaza.
 
-## Qatar says it’s trying to revive US-Iran talks
-Qatar’s Ministry of Foreign Affairs has said that it is working to revive talks between the US and Iran.
+## Displaced families seek shelter from another storm as flooding hits Gaza
+Palestinians fear another night of flooding as heavy rain exposes the dangers of life in Gaza.
 
-## Torture claims rock Ukraine as officer who staged ‘crucifixion’ returns
-The military officer, who is said to have abused several other servicemen, faces up to 10 years in jail.
+## Why Britain’s stepping up war readiness, and what that means
+The UK has a new Defence Finance and Investment Strategy which includes establishing a new Defence Investment Unit.
 
-## Israeli settler attacks on churches in the West Bank: What we know
-US ambassador condemns settler attacks on churches as terrorism, as Israeli pogroms continue unabated.
+## Rubio warns of growing Russia-Ukraine war spillover threats
+The US secretary of state says at NATO meeting that any broader conflict would pose 'almost unimaginable' dangers.
 
-## Two women race for top UN job: What’s their track record on women’s rights?
-Both are trailblazers, but questions remain over whether they can speak with integrity about women’s rights.
+## Tiger Woods ready for comeback after injury and arrest
+The 50-year-old returns to the sport after more than a two-year absence.
+
+## India's investment momentum strengthens, but economists warn of second half slowdown
+Economists see private capital formation, manufacturing and exports supporting growth, but warn that inflation, agricultural weakness and tighter financial conditions could test the momentum in the second half.
+
+## Trillion-token question: How firms are rethinking AI spending as costs rise
+Rather than imposing spending caps too early, businesses are examining how AI usage translates into measurable productivity gains while using model selection, automated controls and revised vendor contracts to contain costs, says McKinsey.
+
+## Two Watchdogs, One Blind Spot: How the NFRA–ICAI Turf War Threatens Audit Quality
+India’s audit oversight is caught between two regulators, conflicting mandates and prolonged litigation. But as NFRA and ICAI battle over powers, standards and accountability, the bigger question is whether audit quality is being lost in the regulatory tussle. Dr Ashok Haldia, former secretary of IC
 
 ## Exporters need 5-7 years of visibility, not quarterly extensions: Pearl Global CFO on textile incentives
 Textile exporters are expressing the need for long-term visibility on government export incentives to stabilize their investments. The repeated short-term extensions of schemes like RoSCTL and RoDTEP are creating uncertainty within the industry. Rising labor costs and US tariff uncertainties have fu
@@ -276,14 +270,11 @@ Tata Sons' board voted 5-1 to approve the company's public listing, which is now
 ## Explained: How will the new Ind AS rules change corporate financial reporting from FY27?
 From sustainability-linked loans and electronic payment settlements to renewable electricity contracts, MCA’s amendments introduce changes in financial instrument classification, hedge accounting and disclosures, requiring companies to review relevant contracts and accounting policies from April 1, 
 
-## Institutional investors oppose 1,514 resolutions, but 98% sail through on promoter backing
-Despite opposition from institutional shareholders, 1,480 resolutions secure approval in H1 FY27; PRIME Database says high promoter shareholding limits the influence of minority investors.
+## Deeper debt markets, not just bigger ones, key to support India's financing needs: RBI's Rohit Jain
+The Reserve Bank of India (RBI) Deputy Governor Rohit Jain has said the next stage of India's debt-market development must focus on improving market depth rather than merely increasing market size, highlighting persistent liquidity challenges in state government securities (SGS), smaller debt transa
 
-## Tata Sons board to discuss way ahead on listing, Chandra reappointment amid Noel concerns
-The Tata Sons board is set to meet on Monday to address significant issues regarding TSPL's listing and N Chandrasekaran's reappointment. Noel Tata is expected to dissent on key proposals during the discussion. A three-month deadline for reporting compliance to the Reserve Bank of India will be pres
-
-## Web of EU regulations to hurt small Indian exporters despite FTA: GTRI
-The India-European Union free trade agreement is expected to facilitate duty-free access for Indian goods. However, a set of EU regulations will pose compliance challenges for small exporters. These regulations focus on sustainability, traceability, and human rights compliance, leading to increased 
+## RBI MPC begins three-day review amid divided calls for 25-50 bps rate hike
+The Reserve Bank of India's (RBI) Monetary Policy Committee (MPC) began its three-day policy review on Wednesday amid differing expectations among economists over the quantum of a possible interest rate hike, as strong economic growth and rising inflation put monetary policy under pressure.
 
 ## RBI allows oil refiners to buy half their dollar needs from market as rupee touches 8-month high: Report
 The Reserve Bank of India (RBI) has asked state-run oil refiners to meet half of their US dollar requirements through the open foreign exchange market, marking a partial reversal of measures introduced to support the rupee, Reuters reported on Tuesday, citing a person familiar with the matter.
@@ -299,10 +290,4 @@ The Centre is set to introduce the Delimitation (Second) Bill, 2026, the Constit
 
 ## RBI likely to raise rates by 50 bps in December policy: SBI Research
 A jumbo 50 bps rate hike call for December policy by the Reserve Bank of India (RBI) now looks certain and a 25 bps rate hike is an outlier amid inflation hitting 6 per cent - irrespective of the strong GDP growth in Q2 - a report by SBI Research said on Sunday.
-
-## SEBI examining Tata Steel-APL Apollo deal amid shareholder concerns: Chairman Pandey
-The Securities and Exchange Board of India (SEBI) is examining the proposed Tata Steel-APL Apollo transaction and giving high priority to the interests of minority shareholders, Chairman Tuhin Kanta Pandey said on Friday.
-
-## RBI brings back 60 tonnes of gold from overseas custodians
-The Reserve Bank of India (RBI) has brought back more than 60 tonnes of gold during the six months ended September, significantly increasing the share of its bullion reserves held within the country while continuing to strengthen India's overall foreign exchange reserve position.
 
