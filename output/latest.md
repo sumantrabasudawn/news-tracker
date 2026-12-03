@@ -1,154 +1,178 @@
 # AION Intelligence
 
-## ‘I will miss him terribly’: Bill Gates and Jamie Dimon lead tributes
-America’s most influential business and political leaders reflect on the investor’s legacy
+## Extreme weather to cost European regions €300bn in 2030, study shows
+First comprehensive research on long-term effects reveals the cost of a single intense weather season mounts for years afterwards
 
-## UK Supreme Court overturns Apple’s $500mn patent bill
-Judgment is latest twist in bitter dispute over standards that underpin key mobile technologies
+## AI job cuts in tech sector are a signal of what is to come
+As the impact of the technology spreads, there are important lessons
 
-## Healey’s defence plan is too reliant on other people’s war chests
-Constraints over long-term procurement pose a big pitfall for the UK’s spending strategy
+## Will Guinea’s mining boom pay off?
+President Mamadi Doumbouya bets citizens will accept strongman rule if the economy stays strong
 
-## US tech futures fall after Huang’s testimony in Washington
-Nvidia shares lower in pre-market following CEO’s admission that chips had been smuggled into China
+## French government bonds rally on Lisnard polling surge
+Emergence of rightwing presidential hopeful sparks investor hopes of avoiding Le Pen-Mélenchon run-off
 
-## How did Warren Buffett stack up against the world’s mightiest hedge funds?
-RIP the Oracle of Omaha
+## Nick Train’s trust delivers worst performance in 26 years
+UK fund manager admits his ‘patience has been tested’
 
-## Revolut backer Glade Brook raises fresh funds to capitalise on AI ‘shake-out’
-US firm expects rising infrastructure spending, combined with higher interest rates, to open up investment opportunities
+## Tech firms and US warn of urgent encryption threat
+National Security Agency says discoveries by AI companies show ‘significant’ risk to cryptographic systems
 
-## What remains of Trumpism?
-Not opposition to wars of choice, not economic populism and now not China hawkishness either
+## Delayed Leeds tram project estimated to cost up to £5.1bn
+Government report raises serious concerns about the way the project is being run at mayoral level
 
-## Dozens die in Iran from alcohol poisoning
-Alcohol ban has fuelled a lucrative and dangerous black market
+## Head of Britain’s electricity system operator quits after grid strains
+Fintan Slye’s resignation comes as energy minister admits reserves may have been below required levels during June heatwave
 
-## Don’t be fooled by this year’s clean power slowdown
-Renewables continue to gain market share even as capacity additions fall from last year’s record level
+## Bitcoin tumbles as NSA warning sparks crypto security fears
+Circle, Coinbase and Strategy slump on threat to digital asset infrastructure
 
-## Lack of AI stocks helps London’s FTSE 100 outpace Wall Street
-UK index beats S&P 500 and Nasdaq 100 over five years thanks to high dividend yields and low weighting in tech
+## Johannesburg water outage presents new mayor with first test
+Herman Mashaba has placed overhauling broken services at the centre of his rescue plan for Africa’s richest city
 
-## Broker’s Call: InterGlobe Aviation (Sell)
-Elara Securities
+## Can AI ask good questions?
+The reason it may appear to lack creativity may simply be that what humans decide is valuable or interesting is highly inconsistent
 
-## Customer complaints at offices of RBI Ombudsman rise 24% to 3.68 lakh during FY26
-Complaints related to loans and advances against banks, NBFC dominate grievances
+## The AI dilemma: should I speed or should I slow?
+Investors and tech companies themselves seem confused about the answer
 
-## MTF book declines 1.45% in October as mid- and small-cap correction triggers deleveraging
-Industry MTF book falls to ₹1.54 lakh crore despite 37 per cent annual growth, while derivatives activity recovers and cash-market turnover remains weak
+## How much of US power demand is actually real?
+The dilemma is relevant after Congress passed a long-sought permitting reform bill to speed up infrastructure construction
 
-## Labour shortage pushes Tiruppur garment makers to explore expansion beyond Tamil Nadu
-With nearly eight lakh people employed in Tiruppur’s textile industry, manufacturers are seeking better access to workers and competitive incentives
+## Tech Mahindra and Google Cloud Expands Partnership to Scale Gemini Across Global Enterprises
+Tech Mahindra will deploy Gemini Enterprise to 50,000 employees across its engineering, corporate, and operational functions
 
-## “APL Apollo acquisition logic remains intact; leverage to stay below 2.5 times”
+## Out of cash, SpiceJet unable to operate any flight on Thursday
+The airline is said to have exhausted the funds required to meet payments to fuel suppliers, airport operators and other vendors
 
+## TVS asset dispute case: Madras High Court urges Venu Srinivasan family to pursue mediation
+Proposes mediation by a retired judge as the dispute over partition of family assets; sets next hearing for December 10.
 
-## Broker’s Call: Thermax (Buy)
-Jefferies Equity Research
+## North-East monsoon has failed to boost reservoir levels so far
+Level in the 178 major dams drops below 60% with at least a third half-empty, according to CWC data
 
-## NEET-UG Protests: Complaints, appearances from police personnel outnumber protestors at HPEC, amicus tells SC
-The amicus said complaints from the protestors alleging police brutality and sexual abuse, have not made their way to the HPEC despite confidentiality assurances
+## RBI drops $2 million threshold for forex risk reserve, exempts small firms
+The latest changes to the FERR rules follow RBI’s ⁠decision to allow state-run oil refiners ⁠to resume sourcing half of their dollar requirements from the open market
 
-## Pernod takes India to court over bulk Scotch imports amid India-UK standoff
-Pernod says customs release terms are ‘harsh, arbitrary, and onerous’
+## Flipkart taps financial services veteran Rohit Bhagat to steady it before IPO
+PhonePe Chairman succeeds Kalyan Krishnamurthy; tasked with fixing governance and profitability ahead of public float
 
-## Builder challenges Rs 29.10 lakh refund over delayed flat; Bombay HC rules for homebuyer
-The dispute concerned a delay in handing over possession of a property. The agreement between a real estate developer and the allottees specified June 30, 2018, as the possession date. The developer challenged the MahaRERA order before the Maharashtra Real Estate Appellate Tribunal. The tribunal als
+## JSW targets 15% passenger vehicle market share by 2030, eyes Europe exports through Skoda-VW tie-up
+On the domestic front, JSW is positioning its two vehicle brands to serve distinct customer segments
 
-## More loans, more borrowers: India's retail, MSME credit may double by FY30
-India's borrowing from households and small businesses is expected to reach Rs 308 lakh crore by FY30. This represents over twice the Rs 147 lakh crore outstanding by FY25 and suggests rapid growth. The growth rate is driven by rising incomes and better access to formal credit. MSME credit demand is
+## Bajaj leads Mahindra in Jan–Nov E3W race; November EV sales nearly double
+Electric three-wheeler retail surged 96.6 per cent to 53,488 units, while internal combustion engine (ICE) vehicle sales contracted 9.7 per cent to 48,319 units
 
-## India's GCC boom: 800 new centres, 1 million jobs; what will change by 2030
-India's global capability centre industry is on track to launch 800 new centres and create nearly 1 million jobs by 2030. With many multinational corporations ramping up their tech presence in the region, existing centres are pivoting to offer diverse services. Interestingly, numerous Fortune Global
+## US jobless claims hit 57-year low at 181,000; subdued hiring clouds labour market outlook
+The US has seen its lowest initial claims for unemployment benefits in over 57 years, highlighting a complex labor market. Though hiring seems weak and layoffs remain low, employed individuals are still held tight by their companies. An uptick in continuing claims hints at difficulties for job seeke
 
-## Apple to Dexter Shoe: A look at Warren Buffett's best and worst investments
-Warren Buffett transformed Berkshire Hathaway into a colossal business empire through decades of strategic investments, including massive stakes in Apple and Coca-Cola that drove impressive profits. Nonetheless, he faced pitfalls, notably with the ill-fated acquisition of Dexter Shoe Co., which he l
+## One year of India’s Labour Codes: What has changed for employees, and what comes next?
+The first year has established the direction: broader wage protection, wider social security, stronger safety and a more technology-enabled compliance system. It has also shown that implementation cannot be completed through one legal note or one payroll change. The real test now is whether the fram
 
-## Sold Rs 1.31 crore property, took Rs 41.91 lakh cash to repay debt; ITAT cancels penalty
-A man had reported a total income of Rs 24.46 lakh for the relevant assessment year, including earnings from house property, business, long-term capital gains and other sources. He later sold a property for approximately Rs 1.32 crore. Of this amount, Rs 41.91 lakh was received in cash, while the re
+## One Nation, One KYC: Finance Ministry discusses plans to end repeated KYC paperwork
+The proposed ‘One Nation, One KYC’ framework aims to allow customers to use a single KYC registration. This will be available across multiple regulated financial institutions, instead of customers needing to submit the same set of documents every time. What this means is that once a customer has com
 
-## China’s AI giants rethink Nvidia dependence as US tightens chip curbs
-Chinese technology companies like Tencent and Alibaba are planning to shift budgets to domestic AI chipmakers. This decision arises from new US restrictions on access to Nvidia's computing power. The firms are evaluating how much budget to redirect amid these tightened rules. Domestic chipmakers lik
+## India-US trade talks: The challenge for India's textile exporters goes beyond tariffs
+A new chapter in trade dialogues between India and the US has come to a close, aimed at fostering mutual gains. While there's potential for lower tariffs on Indian products, textile exporters may not reap the same benefits due to high US import duties on garments from India. Experts at GTRI recommen
 
-## What is the gold price prediction on December 2, 2026? Check outlook
-Gold price prediction today: Gold had a volatile week but ended on a positive note. It fell to a 15-month low near $3,427 on Wednesday after slipping below $3,500 for the first time in over a year. Then dip-buyers stepped in, and it closed at $3,654, up about 3% on the week.
+## Bitcoin falls over 5% as tech giants' warning on quantum computers sparks crypto fears
+Bitcoin's value has dipped over 5% recently, approaching a two-year low amid fears around encryption vulnerabilities. Tech giants raised alarms regarding the threat posed by quantum computing to cryptocurrency security. While experts emphasize that current encryption systems could be at risk, there 
 
-## Which are the top stocks to buy on December 2, 2026?
-Stock market recommendations: Infosys, TCS, and Tata Technologies are the top stocks to buy today on December 2, 2026 as picked by Mehul Kothari, DVP of Technical Research at Anand Rathi Shares.
+## Dal gets costlier: Tur, urad, and gram prices rise sharply amid tight supplies
+India imported more than 72 lakh tonnes of pulses in 2024-25, even as domestic production reached 256.8 lakh tonnes. Tur (arhar) dal has recorded the sharpest rise, with its average retail price across India reaching Rs 136.60 per kg, compared with Rs 114.95 per kg a year earlier. This marks an incr
 
-## ‘We never called anyone traitor’: PM Modi's swipe at Congress amid delimitation bill row
-"We never called anyone traitor. Those born in palaces can't respect others," PM Modi said in Rajya Sabha.
+## More orders, stronger demand: India's services sector hits five-month growth high in Nov
+The Indian services sector has shown remarkable growth, reaching a five-month high driven by increased sales and demand. The HSBC India Services PMI elevated to 56.0, pointing to strong new business inflows. Employment remained steady, with minimal pressure on company capacities. Notably, export ord
 
-## ‘We are not naamdaars, don't shy away from challenges’: PM Modi on delimitation vote
-He made the remarks while participating in the delimitation debate in the Rajya Sabha on Wednesday.
+## Rs 1.89 crore jewellery found in survey, 60% tax demand; why ITAT gave relief
+The Income Tax Department carried out a survey at a man’s jewellery shop. During the operation, officials found excess cash of Rs 2.11 lakh, gold jewellery and silver articles that were valued at Rs 1.89 crore, and an unaccounted investment of Rs 10.5 lakh in the construction of the shop.
 
-## PM Modi appeals to all parties to back delimitation bills in Rajya Sabha
-PM Modi also thanked leaders who had set aside political differences to support the delimitation bills in Lok Sabha.
+## UP plans new 700-seat Vidhan Bhavan in former Sahara Shahar in Lucknow; work likely in 2027
+Uttar Pradesh, which currently has 403 seats in the state assembly, will expand to 605 seats after the 50% increase guaranteed in the constitutional amendment.
 
-## ‘Tamil Nadu knows who the real traitors are’: DMK MP Kanimozhi hits back after house defaced
-Reacting to the protest, Kanimozhi accused the Congress of changing its language towards the DMK depending on its political requirements.
+## AI to reshape global order, India needs stronger capabilities, trusted partnerships: Jaishankar
+Speaking at the Global Technology Summit 2026, Jaishankar said AI would reshape the global order, making national capabilities and trusted partnerships crucial.
 
-## Congress thanks JMM for voting against Delimitation Bill, rejects cross-voting claims
-After the Lok Sabha passed the delimitation-linked Women’s Reservation Bill on Tuesday, the JMM called it “a dark day in the history of Indian democracy
+## 'Sad and shameful': Stalin counters Rahul Gandhi, says delimitation bill secures 'better deal' for Tamil Nadu
+MK Stalin also refused to get behind the Congress's demand of conducting the delimitation exercise based on the 2027 census.
 
-## Pappu Yadav denies voting for delimitation bill, says will resign if recording system shows 'Aye'
-“If my vote appears under ‘AYES’ in the Automatic Vote Recording System (AVR), I will resign,” Pappu Yadav said in Delhi.
+## Jaishankar meets Anthropic's Tino Cuéllar in Delhi; discusses trusted tech partnerships
+NSA, CISA and the National Cyber Director's office say recent AI advances pose no immediate, widespread threat to encryption, but urge organisations to prepare.
 
-## HT Evening Brief December 2: Kharge's allegation on delimitation vote, Rohit Pawar quits party posts, Gavaskar responds to Gambhir and more
-Here's a quick recap of the day's top headlines from India, the world and the field of sports and entertainment.
+## ‘Patching up with DMK difficult now’: Rahul Gandhi over former ally's support for delimitation
+Rahul said the Congress was “disappointed” with the DMK, adding that what the MK Stalin-led party had done was “fundamentally against” the people of Tamil Nadu.
 
-## The four lessons Warren Buffett taught me: Gaurav Dalmia
-In 2010, Buffett co-founded The Giving Pledge with other philanthropists like Gates.
+## Ladakh set for historic eight-council polls, 266 candidates in fray across 100 seats
+Polling will be held from 8 am to 5 pm, while the entire process is scheduled to conclude by December 8. The counting will be held on December 6.
 
-## Defying headwinds: Embraer sees room to grow in China despite rise of C909 jet
-Brazil-based Embraer, the world’s largest regional jet maker, sees room to add 720 planes to its China fleet even as Beijing prioritises a small home-grown aircraft, the C909, and the country’s expanding high-speed rail network draws passengers away from short-haul flights. Fernando Grau, director o
+## Citizens have shared responsibility to protect traditional crafts, cultural heritage: Smriti Irani
+Smriti Irani said citizens must work together to preserve India's cultural heritage for future generations.
 
-## Hong Kong urges public to adopt ‘zero-trust’ mindset after huge personal data leak
-Hong Kong’s major financial regulators have issued a joint statement urging the public to beware of potential scams, after at least seven major insurance firms in the city suffered data leaks amid a wave of cyberattacks. “The public and the banks need to adopt a ‘zero-trust’ attitude to handle their
+## RBI revises norms for small finance banks seeking universal bank status
+The Reserve Bank of India (RBI) also said a Small Finance Bank may continue as a differentiated bank.
 
-## Despite slowing market, number of estate agents in Hong Kong grows for fourth month in a row
-Even though Hong Kong’s property market has slowed in the second half of the year, the number of licensed real estate agents remains high. Analysts said the sluggish performance in other sectors of the economy had prompted many people to switch to real estate, a field with a low barrier to entry and
+## Young Hongkongers need to save HK$1 million for ‘sense of security’, study finds
+Hong Kong’s young working adults need about HK$1 million (US$127,500) in savings on average to feel a sufficient “sense of security”, a target that forces them to save far more intensively than other age groups, a survey by the Hong Kong Deposit Protection Board (HKDPB) has found. Some 93 per cent o
 
-## New look for Prada as company changes name amid shift in global strategy
-Italian luxury giant Prada Group has renamed itself after its founding year, shifting focus to global multi-brand expansion amid ongoing downsizing in China. The new name, 1913 Group, “reflects the evolution and expansion of its global portfolio”, the company said in an exchange filing in Milan on T
+## HKEX weighs 15½-hour trading day amid turf war over Nasdaq’s nearly round-the-clock plan
+Hong Kong is a step closer to extending stock market trading hours after bourse operator Hong Kong Exchanges and Clearing (HKEX) issued a discussion paper on Thursday seeking market feedback on adding two trading sessions that could expand the trading day to 15½ hours. Confirming a report by the Sou
 
-## Two-horse race? US and China lead global drug development while Europe lags
-China has nearly tripled its share of global clinical trials since 2018, marking a “monumental geographical shift” in healthcare research and development, according to a new study by European and American researchers. The country accounted for about 22.5 per cent of commercial clinical trials worldw
+## HSBC taps Hang Seng’s Laura Cao for new AI chief role as it expands Hong Kong tech hub
+HSBC, the biggest lender in Hong Kong, has expanded its senior management in artificial intelligence in the city, appointing data analytics veteran Laura Cao in the newly created role of chief AI officer for Asia and the Middle East. Cao, who has served as head of customer value management at HSBC s
 
-## Tencent, Alibaba, ByteDance shift Nvidia budgets to domestic chips after US curbs: sources
-Tencent, Alibaba and ByteDance are redirecting part of their 2027 budgets for Nvidia chips and computing services to domestic alternatives as new US restrictions threaten a key source of processing power for their artificial intelligence ambitions, according to four people familiar with the matter. 
+## Riches revived: AI links power sharpest Hong Kong billionaire wealth surge in 7 years
+The combined wealth of Hong Kong billionaires surged at the fastest pace in seven years, driven by the city’s close links to the Greater Bay Area’s artificial intelligence supply chain and the return of global fund managers, according to a UBS report. Hong Kong counted 82 US dollar billionaires this
 
-## When artificial intelligence meets programmable finance
-[The content of this article has been produced by our advertising partner.] For years, artificial intelligence and digital assets have largely developed on separate tracks, but that is starting to change. AI introduces intelligence and agency. Tokenisation, where real-world assets such as cash, bond
+## AI’s hunger for memory chips is making smartphones even pricier in 2027
+Buying a new smartphone is set to get a lot pricier over the next two years, with a deepening memory chip squeeze potentially driving global shipments below 1 billion units next year for the first time since 2012, according to research firm IDC. Global shipments were projected to drop 12.6 per cent 
 
-## Why Japan may wait before stepping in as yen weakens beyond key level
-As the Japanese yen weakened beyond the closely watched level of 160 per US dollar – its lowest since late July – analysts say Tokyo is unlikely to intervene immediately, unlike in previous episodes, and may wait until after next week’s Federal Open Market Committee (FOMC) meeting. The yen touched a
+## Charting new waters: why belt and road banks are anchoring in Hong Kong
+[The content of this article has been produced by our advertising partner.] Hong Kong’s standing as a financial centre needs little introduction. More than 70 of the world’s top 100 banks operate in the city. It is the world’s largest offshore renminbi centre and a premier platform for initial publi
 
-## Duterte in the Dock
-On trial at the ICC, the former Philippine president remains a popular figure at home.
+## China’s ‘national team’ buying limits stock losses but won’t reverse weak earnings: Fidelity
+Beijing’s stepped-up support for China’s stock market can limit losses but that cannot offset weak corporate earnings, according to a global asset manager who is staying cautious until profits improve. “The national team buying is welcome news, but that is about downside management rather than upsid
 
-## Xi Is Caught in a Cycle of Paranoia
-The Chinese leader’s purges reflect a common trend among autocrats.
+## Hong Kong rises to No 2 destination globally for mainland Chinese investment: report
+Hong Kong has become the second-most attractive market globally for mainland Chinese investment, climbing from fourth place last year, while Singapore claimed top spot for the second consecutive year, according to a ranking released on Thursday. The Economist Intelligence Unit (EIU), which published
 
-## Jensen Huang’s Washington Split Screen
-The Nvidia CEO was grilled by lawmakers while the company’s big conference proceeded down the road without him.
+## Trump’s AUKUS Pledge Is Unraveling
+The U.S. Navy’s shipbuilding malaise puts Australia’s promised submarines at risk.
 
-## China Rolls Out the Red Carpet for Kim Jong Un
-Beijing wants to cement its No. 1 partner status. Pyongyang wants global leverage.
+## AI Safety Can’t Wait for Washington and Beijing to Get Along
+Labs may find a path to cooperation that governments cannot.
 
-## Pakistan Must Prepare for Melting Glaciers
-The deadly Nepal-Tibet floods are a grim warning.
+## Pakistan’s Careful Middle East Deployment
+As the country sends troops to Saudi Arabia, it has a regional balancing act to keep up.
 
-## Giving Birth in Ukraine Has Become a Disaster
-With winter’s arrival and Russian attacks unabating, Ukraine’s maternity wards are in an unprecedented crisis.
+## Russia’s Hybrid Warfare Divides NATO
+Some alliance members seek preemptive measures. Others are prioritizing caution.
 
-## Melania Trump Was Played by Russia
-The first lady oversaw a local cease-fire agreement that quickly became disastrous for Ukraine.
+## Senegal’s Political Standoff
+A crisis months in the making comes to a head amid heated IMF debt negotiations.
 
-## It’s Time for Rubio to Resign
-Nvidia represents a final warning for anyone hoping to leave Trump’s world with a modicum of credibility intact.
+## Israel’s Abandonment by the World’s Center-Left Is Nearly Complete
+Even once-supportive progressive parties are turning their backs on Israel.
+
+## The Rest of the World Is Reclaiming International Law
+Great powers want to discard constraints. The Rohingya case shows that smaller states can fight back.
+
+## The Iran War Is Weakening Trump’s Top Allies
+Diesel-dependent economies in Latin America are in serious trouble.
+
+## Land for Sale: What the Aral Sea Should Have Taught Almaty
+Kazakhstan’s hyperfocus on tourism development risks reproducing the kind of environmental disasters the Soviet Union’s cotton obsession yielded.
+
+## The 2027 Outlook for China-US Strategic Competition
+Insights from Ker Gibbs.
+
+## China in the South Caucasus: A New Major Actor in the Region?
+Even though China’s presence in the South Caucasus is on the rise, the country remains a modest political and economic actor,
+
+## Who Pays for Safe Heating in Uzbekistan’s Energy Transition?
+A number of carbon monoxide deaths ahead of the heating season reveals the human cost of Uzbekistan’s energy shift.
+
+## Beyond the COP31 Impasse: India’s Case for a Just Climate Transition
+Climate action cannot succeed while underlying structural inequalities in financial and technological capabilities remain unresolved.
 
 ## Is Canada India’s New Best Friend?
 The strategic turn around in Canada-India relations has been extraordinary.
@@ -159,25 +183,19 @@ Tashkent’s engagement on climate change has advanced on the international stag
 ## In the US Debate on Tariffs, Workers’ Rights Would Like a Word
 U.S. policymakers are overlooking a powerful tool that could help level the playing field for American labor while advancing other strategic goals.
 
-## BJP Government’s Controversial Delimitation Bill Clears Major Hurdle on Way to Becoming Law
-Over six months after the bill failed to get the Lok Sabha’s approval, the government managed to get it passed today with a comfortable majority.
+## Money, Machines, and Malice: The AI Race Against Ourselves
+Michael Sulmeyer (Georgetown), Jennifer Hudleston (Cato), and Ben Buchanan (Johns Hopkins) spoke with Ryan about the implications of the AI race in terms of China, the NVIDIA/Jensen Huang Scandal, regulation, and more. An essential discussion for anyone interested in the future of … the world. This 
 
-## Australia, Solomon Islands Sign New Security Treaty
-Solomon Islands Prime Minister Matthew Wale has indicated that the country will let its 2022 security pact with China lapse, making Australia its primary security partner once more.
+## Most of You Are Wrong: Bureaucracy Will Win Us the Next Drone War. Seriously.
+When people think about the state of U.S. military drones, they tend to zero-in on closing the manufacturing gap. And when people think about the obstacle to closing that gap, it’s not uncommon to point to regulations, bureaucracy, and the supply chain.At its heart, bureaucracy is a set of rules and
 
-## Baiterek Powered? Kazakhstan’s State Holdings Pump New Business Networks
-Former state and quasi-government officials are heading into business with the country’s fastest-rising magnates as the public-private boundary blurs.
-
-## Could New Tensions Between China and the US Destabilize Asia’s AI Buildout?
-The growing prospect of tighter restrictions on AI exports from the United States has already sent shockwaves through markets.
-
-## Japan’s Defense AI Vision Puts Human Judgment to the Test
-Japan wants AI to speed up military decisions. Can commanders check what AI tells them and intervene when time is short?
+## What Are the Real Risks of a Dirty Bomb Attack?
+In November, reports emerged that Iran was planning a potential radiological bomb attack in Washington. While the reliability of the reports is unclear, they highlighted the risk that state or nonstate actors might lace a conventional explosive with radiological material — sometimes called a dirty b
 
 ## How to Phase Out Chinese Information Technology Infrastructure Without Stalling American AI
 In August, Reuters revealed that the Federal Communications Commission was preparing restrictions on new Chinese optical transceivers. Subsequent reporting in November alleged that Microsoft and other tech companies were pressuring the administration to drop the proposal, warning that U.S. suppliers
 
-## Mapping the Nvidia Scandal
+## Jensen Huang Just Testified on the Hill: Here’s the Map of the Nvidia Scandal
 A growing smuggling and intelligence controversy has engulfed American politics and industry.On Oct. 29, the New York Times reported allegations of a romantic affair between Jensen Huang, the co-founder and chief executive officer of Nvidia, and Alice Huang (no relation), who is suspected of having 
 
 ## The Cyber Conflict We See and the One We Miss
@@ -188,15 +206,6 @@ Welcome to The Ukraine Compass, a weekly digest of Ukrainian commentary and anal
 
 ## The Anatomy of a Near Miss in the AI Era: When and How Algorithms Will Go Wrong in National Security
 In spring 2026, during hostilities with Iran, an erroneous AI-assisted assessment brought U.S. forces close to boarding a Chinese ship in the Middle East. According to CNN‘s reporting, an analyst used a chatbot to combine open-source and classified intelligence, then used AI to format a report incor
-
-## Robot Scaling Needs Allied Industrial Cooperation, Not Just Onshoring
-On Oct. 28, the White House announced the long-awaited results of last year’s Section 232 investigation into robotics and industrial machinery. Finding that the United States relies on imports for most of its robots and machine tools, the investigation determined that reliance “poses risks to the Un
-
-## Where Soldiers Enjoyed Thanksgiving
-Today, I’m slicing turkey. Grease dots my pinks and greens. Scuffs mar my jump boots. As I serve, soldiers feast: smoked turkey, honey-glazed ham, a steamship round of beef, smoked flank steak, and a whole smoked pig. Alongside those entrees, they’re enjoying collard greens, cornbread twice over, ba
-
-## George Washington’s Thanksgiving Proclamation
-Editor’s note: Congressional representatives asked George Washington to designate a national day of thanksgiving in honor of the new United States Constitution, which had come into operation in 1789. Washington observed the day “by attending services at St. Paul’s Chapel in New York City, and by don
 
 ## The Bio-Pharma Industry and Society
 The Bio-Pharma Industry and Society Listing Summary Please join the CSIS Global Health Policy Center on March 17, from 10:00am – 11:30am, for an exploration of how private bio-pharmaceutical firms can better support the critically important societal goals of improved affordability, access, quality, 
@@ -222,29 +231,38 @@ Statesmen's Forum: The Right Honourable Theresa May, MP, Home Secretary, United 
 ## Strategic Opportunities in the Indo-Asia-Pacific with Admiral Harry B. Harris
 Strategic Opportunities in the Indo-Asia-Pacific with Admiral Harry B. Harris Listing Summary Please join us for a discussion with Admiral Harry B. Harris, Commander, U.S. Pacific Command, on the Strategic Opportunities in the Indo-Asia-Pacific. Drupal Admin Tue, 01/26/2016 - 11:20 Featured Image Im
 
-## As Spain’s far right eyes power, millions of migrants fear for their future
-Vox’s gains leave migrants on edge about their right to stay and their children’s future.
+## Jerusalem Daily: Child drowns after heavy rain floods Gaza
+A five-year-old boy has drowned as heavy rains flood Gaza, leaving displaced Palestinians struggling to survive.
 
-## ‘It’s humiliating’: Common Iranians bear the brunt of US siege
-Iranian economy is projected to take more blows, while US sanctions also isolate people, ostensibly to hurt the state.
+## Pakistan to UAE: What is Iran’s ‘shadow banking’ network US is targeting?
+US curbs UAE branches of Pakistan's UBL, alleging facilitation of $775m in transactions linked to Iran’s shadow banking.
 
-## UNESCO recognises Jerusalem bagel as Palestinian cultural heritage
-Palestinian Foreign Ministry says the decision affirms the 'tangible and intangible Palestinian heritage of Jerusalem'.
+## Bennett’s demands backfire in Israel, leaving Netanyahu’s future in doubt
+Netanyahu may be running out of political lifelines, but Israeli opposition still faces hurdles.
 
-## Floods in Gaza leave families facing harsh tent conditions
-Severe rainstorms have caused deep flooding among the tents of displaced Palestinians in Gaza.
+## Trump denies planning to fire ‘smart’ and ‘tough’ defence secretary Hegseth
+US president says report is ‘false and completely without merit’ as Pentagon chief faces mounting scrutiny.
 
-## Displaced families seek shelter from another storm as flooding hits Gaza
-Palestinians fear another night of flooding as heavy rain exposes the dangers of life in Gaza.
+## Flydubai resumes flights to Israel after ‘terrorist’ axe attack on board
+Israel's transport minister approved flydubai’s operations after two-month halt following talks with officials in Dubai.
 
-## Why Britain’s stepping up war readiness, and what that means
-The UK has a new Defence Finance and Investment Strategy which includes establishing a new Defence Investment Unit.
+## Amid Trump attacks, Nobel Prize panel shake-up puts Israel critic in charge
+Experts say shuffle reflects Norwegian domestic political dynamics more than a shift within the Nobel Committee itself.
 
-## Rubio warns of growing Russia-Ukraine war spillover threats
-The US secretary of state says at NATO meeting that any broader conflict would pose 'almost unimaginable' dangers.
+## US oil reserve hits lowest level in more than four decades
+US oil reserves reach 270.5 million barrels, the lowest in more than 40 years.
 
-## Tiger Woods ready for comeback after injury and arrest
-The 50-year-old returns to the sport after more than a two-year absence.
+## Four injured in Riyadh after Houthi missile intercepted
+Four people were injured after shrapnel from an intercepted missile launched by Houthis fell on a tower in Riyadh.
+
+## Crompton Greaves Consumer Electricals CFO Kaleeswaran Arunachalam resigns
+Crompton CFO Kaleeswaran Arunachalam resigns; Butterfly CFO V. A. Joseph to take interim charge
+
+## Not just Nvidia: Indian firms have turned to CFOs to steady businesses during crises
+Like Nvidia, in India, Fino Payments Bank, BharatPe and Spandana Sphoorty have also turned to their finance chiefs to maintain leadership continuity following the departure or disruption involving their chief executives.
+
+## India services PMI hits five month high in November on stronger orders, export recovery; hiring stalls
+Stronger domestic orders and recovering export demand lift services activity, while hiring remains unchanged after 10 months of job creation.
 
 ## India's investment momentum strengthens, but economists warn of second half slowdown
 Economists see private capital formation, manufacturing and exports supporting growth, but warn that inflation, agricultural weakness and tighter financial conditions could test the momentum in the second half.
@@ -261,14 +279,17 @@ Textile exporters are expressing the need for long-term visibility on government
 ## From December 1: GST widens automatic registration cancellation, tightens refund filing rules
 Compliant taxpayers will be able to get their GST registration cancelled electronically without routine examination by a tax officer, with the revised rules removing additional eligibility conditions. GSTN is also introducing changes to refund applications, including new disclosures, individual stat
 
-## ICAI awards punishment in 1,163 disciplinary cases since 2007; 2,269 remain at preliminary stages
-The institute registered 9,166 cases under its post 2006 disciplinary mechanism till August 31, 2026, while its 2024 to 25 annual report recorded the conclusion of enquiries in 261 cases by its two disciplinary bodies.
+## RBI directs banks to display charges, timelines for forex deals on websites
+The Reserve Bank of India (RBI) on Thursday directed banks to prominently disclose on their websites the requirements, charges, and processing timelines for cross-border and foreign exchange services that they are offering customers.
 
-## Tata Sons board clears public listing 5-1, Noel lone dissenter
-Tata Sons' board voted 5-1 to approve the company's public listing, which is now subject to legal checks. Chairman N Chandrasekaran used his casting vote after a proposal by Noel Tata failed. This decision requires amendments to the company's memorandum and articles of association for compliance. Ta
+## Finance Ministry to monitor KYC-related issues in a time-bound manner
+The Finance Ministry aims to enhance the KYC ecosystem across the financial sector for ease of access. A workshop addressed KYC matters, emphasizing digital onboarding for Non-Resident Indians and Foreign Portfolio Investors. The initiative supports the 'One Nation, One KYC' vision, ensuring streaml
 
-## Explained: How will the new Ind AS rules change corporate financial reporting from FY27?
-From sustainability-linked loans and electronic payment settlements to renewable electricity contracts, MCA’s amendments introduce changes in financial instrument classification, hedge accounting and disclosures, requiring companies to review relevant contracts and accounting policies from April 1, 
+## RBI proposes easing premature withdrawal penalty on NBFC deposits
+The Reserve Bank of India has put forward a proposal to relax penalties on early withdrawals from non-banking financial companies. Depositors will now be eligible to receive up to 4 percent interest for withdrawals made between three to six months. The RBI plans to cut the penalty for withdrawals af
+
+## Sebi extends technology governance framework to MII subsidiaries for enhanced cybersecurity
+Sebi has announced the expansion of its technology governance framework to include subsidiaries of market infrastructure institutions. This initiative aims to enhance technology risk management and operational resilience across the securities market. Under the new guidelines, MII subsidiaries that s
 
 ## Deeper debt markets, not just bigger ones, key to support India's financing needs: RBI's Rohit Jain
 The Reserve Bank of India (RBI) Deputy Governor Rohit Jain has said the next stage of India's debt-market development must focus on improving market depth rather than merely increasing market size, highlighting persistent liquidity challenges in state government securities (SGS), smaller debt transa
@@ -281,13 +302,4 @@ The Reserve Bank of India (RBI) has asked state-run oil refiners to meet half of
 
 ## SEBI working to cut public issue listing timelines for REITs, InvITs to T+3 days: Chairman
 The Securities and Exchange Board of India (SEBI) is working towards cutting public issue listing timelines from T+6 days to T+3 working days and simplifying the rights issue framework for Real Estate Investment Trusts (REITs) and Infrastructure Investment Trusts (InvITs), said SEBI Chairman Tuhin K
-
-## Experts poll: Majority feels RBI to tighten repo by 25 bps, some expect 50 bps hike
-The Reserve Bank of India plans to announce a likely increase in the benchmark repo rate this December. Economists anticipate a rise of at least 25 basis points to combat inflationary pressures. While the Central Bank had previously increased rates in October, expectations vary regarding the magnitu
-
-## Centre to introduce Constitution (132nd Amendment) Bill tied to delimitation, women's quota in Lok Sabha today
-The Centre is set to introduce the Delimitation (Second) Bill, 2026, the Constitution (One Hundred and Thirty-Second Amendment) Bill, 2026, and the Union Territories Laws (Amendment) Second Bill, 2026, in the Lok Sabha on Monday, according to the House's revised list of business.
-
-## RBI likely to raise rates by 50 bps in December policy: SBI Research
-A jumbo 50 bps rate hike call for December policy by the Reserve Bank of India (RBI) now looks certain and a 25 bps rate hike is an outlier amid inflation hitting 6 per cent - irrespective of the strong GDP growth in Q2 - a report by SBI Research said on Sunday.
 
