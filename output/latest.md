@@ -1,139 +1,151 @@
 # AION Intelligence
 
-## Extreme weather to cost European regions €300bn in 2030, study shows
-First comprehensive research on long-term effects reveals the cost of a single intense weather season mounts for years afterwards
+## ICE detains Russian state TV journalist in Washington
+Russian embassy in the US demands immediate release of Channel One correspondent
 
-## AI job cuts in tech sector are a signal of what is to come
-As the impact of the technology spreads, there are important lessons
+## Wall Street set to open lower after new AI fears spook investors
+Asian markets go into reverse with OpenAI investor SoftBank among the biggest fallers
 
-## Will Guinea’s mining boom pay off?
-President Mamadi Doumbouya bets citizens will accept strongman rule if the economy stays strong
+## Anthropic to join Nasdaq 100 in December
+AI group to join index of tech stocks after exchange operator loosened entry requirements
 
-## French government bonds rally on Lisnard polling surge
-Emergence of rightwing presidential hopeful sparks investor hopes of avoiding Le Pen-Mélenchon run-off
+## India warns on inflation and makes biggest rate rise in four years
+RBI extends tightening on back of strong economic growth, foreign inflows and rupee rebound
 
-## Nick Train’s trust delivers worst performance in 26 years
-UK fund manager admits his ‘patience has been tested’
+## Indonesia and MSCI
+Is the cart going before the horse?
 
-## Tech firms and US warn of urgent encryption threat
-National Security Agency says discoveries by AI companies show ‘significant’ risk to cryptographic systems
+## Immigration high on the agenda for Spain’s rightwing coalition talks
+Also in this newsletter: Brussels set to delay application of post-Brexit EV trade rules
 
-## Delayed Leeds tram project estimated to cost up to £5.1bn
-Government report raises serious concerns about the way the project is being run at mayoral level
+## FTAV’s further reading
+The most dangerous man in Germany; gilt elasticity; LinkedIn AI slop; unnatural maths; death of the symphony
 
-## Head of Britain’s electricity system operator quits after grid strains
-Fintan Slye’s resignation comes as energy minister admits reserves may have been below required levels during June heatwave
+## FirstFT: Banks braced for multibillion-dollar bill to overhaul cyber security
+Also in today’s newsletter: ‘existential’ threat to bitcoin and gold’s weirdness
 
-## Bitcoin tumbles as NSA warning sparks crypto security fears
-Circle, Coinbase and Strategy slump on threat to digital asset infrastructure
+## Inside Ineos’ Grenadier-based tax assets
+The weird world of Ineos’ deferred tax assets and Ratcliffe’s automotive ‘brainchild’
 
-## Johannesburg water outage presents new mayor with first test
-Herman Mashaba has placed overhauling broken services at the centre of his rescue plan for Africa’s richest city
+## Crypto executives see ‘existential’ risk for bitcoin amid encryption threat
+World’s largest token is viewed as uniquely vulnerable because no single person or group holds decision-making power
 
-## Can AI ask good questions?
-The reason it may appear to lack creativity may simply be that what humans decide is valuable or interesting is highly inconsistent
+## Capita’s financial woes spur Whitehall to develop contingency plans
+Officials are examining backup options, including bringing services in-house and drafting in other contractors
 
-## The AI dilemma: should I speed or should I slow?
-Investors and tech companies themselves seem confused about the answer
+## Credit insurers pull cover on UK housebuilder Vistry
+Allianz Trade, Coface and Atradius have removed their coverage on crisis-hit housebuilder as it prepares to tap shareholders for £500mn
 
-## How much of US power demand is actually real?
-The dilemma is relevant after Congress passed a long-sought permitting reform bill to speed up infrastructure construction
+## RBI has raised key lending rate (repo) by 50 bps
 
-## Tech Mahindra and Google Cloud Expands Partnership to Scale Gemini Across Global Enterprises
-Tech Mahindra will deploy Gemini Enterprise to 50,000 employees across its engineering, corporate, and operational functions
 
-## Out of cash, SpiceJet unable to operate any flight on Thursday
-The airline is said to have exhausted the funds required to meet payments to fuel suppliers, airport operators and other vendors
+## IREDA secures $100 million ECB facility from SBI
+This transaction marks an important milestone in the association between IREDA and SBI, further strengthening their institutional relationship and mutual commitment to supporting India’s renewable energy ambitions
 
-## TVS asset dispute case: Madras High Court urges Venu Srinivasan family to pursue mediation
-Proposes mediation by a retired judge as the dispute over partition of family assets; sets next hearing for December 10.
+## RBI MPC Meeting Dec 2026 Live: Repo rate hiked by 50 bps as retail inflation crosses 6%
+The MPC raises the repo rate to 6% from 5.50%, with headline inflation projected to remain above or close to 6% over the next three quarters, as food prices and core inflation continue to show upward pressure.
 
-## North-East monsoon has failed to boost reservoir levels so far
-Level in the 178 major dams drops below 60% with at least a third half-empty, according to CWC data
+## Sensex today | Stock Market Live: Sensex up 489 pts, Nifty breaches 25,700; RBI hikes repo rate by 50 bps; Banks, IT, FMCG lead gains
+Sensex, Nifty, Share Prices LIVE: Equity benchmarks recovered from early losses and traded higher on Friday afternoon, December 4, 2026, as banking stocks gained after the Reserve Bank of India raised the repo rate by 50 basis points.
 
-## RBI drops $2 million threshold for forex risk reserve, exempts small firms
-The latest changes to the FERR rules follow RBI’s ⁠decision to allow state-run oil refiners ⁠to resume sourcing half of their dollar requirements from the open market
+## Kia India announces up to 2% price hike across vehicle range from January 1, 2027
+The price increase is the automaker's second during the current financial year, as Kia India earlier implemented one portfolio-wide price hike which took effect on July 1, 2026
 
-## Flipkart taps financial services veteran Rohit Bhagat to steady it before IPO
-PhonePe Chairman succeeds Kalyan Krishnamurthy; tasked with fixing governance and profitability ahead of public float
+## Reliance Foundation, Gates Foundation join hands to build communication network for social change
+The first-of-its-kind initiative seeks to create a collaborative ecosystem for India's social development sector through knowledge-sharing, stronger networks and improved communication capabilities, particularly among grassroots organisations
 
-## JSW targets 15% passenger vehicle market share by 2030, eyes Europe exports through Skoda-VW tie-up
-On the domestic front, JSW is positioning its two vehicle brands to serve distinct customer segments
+## Eternal swaps Adonmo stake for ₹156 crore worth of shares in Mygate
+Eternal said the transaction, announced on October 21, was completed on December 3, 2026
 
-## Bajaj leads Mahindra in Jan–Nov E3W race; November EV sales nearly double
-Electric three-wheeler retail surged 96.6 per cent to 53,488 units, while internal combustion engine (ICE) vehicle sales contracted 9.7 per cent to 48,319 units
+## Banks lift markets after RBI’s surprise 50 bps rate hike
+The RBI raised the repo rate to 6% from 5.50%, its first increase of this size since September 2022
 
-## US jobless claims hit 57-year low at 181,000; subdued hiring clouds labour market outlook
-The US has seen its lowest initial claims for unemployment benefits in over 57 years, highlighting a complex labor market. Though hiring seems weak and layoffs remain low, employed individuals are still held tight by their companies. An uptick in continuing claims hints at difficulties for job seeke
+## SpiceJet crisis deepens: Not a single scheduled flight on Thursday, uncertainty continues today
+With just six aircraft currently operational, SpiceJet has been grappling with considerable financial and operational difficulties in recent weeks. According to airline sources, SpiceJet no longer has the money to meet payments due to stakeholders, including airport operators and oil companies.
 
-## One year of India’s Labour Codes: What has changed for employees, and what comes next?
-The first year has established the direction: broader wage protection, wider social security, stronger safety and a more technology-enabled compliance system. It has also shown that implementation cannot be completed through one legal note or one payroll change. The real test now is whether the fram
+## RBI rolls out 4 measures to boost foreign investment in India
+The Reserve Bank of India has taken significant steps to boost foreign investment by streamlining procedures and improving access to its financial markets. Under the new framework, non-resident Indians can now invest freely in corporate debt securities, while foreign portfolio investors are given a 
 
-## One Nation, One KYC: Finance Ministry discusses plans to end repeated KYC paperwork
-The proposed ‘One Nation, One KYC’ framework aims to allow customers to use a single KYC registration. This will be available across multiple regulated financial institutions, instead of customers needing to submit the same set of documents every time. What this means is that once a customer has com
+## NRIs can freely participate in bond market
 
-## India-US trade talks: The challenge for India's textile exporters goes beyond tariffs
-A new chapter in trade dialogues between India and the US has come to a close, aimed at fostering mutual gains. While there's potential for lower tariffs on Indian products, textile exporters may not reap the same benefits due to high US import duties on garments from India. Experts at GTRI recommen
 
-## Bitcoin falls over 5% as tech giants' warning on quantum computers sparks crypto fears
-Bitcoin's value has dipped over 5% recently, approaching a two-year low amid fears around encryption vulnerabilities. Tech giants raised alarms regarding the threat posed by quantum computing to cryptocurrency security. While experts emphasize that current encryption systems could be at risk, there 
+## RBI bites the bullet; raises repo rate by 50 bps; hikes growth, inflation forecasts
+In a decisive move to tackle rising inflation, the Reserve Bank of India has increased the policy repo rate by 50 basis points to 6%. This action comes after inflation rates surpassed the critical threshold of 6%. Governor Sanjay Malhotra expressed concerns over the trajectory of the rate hiking cyc
 
-## Dal gets costlier: Tur, urad, and gram prices rise sharply amid tight supplies
-India imported more than 72 lakh tonnes of pulses in 2024-25, even as domestic production reached 256.8 lakh tonnes. Tur (arhar) dal has recorded the sharpest rise, with its average retail price across India reaching Rs 136.60 per kg, compared with Rs 114.95 per kg a year earlier. This marks an incr
+## Rupee rises against dollar as markets await RBI's big rate decision
+The rupee gained 13 paise against the US dollar, now at 92.84, as inflation worries loom large. Investors remain cautious ahead of the Reserve Bank of India's upcoming monetary policy, which is likely to include an interest rate hike. A slight rise in the dollar index contrasts with declining Brent 
 
-## More orders, stronger demand: India's services sector hits five-month growth high in Nov
-The Indian services sector has shown remarkable growth, reaching a five-month high driven by increased sales and demand. The HSBC India Services PMI elevated to 56.0, pointing to strong new business inflows. Employment remained steady, with minimal pressure on company capacities. Notably, export ord
+## Stock market today: Sensex jumps over 700 points, NSE Nifty50 rises above 25,770
 
-## Rs 1.89 crore jewellery found in survey, 60% tax demand; why ITAT gave relief
-The Income Tax Department carried out a survey at a man’s jewellery shop. During the operation, officials found excess cash of Rs 2.11 lakh, gold jewellery and silver articles that were valued at Rs 1.89 crore, and an unaccounted investment of Rs 10.5 lakh in the construction of the shop.
 
-## UP plans new 700-seat Vidhan Bhavan in former Sahara Shahar in Lucknow; work likely in 2027
-Uttar Pradesh, which currently has 403 seats in the state assembly, will expand to 605 seats after the 50% increase guaranteed in the constitutional amendment.
+## Know AI, think creatively: What employers want from workers by 2032
+Employers are increasingly prioritizing artificial intelligence literacy as a core skill for their workforce by 2027. In addition to AI-related skills, agility, flexibility, and resilience are also becoming essential for employees. The demand for analytical, creative thinking, and technological lite
 
-## AI to reshape global order, India needs stronger capabilities, trusted partnerships: Jaishankar
-Speaking at the Global Technology Summit 2026, Jaishankar said AI would reshape the global order, making national capabilities and trusted partnerships crucial.
+## Bitcoin hits 2-year low as Wall Street swings after Nvidia CEO's Senate grilling
 
-## 'Sad and shameful': Stalin counters Rahul Gandhi, says delimitation bill secures 'better deal' for Tamil Nadu
-MK Stalin also refused to get behind the Congress's demand of conducting the delimitation exercise based on the 2027 census.
 
-## Jaishankar meets Anthropic's Tino Cuéllar in Delhi; discusses trusted tech partnerships
-NSA, CISA and the National Cyber Director's office say recent AI advances pose no immediate, widespread threat to encryption, but urge organisations to prepare.
+## Uproar in Rajya Sabha over Nitish Kumar's washroom break before delimitation vote
+Opposition members began insisting that the voting for the delimitation-linked bills should not be delayed and that Nitish Kumar should not be allowed to vote.
 
-## ‘Patching up with DMK difficult now’: Rahul Gandhi over former ally's support for delimitation
-Rahul said the Congress was “disappointed” with the DMK, adding that what the MK Stalin-led party had done was “fundamentally against” the people of Tamil Nadu.
+## Rahul Gandhi hits out at Amit Shah over controversial remark in Rajya Sabha: ‘Spreading hatred’
+AIMIM chief Asaduddin Owaisi too demanded an apology from Shah and called for the word to be expunged from the parliamentary record.
 
-## Ladakh set for historic eight-council polls, 266 candidates in fray across 100 seats
-Polling will be held from 8 am to 5 pm, while the entire process is scheduled to conclude by December 8. The counting will be held on December 6.
+## ‘You want me to become a gunda?’ Rahul Gandhi's angry response to ‘manage’ INDIA bloc question
+Rahul Gandhi responded sharply to a media question on whether he had failed to manage the INDIA bloc.
 
-## Citizens have shared responsibility to protect traditional crafts, cultural heritage: Smriti Irani
-Smriti Irani said citizens must work together to preserve India's cultural heritage for future generations.
+## Assam Accord panel recommends 'shoot-at-sight' order to prevent infiltration
+Assam Accord panel recommends 'shoot-at-sight' order to prevent infiltration
 
-## RBI revises norms for small finance banks seeking universal bank status
-The Reserve Bank of India (RBI) also said a Small Finance Bank may continue as a differentiated bank.
+## Tech Tonic | Silicon Valley, is this Jensen Huang, supposed to be your poster boy?
+That leather jacket and keynote antics drawn person was nowhere to be seen as Jensen Huang’s senate hearing revealed a CEO dangerously out of touch with reality
 
-## Young Hongkongers need to save HK$1 million for ‘sense of security’, study finds
-Hong Kong’s young working adults need about HK$1 million (US$127,500) in savings on average to feel a sufficient “sense of security”, a target that forces them to save far more intensively than other age groups, a survey by the Hong Kong Deposit Protection Board (HKDPB) has found. Some 93 per cent o
+## Ex-Malegaon blast accused booked over attack on BJP MLA; his 2 shops demolished
+Rajendra Chaudhary, who contested the 2023 elections as an independent candidate, had been an accused in the 2006 Malegaon blasts before he was discharged in April this year
 
-## HKEX weighs 15½-hour trading day amid turf war over Nasdaq’s nearly round-the-clock plan
-Hong Kong is a step closer to extending stock market trading hours after bourse operator Hong Kong Exchanges and Clearing (HKEX) issued a discussion paper on Thursday seeking market feedback on adding two trading sessions that could expand the trading day to 15½ hours. Confirming a report by the Sou
+## ‘Welcome home, Captain Sahab’: Rahul Gandhi’s message to Amarinder Singh after he rejoins Congress
+Captain Amarinder Singh on Friday rejoined the Congress ahead of the 2027 Punjab Assembly elections.
 
-## HSBC taps Hang Seng’s Laura Cao for new AI chief role as it expands Hong Kong tech hub
-HSBC, the biggest lender in Hong Kong, has expanded its senior management in artificial intelligence in the city, appointing data analytics veteran Laura Cao in the newly created role of chief AI officer for Asia and the Middle East. Cao, who has served as head of customer value management at HSBC s
+## Prashant Kishor accuses RJD's Tejashwi Yadav of striking ‘deal’ amid delimitation cross-voting row
+Questioning the role of the RJD leadership, Kishor suggested that Misa Bharti might not have played a major role in the alleged episode.
 
-## Riches revived: AI links power sharpest Hong Kong billionaire wealth surge in 7 years
-The combined wealth of Hong Kong billionaires surged at the fastest pace in seven years, driven by the city’s close links to the Greater Bay Area’s artificial intelligence supply chain and the return of global fund managers, according to a UBS report. Hong Kong counted 82 US dollar billionaires this
+## Yuen Kee Food Group drops 5% in early grey market trading ahead of Hong Kong IPO
+Yuen Kee Food Group, the owner of restaurant chain Yuen Kee Dumpling, fell 5 per cent in early grey market trading in Hong Kong ahead of its debut on Monday. The shares opened at HK$23.20, down 5.2 per cent from the initial public offering price, before paring losses to trade roughly 2 per cent lowe
 
-## AI’s hunger for memory chips is making smartphones even pricier in 2027
-Buying a new smartphone is set to get a lot pricier over the next two years, with a deepening memory chip squeeze potentially driving global shipments below 1 billion units next year for the first time since 2012, according to research firm IDC. Global shipments were projected to drop 12.6 per cent 
+## Chinese EV battery maker Eve Energy to fight Panasonic unit’s US patent claim
+Chinese EV battery maker Eve Energy has vowed to defend itself against a patent infringement claim from a Panasonic subsidiary – the second such allegation it has faced in the US this year – as competition with Japanese and South Korean rivals intensifies. Panasonic Energy, the battery arm of Japan’
 
-## Charting new waters: why belt and road banks are anchoring in Hong Kong
-[The content of this article has been produced by our advertising partner.] Hong Kong’s standing as a financial centre needs little introduction. More than 70 of the world’s top 100 banks operate in the city. It is the world’s largest offshore renminbi centre and a premier platform for initial publi
+## Bitcoin’s 11% plunge, Warren Buffett’s legacy: 5 figures investors are watching this week
+After fears of an AI valuation bubble rattled global capital markets in November, this week warnings over AI disruptions to cybersecurity sent bitcoin and other cryptocurrencies tumbling. Here are five figures that captured market attention this week: Bitcoin plunges 11 per cent The cryptocurrency s
 
-## China’s ‘national team’ buying limits stock losses but won’t reverse weak earnings: Fidelity
-Beijing’s stepped-up support for China’s stock market can limit losses but that cannot offset weak corporate earnings, according to a global asset manager who is staying cautious until profits improve. “The national team buying is welcome news, but that is about downside management rather than upsid
+## Post-quantum stocks soar in Hong Kong, mainland after security concerns spark bitcoin rout
+Chinese stocks tied to post-quantum cryptography jumped in Hong Kong and mainland trading after a security concern-driven rout in bitcoin fuelled enthusiasm for the technology that can safeguard cryptocurrency. Shares of GoFintech Quantum Innovation surged by as much as 40 per cent in Hong Kong this
 
-## Hong Kong rises to No 2 destination globally for mainland Chinese investment: report
-Hong Kong has become the second-most attractive market globally for mainland Chinese investment, climbing from fourth place last year, while Singapore claimed top spot for the second consecutive year, according to a ranking released on Thursday. The Economist Intelligence Unit (EIU), which published
+## Huawei warning missing from Jensen Huang’s Senate remarks, as chip scrutiny grows
+An earlier warning that US export controls could inadvertently strengthen Chinese rival Huawei Technologies was absent from Nvidia CEO Jensen Huang’s prepared remarks for a Senate hearing on Thursday, as the chipmaker faces mounting scrutiny over its business dealings involving China. The three-page
+
+## How soaring insurance costs threaten China’s new-energy truck revolution
+China’s new-energy heavy-duty trucks are rapidly taking over the nation’s roads, with sales surpassing diesel models for the first time in October. Yet within the ecosystem, vehicle makers appear to be the only winners, with transport operators and insurers struggling under mounting financial pressu
+
+## MiniMax shares soar after debut of AI model built for Huawei, Alibaba, other Chinese chips
+Shares of Chinese artificial intelligence firm MiniMax surged as much as 42 per cent on Friday after the debut of its M4 model, which it says offers full compatibility and high efficiency on domestic chips, including Huawei Technologies’ Ascend 950DT. The release underscores how Chinese AI developer
+
+## Bitcoin plunges to 2-year low as AI encryption warnings spark ‘panic’
+Escalating US warnings about artificial intelligence’s threat to encryption have fuelled a cryptocurrency sell-off, pushing bitcoin to a new two-year low amid a broader market rout. The world’s largest cryptocurrency token fell more than 11 per cent on Thursday afternoon after the US National Securi
+
+## Huang’s Senate Smackdown
+The Nvidia CEO was grilled for over three hours by lawmakers over his links to China.
+
+## Russian Strike on Kyiv Damages German Embassy
+European diplomats berated Moscow over the Ukraine war during a major security conference.
+
+## Michael Caine’s A to Z of British Class
+The late actor was a working-class hero in a crumbling empire.
+
+## Why Xi Jinping Wants Senior Officials to Feel Insecure
+Chen Jining’s fall is the latest in a series of targeted purges.
+
+## Erdogan’s Self-Defeating Search for Authoritarian Sovereignty
+Ankara’s independent foreign policy has left Turkey poorer, weaker, and more beholden.
 
 ## Trump’s AUKUS Pledge Is Unraveling
 The U.S. Navy’s shipbuilding malaise puts Australia’s promised submarines at risk.
@@ -144,44 +156,32 @@ Labs may find a path to cooperation that governments cannot.
 ## Pakistan’s Careful Middle East Deployment
 As the country sends troops to Saudi Arabia, it has a regional balancing act to keep up.
 
-## Russia’s Hybrid Warfare Divides NATO
-Some alliance members seek preemptive measures. Others are prioritizing caution.
+## Bangladesh Changed Rulers, But the System Remained the Same
+The July Uprising failed on its own terms: it changed who holds power but failed to deliver a stronger democracy.
 
-## Senegal’s Political Standoff
-A crisis months in the making comes to a head amid heated IMF debt negotiations.
+## How India’s IT Rules Enable Algorithmic Censorship
+Effective regulation of online harms requires targeted legal interventions and platform accountability, rather than automated content filters that prioritize regulatory compliance over freedom of expression.
 
-## Israel’s Abandonment by the World’s Center-Left Is Nearly Complete
-Even once-supportive progressive parties are turning their backs on Israel.
+## Climate Change Is Redrawing the Pacific’s Fisheries Map
+As warming waters shift tuna stocks across the Pacific, island nations face growing threats to their economies, food security, and maritime sovereignty.
 
-## The Rest of the World Is Reclaiming International Law
-Great powers want to discard constraints. The Rohingya case shows that smaller states can fight back.
+## Beyond Pasni and Gwadar: Pakistan’s Eurasian Connectivity Ambitions
+Pakistan’s maritime ambitions increasingly depend on the reliability of its overland connections with Central Asia.
 
-## The Iran War Is Weakening Trump’s Top Allies
-Diesel-dependent economies in Latin America are in serious trouble.
+## China’s Blue Economy: The Rising Tide
+China has achieved global leadership in shipbuilding. Now it's hoping to move up the value chain.
 
-## Land for Sale: What the Aral Sea Should Have Taught Almaty
-Kazakhstan’s hyperfocus on tourism development risks reproducing the kind of environmental disasters the Soviet Union’s cotton obsession yielded.
+## China’s Expanding Counter-Sanctions Regime Is Blunting US Economic Power
+Washington’s China Business Advisory is the right call; it should be expanded and institutionalized.
 
-## The 2027 Outlook for China-US Strategic Competition
-Insights from Ker Gibbs.
+## Pesticides From the EU Harming Workers in Asia
+Pakistan’s preferential access to the EU market is conditioned on compliance with core human rights and labor rights conventions. Protecting workers from health risks is part of those rights.
 
-## China in the South Caucasus: A New Major Actor in the Region?
-Even though China’s presence in the South Caucasus is on the rise, the country remains a modest political and economic actor,
+## Who Can Afford Dushanbe’s Real Estate?
+Asking prices in Tajikistan’s capital keep rising despite oversupply and barely growing incomes.
 
-## Who Pays for Safe Heating in Uzbekistan’s Energy Transition?
-A number of carbon monoxide deaths ahead of the heating season reveals the human cost of Uzbekistan’s energy shift.
-
-## Beyond the COP31 Impasse: India’s Case for a Just Climate Transition
-Climate action cannot succeed while underlying structural inequalities in financial and technological capabilities remain unresolved.
-
-## Is Canada India’s New Best Friend?
-The strategic turn around in Canada-India relations has been extraordinary.
-
-## From СOP28 to СOP31: How Hаs Uzbekistаn’s Climаte Diplomасy Chаnged?
-Tashkent’s engagement on climate change has advanced on the international stage, but the time will come when pledges won’t be enough and concrete progress must be made.
-
-## In the US Debate on Tariffs, Workers’ Rights Would Like a Word
-U.S. policymakers are overlooking a powerful tool that could help level the playing field for American labor while advancing other strategic goals.
+## The Missing Evidence Behind Hegseth’s War College Reforms
+A lifetime of military experience is no guarantee of strategic wisdom, in part because winning battles does not necessarily translate into winning wars. This is why the senior service colleges exist: to prepare senior officers to think and act strategically to win wars. Over the past decades, succes
 
 ## Money, Machines, and Malice: The AI Race Against Ourselves
 Michael Sulmeyer (Georgetown), Jennifer Hudleston (Cato), and Ben Buchanan (Johns Hopkins) spoke with Ryan about the implications of the AI race in terms of China, the NVIDIA/Jensen Huang Scandal, regulation, and more. An essential discussion for anyone interested in the future of … the world. This 
@@ -203,9 +203,6 @@ On Aug. 26, 2026, freezers at a U.S. Army base in Arizona suddenly switched into
 
 ## Bold Abroad, Guarded at Home: Understanding the Two Zelenskys
 Welcome to The Ukraine Compass, a weekly digest of Ukrainian commentary and analysis from across the political spectrum, only for War on the Rocks members. Each week, we bring you a curated selection of articles from Ukrainian media offering insight into how Ukrainians themselves debate the issues s
-
-## The Anatomy of a Near Miss in the AI Era: When and How Algorithms Will Go Wrong in National Security
-In spring 2026, during hostilities with Iran, an erroneous AI-assisted assessment brought U.S. forces close to boarding a Chinese ship in the Middle East. According to CNN‘s reporting, an analyst used a chatbot to combine open-source and classified intelligence, then used AI to format a report incor
 
 ## The Bio-Pharma Industry and Society
 The Bio-Pharma Industry and Society Listing Summary Please join the CSIS Global Health Policy Center on March 17, from 10:00am – 11:30am, for an exploration of how private bio-pharmaceutical firms can better support the critically important societal goals of improved affordability, access, quality, 
@@ -231,29 +228,35 @@ Statesmen's Forum: The Right Honourable Theresa May, MP, Home Secretary, United 
 ## Strategic Opportunities in the Indo-Asia-Pacific with Admiral Harry B. Harris
 Strategic Opportunities in the Indo-Asia-Pacific with Admiral Harry B. Harris Listing Summary Please join us for a discussion with Admiral Harry B. Harris, Commander, U.S. Pacific Command, on the Strategic Opportunities in the Indo-Asia-Pacific. Drupal Admin Tue, 01/26/2016 - 11:20 Featured Image Im
 
-## Jerusalem Daily: Child drowns after heavy rain floods Gaza
-A five-year-old boy has drowned as heavy rains flood Gaza, leaving displaced Palestinians struggling to survive.
+## David Beckham backs Mauricio Pochettino to revive Manchester United
+Former Man United star David Beckham backs ex-USA coach Mauricio Pochettino to flip the fortunes of Premier League club.
 
-## Pakistan to UAE: What is Iran’s ‘shadow banking’ network US is targeting?
-US curbs UAE branches of Pakistan's UBL, alleging facilitation of $775m in transactions linked to Iran’s shadow banking.
+## Global number of billionaires passes 3,000 for first time, Swiss bank finds
+World's billionaires command nearly $20 trillion between them, according to annual wealth report by UBS.
 
-## Bennett’s demands backfire in Israel, leaving Netanyahu’s future in doubt
-Netanyahu may be running out of political lifelines, but Israeli opposition still faces hurdles.
+## Hong Kong court convicts ex-husband, in-laws of Abby Choi’s gruesome murder
+Prosecutors say the model was embroiled in a financial dispute with the trio before they killed and dismembered her.
 
-## Trump denies planning to fire ‘smart’ and ‘tough’ defence secretary Hegseth
-US president says report is ‘false and completely without merit’ as Pentagon chief faces mounting scrutiny.
+## Marseille fan charged after violence at Europa League match against Levski
+Marseille's UEFA Europa League match against Levski Sofia was the focus of attention after allegations of Nazi salutes.
 
-## Flydubai resumes flights to Israel after ‘terrorist’ axe attack on board
-Israel's transport minister approved flydubai’s operations after two-month halt following talks with officials in Dubai.
+## Indonesian police report at least 62 people killed in Papua unrest
+Separatist violence and rioting flaring in the annexed region after independence rallies confronted by security forces.
 
-## Amid Trump attacks, Nobel Prize panel shake-up puts Israel critic in charge
-Experts say shuffle reflects Norwegian domestic political dynamics more than a shift within the Nobel Committee itself.
+## Where Soviet tanks once rolled, Uzbekistan and Afghanistan forge new ties
+Uzbekistan and the Taliban build pragmatic ties through trade and diplomacy, but water disputes could unravel.
 
-## US oil reserve hits lowest level in more than four decades
-US oil reserves reach 270.5 million barrels, the lowest in more than 40 years.
+## Israeli settlers want to rid the Holy Land of Christians
+Backed by the Israeli state and emboldened by international inaction, settlers have turned their attention to churches.
 
-## Four injured in Riyadh after Houthi missile intercepted
-Four people were injured after shrapnel from an intercepted missile launched by Houthis fell on a tower in Riyadh.
+## The Gambia’s Barrow seeks re-election on a broken promise
+The president is seeking a third term under the constitution he repeatedly pledged to replace.
+
+## RBI MPC raises repo rate by 50 bps to 6% in December policy
+Central bank raises FY27 GDP growth forecast to 7.5% but also revises inflation projection upwards to 5.3%; Governor Sanjay Malhotra flags broadening price pressures even as consumption and private investment remain resilient.
+
+## India Inc's investment revival: From announcements to action
+The latest investment-announcement data suggest that corporate India may be responding. New investment announcements between April and November 2026 stood at Rs 39.08 lakh crore, compared with Rs 27 lakh crore during the corresponding period last year. The increase is substantial and points to a sha
 
 ## Crompton Greaves Consumer Electricals CFO Kaleeswaran Arunachalam resigns
 Crompton CFO Kaleeswaran Arunachalam resigns; Butterfly CFO V. A. Joseph to take interim charge
@@ -273,11 +276,11 @@ Rather than imposing spending caps too early, businesses are examining how AI us
 ## Two Watchdogs, One Blind Spot: How the NFRA–ICAI Turf War Threatens Audit Quality
 India’s audit oversight is caught between two regulators, conflicting mandates and prolonged litigation. But as NFRA and ICAI battle over powers, standards and accountability, the bigger question is whether audit quality is being lost in the regulatory tussle. Dr Ashok Haldia, former secretary of IC
 
-## Exporters need 5-7 years of visibility, not quarterly extensions: Pearl Global CFO on textile incentives
-Textile exporters are expressing the need for long-term visibility on government export incentives to stabilize their investments. The repeated short-term extensions of schemes like RoSCTL and RoDTEP are creating uncertainty within the industry. Rising labor costs and US tariff uncertainties have fu
+## RBI's first outsized rate hike in 4 years drags Indian bonds lower
+Indian government bonds fell after the RBI delivered a larger-than-expected 50-basis-point repo rate hike to 6%, triggering a sharp rise in bond yields and overnight index swap rates. The central bank also signalled that further increases remain possible, leaving investors uncertain about the scale 
 
-## From December 1: GST widens automatic registration cancellation, tightens refund filing rules
-Compliant taxpayers will be able to get their GST registration cancelled electronically without routine examination by a tax officer, with the revised rules removing additional eligibility conditions. GSTN is also introducing changes to refund applications, including new disclosures, individual stat
+## RBI raises inflation forecast; retail inflation seen near 6% for next three quarters
+The Reserve Bank of India (RBI) has raised its inflation projections, expecting headline retail inflation to remain above or close to the 6 per cent upper tolerance limit over the next three quarters, as food prices and core inflation continue to show upward pressure.
 
 ## RBI directs banks to display charges, timelines for forex deals on websites
 The Reserve Bank of India (RBI) on Thursday directed banks to prominently disclose on their websites the requirements, charges, and processing timelines for cross-border and foreign exchange services that they are offering customers.
@@ -293,13 +296,4 @@ Sebi has announced the expansion of its technology governance framework to inclu
 
 ## Deeper debt markets, not just bigger ones, key to support India's financing needs: RBI's Rohit Jain
 The Reserve Bank of India (RBI) Deputy Governor Rohit Jain has said the next stage of India's debt-market development must focus on improving market depth rather than merely increasing market size, highlighting persistent liquidity challenges in state government securities (SGS), smaller debt transa
-
-## RBI MPC begins three-day review amid divided calls for 25-50 bps rate hike
-The Reserve Bank of India's (RBI) Monetary Policy Committee (MPC) began its three-day policy review on Wednesday amid differing expectations among economists over the quantum of a possible interest rate hike, as strong economic growth and rising inflation put monetary policy under pressure.
-
-## RBI allows oil refiners to buy half their dollar needs from market as rupee touches 8-month high: Report
-The Reserve Bank of India (RBI) has asked state-run oil refiners to meet half of their US dollar requirements through the open foreign exchange market, marking a partial reversal of measures introduced to support the rupee, Reuters reported on Tuesday, citing a person familiar with the matter.
-
-## SEBI working to cut public issue listing timelines for REITs, InvITs to T+3 days: Chairman
-The Securities and Exchange Board of India (SEBI) is working towards cutting public issue listing timelines from T+6 days to T+3 working days and simplifying the rights issue framework for Real Estate Investment Trusts (REITs) and Infrastructure Investment Trusts (InvITs), said SEBI Chairman Tuhin K
 
