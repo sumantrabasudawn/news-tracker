@@ -1,28 +1,34 @@
 # AION Intelligence
 
+## Bitcoin plunges below $42,000 on fears AI could crack its security
+World’s largest crypto token is viewed as uniquely vulnerable because no single person or group holds decision-making power
+
+## At least 5 killed in separatist attack on Pakistan copper mine
+Foreign hostages held following assault on Reko Diq project part-owned by Canada’s Barrick
+
+## ‘Warren Buffett’s town’: Omaha grieves for its local hero
+The identity of the Midwestern city has for years been tightly bound with its most famous resident
+
+## US pilot rescued after F-16 fighter jet downed near Iran
+Donald Trump confirmed an incident near the Strait of Hormuz but did not say if the plane had been shot down
+
+## US gun sales surge after Democratic sweep of midterm elections
+Firearms industry benefits from fears of tighter gun laws as Trump administration eases decades-old restrictions
+
+## UK spy chief warns over Russian use of AI for ‘cognitive warfare’
+Britain and allies should prepare for intensification of Moscow’s efforts to sow division, MI6 head says
+
 ## UK pharma bill set to fall despite deal with Trump to spend more
 NHS spending on newer medicines is forecast to drop around 1% this year
 
 ## The rise of the populist right is not a mystery
 After 10 years, a prominent populist right may be better understood as the norm rather than a blip
 
-## Re-industrialising Britain means quantum not ‘nostalgia’, says Reynolds
-Business secretary wants to double down on fields that provide well-paid jobs, but is wary of EU rules tying up thriving sectors
+## Eric Trump joins New York hedge fund targeting ‘special situations’
+American Ventures Global X hopes to eventually manage $1bn across its various strategies
 
-## Airtel Money shows London still has emerging-market pull
-Addition of Africa-focused fintech to FTSE 100 proves the UK doesn’t always lose when companies vote with their feet
-
-## ‘Stab in the back’: Renault clashes with Paris over EU car parts rules
-Carmaker warns some of its EVs will fall foul of ‘Made in Europe’ content rules unless implementation from 2028 is delayed
-
-## It’s time to abolish stamp duty — a 300-year-old drag on growth
-A tax designed to last only four years is well into its fourth century and over time has been charged on everything from playing cards to hats
-
-## Tory lord chairs bank accused of laundering Iranian money through the UAE
-Zameer Choudrey has been a board member of United Bank Limited, Pakistan’s largest bank by assets, since 2002
-
-## Global pension plans shift away from US assets
-Trump administration policies and market concentration risks push investors towards Europe and emerging markets
+## How Buffett’s outperformance peaked and faded
+Even history’s greatest investor had lean years
 
 ## The dispute rocking Major League Baseball
 Also in today’s newsletter: Fifa vs player power
@@ -30,38 +36,32 @@ Also in today’s newsletter: Fifa vs player power
 ## Britain regularly exceeded electricity trading limits with European neighbours
 Energy operator has imported electricity above thresholds set in May in 526 half-hour trading periods
 
-## How the UK government’s favourite housebuilder was pushed to the brink
-Vistry’s financial woes underscore industry challenges and threaten to further undermine Labour’s housebuilding promises
+## Holdco discounts: Indian market’s unsolved puzzle
+Tata Sons’ listing news has brought focus back on holdcos. But why do they trade at bizzare discounts?
 
-## Where have all the ‘cushy’ retirement jobs gone?
-Opportunities are out there, but the best-paid ones are increasingly competitive
+## Integris Medtech IPO: Acquisition-led growth
+Large addressable market and unorganized sector supports inorganic initiatives which have a bearing on cost to the company
 
-## Does the AI panic mean it’s time to stash cash under the mattress?
-Government advice to open a second bank account sees the prepper mentality move to our personal finances
+## Can the Dollar Index-Rupee tango continue?
+The rupee has bucked dollar strength for the second time this year, marking only the third such divergence since 2000
 
-## Audit airports to check on time margins for aircraft landings, AAIB suggests to DGCA
-The recommendation is part of the Aircraft Accident Investigation Bureau's (AAIB) final report on the runway incursion incident involving Air India and IndiGo planes at the Mumbai airport on June 8, 2024
+## Who Am I? December 6, 2026
+Are you an avid investor? How well do you know corporate India?
 
-## Welspun eyes global No. 1 spot in home textiles next year; adds 10 crore towel-capacity in Gujarat
-The expansion would mark another milestone in Welspun’s journey from its early manufacturing operations in Kutch to becoming a global home textiles player, PM Modi says
+## In the wreckage of Crypto, a warning for Wall Street’s tech boom
+Bitcoin’s 20% crash since Tuesday brought to fore the vulnerability of systems that safeguard digital wealth
 
-## Govt identifies land parcel for additional MPs' accommodation amid proposed Lok Sabha expansion
-There is a plan to construct multi-storey flats to accommodate more MPs as the Lok Sabha's strength is set to increase from the current 543 seats to a maximum of 850 seats
+## Bandu’s Blockbusters for December 6, 2026
+Guess the stock that will give the best return by next Friday
 
-## Binance launches $10 million program to help crypto prepare for AI-driven encryption threats
-"The program ​will fund research ⁠and tools that benefit ‌the whole industry, and will collaborate with existing post-quantum efforts," Binance says
+## Short-term debt funds in the sweet spot
+Elevated money market yields offer attractive accrual opportunities with limited duration risk
 
-## Industrialist Gautam Adani meets Fadnavis, Shinde
-The SC cleared the decks for Dharavi redevelopment by dismissing a plea by UAE-based Seclink Technologies Corporation challenging the state govt's decision to award the mega project to Adani Properties
+## Beware the global stock trap
+INVEST-WISE. Fraudsters are exploiting the appeal of overseas stocks, impersonating registered intermediaries and directing investors to fake trading platforms
 
-## Multi-tier security in Madurai for PM Modi's Thirupparankundram visit on Dec 6
-Around 6,000 police personnel, alongside the Special Protection Group (SPG) and the Central Reserve Police Force (CRPF), have been deployed across the temple town and along the PM's route
-
-## Encube Ethicals IPO: Should investors consider?
-Solid growth and margins, alongwith a robust topicals-focused pipeline provide tailwinds
-
-## Five-judge SC bench to hear on Dec 8 pleas challenging 2023 law on CEC, EC appointments
-The apex court had earlier refused to stay the appointment of new election commissioners under the 2023 law
+## Band, baaja, bill: How someone else's big fat wedding is giving your wallet main-character trauma
+As India ushers in a vibrant wedding season, expectations soar with approximately 52 lakh weddings on the horizon. This boom is poised to drive up prices for essential goods and services such as food and transportation, creating ripples across various sectors. While this presents economic opportunit
 
 ## Indian stocks set to surge in 2027? Nifty could touch at 28,500, says Goldman Sachs
 Goldman Sachs Research predicts a positive outlook for Indian stocks over the next two years. The Nifty 50 index is projected to rise to 28,500 by December 2027, indicating an 11.3 percent upside. Corporate profitability is expected to improve significantly, with earnings growth projected at 15 perc
@@ -84,32 +84,29 @@ Starlink has confirmed compliance with all security conditions mandated by the I
 ## Stocks, bonds, rupee hold nerve after RBI rate-hike
 Mumbai's stock market showed a modest gain following RBI's half-percentage-point interest rate hike. The sensex closed at 83,797 points, while the ten-year government bond yield remained stable. Foreign portfolio investors turned net sellers, indicating changing market dynamics. Analysts suggest tha
 
-## Tax treaty gains: Government seeks to address investor worries
-The government has provided clarity on residency requirements for non-resident investors seeking tax treaty benefits. This follows a Supreme Court ruling on tax residency certificates and investor claims. New amendments stipulate required documents for establishing residency based on investment timi
+## Rohini ‘hurt’, RJD notice to Misha: Lalu Yadav family feud deepens amid cross-voting row
+The allegations come in the backdrop of Rohini Acharya's criticism over the cross-voting by RJD MPs in Lok Sabha in favour of delimitation and women's quota.
 
-## Pradeep Purnekar murder: Cops arrest former Thane mayor’s husband
-The arrest came on the same day that the Purnekar family announced a chain hunger strike at Court Naka in Thane, beginning Monday.
+## Two Indians arrested in Nepal for possessing narcotic drugs
+Police recovered 350 grams of brown sugar from them, seized their motorcycle and sent the two accused into custody.
 
-## ‘God resides in hearts, not structures’: Delhi HC orders deity’s removal from Laxmi Nagar site
-DDA’s counsel opposed the petition, submitting that the land in question was earmarked for a nursery school but had been illegally encroached upon
+## 2 members of interstate 'Thak-Thak' gang arrested by Delhi Police; 15 Faridabad cases linked to them
+The arrests were made following an analysis of the dashcam footage of a car theft in Faridabad that had gone viral on social media, they said.
 
-## Merely expressing love without sexual intent not sexual harassment under POCSO: Karnataka HC
-In this case, the petitioner was accused of pursuing a minor girl on several occasions and telling her that he loved her and wanted to marry her.
+## PM Modi greets Jewish community on Hanukkah
+“Warm wishes to the people of Israel and the Jewish community across the world on the joyous occasion of Hanukkah,” PM Modi said.
 
-## Aaftab Poonawalla’s security concerns addressed, Delhi court accepts Tihar jail report
-The Saket court accepted a Tihar jail report stating that Poonawalla’s warder and sevadar had been changed and inmates allegedly threatening him shifted.
+## Third-year IIT Madras student found dead in hostel, police say suicide
+Preliminary investigation indicated that he had taken the extreme step himself, they added.
 
-## Namo Bharat app clocks 51 lakh bookings, 11.5 lakh downloads in three years
-Namo Bharat app clocks 51 lakh bookings, 11.5 lakh downloads in three years
+## SP MP accuses BJP over voter list manipulation in UP seats: ‘Increased overnight by up to 35,000’
+Prasad said that Akhilesh Yadav was prepared to oppose the alleged manipulation and that party workers had been instructed to remain alert.
 
-## Odisha govt launches drive to dismantle liquor, drug networks
-Odisha govt launches drive to dismantle liquor, drug networks
+## Chandra Shekhar Aazad asks why Rahul Gandhi couldn’t keep INDIA bloc united against delimitation
+At a press conference, Aazad also took strong exception to Gandhi accusing him of doing an about-turn on the voting on the bill in the Lok Sabha.
 
-## Salman Khan moves SC against high court order seeking removal of ‘Madirapan’ song in ‘Maatrubhumi’
-Song ‘Madirapan’ from the movie ‘Maatrubhumi’ depicts uniformed soldiers as drinking and dancing.
-
-## ‘Ask for blackboards, benches, toilets’: SC on plea seeking CCTV cameras in govt school classrooms
-Without dismissing the matter, the court referred the petitioner to approach the National Commission for Protection of Child Rights (NCPCR).
+## ‘Better wages’: Sitharaman backs PM Modi's call, urges firms to share profits with staff
+Sitharaman said that the wages had remained largely unchanged, prompting the prime minister to raise the issue with industry representatives.
 
 ## EU battery passport rules raise costs, data security risks for Chinese makers: analysts
 Europe’s looming battery passport mandate could expose Chinese battery makers to data security risks and higher compliance costs, analysts say, adding pressure on an industry already grappling with overcapacity concerns. From February 18 next year, every individual battery in electric vehicles (EVs)
@@ -231,29 +228,29 @@ Statesmen's Forum: The Right Honourable Theresa May, MP, Home Secretary, United 
 ## Strategic Opportunities in the Indo-Asia-Pacific with Admiral Harry B. Harris
 Strategic Opportunities in the Indo-Asia-Pacific with Admiral Harry B. Harris Listing Summary Please join us for a discussion with Admiral Harry B. Harris, Commander, U.S. Pacific Command, on the Strategic Opportunities in the Indo-Asia-Pacific. Drupal Admin Tue, 01/26/2016 - 11:20 Featured Image Im
 
-## In Yemen’s besieged Taiz, war forces children to learn from home
-More than half a million students face disruption to their education as war forces schools in Taiz to close.
+## Hezbollah chief vows political campaign to defend group’s ‘existence’
+Naim Qassem criticises government after explosives case referred to Judicial Council, says protests will continue.
 
-## Olise fires Bayern back to Bundesliga summit with 1-0 win against Paderborn
-Bayern Munich shrug off absence of Harry Kane at top of long injury list as Michael Olise nets in 1-0 home win.
+## Polls close in The Gambia as Adama Barrow seeks third term
+Economic hardship and stalled democratic reforms weigh on voters.
 
-## Baloch separatists take hostages from Reko Diq copper mine in Pakistan
-: At least 30 miners have reportedly been taken hostage from the Reko Diq mining project in Pakistan’s Balochistan.
+## Stones thrown at Venezuelan opposition leader Machado’s convoy
+The incident marks the first reported threat against the country's opposition since Machado's return in October.
 
-## Ten-man PSG beat Toulouse to win 10th straight Ligue 1 game
-Paris Saint-Germain shrug off Senny Mayulu red card to win 2-0 at Toulouse, extending their Ligue 1 lead to nine points.
+## Armed men kill at least 30 in village attacks in central Nigeria
+Thousands reportedly flee their homes as renewed violence in Plateau State raises security concerns ahead of elections.
 
-## The Gambia votes for new president with incumbent Barrow leading in polls
-President Barrow says he plans to revive push to introduce term limits should he win a third mandate.
+## Rare white lion cubs delight visitors at Pakistan zoo
+Two rare two-month-old white lion cubs are captivating visitors at Peshawar Zoo in north-western Pakistan
 
-## Massive fire engulfs St. Louis warehouse in US
-Massive fire engulfs St. Louis warehouse in US
+## ICE officers shoot and critically injure Texas man
+ICE officers shoot and critically injure Texas man
 
-## Trump names UN envoy Mike Waltz as White House press secretary
-Waltz is expected to start on January 1 as the third White House press secretary of Trump’s second term.
+## Iran can’t hit US soil, but it can bomb US bases: Araghchi at Doha Forum
+Iranian Foreign Minister Abbas Araghchi says Iran targets US bases in neighbouring nations as it cannot strike US soil.
 
-## Wembanyama shines again as Spurs down Mavericks to reach NBA Cup semifinals
-French basketball star Victor Wembanyama guided San Antonio to the semifinals, but LeBron James and 76ers crashed out.
+## Iran’s Araghchi says US war goals have failed, urges negotiated solution
+Foreign minister says Tehran has the right to defend itself by carrying out strikes on US targets in the region.
 
 ## RBI MPC raises repo rate by 50 bps to 6% in December policy
 Central bank raises FY27 GDP growth forecast to 7.5% but also revises inflation projection upwards to 5.3%; Governor Sanjay Malhotra flags broadening price pressures even as consumption and private investment remain resilient.
