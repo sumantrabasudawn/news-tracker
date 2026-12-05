@@ -1,40 +1,34 @@
 # AION Intelligence
 
-## Crypto executives see ‘existential’ risk for bitcoin amid encryption threat
-World’s largest token is viewed as uniquely vulnerable because no single person or group holds decision-making power
+## US pilot rescued after F-16 fighter jet downed near Iran
+Donald Trump confirmed an incident near the Strait of Hormuz but did not say if the plane had been shot down
 
-## US economy unexpectedly loses 6,000 jobs in November
-Report comes ahead of Federal Reserve meeting next week
+## Nvidia finds ‘material weaknesses’ in controls over financial reporting
+Chip giant says it is ‘unable to file’ quarterly report as board’s probe into chief executive Jensen Huang widens
 
-## Stockpickers: Paragon Banking, Optima Health, On The Beach
-Our experts discuss which companies to buy, sell or hold this week
+## Anthropic and OpenAI systems vulnerable to Chinese state hackers
+Reviews found labs lack sufficient protection against sophisticated cyber attacks aiming to steal model weights and other sensitive research
 
-## Trump says he ‘saw nothing criminal’ in Huang testimony
-US president defends the Nvidia chief executive after a bruising hearing in Congress
-
-## Wall Street stocks fall after new AI fears spook investors
+## Nvidia stock tumbles as new AI concerns spook investors
 Two-year Treasuries rally following weak US payrolls data
 
-## Hizbollah stages protests across Lebanon over disarmament drive
-Demonstrators block roads and clash with security forces in growing stand-off over government push to disarm militant group
+## Bitcoin plunges below $50,000 on fears AI could crack its security
+World’s largest crypto token is viewed as uniquely vulnerable because no single person or group holds decision-making power
 
-## Moscow summons UK and French envoys over alleged Macron-Burnham call
-Fake text of leaders discussing ‘seizing Russian territory’ has circulated on social media and in state media. Moscow has threatened retaliatory action
+## Trump says he ‘saw nothing criminal’ in Huang testimony
+US president defends Nvidia chief executive after bruising hearing in Congress
 
-## Treading water
-This week’s data will not deter the Fed and ECB from delivering well-signposted rate rises at their December meetings
+## US Supreme Court allows firing squad execution of former soldier
+Nidal Malik Hasan is set to be executed on Saturday for killing 13 people in Fort Hood, Texas, in 2009
 
-## Damien Bertrand, the luxury veteran stepping up at Louis Vuitton
-The smooth-talking Frenchman has been tasked with reviving momentum at LVMH’s crown jewel
+## Lula says Brazil will pursue solo trade talks as Mercosur schism grows
+Brazilian president’s policy shift escalates fight with Argentina over the South American customs bloc’s future
 
-## Directors’ Deals: Next boss keeps selling shares despite cyber blip
-Retailer plays down the impact of incident at supplier
+## YouTube to stop paying subscription royalties for AI-made music
+Platform says ‘low-effort music’ has been drawing money away from ‘human artists’
 
-## Little dollar threats, everywhere
-The biggest challenge to the dollar may be direct connections among domestic payment systems in other countries
-
-## Anthropic refuses to provide MPs with ‘serious’ report
-AI company cites commercial confidentiality as British politicians increase push for accountability
+## Kazakh billionaire charged with $4bn fraud by SEC
+Wall Street regulators allege Timur Turlov’s Freedom Holding ‘failed to execute trades for millions of shares of US IPO securities’
 
 ## Higher returns for depositors, bigger burden for borrowers
 Banks may raise deposit rates in select tenors amid liquidity tightness, while repo-linked loans are set for quicker repricing
@@ -60,6 +54,12 @@ Agri terminal market prices have witnessed a downward trend over the past month 
 ## MPC fires bazooka at retail inflation, increases policy repo rate by 50 bps
 India’s retail (CPI) inflation for October 2026 was 6.09% year-on-year (up from 5.54% in September 2026), above the monetary policy committee’s upper tolerance level of 6%
 
+## EMIs to rise as RBI ups repo rate 50 bps, biggest increase in 4 years
+Reserve Bank of India raised the repo rate by 50 basis points to 6% to address rising inflation concerns. The committee revised its year-end GDP growth forecast for FY27 to 7.5% due to resilient consumption patterns. Concerns regarding food inflation were highlighted, particularly due to El Niño imp
+
+## SpiceJet flights paused; other desi carriers to get slots, Dubai rights
+SpiceJet has formally paused its scheduled flights due to financial troubles and will operate only charters temporarily. The airline is seeking recapitalisation to resume regular services by December 11, 2026. During this time, the government will allocate SpiceJet's flight rights to other eligible 
+
 ## Wall Street mixed as Nvidia sinks nearly 8%, AI stocks face fresh selling pressure
 On Wall Street, a mixed bag of results emerged from major indexes, with the Nasdaq taking a noticeable hit due to heightened selling activity. Nvidia's stock faltered sharply amid fears related to its regulatory filing delays and doubts about AI market profits. A surprisingly weak jobs report showed
 
@@ -78,11 +78,14 @@ With just six aircraft currently operational, SpiceJet has been grappling with c
 ## RBI rolls out 4 measures to boost foreign investment in India
 The Reserve Bank of India has taken significant steps to boost foreign investment by streamlining procedures and improving access to its financial markets. Under the new framework, non-resident Indians can now invest freely in corporate debt securities, while foreign portfolio investors are given a 
 
-## NRIs can freely participate in bond market
+## SC forms 5-judge bench to examine law governing appointment of election commissioners
+The petitions challenge the 2023 law on the ground that the appointment mechanism it puts in place compromises the independence of ECI.
 
+## Rajya Sabha Secretariat requests all state Assemblies to ratify women's reservation bill: Union Minister Kiren Rijiju
+Article 368 of the Constitution states some amendments need ratification by at least half of the state legislatures before they can go to the President.
 
-## RBI bites the bullet; raises repo rate by 50 bps; hikes growth, inflation forecasts
-In a decisive move to tackle rising inflation, the Reserve Bank of India has increased the policy repo rate by 50 basis points to 6%. This action comes after inflation rates surpassed the critical threshold of 6%. Governor Sanjay Malhotra expressed concerns over the trajectory of the rate hiking cyc
+## Tamil Nadu CM Vijay offers prayers at Arunachaleswarar temple on Deepam's final day
+Tamil Nadu Chief Minister C Joseph Vijay offered prayers at Tiruvannamalai’s Arunachaleswarar Temple on the final day of Karthigai Deepam.
 
 ## ‘Bihar showed the way’: Sanjay Jha cites 50% women’s quota at panchayat level as delimitation bills clear Parliament | Exclusive
 Jha also spoke about the RJD, saying the time had come for the party to accept change and move forward from “lantern politics.”
@@ -99,14 +102,29 @@ The announcement was made in a statement released on Friday morning by the Canad
 ## Train splits into two after coupling failure in UP's Moradabad, passengers stranded for 90 minutes
 While the engine and the front portion of the train moved ahead, around 12 coaches got detached and remained behind, leaving passengers confused and alarmed.
 
-## SpiceJet to suspend commercial ops for one week, charter flights to continue
-In a press release, the airline said it would resume scheduled operations on December 11 with a revised schedule.
+## With the Xi-Trump summit, why are sceptics in China criticising personal diplomacy?
 
-## Rajasthan judge attacked with sharp-edged weapon at official residence in Barmer
-The masked attacker allegedly cut off the power supply before entering the magistrate’s residence in Chohtan. Police are examining CCTV footage to identify him.
 
-## Assam panel recommends shoot-at-sight order along Bangladesh border to stop infiltration
-The sub-committee’s recommendations also include night patrolling, floodlighting, a second line of defence and a dedicated Assam Police battalion.
+## ‘Maybe it was hit’: Donald Trump breaks silence after US F-16 fighter jet crashes near Hormuz
+
+
+## ‘Not our domain’: Supreme Court refuses plea for fresh delimitation of UP’s Ambedkar Nagar district
+
+
+## Madan Mitra • 1954-2026: Bengal’s flamboyant politician who became Mamata’s crisis manager
+
+
+## MEA: Unrest in Bangladesh stems from internal issues
+
+
+## Punjab ‘extortion king’ Dasuwal detained in Spain
+
+
+## Bilkis Bano moves Supreme Court, says bail given to 2 convicts without hearing her
+
+
+## BMC corporators oppose 100-mark Marathi test proposal, return for review
+
 
 ## As US, China clash over business risks, companies on the ground point to a calmer reality
 Washington and Beijing are locked in a new narrative war over the business environment, with companies increasingly caught in the middle and a disconnect emerging between government rhetoric and businesses’ on-the-ground experiences, according to experts. Their comments came after a recent US govern
@@ -132,6 +150,21 @@ After fears of an AI valuation bubble rattled global capital markets in November
 ## Post-quantum stocks soar in Hong Kong, mainland after security concerns spark bitcoin rout
 Chinese stocks tied to post-quantum cryptography jumped in Hong Kong and mainland trading after a security concern-driven rout in bitcoin fuelled enthusiasm for the technology that can safeguard cryptocurrency. Shares of GoFintech Quantum Innovation surged by as much as 40 per cent in Hong Kong this
 
+## Russia Cites Fake Phone Call to Nix European Role in Peace Talks
+Experts believe a conversation between Burnham and Macron was likely fabricated.
+
+## A ‘Black Mirror’-Inspired Book for the Age of Runaway AI
+Plus, an “imaginary memoir” by the godfather of Arabic hip-hop.
+
+## The Paradox of India’s Turn Toward Europe
+A war that still divides New Delhi and the West has helped reshape their partnership.
+
+## The Trouble With ‘La Bola Negra’
+An ambitious film has a surprisingly shallow take on Spain’s buried history.
+
+## The U.S.-China AI ‘Race’ Is Practically Meaningless
+Dominance in this area is a vain pursuit. Just look to 20th-century history.
+
 ## Why Socialism Failed in Spain
 Pedro Sánchez’s government was undone, in part, by its own successes.
 
@@ -140,21 +173,6 @@ The results revealed discontent with one of Trump’s closest Latin American par
 
 ## Huang’s Senate Smackdown
 The Nvidia CEO was grilled for over three hours by lawmakers over his links to China.
-
-## Russian Strike on Kyiv Damages German Embassy
-European diplomats berated Moscow over the Ukraine war during a major security conference.
-
-## Michael Caine’s A to Z of British Class
-The late actor was a working-class hero in a crumbling empire.
-
-## Why Xi Jinping Wants Senior Officials to Feel Insecure
-Chen Jining’s fall is the latest in a series of targeted purges.
-
-## Erdogan’s Self-Defeating Search for Authoritarian Sovereignty
-Ankara’s independent foreign policy has left Turkey poorer, weaker, and more beholden.
-
-## Trump’s AUKUS Pledge Is Unraveling
-The U.S. Navy’s shipbuilding malaise puts Australia’s promised submarines at risk.
 
 ## The Yuan’s Borrowing Boom Alone Won’t Make It a Global Currency
 Foreign borrowers are increasingly drawn to yuan funding, but the currency’s appeal to global investors has not kept pace.
@@ -180,6 +198,9 @@ The ideas of both Martin Luther King, Jr. and Mahatma Gandhi have been distorted
 ## Why the Modi Government Rushed to Pass the Delimitation Bill Using Old Census Data
 It is using 2011 census data and not waiting for data from the ongoing 2027 census. The latter could open a Pandora’s box that may not benefit the BJP.
 
+## Bridges, Blockades, and (Political) Banishment
+Welcome to The Adversarial. Every other week, we’ll provide you with expert analysis on America’s greatest challengers: China, Russia, Iran, North Korea, and jihadists. Read more below.***IranAs the United States tries to squeeze Iran economically, Iran has been escalating in the Strait of Hormuz, i
+
 ## The Missing Evidence Behind Hegseth’s War College Reforms
 A lifetime of military experience is no guarantee of strategic wisdom, in part because winning battles does not necessarily translate into winning wars. This is why the senior service colleges exist: to prepare senior officers to think and act strategically to win wars. Over the past decades, succes
 
@@ -200,9 +221,6 @@ A growing smuggling and intelligence controversy has engulfed American politics 
 
 ## The Cyber Conflict We See and the One We Miss
 On Aug. 26, 2026, freezers at a U.S. Army base in Arizona suddenly switched into defrost mode for no apparent reason. The same day, a naval station in Newport, Rhode Island, reported unusual problems with its refrigerator systems. This was just the beginning. In October, a cyber attack hit refrigera
-
-## Bold Abroad, Guarded at Home: Understanding the Two Zelenskys
-Welcome to The Ukraine Compass, a weekly digest of Ukrainian commentary and analysis from across the political spectrum, only for War on the Rocks members. Each week, we bring you a curated selection of articles from Ukrainian media offering insight into how Ukrainians themselves debate the issues s
 
 ## The Bio-Pharma Industry and Society
 The Bio-Pharma Industry and Society Listing Summary Please join the CSIS Global Health Policy Center on March 17, from 10:00am – 11:30am, for an exploration of how private bio-pharmaceutical firms can better support the critically important societal goals of improved affordability, access, quality, 
@@ -228,29 +246,29 @@ Statesmen's Forum: The Right Honourable Theresa May, MP, Home Secretary, United 
 ## Strategic Opportunities in the Indo-Asia-Pacific with Admiral Harry B. Harris
 Strategic Opportunities in the Indo-Asia-Pacific with Admiral Harry B. Harris Listing Summary Please join us for a discussion with Admiral Harry B. Harris, Commander, U.S. Pacific Command, on the Strategic Opportunities in the Indo-Asia-Pacific. Drupal Admin Tue, 01/26/2016 - 11:20 Featured Image Im
 
-## Ukraine’s Western allies vow tougher clampdown on Russia’s ‘shadow fleet’
-Statement after Paris meeting says countries to impose stricter inspections, sanctions, interdictions on oil tankers.
+## Iran war live: US Air Force F-16 crashes near Strait of Hormuz
+A US F-16 war jet crashes near the Strait of Hormuz, with the pilot rescued and the cause currently under investigation.
 
-## Israeli army kills at least four people near southern Syria buffer zone
-Syrian news agency reports that the government is investigating armed group suspected of trying to enter zone.
+## Palestinian dies of medical neglect in Israeli prison, rights groups say
+Bassem Omeir is one of 93 Palestinians known to have died in Israeli custody since the start of Israel’s war on Gaza.
 
-## Jet drops leaflets over Havana that call for free elections in Cuba
-President Miguel Diaz-Canal decried the incident as 'escalating aggression against Cuba'.
+## Afghan Taliban accuses Pakistan of letting ISIL drug fields flourish
+Afghanistan’s Foreign Minister has accused Pakistan of harbouring ISIL fighters and allowing their lucrative opium crops
 
-## Beirut protests intensify as Hezbollah weapons case referred to court
-Beirut protests intensify as Hezbollah weapons case referred to court
+## Four children among 23 migrants found dead after boat sinks off Tunisia
+The accident is the latest deadly incident involving migrants attempting to cross the Mediterranean.
 
-## NSA releases unprecedented alert about cyber security
-The US NSA has issued a rare warning to national security-linked companies to upgrade their encryption systems NOW.
+## How Gukesh Dommaraju is inspiring India’s next ‘chess superheroes’
+How Gukesh Dommaraju is inspiring India’s next ‘chess superheroes’
 
-## Benjamin Netanyahu, the man who finally may be leaving power in Israel
-Haunted by October 7, the Gaza war and domestic division, Israel's longest-serving leader faces his toughest reckoning.
+## Ex-Trump adviser John Bolton sentenced to six months in prison
+Former National Security Adviser John Bolton was sentenced to six months in prison after he pleaded guilty.
 
-## Woman accused of $100m Medicare fraud extradited to US from Vietnam
-Emylee Thai had been on the run since 2022 and is now back in Houston to face federal healthcare fraud charges.
+## Daughter of Uzbekistan’s president elected governing party leader
+Party says Saida Mirziyoyeva 'unanimously' elected by delegates but does not mention if there were other candidates.
 
-## ‘Nobody cared about him’: Trump hedges on signing new Epstein files bill
-The US president says he has no ties to Epstein as he weighs signing a measure that would give victims more leverage.
+## Mystery planes over Havana: What happened and why is Cuba concerned?
+Witnesses describe small planes over Havana distributing demands for liberties as Cuban leadership condemns the action.
 
 ## RBI MPC raises repo rate by 50 bps to 6% in December policy
 Central bank raises FY27 GDP growth forecast to 7.5% but also revises inflation projection upwards to 5.3%; Governor Sanjay Malhotra flags broadening price pressures even as consumption and private investment remain resilient.
