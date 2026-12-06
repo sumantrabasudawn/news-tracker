@@ -1,58 +1,73 @@
 # AION Intelligence
 
-## Apollo settles lawsuit over alleged sweetheart tax deal for founders
-Private capital titan will pay $58mn to end shareholder action that alleged $570mn windfall was improper
+## At least 8 hostages killed in attack on Pakistan’s Reko Diq mine
+Australian and two South Africans among the fatalities at the Reko Diq project part-owned by Canada’s Barrick
 
-## US military executes Fort Hood murderer by firing squad
-Death sentence of former Army Major Nidal Malik Hasan was carried out on the same base where he killed 13 people and injured 32 in 2009
+## Could Buffett have thrived in a post-American world?
+The death of the Sage of Omaha echoes the death of a kind of US-centric capitalism
 
-## Mercedes workers agree longer hours to avoid closure of German plants
-Carmaker will invest €7bn in its vehicle assembly and component facilities
+## ‘Buying a fire extinguisher from the arsonists’: Bankers fume about Big Tech’s AI risk
+Frustration mounts over the cost of protecting the world’s financial systems from cyber attacks
 
-## Bitcoin plunges below $42,000 on fears AI could crack its security
-World’s largest crypto token is viewed as uniquely vulnerable because no single person or group holds decision-making power
+## Le Pen to meet Meloni in surprise rapprochement
+Far-right French presidential frontrunner and Italian prime minister seek common ground amid a rising conservative tide in Europe
 
-## At least 5 killed in separatist attack on Pakistan copper mine
-Foreign hostages held following assault on Reko Diq project part-owned by Canada’s Barrick
+## Wall Street prepares to pull an all-nighter on stock trading
+NYSE and Nasdaq extend their opening hours to cater to global investors
 
-## ‘Warren Buffett’s town’: Omaha grieves for its local hero
-The identity of the Midwestern city has for years been tightly bound with its most famous resident
+## China’s EV triumph hammers Germany’s once-mighty unions
+Ford’s retreat from a century of carmaking worsens the cracks in the country’s industrial model
 
-## US pilot rescued after F-16 fighter jet downed near Iran
-Donald Trump confirmed an incident near the Strait of Hormuz but did not say if the plane had been shot down
+## The global truth behind the ‘Sister’ TV sketch
+Worldwide reaction to US comedy show skit on elderly care suggests there are many other problems to uncover
 
-## US gun sales surge after Democratic sweep of midterm elections
-Firearms industry benefits from fears of tighter gun laws as Trump administration eases decades-old restrictions
+## The struggle for the City of London’s soul
+It is Britain’s oldest, and arguably strangest, council. Many of its officials believe it now needs to decide what it stands for
 
-## OpenAI and Anthropic accelerate plans to overhaul encryption systems
-Switch to post-quantum cryptography by ‘first half of 2027’ comes after creators of ChatGPT and Claude warned of weaknesses in existing systems
+## BCG ties promotions to Saudi relocation for Dubai staff
+Firm urges UAE-based employees to move to Riyadh as pressure mounts on consultancies to shift operations
 
-## Eric Trump joins New York hedge fund targeting ‘special situations’
-American Ventures Global X hopes to eventually manage $1bn across its various strategies
+## Luxury turnarounds borrow from the bog-standard kind
+The likes of LVMH, Kering and Burberry are turning to tactics used by consumer groups such as cost cuts and asset sales
 
-## Holdco discounts: Indian market’s unsolved puzzle
-Tata Sons’ listing news has brought focus back on holdcos. But why do they trade at bizzare discounts?
+## Can France’s biggest private equity firm preserve its independence?
+Ardian has sat out the consolidation sweeping the industry, but has been left behind by asset-gathering giants
 
-## Integris Medtech IPO: Acquisition-led growth
-Large addressable market and unorganized sector supports inorganic initiatives which have a bearing on cost to the company
+## Chipmakers seek to reduce dependence on Nvidia
+SK Hynix and TSMC rely on Jensen Huang’s company for nearly a fifth of their revenues
 
-## Can the Dollar Index-Rupee tango continue?
-The rupee has bucked dollar strength for the second time this year, marking only the third such divergence since 2000
+## FPIs invest ₹12,733 crore in Indian equities in first four days of December
+Inflows follow record ₹1.56 lakh crore in November as cumulative outflows narrow to ₹1.26 lakh crore in 2026
 
-## Who Am I? December 6, 2026
-Are you an avid investor? How well do you know corporate India?
+## Today’s Gold Rate in India December 6: Gold prices steady in Coimbatore, Nagpur, Visakhapatnam, Surat, Jaipur
+22, 24 carat Gold prices remain steady across other cities on December 6
 
-## In the wreckage of Crypto, a warning for Wall Street’s tech boom
-Bitcoin’s 20% crash since Tuesday brought to fore the vulnerability of systems that safeguard digital wealth
+## Today’s Gold Rate in India December 6: Gold prices steady in Delhi, Mumbai, Kolkata, Chennai, Bengaluru
+22, 24 carat Gold prices remain steady across metro cities on December 6
 
-## Bandu’s Blockbusters for December 6, 2026
-Guess the stock that will give the best return by next Friday
+## IOC plans India's first green ammonia plant by an oil company, approves ₹16,649-cr projects
+The project accounts for more than 60% of the investments approved by the board at its December 5 meeting
 
-## Short-term debt funds in the sweet spot
-Elevated money market yields offer attractive accrual opportunities with limited duration risk
+## Adani Ports & SEZ completes ₹682-cr acquisition of Karanja Terminal near Mumbai; plans ₹2,000-cr expansion
+The consideration includes equity infusion and payments towards financial creditors, operational creditors and government dues, in accordance with the approved resolution plan
 
-## Beware the global stock trap
-INVEST-WISE. Fraudsters are exploiting the appeal of overseas stocks, impersonating registered intermediaries and directing investors to fake trading platforms
+## Chennai Mathematical Institute to host GenAI Summit on January 8-9
+Over 200 leaders from business, technology and academia are expected to participate, including Colin Moore from BayOne Solutions USA, Sriram Rajamani from Microsoft and Jawahar C V from IIIT Hyderabad
+
+## Organic chamomile export to Germany fetches over 70 pc higher price for Chhattisgarh produce
+The development is expected to open new opportunities for organic agricultural producers and exporters in Chhattisgarh
+
+## RBI's general-purpose bonds for banks to be costlier, carry refinancing risks: Experts
+Banks are facing challenges in mobilising deposits amid increasing competition and a significant shift of household savings towards capital markets and other financial assets
+
+## From take-off to shutdown: 11 Indian airlines that failed to stay airborne in 10 years
+India's aviation market has seen the exit of at least 11 airlines over the past decade. Many of these airlines were regional carriers that could not maintain operations. Budget carrier SpiceJet is the latest to suspend its services, following the path of Jet Airways and Go Air. Financial difficultie
+
+## IPO calendar heats up: Seven companies set to raise nearly Rs 6,000 crore next week
+This week, the IPO market buzzes with activity as seven companies, including InCred Holdings and Veritas Finance, prepare to launch their offerings, aiming to raise an impressive Rs 6,000 crore. Scheduled between December 7 and 10, these offerings will allow companies from various sectors to boost t
+
+## SpiceJet posts Rs 705 crore loss in March quarter; auditor flags survival concerns
+In FY26, SpiceJet has incurred a staggering standalone annual loss of Rs 1,842.76 crore, prompting serious concerns for its future viability. This deepening deficit stems from a combination of operational challenges, such as grounded aircraft, skyrocketing fuel costs, and a notable drop in operation
 
 ## Unreleased OpenAI, Anthropic AI models uncover weaknesses in encryption systems
 OpenAI and Anthropic have discovered weaknesses in encryption systems through their advanced AI models, raising security concerns. These vulnerabilities could potentially affect online services such as banking and private messaging. The companies have reported their findings to the US government whi
@@ -69,38 +84,35 @@ Trade negotiations between Canada and India have progressed significantly, with 
 ## SpiceJet’s vacant slots may not cool airfares
 SpiceJet has temporarily allocated its flights and slots to other airlines but may not reduce high airfares. Airlines are facing steep operational costs primarily due to rising jet fuel prices amid global tensions. The peak winter travel season is approaching, yet airlines are unable to fill seats a
 
-## Tata Trusts dispute: Why Noel Tata's Zoroastrian faith is under question
-Tata Trusts have addressed accusations questioning the eligibility of Noel Tata due to his religious beliefs. Former trustee Mehli Mistry underlines the necessity of following the stipulations outlined in the trust deed, which requires trustees to practice the Parsi Zoroastrian faith. The trusts con
+## SpiceJet posts ₹1,843 cr FY26 loss; auditor flags funding uncertainty
+As of March 31, 2026, SpiceJet had a negative net worth of ₹675 crore, while its current liabilities exceeded its current assets by ₹5,007 crore
 
-## Band, baaja, bill: How someone else's big fat wedding is giving your wallet main-character trauma
-As India ushers in a vibrant wedding season, expectations soar with approximately 52 lakh weddings on the horizon. This boom is poised to drive up prices for essential goods and services such as food and transportation, creating ripples across various sectors. While this presents economic opportunit
+## Indian woman found buried in London months after arriving from Gujarat; murder probe underway
+A dog walker discovered her body at Newton Farm Ecology Park in Rayners Lane on November 5. Detectives believe she died sometime in September.
 
-## Indian stocks set to surge in 2027? Nifty could touch at 28,500, says Goldman Sachs
-Goldman Sachs Research predicts a positive outlook for Indian stocks over the next two years. The Nifty 50 index is projected to rise to 28,500 by December 2027, indicating an 11.3 percent upside. Corporate profitability is expected to improve significantly, with earnings growth projected at 15 perc
+## CM Fadnavis meets Sharad Pawar, Supriya Sule days after delimitation support in House
+The NCP(SP)'s support for the Centre had caused a rift with its allies in the Maha Vikas Aghadi (MVA) – the Congress and Shiv Sena (UBT).
 
-## Rohini ‘hurt’, RJD notice to Misha: Lalu Yadav family feud deepens amid cross-voting row
-The allegations come in the backdrop of Rohini Acharya's criticism over the cross-voting by RJD MPs in Lok Sabha in favour of delimitation and women's quota.
+## Two-year-old girl killed in suspected leopard attack in Tamil Nadu’s Valparai
+The child, whose parents are migrant workers from Jharkhand, was playing outside her home when the leopard allegedly dragged her into an adjoining forest.
 
-## Two Indians arrested in Nepal for possessing narcotic drugs
-Police recovered 350 grams of brown sugar from them, seized their motorcycle and sent the two accused into custody.
+## TMC MP Kirti Azad sues Mahua Moitra for ‘traitor’ remarks over delimitation bill vote
+The row erupted after Azad voted in favour of the Bill despite the party’s reported directive to oppose the measure.
 
-## 2 members of interstate 'Thak-Thak' gang arrested by Delhi Police; 15 Faridabad cases linked to them
-The arrests were made following an analysis of the dashcam footage of a car theft in Faridabad that had gone viral on social media, they said.
+## Chhattisgarh exports first consignment of organic chamomile flowers to Germany
+The 910 kg consignment from Raipur was exported to Hamburg at ₹800 per kg, nearly double the domestic price of conventional chamomile.
 
-## PM Modi greets Jewish community on Hanukkah
-“Warm wishes to the people of Israel and the Jewish community across the world on the joyous occasion of Hanukkah,” PM Modi said.
+## Karnataka BJP MLA booked for alleged sexual assault, asked to appear for questioning: Police
+The legislator denied the allegations in a video statement, accused Congress leaders of targeting him. He said he would co-operate with police and file a defamation case.
 
-## Third-year IIT Madras student found dead in hostel, police say suicide
-Preliminary investigation indicated that he had taken the extreme step himself, they added.
+## ‘Go back’ slogans, eggs thrown at Prakash Raj’s car; actor says ‘I’ll make an omelette’
+The Kothagudem police said some BJYM workers had been taken into custody and a case would be registered against them.
 
-## SP MP accuses BJP over voter list manipulation in UP seats: ‘Increased overnight by up to 35,000’
-Prasad said that Akhilesh Yadav was prepared to oppose the alleged manipulation and that party workers had been instructed to remain alert.
+## Can Hong Kong’s industrial owners avoid losses as property values keep falling?
+Prices in Hong Kong’s industrial building market continue to slide, with a string of recent transactions completed at steep losses or depressed levels as owners struggle to defend valuations. The 293,000 square foot (27,221 square metre) Cargo Consolidation Complex at 43 Container Port Road in Kwai 
 
-## Chandra Shekhar Aazad asks why Rahul Gandhi couldn’t keep INDIA bloc united against delimitation
-At a press conference, Aazad also took strong exception to Gandhi accusing him of doing an about-turn on the voting on the bill in the Lok Sabha.
-
-## ‘Better wages’: Sitharaman backs PM Modi's call, urges firms to share profits with staff
-Sitharaman said that the wages had remained largely unchanged, prompting the prime minister to raise the issue with industry representatives.
+## Hong Kong hosts global pension forum to show MPF which has gained worldwide recognition
+Hong Kong will host a two-day international forum next week with 1,000 attendees to showcase the Mandatory Provident Fund’s achievements, which would help promote the city as a wealth management and pension investment hub, according to industry players. Mandatory Provident Fund Schemes Authority (MP
 
 ## Amid live music, talk show boom in China, shopping centres attempt to cash in
 China’s real estate industry has received an unexpected boost from entertainment businesses like talk shows and pop concerts, with some operators chasing venues in prime locations to meet consumers’ rising demand for personal enrichment and culture. Performances by artists emerged as a key driver fo
@@ -119,12 +131,6 @@ Washington and Beijing are locked in a new narrative war over the business envir
 
 ## In a first, Chinese court cites data sovereignty to block multimillion-dollar US claim
 In a first publicly reported ruling of its kind, a Chinese court has cited data sovereignty to block the enforcement of a US$70 million American arbitration award, setting a precedent for cross-border tech disputes. Handed down by the Shanghai No 1 Intermediate People’s Court and reviewed by the Sup
-
-## Next on the runway: Boeing could be on verge of new widebody aircraft orders in China
-Boeing could be on the verge of securing new orders for its widebody aircraft in China, including the 787 Dreamliner, following a breakthrough deal last month that ended a nearly decade-long freeze on purchases from the US planemaker. The potential orders come as US-China relations stabilise and Chi
-
-## A tale of 2 TST streets: shop rents rise on Canton Road but slump on Salisbury
-Even though some major leasing deals have been sealed recently in the prime Hong Kong tourist district of Tsim Sha Tsui, the uneven recovery of overall consumption and subtle differences in market positioning have seen rents diverge in two prime shopping strips – Canton and Salisbury roads. Fashion 
 
 ## Russia Cites Fake Phone Call to Nix European Role in Peace Talks
 Experts believe a conversation between Burnham and Macron was likely fabricated.
@@ -222,29 +228,29 @@ Statesmen's Forum: The Right Honourable Theresa May, MP, Home Secretary, United 
 ## Strategic Opportunities in the Indo-Asia-Pacific with Admiral Harry B. Harris
 Strategic Opportunities in the Indo-Asia-Pacific with Admiral Harry B. Harris Listing Summary Please join us for a discussion with Admiral Harry B. Harris, Commander, U.S. Pacific Command, on the Strategic Opportunities in the Indo-Asia-Pacific. Drupal Admin Tue, 01/26/2016 - 11:20 Featured Image Im
 
-## Iran war live: IRGC says 5 tankers on fire; Hezbollah protests in Beirut
-Hezbollah says its supporters will continue protests against decision to send a weapons case to security court.
+## David Benavidez stops Michal Cieslak to win WBC cruiserweight belt
+The win, Benavidez's 27th by knockout, improves his professional career record to 33-0.
 
-## Full stop saves Palestine Action protester from ‘terrorism’ arrest
-A UK police officer has told a protester that adding a full stop to a Palestine Action sign will prevent arrest.
+## Mike Waltz says he’ll be a ‘blocker, tackler, fighter’ as White House press
+Mike Waltz says he will be a ‘fighter’ for President Donald Trump as he prepares to become new White House
 
-## Bethlehem Christmas tree lights up during troubled times
-Bethlehem lit its Christmas tree in Manger Square for a second year since suspending festivities during the Gaza war.
+## Women’s World Cup: England lead European qualifiers as Iceland seal debut
+European champions England beat Ukraine 3-0 while Ireland defeat Poland in front of a packed home crowd to seal a spot.
 
-## Five oil tankers catch fire in Strait of Hormuz, Iran says
-IRGC's naval forces say the vessels were transporting crude oil illicitly and using ‘unauthorised routes'.
+## Israeli settlers are targeting West Bank workers to cripple civilian life
+Settler pogroms on utility workers are affecting power and water services in the occupied West Bank.
 
-## How Google Maps is failing Palestinians
-Al Jazeera's Leila Warah explains how Google's mapping system is helping normalise Israel's occupation.
+## Netanyahu’s embrace of the far right may bring his demise
+The alliance with far-right parties helped him stay in power. It may now end his political career.
 
-## As F-16 downed near Hormuz, how many US aircraft impacted in Iran war?
-At least 82 US aircraft have been lost or damaged since the US-Israel war on Iran began in February, mostly drones.
+## Children in war zones cannot wait for another anniversary
+Urgent steps need to be taken by governments and the UN to protect children in conflict zones.
 
-## Who is Mike Waltz, Donald Trump’s new White House press secretary?
-The US ambassador to the UN takes on a new role as the public face of the Trump administration.
+## Israel says it kills Hamas commander Nafez Sabih in Gaza attack
+A relative of Sabih confirms to Al Jazeera that he was killed and says a funeral procession will be held.
 
-## Pro-Palestine marchers rally in Rome amid worries over anti-Semitism law
-More than 1,000 demonstrators marched in Rome, waving Palestinian flags and opposing Italy's new anti-Semitism law.
+## Chavistas attack Machado convoy en route to Venezuelan shrine
+Pro-Maduro supporters have attacked a Venezuelan opposition convoy as it traveled on its ‘Pilgrimage of Hope’.
 
 ## RBI MPC raises repo rate by 50 bps to 6% in December policy
 Central bank raises FY27 GDP growth forecast to 7.5% but also revises inflation projection upwards to 5.3%; Governor Sanjay Malhotra flags broadening price pressures even as consumption and private investment remain resilient.
