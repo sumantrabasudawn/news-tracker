@@ -1,5 +1,20 @@
 # AION Intelligence
 
+## Eisenkot says he has succeeded in forming an Israeli government to topple Netanyahu
+Former military chief’s plan to be put to a Knesset vote in move that could herald end of current prime minister’s long tenure as leader
+
+## Crashed US F-16 was mistakenly shot down by American aircraft
+Military says pilot is in good condition after friendly fire incident over Strait of Hormuz
+
+## Brazil’s Supreme Court clears path for possible cut to Bolsonaro’s sentence
+Justices affirm coup-related law that could shave years off prison terms of former president and his supporters
+
+## Washington the focus with Fed rate decision and shutdown threat
+US government shutdown threat, Nobel Prizes awarded, GDP updates
+
+## Houthi drone attack hits Al Faisaliah Tower in Riyadh’s central business district
+Weapon fired by Iran-backed group strikes first skyscraper built in Saudi Arabian capital
+
 ## Le Pen seeks alliance with Meloni to give ‘new direction’ to EU
 Far-right French presidential frontrunner and Italian premier aim to find common ground amid a rising conservative tide
 
@@ -9,26 +24,17 @@ New York politician has served 45 years in Congress and will lead party during D
 ## Burnham prepares to defend bill that aligns some British laws with the EU
 Tory leader Kemi Badenoch and Reform UK’s Nigel Farage will both oppose the prime minister’s ‘blank cheque’ legislation
 
-## America must not turn its chip controls on allies
-A push for more export restrictions could lead to another transatlantic rift unless Europe acts collectively to protect ASML
-
-## StanChart suffers digital outage while upgrading security systems
-Bank suspended internet and mobile banking in countries across Asia and Africa
-
-## UK business secretary rejects calls to regulate frontier AI models
-Jonathan Reynolds said it would be ‘counter-productive’ to make it a legal requirement for companies to have models independently tested before release
-
-## Will the Fed drop any hints about the path of interest rates in 2027?
-Market Questions is the FT’s guide to the week ahead
-
-## How Poland caught up with Japan and Britain
-Economic liberalisation has underpinned the nation’s quiet ascent
+## Six things we learnt from the Man City ruling
+The dossier says that a wide circle of executives knew about the ‘disguised funding’ scheme even as the club kept auditors in the dark
 
 ## Man City leaders rebuked in full misconduct ruling
 Independent commission says club’s chair ‘sanctioned and approved’ scheme to disguise owner funding as sponsorship revenue
 
+## StanChart suffers digital outage while upgrading security systems
+Bank suspended internet and mobile banking in countries across Asia and Africa
+
 ## David Ellison’s prized Warner Bros is having a bad year at the box office
-The studio at the centre of the $111bn Hollywood takeover has produced a series of expensive flops
+Studio at the centre of $111bn Hollywood takeover has produced a series of expensive flops
 
 ## US gas giant says reforms could spark pipeline blitz to meet rising demand
 EQT chief executive says Trump’s decision to block offshore wind farms was a catalyst for landmark US permitting deal
@@ -37,13 +43,10 @@ EQT chief executive says Trump’s decision to block offshore wind farms was a c
 Tom Lauria made a career out of blowing up deals. Now two telecom tycoons need the star bankruptcy lawyer to make them
 
 ## At least 8 hostages killed in attack on Pakistan’s Reko Diq mine
-Australian and two South Africans among the fatalities at the project part-owned by Canada’s Barrick
+Australian and two South Africans among fatalities at project part-owned by Canada’s Barrick
 
 ## ‘Buying a fire extinguisher from the arsonists’: Bankers fume about Big Tech’s AI risk
 Frustration mounts over the cost of protecting the world’s financial systems from cyber attacks
-
-## Wall Street prepares to pull an all-nighter on stock trading
-NYSE and Nasdaq extend their opening hours to cater to global investors
 
 ## A restless dreamer
 The story of N J Yasaswy, visionary educator and institution builder
@@ -117,6 +120,12 @@ Fadnavis indicated the possibility of changes in the ministerial team in the fut
 ## India rejects Pakistan’s allegations over Reko Diq mine attack in Balochistan, slams ‘gimmick to point fingers’
 The Balochistan Liberation Front has claimed the attack on Reko Diq copper mining project operated by Barrick Mining Corporation and the Pakistan government.
 
+## Can Hong Kong’s student housing boom keep growing as supply starts to build?
+Rents for student housing in Hong Kong have outpaced those in major global markets such as London and Sydney, with annual growth hitting 9 per cent, as the sector emerges as an increasingly lucrative segment for investors, according to a new report. By contrast, student housing rents rose just 1.5 p
+
+## Betting on the Long Game
+For more than a decade, Sebastian Paredes has steered one of Asia’s most closely watched banking franchises through repeated shocks: the global financial crisis, China’s property downturn, Covid-19 and rising geopolitical tension. Over that period, DBS Hong Kong’s total income and net profit have ne
+
 ## Can Hong Kong’s industrial owners avoid losses as property values keep falling?
 Prices in Hong Kong’s industrial building market continue to slide, with a string of recent transactions completed at steep losses or depressed levels as owners struggle to defend valuations. The 293,000 square foot (27,221 square metre) Cargo Consolidation Complex at 43 Container Port Road in Kwai 
 
@@ -134,12 +143,6 @@ Cryptocurrency firms are scrambling to upgrade their systems in what some called
 
 ## Retirement anxiety: China’s challenge grows as workers fear pensions won’t meet needs
 For Wang Xiaowu, a 60-year-old former property company manager in the central Chinese province of Anhui, retirement has brought more time to enjoy life – but also a lower-than-expected pension that has raised concerns about the future. Wang receives just over 4,600 yuan (US$690) a month, below the r
-
-## As US, China clash over business risks, companies on the ground point to a calmer reality
-Washington and Beijing are locked in a new narrative war over the business environment, with companies increasingly caught in the middle and a disconnect emerging between government rhetoric and businesses’ on-the-ground experiences, according to experts. Their comments came after a recent US govern
-
-## In a first, Chinese court cites data sovereignty to block multimillion-dollar US claim
-In a first publicly reported ruling of its kind, a Chinese court has cited data sovereignty to block the enforcement of a US$70 million American arbitration award, setting a precedent for cross-border tech disputes. Handed down by the Shanghai No 1 Intermediate People’s Court and reviewed by the Sup
 
 ## Russia Cites Fake Phone Call to Nix European Role in Peace Talks
 Experts believe a conversation between Burnham and Macron was likely fabricated.
@@ -237,29 +240,29 @@ Statesmen's Forum: The Right Honourable Theresa May, MP, Home Secretary, United 
 ## Strategic Opportunities in the Indo-Asia-Pacific with Admiral Harry B. Harris
 Strategic Opportunities in the Indo-Asia-Pacific with Admiral Harry B. Harris Listing Summary Please join us for a discussion with Admiral Harry B. Harris, Commander, U.S. Pacific Command, on the Strategic Opportunities in the Indo-Asia-Pacific. Drupal Admin Tue, 01/26/2016 - 11:20 Featured Image Im
 
-## US Senator Chuck Schumer announces his retirement in 2029
-The Democrat from New York was elected majority leader last week, despite a challenge from the progressive wing.
+## Qatar PM says Middle East security must come from within the region
+Sheikh Mohammed says restoring Palestinians' rights is key to regional stability and normalisation with Israel.
 
-## Commission says Manchester City officials misled inquiry into club finances
-Premier League releases commission's full decision weeks after club found guilty of 114 breaches of financial rules.
+## Qatar’s PM says ending violence against Palestinians is a priority
+Qatar’s Prime Minister said that Qatar ‘is going to support’ whoever Palestinians choose to govern them.
 
-## Iran’s ski resort where you can hit the slopes before work
-Just a 40-minute cable car ride from Tehran, skiers are hitting the slopes nearly 4,000 metres above sea level.
+## The Gambia’s incumbent Barrow re-elected for third presidential term
+Results show Barrow wins 39 percent of the vote, defeating main opposition candidate Ousainou Darboe.
 
-## Qatar’s PM says partnership with US can’t justify Iranian attacks
-Qatar’s Prime Minister and Foreign Minister said that “having a partnership” with the US can’t justify Iranian attacks.
+## Five children killed as landslide buries family home in Ecuador
+Heavy rains linked to El Nino also caused flooding on Ecuador’s coast, where at least three people died.
 
-## One killed, 28 wounded in Somalia clashes
-Government-backed forces confront fighters loyal to former state president Abdiaziz Hassan Mohamed Laftagareen.
+## Qatar’s PM praises Trump’s willingness to engage with adversaries
+Qatar’s Prime Minister praised US President Donald Trump’s willingness to engage with adversaries.
 
-## Jerusalem Daily: Eisenkot poised to announce government
-Gadi Eisenkot seeks to replace Benjamin Netanyahu, but still needs Knesset support to begin governing.
+## Brazil Supreme Court backs law that could slash Bolsonaro’s prison sentence
+The Dosimetry Law could reduce add-on sentences for crimes against Brazil's democracy, despite Lula's opposition.
 
-## Iran’s FM: Blockade and sanctions are cost to pay for our sovereignty
-Iranian Foreign Minister Abbas Araghchi tells Al Jazeera the region cannot continue in a state of neither war nor peace.
+## Eisenkot announces new government in Israel
+Israeli opposition leader and Yashar party chief Gadi Eisenkot has announced the formation of a new emergency government
 
-## Zelenskyy attends Ukraine’s Army Day in Kyiv
-Ukrainian President Volodymyr Zelenskyy attended Ukraine’s Army Day parade in Kyiv.
+## How Myanmar was finally held accountable for genocide
+Arsalan Suleman, counsel for The Gambia in the ICJ case against Myanmar, explains how the historic verdict came to be.
 
 ## RBI MPC raises repo rate by 50 bps to 6% in December policy
 Central bank raises FY27 GDP growth forecast to 7.5% but also revises inflation projection upwards to 5.3%; Governor Sanjay Malhotra flags broadening price pressures even as consumption and private investment remain resilient.
