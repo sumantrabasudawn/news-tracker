@@ -1,5 +1,14 @@
 # AION Intelligence
 
+## Apollo settles lawsuit over alleged sweetheart tax deal for founders
+Private capital titan will pay $58mn to end shareholder action that alleged $570mn windfall was improper
+
+## US military executes Fort Hood murderer by firing squad
+Death sentence of former Army Major Nidal Malik Hasan was carried out on the same base where he killed 13 people and injured 32 in 2009
+
+## Mercedes workers agree longer hours to avoid closure of German plants
+Carmaker will invest €7bn in its vehicle assembly and component facilities
+
 ## Bitcoin plunges below $42,000 on fears AI could crack its security
 World’s largest crypto token is viewed as uniquely vulnerable because no single person or group holds decision-making power
 
@@ -15,26 +24,11 @@ Donald Trump confirmed an incident near the Strait of Hormuz but did not say if 
 ## US gun sales surge after Democratic sweep of midterm elections
 Firearms industry benefits from fears of tighter gun laws as Trump administration eases decades-old restrictions
 
-## UK spy chief warns over Russian use of AI for ‘cognitive warfare’
-Britain and allies should prepare for intensification of Moscow’s efforts to sow division, MI6 head says
-
-## UK pharma bill set to fall despite deal with Trump to spend more
-NHS spending on newer medicines is forecast to drop around 1% this year
-
-## The rise of the populist right is not a mystery
-After 10 years, a prominent populist right may be better understood as the norm rather than a blip
+## OpenAI and Anthropic accelerate plans to overhaul encryption systems
+Switch to post-quantum cryptography by ‘first half of 2027’ comes after creators of ChatGPT and Claude warned of weaknesses in existing systems
 
 ## Eric Trump joins New York hedge fund targeting ‘special situations’
 American Ventures Global X hopes to eventually manage $1bn across its various strategies
-
-## How Buffett’s outperformance peaked and faded
-Even history’s greatest investor had lean years
-
-## The dispute rocking Major League Baseball
-Also in today’s newsletter: Fifa vs player power
-
-## Britain regularly exceeded electricity trading limits with European neighbours
-Energy operator has imported electricity above thresholds set in May in 526 half-hour trading periods
 
 ## Holdco discounts: Indian market’s unsolved puzzle
 Tata Sons’ listing news has brought focus back on holdcos. But why do they trade at bizzare discounts?
@@ -60,29 +54,29 @@ Elevated money market yields offer attractive accrual opportunities with limited
 ## Beware the global stock trap
 INVEST-WISE. Fraudsters are exploiting the appeal of overseas stocks, impersonating registered intermediaries and directing investors to fake trading platforms
 
+## Unreleased OpenAI, Anthropic AI models uncover weaknesses in encryption systems
+OpenAI and Anthropic have discovered weaknesses in encryption systems through their advanced AI models, raising security concerns. These vulnerabilities could potentially affect online services such as banking and private messaging. The companies have reported their findings to the US government whi
+
+## ‘Talking to UK chancellor to fix Scotch issue’: Sitharaman
+FM Sitharaman recently held talks with UK Chancellor John Healey regarding tariff issues on bulk Scotch whisky. The current import tariff stands at 150% due to a tariff code exclusion in the trade deal. Companies have attempted to exploit tariff loopholes by reclassifying imports, which has led to e
+
+## Parsi elders, business leaders should help resolve Tata dispute: Nirmala Sitharaman
+Finance minister Nirmala Sitharaman insists on resolving the Tata group dispute without public confrontation. Elders from the Parsi community and corporate leaders are encouraged to mediate the situation. Addressing inflation, Sitharaman highlights the government's and RBI's collaborative efforts to
+
+## As PM Modi heads to Canada, its minister says trade deal with India very close
+Trade negotiations between Canada and India have progressed significantly, with optimism for finalization in the near future. Prime Minister Modi's upcoming visit to Canada emphasizes the importance of this trade deal. Both nations aim to address tariffs and facilitate trade in various sectors, incl
+
+## SpiceJet’s vacant slots may not cool airfares
+SpiceJet has temporarily allocated its flights and slots to other airlines but may not reduce high airfares. Airlines are facing steep operational costs primarily due to rising jet fuel prices amid global tensions. The peak winter travel season is approaching, yet airlines are unable to fill seats a
+
+## Tata Trusts dispute: Why Noel Tata's Zoroastrian faith is under question
+Tata Trusts have addressed accusations questioning the eligibility of Noel Tata due to his religious beliefs. Former trustee Mehli Mistry underlines the necessity of following the stipulations outlined in the trust deed, which requires trustees to practice the Parsi Zoroastrian faith. The trusts con
+
 ## Band, baaja, bill: How someone else's big fat wedding is giving your wallet main-character trauma
 As India ushers in a vibrant wedding season, expectations soar with approximately 52 lakh weddings on the horizon. This boom is poised to drive up prices for essential goods and services such as food and transportation, creating ripples across various sectors. While this presents economic opportunit
 
 ## Indian stocks set to surge in 2027? Nifty could touch at 28,500, says Goldman Sachs
 Goldman Sachs Research predicts a positive outlook for Indian stocks over the next two years. The Nifty 50 index is projected to rise to 28,500 by December 2027, indicating an 11.3 percent upside. Corporate profitability is expected to improve significantly, with earnings growth projected at 15 perc
-
-## IIT Kharagpur student gets ‘highest ever’ Rs 9 crore offer from US-based quantitative trading firm
-By the end of the fourth day of placements, IIT Kharagpur students had received more than 1,200 job offers, including 449 PPOs and five international offers. The institute, which is currently in the first phase of its placement process, secured four offers exceeding Rs 2 crore each and another 29 in
-
-## Man’s Rs 7.77 crore deposits get Rs 62.21 lakh addition; why ITAT gave partial relief
-A man was engaged in trading mobile recharges and cellphones. During his income tax assessment for assessment year 2010-11, the tax department examined cash deposits totalling Rs 7,77,68,987. The assessing officer treated 8% of these deposits, that is Rs 62,21,519, as unexplained income. The trader 
-
-## Focus on safeguarding government revenue: Sitharaman to DRI
-Finance Minister Nirmala Sitharaman addressed the Directorate of Revenue Intelligence's role in safeguarding government revenue. She highlighted the need to prevent revenue leakage through proactive measures rather than reactive ones. Sitharaman urged the agency to enhance its efforts against trade-
-
-## In relief to banks, general purpose bonds proposed
-The Reserve Bank of India (RBI) has unveiled a new proposal enabling banks to issue general-purpose bonds, a move designed to diversify funding avenues and alleviate pressure on deposits. With credit growth outpacing deposit mobilization, these bonds will offer banks much-needed flexibility, exempti
-
-## Accepted all security norms of India, awaiting nod: Starlink
-Starlink has confirmed compliance with all security conditions mandated by the Indian government for satellite internet. The company asserts that it has built its initial network and completed an audit for security requirements. Concerns regarding unauthorized Starlink terminals in India have been a
-
-## Stocks, bonds, rupee hold nerve after RBI rate-hike
-Mumbai's stock market showed a modest gain following RBI's half-percentage-point interest rate hike. The sensex closed at 83,797 points, while the ten-year government bond yield remained stable. Foreign portfolio investors turned net sellers, indicating changing market dynamics. Analysts suggest tha
 
 ## Rohini ‘hurt’, RJD notice to Misha: Lalu Yadav family feud deepens amid cross-voting row
 The allegations come in the backdrop of Rohini Acharya's criticism over the cross-voting by RJD MPs in Lok Sabha in favour of delimitation and women's quota.
@@ -108,6 +102,9 @@ At a press conference, Aazad also took strong exception to Gandhi accusing him o
 ## ‘Better wages’: Sitharaman backs PM Modi's call, urges firms to share profits with staff
 Sitharaman said that the wages had remained largely unchanged, prompting the prime minister to raise the issue with industry representatives.
 
+## Amid live music, talk show boom in China, shopping centres attempt to cash in
+China’s real estate industry has received an unexpected boost from entertainment businesses like talk shows and pop concerts, with some operators chasing venues in prime locations to meet consumers’ rising demand for personal enrichment and culture. Performances by artists emerged as a key driver fo
+
 ## EU battery passport rules raise costs, data security risks for Chinese makers: analysts
 Europe’s looming battery passport mandate could expose Chinese battery makers to data security risks and higher compliance costs, analysts say, adding pressure on an industry already grappling with overcapacity concerns. From February 18 next year, every individual battery in electric vehicles (EVs)
 
@@ -128,9 +125,6 @@ Boeing could be on the verge of securing new orders for its widebody aircraft in
 
 ## A tale of 2 TST streets: shop rents rise on Canton Road but slump on Salisbury
 Even though some major leasing deals have been sealed recently in the prime Hong Kong tourist district of Tsim Sha Tsui, the uneven recovery of overall consumption and subtle differences in market positioning have seen rents diverge in two prime shopping strips – Canton and Salisbury roads. Fashion 
-
-## Yuen Kee Food Group drops 5% in early grey market trading ahead of Hong Kong IPO
-Yuen Kee Food Group, the owner of restaurant chain Yuen Kee Dumpling, fell 5 per cent in early grey market trading in Hong Kong ahead of its debut on Monday. The shares opened at HK$23.20, down 5.2 per cent from the initial public offering price, before paring losses to trade roughly 2 per cent lowe
 
 ## Russia Cites Fake Phone Call to Nix European Role in Peace Talks
 Experts believe a conversation between Burnham and Macron was likely fabricated.
@@ -228,29 +222,29 @@ Statesmen's Forum: The Right Honourable Theresa May, MP, Home Secretary, United 
 ## Strategic Opportunities in the Indo-Asia-Pacific with Admiral Harry B. Harris
 Strategic Opportunities in the Indo-Asia-Pacific with Admiral Harry B. Harris Listing Summary Please join us for a discussion with Admiral Harry B. Harris, Commander, U.S. Pacific Command, on the Strategic Opportunities in the Indo-Asia-Pacific. Drupal Admin Tue, 01/26/2016 - 11:20 Featured Image Im
 
-## Hezbollah chief vows political campaign to defend group’s ‘existence’
-Naim Qassem criticises government after explosives case referred to Judicial Council, says protests will continue.
+## Iran war live: IRGC says 5 tankers on fire; Hezbollah protests in Beirut
+Hezbollah says its supporters will continue protests against decision to send a weapons case to security court.
 
-## Polls close in The Gambia as Adama Barrow seeks third term
-Economic hardship and stalled democratic reforms weigh on voters.
+## Full stop saves Palestine Action protester from ‘terrorism’ arrest
+A UK police officer has told a protester that adding a full stop to a Palestine Action sign will prevent arrest.
 
-## Stones thrown at Venezuelan opposition leader Machado’s convoy
-The incident marks the first reported threat against the country's opposition since Machado's return in October.
+## Bethlehem Christmas tree lights up during troubled times
+Bethlehem lit its Christmas tree in Manger Square for a second year since suspending festivities during the Gaza war.
 
-## Armed men kill at least 30 in village attacks in central Nigeria
-Thousands reportedly flee their homes as renewed violence in Plateau State raises security concerns ahead of elections.
+## Five oil tankers catch fire in Strait of Hormuz, Iran says
+IRGC's naval forces say the vessels were transporting crude oil illicitly and using ‘unauthorised routes'.
 
-## Rare white lion cubs delight visitors at Pakistan zoo
-Two rare two-month-old white lion cubs are captivating visitors at Peshawar Zoo in north-western Pakistan
+## How Google Maps is failing Palestinians
+Al Jazeera's Leila Warah explains how Google's mapping system is helping normalise Israel's occupation.
 
-## ICE officers shoot and critically injure Texas man
-ICE officers shoot and critically injure Texas man
+## As F-16 downed near Hormuz, how many US aircraft impacted in Iran war?
+At least 82 US aircraft have been lost or damaged since the US-Israel war on Iran began in February, mostly drones.
 
-## Iran can’t hit US soil, but it can bomb US bases: Araghchi at Doha Forum
-Iranian Foreign Minister Abbas Araghchi says Iran targets US bases in neighbouring nations as it cannot strike US soil.
+## Who is Mike Waltz, Donald Trump’s new White House press secretary?
+The US ambassador to the UN takes on a new role as the public face of the Trump administration.
 
-## Iran’s Araghchi says US war goals have failed, urges negotiated solution
-Foreign minister says Tehran has the right to defend itself by carrying out strikes on US targets in the region.
+## Pro-Palestine marchers rally in Rome amid worries over anti-Semitism law
+More than 1,000 demonstrators marched in Rome, waving Palestinian flags and opposing Italy's new anti-Semitism law.
 
 ## RBI MPC raises repo rate by 50 bps to 6% in December policy
 Central bank raises FY27 GDP growth forecast to 7.5% but also revises inflation projection upwards to 5.3%; Governor Sanjay Malhotra flags broadening price pressures even as consumption and private investment remain resilient.
