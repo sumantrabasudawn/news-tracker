@@ -1,118 +1,127 @@
 # AION Intelligence
 
-## At least 8 hostages killed in attack on Pakistan’s Reko Diq mine
-Australian and two South Africans among the fatalities at the Reko Diq project part-owned by Canada’s Barrick
+## Le Pen seeks alliance with Meloni to give ‘new direction’ to EU
+Far-right French presidential frontrunner and Italian premier aim to find common ground amid a rising conservative tide
 
-## Could Buffett have thrived in a post-American world?
-The death of the Sage of Omaha echoes the death of a kind of US-centric capitalism
+## Senate Democratic leader Schumer to step down in 2028
+New York politician has served 45 years in Congress and will lead party during Donald Trump’s last two years as president
+
+## Burnham prepares to defend bill that aligns some British laws with the EU
+Tory leader Kemi Badenoch and Reform UK’s Nigel Farage will both oppose the prime minister’s ‘blank cheque’ legislation
+
+## America must not turn its chip controls on allies
+A push for more export restrictions could lead to another transatlantic rift unless Europe acts collectively to protect ASML
+
+## StanChart suffers digital outage while upgrading security systems
+Bank suspended internet and mobile banking in countries across Asia and Africa
+
+## UK business secretary rejects calls to regulate frontier AI models
+Jonathan Reynolds said it would be ‘counter-productive’ to make it a legal requirement for companies to have models independently tested before release
+
+## Will the Fed drop any hints about the path of interest rates in 2027?
+Market Questions is the FT’s guide to the week ahead
+
+## How Poland caught up with Japan and Britain
+Economic liberalisation has underpinned the nation’s quiet ascent
+
+## Man City leaders rebuked in full misconduct ruling
+Independent commission says club’s chair ‘sanctioned and approved’ scheme to disguise owner funding as sponsorship revenue
+
+## David Ellison’s prized Warner Bros is having a bad year at the box office
+The studio at the centre of the $111bn Hollywood takeover has produced a series of expensive flops
+
+## US gas giant says reforms could spark pipeline blitz to meet rising demand
+EQT chief executive says Trump’s decision to block offshore wind farms was a catalyst for landmark US permitting deal
+
+## A Wall Street flame-thrower learns the art of diplomacy
+Tom Lauria made a career out of blowing up deals. Now two telecom tycoons need the star bankruptcy lawyer to make them
+
+## At least 8 hostages killed in attack on Pakistan’s Reko Diq mine
+Australian and two South Africans among the fatalities at the project part-owned by Canada’s Barrick
 
 ## ‘Buying a fire extinguisher from the arsonists’: Bankers fume about Big Tech’s AI risk
 Frustration mounts over the cost of protecting the world’s financial systems from cyber attacks
 
-## Le Pen to meet Meloni in surprise rapprochement
-Far-right French presidential frontrunner and Italian prime minister seek common ground amid a rising conservative tide in Europe
-
 ## Wall Street prepares to pull an all-nighter on stock trading
 NYSE and Nasdaq extend their opening hours to cater to global investors
 
-## China’s EV triumph hammers Germany’s once-mighty unions
-Ford’s retreat from a century of carmaking worsens the cracks in the country’s industrial model
+## A restless dreamer
+The story of N J Yasaswy, visionary educator and institution builder
 
-## The global truth behind the ‘Sister’ TV sketch
-Worldwide reaction to US comedy show skit on elderly care suggests there are many other problems to uncover
+## Editorial. Fading lustre
+Worries about stress in gold loans are well-founded
 
-## The struggle for the City of London’s soul
-It is Britain’s oldest, and arguably strangest, council. Many of its officials believe it now needs to decide what it stands for
+## Kaku Nakhate: The dealmaker who found comfort in saas-bahu serials and Candy Crush
+Nakhate’s greatest legacy may not be the transactions she advised on but may be the people she inspired, the relationships she built
 
-## BCG ties promotions to Saudi relocation for Dubai staff
-Firm urges UAE-based employees to move to Riyadh as pressure mounts on consultancies to shift operations
+## Unravelling the microcredit paradox
+A hard-hitting examination of how microcredit operates on the ground
 
-## Luxury turnarounds borrow from the bog-standard kind
-The likes of LVMH, Kering and Burberry are turning to tactics used by consumer groups such as cost cuts and asset sales
+## Ather sees global electric two-wheeler opportunity as Japan weighs transition
+Ather Energy says India’s established manufacturing ecosystem and growing domestic electric two-wheeler market could give it and other local players an advantage in this transition
 
-## Can France’s biggest private equity firm preserve its independence?
-Ardian has sat out the consolidation sweeping the industry, but has been left behind by asset-gathering giants
+## Below the line
 
-## Chipmakers seek to reduce dependence on Nvidia
-SK Hynix and TSMC rely on Jensen Huang’s company for nearly a fifth of their revenues
 
-## FPIs invest ₹12,733 crore in Indian equities in first four days of December
-Inflows follow record ₹1.56 lakh crore in November as cumulative outflows narrow to ₹1.26 lakh crore in 2026
+## Remembering Kaku Nakhate: A Leader, Mentor and Friend
+Over the three decades I knew her, she routinely put in 12-14-hour days, and her attention to detail was remarkable
 
-## Today’s Gold Rate in India December 6: Gold prices steady in Coimbatore, Nagpur, Visakhapatnam, Surat, Jaipur
-22, 24 carat Gold prices remain steady across other cities on December 6
+## Front-loaded rate hike could hurt retail borrowers
+Monetary policy action should support sustainable economic growth
 
-## Today’s Gold Rate in India December 6: Gold prices steady in Delhi, Mumbai, Kolkata, Chennai, Bengaluru
-22, 24 carat Gold prices remain steady across metro cities on December 6
+## ‘We need a giant cut’: Trump steps up pressure on Federal Reserve over interest rates
+Donald Trump has criticized the Federal Reserve's current interest rate policy and called for a significant rate reduction. He claims that higher rates are hindering economic growth and negatively impacting the housing market. Trump suggests that lower borrowing costs could substantially boost the U
 
-## IOC plans India's first green ammonia plant by an oil company, approves ₹16,649-cr projects
-The project accounts for more than 60% of the investments approved by the board at its December 5 meeting
+## Bullion watch: Gold, silver prices face fresh volatility ahead of US Fed policy decision
+Gold and silver prices are expected to experience fluctuations as investors closely monitor the Federal Reserve's imminent policy decisions. Key economic indicators such as US non-farm payroll data and international inflation rates will shape market sentiment. Furthermore, energy market trends and t
 
-## Adani Ports & SEZ completes ₹682-cr acquisition of Karanja Terminal near Mumbai; plans ₹2,000-cr expansion
-The consideration includes equity infusion and payments towards financial creditors, operational creditors and government dues, in accordance with the approved resolution plan
+## Rice stocks, El Niño risks: How Centre plans to keep food prices in check
+In response to surging food inflation and looming crop uncertainties, the Indian government has escalated its rice supply. With substantial wheat and rice stocks surpassing essential levels, market interventions can be made if necessary. The Reserve Bank of India has not only raised interest rates b
 
-## Chennai Mathematical Institute to host GenAI Summit on January 8-9
-Over 200 leaders from business, technology and academia are expected to participate, including Colin Moore from BayOne Solutions USA, Sriram Rajamani from Microsoft and Jawahar C V from IIIT Hyderabad
+## Former BofA India CEO Kaku Nakhate dies at 60; FM Sitharaman pays tribute
+Kaku Nakhate, a 60-year-old banking icon, passed away in Mumbai, leaving behind a remarkable legacy. Over her 15-year tenure as CEO of Bank of America India, her strategic vision shaped the bank's success. Prior to her role at BofA, she excelled at DSP Merrill Lynch and JP Morgan. Finance Minister N
 
-## Organic chamomile export to Germany fetches over 70 pc higher price for Chhattisgarh produce
-The development is expected to open new opportunities for organic agricultural producers and exporters in Chhattisgarh
+## Freelance income can mean extra tax: How to claim expenses and avoid penalties
+The moment you earn outside a traditional payroll, the tax system stops viewing you purely as a wage earner and starts treating you like an independent business. Reporting that income correctly is not about finding aggressive loopholes.
 
-## RBI's general-purpose bonds for banks to be costlier, carry refinancing risks: Experts
-Banks are facing challenges in mobilising deposits amid increasing competition and a significant shift of household savings towards capital markets and other financial assets
+## India-US trade pact: Goyal sees early deal, says recent talks with US team went well
+India's commerce minister Piyush Goyal expressed confidence in finalizing the first part of a trade agreement with the US. Recent discussions between Indian and US officials were described as positive and constructive. Goyal also mentioned ongoing negotiations for a free trade agreement with Canada,
 
-## From take-off to shutdown: 11 Indian airlines that failed to stay airborne in 10 years
-India's aviation market has seen the exit of at least 11 airlines over the past decade. Many of these airlines were regional carriers that could not maintain operations. Budget carrier SpiceJet is the latest to suspend its services, following the path of Jet Airways and Go Air. Financial difficultie
+## Crude oil outlook: Supply glut may keep prices low despite rising Middle East tensions
+Crude oil prices are poised for a bearish trend next week, driven by expectations of a global surplus. The escalating geopolitical tensions around the Strait of Hormuz contribute to the market's instability. Nevertheless, analysts indicate that an uptick in supply could further depress prices. Eyes 
 
-## IPO calendar heats up: Seven companies set to raise nearly Rs 6,000 crore next week
-This week, the IPO market buzzes with activity as seven companies, including InCred Holdings and Veritas Finance, prepare to launch their offerings, aiming to raise an impressive Rs 6,000 crore. Scheduled between December 7 and 10, these offerings will allow companies from various sectors to boost t
+## NSE trading rules change from December 7: What stock market investors and F&O traders need to know
+The National Stock Exchange is making significant modifications to its trading schedules, set to take effect on December 7, 2026. The closing auction session will now be reduced to just 10 minutes instead of 20. Additionally, trading for expiring index derivatives will conclude earlier at 3:30 pm, w
 
-## SpiceJet posts Rs 705 crore loss in March quarter; auditor flags survival concerns
-In FY26, SpiceJet has incurred a staggering standalone annual loss of Rs 1,842.76 crore, prompting serious concerns for its future viability. This deepening deficit stems from a combination of operational challenges, such as grounded aircraft, skyrocketing fuel costs, and a notable drop in operation
+## Indian Youth Congress raises concerns over Meta's content moderation, demands transparency and neutrality
+In a post on X, IYC national in-charge Manish Sharma demanded greater transparency and neutrality from the platform.
 
-## Unreleased OpenAI, Anthropic AI models uncover weaknesses in encryption systems
-OpenAI and Anthropic have discovered weaknesses in encryption systems through their advanced AI models, raising security concerns. These vulnerabilities could potentially affect online services such as banking and private messaging. The companies have reported their findings to the US government whi
+## Lalu makes sudden appearance at RJD legislature party meeting, hints at harsh action against MPs
+A senior party leader present at the meeting quoted Lalu as saying he would not allow his decades-long legacy of opposing the BJP and RSS to be compromised.
 
-## ‘Talking to UK chancellor to fix Scotch issue’: Sitharaman
-FM Sitharaman recently held talks with UK Chancellor John Healey regarding tariff issues on bulk Scotch whisky. The current import tariff stands at 150% due to a tariff code exclusion in the trade deal. Companies have attempted to exploit tariff loopholes by reclassifying imports, which has led to e
+## Recover victims’ stolen money, not just catch cybercriminals: PM Modi to police chiefs
+PM Modi addressed the 61st All India Conference of Directors General and Inspectors General of Police in Tirupati, Andhra Pradesh on Sunday.
 
-## Parsi elders, business leaders should help resolve Tata dispute: Nirmala Sitharaman
-Finance minister Nirmala Sitharaman insists on resolving the Tata group dispute without public confrontation. Elders from the Parsi community and corporate leaders are encouraged to mediate the situation. Addressing inflation, Sitharaman highlights the government's and RBI's collaborative efforts to
+## 41 dead in Odisha hooch tragedy; probe points to organised illicit liquor syndicate
+Health department sources said that 146 patients are currently undergoing treatment at different Odisha hospitals.
 
-## As PM Modi heads to Canada, its minister says trade deal with India very close
-Trade negotiations between Canada and India have progressed significantly, with optimism for finalization in the near future. Prime Minister Modi's upcoming visit to Canada emphasizes the importance of this trade deal. Both nations aim to address tariffs and facilitate trade in various sectors, incl
+## J&K CM Omar Abdullah calls ill-equipped drivers 'idiots' amid traffic woes in snow-covered Gulmarg; faces backlash
+In a post on X, Abdullah urged people who were not equipped to drive in snowy conditions to avoid travelling further towards the destination.
 
-## SpiceJet’s vacant slots may not cool airfares
-SpiceJet has temporarily allocated its flights and slots to other airlines but may not reduce high airfares. Airlines are facing steep operational costs primarily due to rising jet fuel prices amid global tensions. The peak winter travel season is approaching, yet airlines are unable to fill seats a
+## Lalu Prasad writes to Om Birla seeking clarity on RJD MPs' votes on delimitation bills
+Lalu Prasad has sought clarification from Lok Sabha Speaker Om Birla after three RJD MPs reportedly voted for the delimitation-linked women's reservation bills.
 
-## SpiceJet posts ₹1,843 cr FY26 loss; auditor flags funding uncertainty
-As of March 31, 2026, SpiceJet had a negative net worth of ₹675 crore, while its current liabilities exceeded its current assets by ₹5,007 crore
+## ‘We have a reshuffle in mind’: Maharashtra CM Fadnavis says move likely after completion of 2.5 years of Mahayuti govt
+Fadnavis indicated the possibility of changes in the ministerial team in the future.
 
-## Indian woman found buried in London months after arriving from Gujarat; murder probe underway
-A dog walker discovered her body at Newton Farm Ecology Park in Rayners Lane on November 5. Detectives believe she died sometime in September.
-
-## CM Fadnavis meets Sharad Pawar, Supriya Sule days after delimitation support in House
-The NCP(SP)'s support for the Centre had caused a rift with its allies in the Maha Vikas Aghadi (MVA) – the Congress and Shiv Sena (UBT).
-
-## Two-year-old girl killed in suspected leopard attack in Tamil Nadu’s Valparai
-The child, whose parents are migrant workers from Jharkhand, was playing outside her home when the leopard allegedly dragged her into an adjoining forest.
-
-## TMC MP Kirti Azad sues Mahua Moitra for ‘traitor’ remarks over delimitation bill vote
-The row erupted after Azad voted in favour of the Bill despite the party’s reported directive to oppose the measure.
-
-## Chhattisgarh exports first consignment of organic chamomile flowers to Germany
-The 910 kg consignment from Raipur was exported to Hamburg at ₹800 per kg, nearly double the domestic price of conventional chamomile.
-
-## Karnataka BJP MLA booked for alleged sexual assault, asked to appear for questioning: Police
-The legislator denied the allegations in a video statement, accused Congress leaders of targeting him. He said he would co-operate with police and file a defamation case.
-
-## ‘Go back’ slogans, eggs thrown at Prakash Raj’s car; actor says ‘I’ll make an omelette’
-The Kothagudem police said some BJYM workers had been taken into custody and a case would be registered against them.
+## India rejects Pakistan’s allegations over Reko Diq mine attack in Balochistan, slams ‘gimmick to point fingers’
+The Balochistan Liberation Front has claimed the attack on Reko Diq copper mining project operated by Barrick Mining Corporation and the Pakistan government.
 
 ## Can Hong Kong’s industrial owners avoid losses as property values keep falling?
 Prices in Hong Kong’s industrial building market continue to slide, with a string of recent transactions completed at steep losses or depressed levels as owners struggle to defend valuations. The 293,000 square foot (27,221 square metre) Cargo Consolidation Complex at 43 Container Port Road in Kwai 
 
-## Hong Kong hosts global pension forum to show MPF which has gained worldwide recognition
-Hong Kong will host a two-day international forum next week with 1,000 attendees to showcase the Mandatory Provident Fund’s achievements, which would help promote the city as a wealth management and pension investment hub, according to industry players. Mandatory Provident Fund Schemes Authority (MP
+## Hong Kong hosts global pension forum to show MPF, which has gained worldwide recognition
+Hong Kong will host a two-day international forum this week with 1,000 attendees to showcase the Mandatory Provident Fund’s achievements, which will help promote the city as a wealth management and pension investment hub, according to industry players. Mandatory Provident Fund Schemes Authority (MPF
 
 ## Amid live music, talk show boom in China, shopping centres attempt to cash in
 China’s real estate industry has received an unexpected boost from entertainment businesses like talk shows and pop concerts, with some operators chasing venues in prime locations to meet consumers’ rising demand for personal enrichment and culture. Performances by artists emerged as a key driver fo
@@ -228,29 +237,29 @@ Statesmen's Forum: The Right Honourable Theresa May, MP, Home Secretary, United 
 ## Strategic Opportunities in the Indo-Asia-Pacific with Admiral Harry B. Harris
 Strategic Opportunities in the Indo-Asia-Pacific with Admiral Harry B. Harris Listing Summary Please join us for a discussion with Admiral Harry B. Harris, Commander, U.S. Pacific Command, on the Strategic Opportunities in the Indo-Asia-Pacific. Drupal Admin Tue, 01/26/2016 - 11:20 Featured Image Im
 
-## David Benavidez stops Michal Cieslak to win WBC cruiserweight belt
-The win, Benavidez's 27th by knockout, improves his professional career record to 33-0.
+## US Senator Chuck Schumer announces his retirement in 2029
+The Democrat from New York was elected majority leader last week, despite a challenge from the progressive wing.
 
-## Mike Waltz says he’ll be a ‘blocker, tackler, fighter’ as White House press
-Mike Waltz says he will be a ‘fighter’ for President Donald Trump as he prepares to become new White House
+## Commission says Manchester City officials misled inquiry into club finances
+Premier League releases commission's full decision weeks after club found guilty of 114 breaches of financial rules.
 
-## Women’s World Cup: England lead European qualifiers as Iceland seal debut
-European champions England beat Ukraine 3-0 while Ireland defeat Poland in front of a packed home crowd to seal a spot.
+## Iran’s ski resort where you can hit the slopes before work
+Just a 40-minute cable car ride from Tehran, skiers are hitting the slopes nearly 4,000 metres above sea level.
 
-## Israeli settlers are targeting West Bank workers to cripple civilian life
-Settler pogroms on utility workers are affecting power and water services in the occupied West Bank.
+## Qatar’s PM says partnership with US can’t justify Iranian attacks
+Qatar’s Prime Minister and Foreign Minister said that “having a partnership” with the US can’t justify Iranian attacks.
 
-## Netanyahu’s embrace of the far right may bring his demise
-The alliance with far-right parties helped him stay in power. It may now end his political career.
+## One killed, 28 wounded in Somalia clashes
+Government-backed forces confront fighters loyal to former state president Abdiaziz Hassan Mohamed Laftagareen.
 
-## Children in war zones cannot wait for another anniversary
-Urgent steps need to be taken by governments and the UN to protect children in conflict zones.
+## Jerusalem Daily: Eisenkot poised to announce government
+Gadi Eisenkot seeks to replace Benjamin Netanyahu, but still needs Knesset support to begin governing.
 
-## Israel says it kills Hamas commander Nafez Sabih in Gaza attack
-A relative of Sabih confirms to Al Jazeera that he was killed and says a funeral procession will be held.
+## Iran’s FM: Blockade and sanctions are cost to pay for our sovereignty
+Iranian Foreign Minister Abbas Araghchi tells Al Jazeera the region cannot continue in a state of neither war nor peace.
 
-## Chavistas attack Machado convoy en route to Venezuelan shrine
-Pro-Maduro supporters have attacked a Venezuelan opposition convoy as it traveled on its ‘Pilgrimage of Hope’.
+## Zelenskyy attends Ukraine’s Army Day in Kyiv
+Ukrainian President Volodymyr Zelenskyy attended Ukraine’s Army Day parade in Kyiv.
 
 ## RBI MPC raises repo rate by 50 bps to 6% in December policy
 Central bank raises FY27 GDP growth forecast to 7.5% but also revises inflation projection upwards to 5.3%; Governor Sanjay Malhotra flags broadening price pressures even as consumption and private investment remain resilient.
@@ -276,6 +285,12 @@ Rather than imposing spending caps too early, businesses are examining how AI us
 ## Two Watchdogs, One Blind Spot: How the NFRA–ICAI Turf War Threatens Audit Quality
 India’s audit oversight is caught between two regulators, conflicting mandates and prolonged litigation. But as NFRA and ICAI battle over powers, standards and accountability, the bigger question is whether audit quality is being lost in the regulatory tussle. Dr Ashok Haldia, former secretary of IC
 
+## RBI's general-purpose bonds for banks to be costlier, carry refinancing risks: Experts
+The Reserve Bank of India has introduced a fresh framework that enables banks to issue general-purpose bonds. This initiative seeks to create supplementary funding channels, mitigate dependence on bulk deposits, and improve banks' liability diversity. However, experts caution that market borrowing m
+
+## Do not see inflation as a worry, Govt, RBI working to address it: FM Nirmala Sitharaman
+Finance Minister Nirmala Sitharaman recently discussed strategies for managing inflation and fiscal plans at an event in Mumbai. The government is taking steps to ease import restrictions and streamline supply chains to combat rising inflation. Sitharaman remains optimistic about achieving revenue t
+
 ## SEBI's revised closing-auction rules to reshape F&O trading from Dec 7
 India's futures and options (F&O) traders will need to recalibrate their trading and hedging strategies from December 7 as the Securities and Exchange Board of India (SEBI) implements a revised Closing Auction Session (CAS) framework that changes how expiring stock and index derivatives contracts ar
 
@@ -293,10 +308,4 @@ In response to ongoing inflation worries, the Reserve Bank of India has raised t
 
 ## RBI eases corporate debt access for FPIs, allows NRIs and OCIs to invest without limits
 The move is aimed at facilitating wider foreign participation in India's debt markets and improving ease of investment for overseas investors, RBI Governor Sanjay Malhotra said while announcing the measures in the December monetary policy review.
-
-## RBI projects inflation at 5.3% for FY27, sees price pressures staying near 6% over next three quarters
-Headline inflation has exceeded the upper tolerance level of 6 per cent for the first time in two years, with price pressures becoming more entrenched and broad-based.
-
-## RBI's first outsized rate hike in 4 years drags Indian bonds lower
-Indian government bonds fell after the RBI delivered a larger-than-expected 50-basis-point repo rate hike to 6%, triggering a sharp rise in bond yields and overnight index swap rates. The central bank also signalled that further increases remain possible, leaving investors uncertain about the scale 
 
