@@ -1,148 +1,139 @@
 # AION Intelligence
 
-## Eisenkot says he has succeeded in forming an Israeli government to topple Netanyahu
-Former military chief’s plan to be put to a Knesset vote in move that could herald end of current prime minister’s long tenure as leader
+## Democrats extend olive branch to Europe after midterms victory
+Also in this newsletter: New plans to shape Europe’s circular economy
 
-## Crashed US F-16 was mistakenly shot down by American aircraft
-Military says pilot is in good condition after friendly fire incident over Strait of Hormuz
+## Wall Street begins 23-hour trading
+Start of US stock exchange activity moves up to Asia morning
 
-## Brazil’s Supreme Court clears path for possible cut to Bolsonaro’s sentence
-Justices affirm coup-related law that could shave years off prison terms of former president and his supporters
+## Cyber attack derails Japan’s biggest IPO this year
+Bain-backed WHI Holdings cancels $752mn listing to respond to breach
 
-## Washington the focus with Fed rate decision and shutdown threat
-US government shutdown threat, Nobel Prizes awarded, GDP updates
+## FirstFT: Israel’s Eisenkot says he can form government
+Also in today’s newsletter: Fed rate rises expected and the cost of money
 
-## Houthi drone attack hits Al Faisaliah Tower in Riyadh’s central business district
-Weapon fired by Iran-backed group strikes first skyscraper built in Saudi Arabian capital
+## Will Burnham’s education reforms help or hinder pupils in England?
+Premier wants to raise attainment but some fear his tilt towards vocational GCSEs could lower standards
 
-## Le Pen seeks alliance with Meloni to give ‘new direction’ to EU
-Far-right French presidential frontrunner and Italian premier aim to find common ground amid a rising conservative tide
+## The case for collective defined contribution pension schemes
+Defined benefit schemes died because they required employers to bear all risks — but individuals should not shoulder them alone either
 
-## Senate Democratic leader Schumer to step down in 2028
-New York politician has served 45 years in Congress and will lead party during Donald Trump’s last two years as president
+## Economists expect back-to-back rate hikes from Fed, FT poll shows
+Rate-setters are likely to look beyond stock market volatility to persistently high inflation when they meet this week
 
-## Burnham prepares to defend bill that aligns some British laws with the EU
-Tory leader Kemi Badenoch and Reform UK’s Nigel Farage will both oppose the prime minister’s ‘blank cheque’ legislation
+## EU capitals in ‘messy’ talks to clinch deal on cars and carbon
+Paris, Berlin and Rome trade concessions over combustion engines, biofuels and CO₂ costs in a crunch week for European industrial policy
 
-## Six things we learnt from the Man City ruling
-The dossier says that a wide circle of executives knew about the ‘disguised funding’ scheme even as the club kept auditors in the dark
+## US private equity group Clearlake to sell stake to Hunter Point Capital
+PE firm foregoes IPO and will instead raise cash from private investors for acquisitions and new funds
 
-## Man City leaders rebuked in full misconduct ruling
-Independent commission says club’s chair ‘sanctioned and approved’ scheme to disguise owner funding as sponsorship revenue
+## HBO owner signs production deal with France’s Mediawan in European push
+Skydance will buy new television shows from the production company behind Apple TV’s Slow Horses and Netflix’s The Body
 
-## StanChart suffers digital outage while upgrading security systems
-Bank suspended internet and mobile banking in countries across Asia and Africa
+## UK will finally scrap paper shares next year in digital transformation
+Regulators will lay out a timeline for introducing rules over the next two to three years to support the digitisation of markets
 
-## David Ellison’s prized Warner Bros is having a bad year at the box office
-Studio at the centre of $111bn Hollywood takeover has produced a series of expensive flops
+## How Blackstone became Big Pharma’s banker
+Companies from Pfizer to Johnson & Johnson are turning to private capital to help shoulder the cost of clinical development
 
-## US gas giant says reforms could spark pipeline blitz to meet rising demand
-EQT chief executive says Trump’s decision to block offshore wind farms was a catalyst for landmark US permitting deal
+## Greg Brockman: OpenAI’s leader-in-waiting
+The pragmatic engineer has stepped out of Sam Altman’s shadow and is tasked with bringing discipline and focus before IPO
 
-## A Wall Street flame-thrower learns the art of diplomacy
-Tom Lauria made a career out of blowing up deals. Now two telecom tycoons need the star bankruptcy lawyer to make them
+## Ashok Leyland announces price increase across its MHCV and LCV range effective January 2027
+“The price revision is a calibrated response to rising commodity prices and increasing input costs,” says CMO Kumar
 
-## At least 8 hostages killed in attack on Pakistan’s Reko Diq mine
-Australian and two South Africans among fatalities at project part-owned by Canada’s Barrick
+## India's cotton imports set to hit record as El Niño slashes output
+India's cotton imports in the 2026/27 marketing ‌year, ⁠which began on October 1, are likely to rise 32% ⁠from a year earlier to a record 9.5 million tonnes
 
-## ‘Buying a fire extinguisher from the arsonists’: Bankers fume about Big Tech’s AI risk
-Frustration mounts over the cost of protecting the world’s financial systems from cyber attacks
+## Sensex today | Stock Market Live Updates: Sensex rises 240 pts to 84,038.84; Nifty up 80 pts; IT stocks lead gainers
+Sensex, Nifty, Share Prices Live: Benchmarks gain about 0.30% in early trade; investors track RBI rate hike impact; new market timings from today
 
-## A restless dreamer
-The story of N J Yasaswy, visionary educator and institution builder
+## Wall Street’s new 23-hour trading day gets underway in Asia
+Technology stocks, particularly those tied to artificial intelligence, drew the strongest interest early in the session
 
-## Editorial. Fading lustre
-Worries about stress in gold loans are well-founded
+## Taiwan mulls tighter chip export controls amid US efforts to curb shipments to China
+Taiwan has strong links with US technology companies and produce advanced chips and Artificial Intelligence (AI) servers
 
-## Kaku Nakhate: The dealmaker who found comfort in saas-bahu serials and Candy Crush
-Nakhate’s greatest legacy may not be the transactions she advised on but may be the people she inspired, the relationships she built
+## ONGC gets new Chairman as Arun Kumar Singh’s tenure ends
+ONGC shares traded at ₹223.09 on the NSE at 10.49 am, up 0.43% from the previous close of ₹222.13
 
-## Unravelling the microcredit paradox
-A hard-hitting examination of how microcredit operates on the ground
+## UN raises 2027 aid appeal to $37 billion as Ebola, El Niño fuel needs
+In 2027, the OCHA aims to help 13 million more people or ‌148 million across 41 countries
 
-## Ather sees global electric two-wheeler opportunity as Japan weighs transition
-Ather Energy says India’s established manufacturing ecosystem and growing domestic electric two-wheeler market could give it and other local players an advantage in this transition
+## Nvidia’s Huang to confront more questions as scandal deepens
+Huang will head back to Washington for more questions on his role in a widening scandal that threatens to undermine his and his company’s leadership of the artificial intelligence industry — a scandal that some lawmakers say could lead to him being prosecuted
 
-## Below the line
+## New stock market rules: CAS timings, F&O settlement and more; what investors need to know
+Starting December 7, new stock market regulations will be implemented, modifying auction closing times and trading hours. The closing auction for qualifying stocks will now last just 10 minutes, while the overall trading for most futures and options contracts extends to 3:45 pm. Additionally, this u
+
+## Rs 58 crore lost to cyber breaches! Razorpay's IPO papers reveal red flags
+Razorpay reported losses of nearly Rs 58 crore from two significant cyber breaches that occurred previously. The Reserve Bank of India raised compliance concerns regarding KYC checks and merchant onboarding practices. A security breach at Razorpay's Malaysian subsidiary resulted in unauthorized fund
+
+## Global stocks turn cautious as AI fears grow; Fed rate decision and Nvidia filing in focus
+Asian markets are experiencing a downward trend amid rising concerns about the stability of the AI sector and its potential impact on investors. Nvidia is under scrutiny as it prepares for its 10-Q filing and a critical testimony before Congress. Meanwhile, central banks, including the Federal Reser
+
+## Union Bank, IDFC First eye cheaper dollar funding as RBI hedging facility nears expiry
+Union Bank of India and IDFC First Bank are preparing to capitalize on lower borrowing costs in the US dollar bond market. Both banks plan to issue different types of debt as the Reserve Bank of India's discounted hedging facility ends on December 31. Union Bank aims for a bond sale size of $500 mil
+
+## Stock market today: BSE Sensex trades flat, NSE Nifty50 remains above 25,700
 
 
-## Remembering Kaku Nakhate: A Leader, Mentor and Friend
-Over the three decades I knew her, she routinely put in 12-14-hour days, and her attention to detail was remarkable
+## Brent, WTI crude rise as traders weigh supply recovery against Middle East risks
+Oil prices saw a slight upward trend despite ongoing concerns regarding the US economy and the gradual improvement in oil supplies. Brent crude prices climbed to $91.96, while WTI crude reached $83.42 amid rising job losses in the US. The International Energy Agency forecasts a global surplus in oil
 
-## Front-loaded rate hike could hurt retail borrowers
-Monetary policy action should support sustainable economic growth
+## GTA 6 frenzy gets India Inc into the game
+The recent release of Grand Theft Auto 6 has created significant excitement among consumers and brands in India. Companies like Nestlé and Swiggy actively joined the conversation through social media and campaigns. The gaming phenomenon attracted attention from high-profile figures, including politi
 
-## ‘We need a giant cut’: Trump steps up pressure on Federal Reserve over interest rates
-Donald Trump has criticized the Federal Reserve's current interest rate policy and called for a significant rate reduction. He claims that higher rates are hindering economic growth and negatively impacting the housing market. Trump suggests that lower borrowing costs could substantially boost the U
+## ‘Our strategy is to maximise Sanofi’s India growth story’
+Sanofi India aims to maximize growth through local manufacturing and expanding access to innovative products. The company plans to introduce new therapies, including a high-dose version of Soliqua next year. Its diabetes portfolio is experiencing steady growth, particularly in the public sector. Add
 
-## Bullion watch: Gold, silver prices face fresh volatility ahead of US Fed policy decision
-Gold and silver prices are expected to experience fluctuations as investors closely monitor the Federal Reserve's imminent policy decisions. Key economic indicators such as US non-farm payroll data and international inflation rates will shape market sentiment. Furthermore, energy market trends and t
+## Andhra Pradesh assembly’s special session to ratify delimitation bill begins
+Chief Minister N Chandrababu Naidu recalled the journey towards 33% reservation for women in legislative bodies
 
-## Rice stocks, El Niño risks: How Centre plans to keep food prices in check
-In response to surging food inflation and looming crop uncertainties, the Indian government has escalated its rice supply. With substantial wheat and rice stocks surpassing essential levels, market interventions can be made if necessary. The Reserve Bank of India has not only raised interest rates b
+## Aspiring actor held in arms’ trafficking case; Mumbai Crime Branch probes suspected Pak links
+The Crime Branch seized four imported pistols manufactured in the United States, Turkey and Australia, along with magazines and nine live rounds
 
-## Former BofA India CEO Kaku Nakhate dies at 60; FM Sitharaman pays tribute
-Kaku Nakhate, a 60-year-old banking icon, passed away in Mumbai, leaving behind a remarkable legacy. Over her 15-year tenure as CEO of Bank of America India, her strategic vision shaped the bank's success. Prior to her role at BofA, she excelled at DSP Merrill Lynch and JP Morgan. Finance Minister N
+## Mamata Banerjee seeks to join legal battle in Supreme Court over CEC appointment law
+Banerjee said ECI’s mandate extends well beyond the mechanical or administrative conduct of elections and have a direct bearing on India’s democratic fabric
 
-## Freelance income can mean extra tax: How to claim expenses and avoid penalties
-The moment you earn outside a traditional payroll, the tax system stops viewing you purely as a wage earner and starts treating you like an independent business. Reporting that income correctly is not about finding aggressive loopholes.
+## 4 insurgents, 3 drug peddlers including Myanmar national arrested across Manipur
+Four cadres belonging to the Kangleipak Communist Party (KCP-Apunba) and the People’s Revolutionary Party of Kangleipak were apprehended from Thoubal, Bishnupur, and Imphal East
 
-## India-US trade pact: Goyal sees early deal, says recent talks with US team went well
-India's commerce minister Piyush Goyal expressed confidence in finalizing the first part of a trade agreement with the US. Recent discussions between Indian and US officials were described as positive and constructive. Goyal also mentioned ongoing negotiations for a free trade agreement with Canada,
+## India Biennale 2026: Venues, exhibitions, ticket prices and everything you need to know
+Running through March 21, 2027, it features traditional and digital art, performances, walks, screenings and talks under four themes.
 
-## Crude oil outlook: Supply glut may keep prices low despite rising Middle East tensions
-Crude oil prices are poised for a bearish trend next week, driven by expectations of a global surplus. The escalating geopolitical tensions around the Strait of Hormuz contribute to the market's instability. Nevertheless, analysts indicate that an uptick in supply could further depress prices. Eyes 
+## Two including bank staffer arrested for ₹13 payment link scam that drained ₹10 Lakh
+After months of searching without finding leads, police traced a ₹2 lakh transfer last month to a Common Service Centre wallet.
 
-## NSE trading rules change from December 7: What stock market investors and F&O traders need to know
-The National Stock Exchange is making significant modifications to its trading schedules, set to take effect on December 7, 2026. The closing auction session will now be reduced to just 10 minutes instead of 20. Additionally, trading for expiring index derivatives will conclude earlier at 3:30 pm, w
+## Keralam registers 70 cases under 'Operation Soundarya' against fake cosmetics: Muraleedharan
+Keralam registers 70 cases under 'Operation Soundarya' against fake cosmetics: Muraleedharan
 
-## Indian Youth Congress raises concerns over Meta's content moderation, demands transparency and neutrality
-In a post on X, IYC national in-charge Manish Sharma demanded greater transparency and neutrality from the platform.
+## Telangana issues alert over suspected Nipah cases in two villages
+Samples collected from the deceased have reportedly been sent to Pune, Maharashtra, for laboratory examination to establish the cause of the infections
 
-## Lalu makes sudden appearance at RJD legislature party meeting, hints at harsh action against MPs
-A senior party leader present at the meeting quoted Lalu as saying he would not allow his decades-long legacy of opposing the BJP and RSS to be compromised.
+## China to showcase progress on its C919, C929 models at Zhuhai air show
+China’s leading civilian aircraft manufacturer will parade its marquee products, including the C919 jet and its widebody sibling the C929 – which is currently under development – at an air show in Zhuhai this week, an event that will also bring together its archrivals Boeing and Airbus. Held in the 
 
-## Recover victims’ stolen money, not just catch cybercriminals: PM Modi to police chiefs
-PM Modi addressed the 61st All India Conference of Directors General and Inspectors General of Police in Tirupati, Andhra Pradesh on Sunday.
+## Why Legacy Planning Should Begin Now, Not Later
+[The content of this article has been produced by our advertising partner.] Success can bring opportunities, but it also brings responsibilities. Supporting family members, planning for education and deciding how assets should be administered over time can become increasingly complex, particularly f
 
-## 41 dead in Odisha hooch tragedy; probe points to organised illicit liquor syndicate
-Health department sources said that 146 patients are currently undergoing treatment at different Odisha hospitals.
+## One Causeway Bay brings offices, dining and lifestyle together on the harbourfront
+Getting employees into the office and making them glad they came require different approaches to management. In a 2025 report by Crown Workspace on working arrangements, 75 per cent of Hong Kong office workers surveyed said they commuted to an office every day – the highest proportion among the six 
 
-## J&K CM Omar Abdullah calls ill-equipped drivers 'idiots' amid traffic woes in snow-covered Gulmarg; faces backlash
-In a post on X, Abdullah urged people who were not equipped to drive in snowy conditions to avoid travelling further towards the destination.
+## From trade to capital: UAE and China open a new chapter together
+For more than four decades, the relationship between the United Arab Emirates (UAE) and China has been measured largely in trade. In 2025, non-oil trade between the two countries passed the US$100 billion mark for the first time, rising 24.5 per cent to a record US$111.5 billion. China remains the U
 
-## Lalu Prasad writes to Om Birla seeking clarity on RJD MPs' votes on delimitation bills
-Lalu Prasad has sought clarification from Lok Sabha Speaker Om Birla after three RJD MPs reportedly voted for the delimitation-linked women's reservation bills.
+## NYSE and Nasdaq kick off Asian time-zone trading, adding pressure on Hong Kong
+Hong Kong investors may increase trading in US stocks after the New York Stock Exchange (NYSE) and Nasdaq begin offering 23-hour trading on Monday, adding pressure on the local bourse operator, according to brokers. From 9pm on Sunday in New York, or 10am on Monday in Hong Kong, Nasdaq and NYSE Arca
 
-## ‘We have a reshuffle in mind’: Maharashtra CM Fadnavis says move likely after completion of 2.5 years of Mahayuti govt
-Fadnavis indicated the possibility of changes in the ministerial team in the future.
+## Dumpling shop Yuen Kee Food opens 3% higher on Hong Kong debut
+Shares in Yuen Kee Food Group, the owner of restaurant chain Yuen Kee Dumpling, opened 3 per cent higher in their Hong Kong debut on Monday, buoyed by strong retail appetite for one of the few Chinese catering operators to list in the city this year. The stock climbed as much as 4.1 per cent in earl
 
-## India rejects Pakistan’s allegations over Reko Diq mine attack in Balochistan, slams ‘gimmick to point fingers’
-The Balochistan Liberation Front has claimed the attack on Reko Diq copper mining project operated by Barrick Mining Corporation and the Pakistan government.
+## Overseas expansion puts supply chain resilience, business agility and trust to the test
+[The content of this article has been produced by our advertising partner.]As technology and advanced manufacturing businesses diversify their overseas operations, they face growing complexity in production, supply chains and financial management. Against this backdrop, DBS Hong Kong and Ernst & You
 
-## Can Hong Kong’s student housing boom keep growing as supply starts to build?
-Rents for student housing in Hong Kong have outpaced those in major global markets such as London and Sydney, with annual growth hitting 9 per cent, as the sector emerges as an increasingly lucrative segment for investors, according to a new report. By contrast, student housing rents rose just 1.5 p
-
-## Betting on the Long Game
-For more than a decade, Sebastian Paredes has steered one of Asia’s most closely watched banking franchises through repeated shocks: the global financial crisis, China’s property downturn, Covid-19 and rising geopolitical tension. Over that period, DBS Hong Kong’s total income and net profit have ne
-
-## Can Hong Kong’s industrial owners avoid losses as property values keep falling?
-Prices in Hong Kong’s industrial building market continue to slide, with a string of recent transactions completed at steep losses or depressed levels as owners struggle to defend valuations. The 293,000 square foot (27,221 square metre) Cargo Consolidation Complex at 43 Container Port Road in Kwai 
-
-## Hong Kong hosts global pension forum to show MPF, which has gained worldwide recognition
-Hong Kong will host a two-day international forum this week with 1,000 attendees to showcase the Mandatory Provident Fund’s achievements, which will help promote the city as a wealth management and pension investment hub, according to industry players. Mandatory Provident Fund Schemes Authority (MPF
-
-## Amid live music, talk show boom in China, shopping centres attempt to cash in
-China’s real estate industry has received an unexpected boost from entertainment businesses like talk shows and pop concerts, with some operators chasing venues in prime locations to meet consumers’ rising demand for personal enrichment and culture. Performances by artists emerged as a key driver fo
-
-## EU battery passport rules raise costs, data security risks for Chinese makers: analysts
-Europe’s looming battery passport mandate could expose Chinese battery makers to data security risks and higher compliance costs, analysts say, adding pressure on an industry already grappling with overcapacity concerns. From February 18 next year, every individual battery in electric vehicles (EVs)
-
-## ‘Extreme panic’ over ‘code red’ in crypto sector as assets lose US$200b on NSA warning
-Cryptocurrency firms are scrambling to upgrade their systems in what some called one of the sector’s biggest tests to date, as looming AI threats to encryption wiped US$200 billion off digital assets. Industry executives have rushed to allay investor concerns that recent artificial intelligence adva
-
-## Retirement anxiety: China’s challenge grows as workers fear pensions won’t meet needs
-For Wang Xiaowu, a 60-year-old former property company manager in the central Chinese province of Anhui, retirement has brought more time to enjoy life – but also a lower-than-expected pension that has raised concerns about the future. Wang receives just over 4,600 yuan (US$690) a month, below the r
+## Does Tesla have to dispose of its Shanghai assembly amid merger talks with SpaceX?
+Speculation about the fate of Tesla’s Shanghai Gigafactory has resurfaced amid a potential merger between the carmaker and SpaceX as Elon Musk consolidates his business empire. Industry officials and analysts said chances were slim that the world’s richest man would close down or sell the assembly g
 
 ## Russia Cites Fake Phone Call to Nix European Role in Peace Talks
 Experts believe a conversation between Burnham and Macron was likely fabricated.
@@ -240,29 +231,44 @@ Statesmen's Forum: The Right Honourable Theresa May, MP, Home Secretary, United 
 ## Strategic Opportunities in the Indo-Asia-Pacific with Admiral Harry B. Harris
 Strategic Opportunities in the Indo-Asia-Pacific with Admiral Harry B. Harris Listing Summary Please join us for a discussion with Admiral Harry B. Harris, Commander, U.S. Pacific Command, on the Strategic Opportunities in the Indo-Asia-Pacific. Drupal Admin Tue, 01/26/2016 - 11:20 Featured Image Im
 
-## Qatar PM says Middle East security must come from within the region
-Sheikh Mohammed says restoring Palestinians' rights is key to regional stability and normalisation with Israel.
+## Malaysia sends more Myanmar nationals home in second repatriation round
+The move comes only weeks after the UN's top court found Myanmar guilty of genocide.
 
-## Qatar’s PM says ending violence against Palestinians is a priority
-Qatar’s Prime Minister said that Qatar ‘is going to support’ whoever Palestinians choose to govern them.
+## German court to deliver verdict in ‘White Tiger’ online child abuse case
+German-Iranian man, 22, is accused of committing 204 criminal offences online, including one murder.
 
-## The Gambia’s incumbent Barrow re-elected for third presidential term
-Results show Barrow wins 39 percent of the vote, defeating main opposition candidate Ousainou Darboe.
+## OpenAI CEO Sam Altman says humanity ‘on the eve of the singularity’
+Altman’s comments come after OpenAI and Anthropic disclosed weaknesses in some cryptography standards.
 
-## Five children killed as landslide buries family home in Ecuador
-Heavy rains linked to El Nino also caused flooding on Ecuador’s coast, where at least three people died.
+## Ecuador arrests former Chilean police major over dictatorship-era murders
+Ecuador’s interior minister says the retired Chilean police officer was wanted for murders committed 53 years ago.
 
-## Qatar’s PM praises Trump’s willingness to engage with adversaries
-Qatar’s Prime Minister praised US President Donald Trump’s willingness to engage with adversaries.
+## US admits F-16 shot down by ‘friendly fire’
+The US military has confirmed that an American aircraft accidentally shot down a US F-16.
 
-## Brazil Supreme Court backs law that could slash Bolsonaro’s prison sentence
-The Dosimetry Law could reduce add-on sentences for crimes against Brazil's democracy, despite Lula's opposition.
+## Hezbollah retreats from airport road on 6th night of Beirut protests
+Hezbollah supporters began withdrawing from Beirut’s main airport road after the group called for it to be reopened.
 
-## Eisenkot announces new government in Israel
-Israeli opposition leader and Yashar party chief Gadi Eisenkot has announced the formation of a new emergency government
+## Search for missing Malaysia Airlines Flight MH370 resumes
+Malaysia's Transport Ministry says the search will ⁠be conducted intermittently over a cumulative period of 60 days.
 
-## How Myanmar was finally held accountable for genocide
-Arsalan Suleman, counsel for The Gambia in the ICJ case against Myanmar, explains how the historic verdict came to be.
+## Death toll in central Nigeria village attacks rises to 98
+Community leader says more bodies have been discovered in different locations following the attacks.
+
+## SpiceJet auditor flags survival risks, questions viability of Rs 5,500 crore fundraise and revival plan
+Statutory auditor Kalyaniwalla & Mistry LLP issues disclaimer of opinion on FY26 standalone results, citing uncertainty over funding commitments, aircraft restoration and creditor settlements as the airline battles heavy losses and negative net worth.
+
+## Razorpay draft IPO papers list financial losses from cyber incidents, RBI flags on rule violations
+According to the draft papers submitted to market regulator Sebi, Razorpay has suffered losses of about Rs 58 crore in two different incidents of system breaches.
+
+## US NSA weighing restrictions on AI-powered cryptography work
+The potential rules include requiring US government-issued security clearances for sensitive cryptography work by people in the AI industry and steps to limit the ability of commercial AI users to find weaknesses in cryptographic algorithms, according to the sources, who spoke on condition of anonym
+
+## Crompton Greaves Consumer Electricals CFO Kaleeswaran Arunachalam resigns
+Crompton CFO Kaleeswaran Arunachalam resigns; Butterfly CFO V. A. Joseph to take interim charge
+
+## RBI's 50 bps rate hike may hit consumer demand, prompt companies to recalibrate capex, CFOs say
+In response to ongoing inflation worries, the Reserve Bank of India has raised the benchmark repo rate. CFOs from various industries note that increased borrowing expenses may hamstring consumer spending and stifle growth. Companies are expected to be more cautious with their capital investments. Th
 
 ## RBI MPC raises repo rate by 50 bps to 6% in December policy
 Central bank raises FY27 GDP growth forecast to 7.5% but also revises inflation projection upwards to 5.3%; Governor Sanjay Malhotra flags broadening price pressures even as consumption and private investment remain resilient.
@@ -270,23 +276,17 @@ Central bank raises FY27 GDP growth forecast to 7.5% but also revises inflation 
 ## India Inc's investment revival: From announcements to action
 The latest investment-announcement data suggest that corporate India may be responding. New investment announcements between April and November 2026 stood at Rs 39.08 lakh crore, compared with Rs 27 lakh crore during the corresponding period last year. The increase is substantial and points to a sha
 
-## Crompton Greaves Consumer Electricals CFO Kaleeswaran Arunachalam resigns
-Crompton CFO Kaleeswaran Arunachalam resigns; Butterfly CFO V. A. Joseph to take interim charge
-
 ## Not just Nvidia: Indian firms have turned to CFOs to steady businesses during crises
 Like Nvidia, in India, Fino Payments Bank, BharatPe and Spandana Sphoorty have also turned to their finance chiefs to maintain leadership continuity following the departure or disruption involving their chief executives.
 
-## India services PMI hits five month high in November on stronger orders, export recovery; hiring stalls
-Stronger domestic orders and recovering export demand lift services activity, while hiring remains unchanged after 10 months of job creation.
+## AEPC seeks policy support as RBI raises repo rate
+Following the RBI's recent rate increase, the Apparel Export Promotion Council has requested government assistance. They contend that rising borrowing costs pose significant challenges for apparel exporters, especially among micro, small, and medium-sized businesses. The council calls for more acces
 
-## India's investment momentum strengthens, but economists warn of second half slowdown
-Economists see private capital formation, manufacturing and exports supporting growth, but warn that inflation, agricultural weakness and tighter financial conditions could test the momentum in the second half.
+## How far will RBI go? Banks divided on future rate action
+RBI's recent repo rate increase has sparked divergent forecasts regarding future monetary policy adjustments. Economists predict terminal rates may range from 6% to 6.5% in upcoming months. While some banks foresee additional rate hikes, others advocate for a pause in further increases. Inflation pr
 
-## Trillion-token question: How firms are rethinking AI spending as costs rise
-Rather than imposing spending caps too early, businesses are examining how AI usage translates into measurable productivity gains while using model selection, automated controls and revised vendor contracts to contain costs, says McKinsey.
-
-## Two Watchdogs, One Blind Spot: How the NFRA–ICAI Turf War Threatens Audit Quality
-India’s audit oversight is caught between two regulators, conflicting mandates and prolonged litigation. But as NFRA and ICAI battle over powers, standards and accountability, the bigger question is whether audit quality is being lost in the regulatory tussle. Dr Ashok Haldia, former secretary of IC
+## India's foodgrain buffers may help cushion El Nino-driven inflation risks amid RBI rate hike
+India's comfortable wheat and rice stocks could provide the government room to contain food price pressures through market interventions if prolonged El Nino conditions disrupt agricultural production, even as the Reserve Bank of India (RBI) raised the policy repo rate by 50 basis points to 6 per ce
 
 ## RBI's general-purpose bonds for banks to be costlier, carry refinancing risks: Experts
 The Reserve Bank of India has introduced a fresh framework that enables banks to issue general-purpose bonds. This initiative seeks to create supplementary funding channels, mitigate dependence on bulk deposits, and improve banks' liability diversity. However, experts caution that market borrowing m
@@ -302,13 +302,4 @@ Sebi has updated its regulations on exit offers for dissenting unitholders invol
 
 ## SEBI Special Court takes cognizance against Avadhut Sathe Trading Academy, director over Rs 546 crore order non-compliance
 The Securities and Exchange Board of India (SEBI) has initiated prosecution against Avadhut Sathe Trading Academy Pvt. Ltd. and its director Avadhut Dinkar Sathe for allegedly failing to comply with its directions involving the impounding of over Rs 546 crore. The development marks a further step in
-
-## Bankers welcome RBI's general-purpose bond move to widen funding avenues
-The Reserve Bank of India has introduced a groundbreaking initiative permitting banks to issue general-purpose bonds. This strategic decision is designed to bolster funding options amid slow deposit growth. Bankers are optimistic, believing these measures will enhance financial accessibility and enc
-
-## RBI's 50 bps rate hike may hit consumer demand, prompt companies to recalibrate capex, CFOs say
-In response to ongoing inflation worries, the Reserve Bank of India has raised the benchmark repo rate. CFOs from various industries note that increased borrowing expenses may hamstring consumer spending and stifle growth. Companies are expected to be more cautious with their capital investments. Th
-
-## RBI eases corporate debt access for FPIs, allows NRIs and OCIs to invest without limits
-The move is aimed at facilitating wider foreign participation in India's debt markets and improving ease of investment for overseas investors, RBI Governor Sanjay Malhotra said while announcing the measures in the December monetary policy review.
 
