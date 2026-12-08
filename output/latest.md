@@ -1,61 +1,76 @@
 # AION Intelligence
 
-## FirstFT: Chinese smugglers reroute AI chips through Europe
-Also in today’s newsletter: Brexit overhaul support and clothing sector crisis
+## NSA says foreign actors are ‘actively targeting’ leading US AI companies
+Statement comes amid growing concerns over robustness of the technology that underpins cyber security
 
-## Australia arrests citizen over alleged spying for China
-Federal police say accountant will be charged with providing information to Ministry of State Security
+## America’s demographic turning point
+Negative net immigration threatens US labour supply, productivity and tax revenues
 
-## North America Innovative Lawyers
-The FT top 40 law firms, plus: law firm leaders look ahead after a brutal year. Also: how far and how fast will new law firm ownership formats go; is ‘build-your-own’ tech a potential source of revenue; and companies put Chapter 11 to novel use
+## Scotland sets out plans to ‘significantly limit’ new data centres
+Projects should be built on brownfield land and powered by clean energy, devolved government says
 
-## M&S to boost non-executive pay to help directors buy more shares
-Retailer’s move comes amid broader debate about boardroom remuneration
+## SEC charges brokers with fraud linked to alleged China ‘pump and dump’ schemes
+Move marks escalation of Wall Street regulator’s scrutiny of alleged market manipulation
 
-## Making a splash: Copenhagen’s new starchitect-designed ‘Water Culture House’
-A rooftop soak with harbour views costs less than a coffee at KAI, a striking new public swimming pool and waterfront landmark by Kengo Kuma & Associates
+## Churchill portrait thief seeks leniency from Canadian court
+‘The Roaring Lion’ was stolen from an Ottawa hotel in 2022
 
-## Who killed the teen Saturday job?
-Casual work in shops and cafés isn’t glamorous, but it has a powerfully positive effect on young people’s prospects
+## US stock rebound fizzles as Nvidia falls further
+Modest Wall Street moves follow latest bout of volatility for AI trade
 
-## EU clothes industry faces ‘silent crisis’ as Chinese imports flood the market
-Industry group Euratex claims high US tariffs have diverted cheap China-made products from America to Europe
+## Germany elects first far-right state premier since second world war
+Alternative for Germany leader Ulrich Siegmund voted to run eastern state of Saxony-Anhalt
 
-## Elon Musk’s $3.6tn merger maths collapses
-Tesla and SpaceX have ended talks on a tie-up after failing to agree terms including a valuation
+## US announces final rules opening up retirement funds to private equity
+Trump administration hands key victory to private capital industry, though rules fall short of sector’s initial hopes
 
-## Europe’s corporate borrowers are leaning back into leverage
-The region’s CEOs are finally starting to regain their nerve
+## US indictment links Megaspeed’s alleged Nvidia chip smuggling to Super Micro executive
+Justice department accuses a Chinese businessman of conspiring to ship advanced AI chips in violation of US export rules
 
-## Practice of law: case studies
-Examples of the most innovative work and legal services for clients in North America
+## Macron launches plan for Europe’s biggest nuclear revival
+France to build eight extra reactors in coming decades in addition to six already under way
 
-## The book industry is riven with Pangram angst
-Controversies arising from the use of an AI detection tool are spreading across social media
+## Insurers’ clever dealings put US watchdogs on guard
+There are signs that regulators, under growing pressure to grapple with complex financial engineering, are taking a harder line
 
-## SEBI partners with WhatsApp on scam alerts
-The tie-up comes amid a ‌rise ⁠in online financial frauds in India, ⁠with scams spreading across apps and social media
+## RBI eases NRI rules for investing in debt instruments
+In Schedule 1B, governing NRIs and OCIs investing in Indian markets, the old regulation was unclear on funding payments
 
-## Sensex today | Stock Market Live: Sensex off day's high, up 350 pts, Nifty holds 26,000; Titan, Infy lead gainers
-Sensex, Nifty, Share Prices Live: Benchmark indices rose after a flat opening on Tuesday morning, with information technology (IT) stocks among the top losers a day after leading a market rally, as investors awaited the US Federal Reserve's policy decision
+## Dividend from CPSEs below 50% of Budget estimates in current FY27 till date
+The government has collected just over ₹36,000 crore against the ₹75,000 crore budget estimate, with lower-than-expected CPSE profitability weighing on payouts.
 
-## Vietnam eyes 2 million Indian visitors by 2030 amid rising air connectivity: Ambassador Trinh Minh Manh
-Seeks greater co-operation in defence and new technologies
+## Household inflation expectations for next three months rise to 10%, RBI survey shows
+The November’s three-month reading is the highest since July 2023, up from 9.9% in September, according to the RBI’s Household Inflation Expectations Survey.
 
-## Nilgiris tea manufacturers face mounting financial stress as auction prices fall
-In the latest auction, of the approximately 23 lakh kg of leaf tea offered, only around 11 lakh kg were sold with half the quantity on sale in the dust category going unsold
+## Most Indian kharif crops’ prices rule above MSPs at mandis in November due to lower output
+Rice prices, currently on the higher side for the past several weeks, may not come down as average paddy (common) variety gets sold at over ₹3,000/quintal
 
-## Delhi breathes with clear skies, 'moderate' AQI of 129; minimum temperature dips to 9.2 deg C
-The maximum temperature on Tuesday is expected to stand at 24 degrees with a forecast of mainly clear skies
+## Demat account additions fall 23.6% in November despite market rally
+Groww sustains dominance, adds 96,000 clients, taking its total to approximately 1.38 crore
 
-## Gold subdued as markets await US Fed decision
-Traders price in 95% chance ​of 25-bp Fed hike on Wednesday
+## TMC Transformers & Integris Medtech IPOs see strong subscription, Travelstack Tech booked 96%
+All three stocks are scheduled to list on the stock exchanges on December 11.
 
-## Godrej Properties books ₹2,300 crore on launch day of Bandra Bay project
-The project is jointly developed with RC Group
+## Godrej Consumer names Jubilant FoodWorks finance boss as CFO
+Hegde will succeed Vishal Kedia, who has filled the role since interim CEO Aasif Malbari was appointed in August
 
-## Britain will ban children under 16 from social media platforms from May
-Officials pledged to impose additional measures in coming months, including overnight curfews and restrictions on children livestreaming videos of themselves.
+## SEBI, Meta launch WhatsApp scam alerts to flag suspicious investment messages
+The optional feature will warn users about potentially fraudulent messages from unknown numbers, as the regulator steps up efforts to curb investment scams on social media
+
+## RBI is bringing home gold reserves but not buying more: What explains the change?
+In 2015, India had over 550 tonnes of gold reserves. Ten years later by 2025-end it had risen to 880.34 tonnes. That’s a 58% rise in 10 years. But in the last two years, particularly in 2026, the number has stabilised, with almost negligible increase in 2026. India’s move to in effect stop adding to
+
+## Longer stock market hours could cost you money: The risks of 23-hour stock trading in India
+Nasdaq has made the move to longer trading hours, igniting debates about whether Indian markets should follow suit. Presently, trading in India occurs between 9:15 AM and 3:30 PM. Experts raise valid concerns regarding the potential risks and necessity of extending these hours as liquidity and inves
+
+## Scotch whisky imports: GTRI welcomes provisional duty relief under India-UK trade pact
+
+
+## Indians back to buying fresh gold as prices crash; old jewellery exchanges half
+According to IBJA, transactions involving the exchange of old jewellery for cash or new ornaments dropped to 12.5 tonnes in November. This was significantly lower than the monthly average of nearly 25 tonnes recorded between January and October, when gold prices were touching successive record highs
+
+## India weighs tax breaks for foreign investors in corporate bonds
+
 
 ## Gold price prediction today: Should you buy gold on dips? Check December 8, 2026 outlook
 Gold price prediction today: Spot gold extended last week’s sharp rally at the start of the week before losing its altitude as traders remain cautious ahead of the Fed’s monetary policy decision. The metal, buoyed by a weaker-than-expected US monthly jobs report rose to $3823 in the overnight sessio
@@ -66,44 +81,44 @@ Six Vande Bharat Sleeper services have been introduced so far, connecting Howrah
 ## Which are the top 5 stocks to buy on December 8, 2026?
 Stock market recommendations: JSW Steel, Naukri, Hindustan Petroleum Corp, Indian Bank, and Wipro are the top stocks to buy today on December 8, 2026 as picked by Somil Mehta, Head of Retail Research, Mirae Asset ShareKhan.
 
-## 20 years after initial idea, India to get its first Rs 10, Rs 20 plastic notes in 2027
-Polymer banknotes could help India address persistent challenges associated with paper currency: frequent wear and tear, counterfeiting and the expense of replacing damaged notes. Their longer lifespan, built-in security features and potential environmental advantages make them an alternative worth 
+## 'Khisiyani billi khamba noche': Foreign Secy Misri's sharp retort to ex-Pak envoy over G20 exclusion
+Responding to questions on Pakistan's exclusion from G20 Summit in US, Misri clarified that India had no role in determining the list of invitees.
 
-## SpaceX, Tesla call off merger talks after valuation clash
-Tesla Inc and SpaceX discontinued merger discussions after failing to reach an agreement on valuation and terms. This decision led to the dissolution of special committees that were formed to explore the merger. Following the announcement, Tesla's shares fell by 12% while SpaceX shares dropped by 2.
+## Indian-origin dentist found guilty of murdering wife at their home in England's West Midlands
+Police said he assaulted her in the living room, dragged her to the cellar and inflicted the fatal wounds; he will be sentenced in March.
 
-## Tata Sons eyes stake sale by group firms for IPO
-Tata Sons is planning an initial public offering with contributions from several Tata Group companies. Discussions are ongoing regarding the sale of shares by these companies and the Shapoorji Pallonji Group. The IPO could be one of India’s largest, potentially rivaling Jio Platforms in proceeds. As
+## India, US made 'further progress' in negotiations for bilateral trade agreement, says foreign secretary Vikram Misri
+Misri indicated at a media briefing that the two sides are looking to conclude negotiations on key issues.
 
-## Volatility up as revamped CAS takes effect
-On the first day of the revamped CAS process, both sensex and Nifty experienced substantial increases. Sensex closed 681 points higher while Nifty rose by 222 points in the trading session. The Securities and Exchange Board of India announced the revised CAS framework earlier in October. Market anal
+## Hotels, clubs, restaurants may stay open till 3 am on 12 days a year: Delhi excise policy
+The policy approved by the Cabinet led by Rekha Gupta aims to cut licensing overlaps and give hospitality businesses more flexibility, officials said.
 
-## Fortis to acquire Gleneagles in Rs 2,182 crore deal
-Fortis Healthcare plans to acquire a 99.2% stake in Gleneagles Healthcare India for Rs 2,182 crore. This acquisition will enhance Fortis’ presence in Hyderabad and Chennai, while also expanding their operational capabilities. IHH, the largest stakeholder of Fortis, will infuse an additional Rs 2,000
+## UP teen swallows keypad phone after mother catches her on call with boyfriend; surgeons remove it
+A teenage girl in Gorakhpur allegedly swallowed a keypad phone when her mother walked in during a call with her boyfriend; doctors removed it in surgery.
 
-## Tamil Nadu seeks NSG's help to trace missing tiger that escaped zoo near Chennai
-The tiger, designated GFD-22/T37, is linked to the deaths of two men in Gudalur near the Nilgiris, before it was captured and shifted to the zoo in September.
+## NIA court declares 26/11 accused Hafiz Saeed an absconder, directs proclamation in Pak newspapers
+The proclamation also names Abdur Rehman Hashim Syed alias Major Abdur Rehman Hashim, Major Iqbal, Major Sameer Ali and Ilyas Kashmiri.
 
-## UN Water Conference: Why it matters for India amid El Niño threat and COP31 deadlock
-The conference aims to accelerate progress on SDG 6, which seeks to ensure access to water and sanitation for all
+## No smoke, lights or rooftop movement during Beating Retreat rehearsals: MHA
+CPWD must lower flags on North and South Blocks and Parliament House with the Vijay Chowk flag when the Retreat is sounded on January 27, 28 and 29.
 
-## ‘Cyclone Kaani’ update: Deep depression strengthens, storm likely to form tomorrow
-Amid the developing weather system, the Indian High Commission in Colombo has issued an advisory for Indian nationals.
+## Palaniswami strips SP Velumani, Natham Viswanathan of key party posts
+Viswanathan is a sitting MLA for the Natham constituency in Dindigul district, while SP Velumani is a legislator for the Thondamuthur constituency in Coimbatore district
 
-## India joins 'Group of Friends for Freedom of Navigation' launched at UN; Bahrain, Greece to co-chair
-The establishment of the Group was announced in the 'Manama Declaration' on freedom of navigation issued earlier in the day.
+## Spending arms race: China’s US$5tr industrial push spurs US, global rivals to ‘run faster’
+China is fuelling a global “industrial policy spending arms race” as its outlays to bolster industrial development continue to outpace those of every other economy, reaching as much as US$5 trillion between 2019 and 2024, or five times the US total over the same period, according to a new report. Fa
 
-## HT morning brief Dec 8: Escaped Chennai tiger spotted on road, schools shut; Pakistan's airstrike kills 3 in Afghanistan
-Authorities issued an alert after a tiger escaped near Chennai, while Pakistani airstrikes in Afghanistan killed three security personnel.
+## Hong Kong’s mid-sized developers have weathered worst of slump, FEC says
+Hong Kong’s mid-sized property developers are seeing signs of stabilisation, though high interest rates and slower home sales continue to weigh on their finances, according to David Chiu, chairman of Far East Consortium International. “I personally think Hong Kong’s residential market has stabilised
 
-## SC pulls up Indore, Surat development departments, civic bodies over spate of stray dog attacks
-The court issued notices to officials seeking explanations as to why they should not face action for contempt of court
+## Hong Kong fourth-most competitive financial hub as gap with Singapore narrows: NYU study
+Hong Kong is now the world’s fourth-most competitive financial centre, ahead of Tokyo, and has more than halved its gap with third-placed Singapore, helped by stronger equity trading, regulatory innovation and a rebound in initial public offerings, according to a new study. New York, London and Sing
 
-## 3 killed as ambulance rams trailer on Agra-Lucknow Expressway: Police
-The police said a detailed probe is underway but preliminary information suggested the ambulance driver may have dozed off while driving.
+## China-built C909 jet to make Australian debut with new Darwin-Bali route
+Indonesian airline TransNusa is set to launch flights between Bali and Australia using the China-built C909 regional jet, potentially marking a milestone in the aircraft’s international expansion with its debut in the Australian market. The direct route would connect the Indonesian resort island wit
 
-## Karnataka to introduce twin bills on state flag, anthem and cultural protections
-The cabinet cleared the bills to regulate use of the state flag, emblem and anthem, and to establish legal protections for cultural figures, monuments and heritage symbols on Monday
+## China needs more self-employed workers saving for retirement, global forum told
+Mainland China and other markets need to encourage workers to contribute more to pension systems voluntarily as populations age and working arrangements change, according to panel speakers at a global pension forum. Tax incentives, easy account opening, stable investment returns and sound regulation
 
 ## Wealth hub bet: Citi bolsters team as Hong Kong, mainland China rich ranks grow
 Citigroup’s wealth business has promoted two Hong Kong-based executives to managing director as the US bank seeks to deepen its local footprint amid ongoing wealth creation in the city and mainland China. Dana Chen, a business executive head of Citi Private Bank in Asia-Pacific, and Voon Hsien Lee, 
@@ -114,20 +129,14 @@ China’s top billionaires are increasingly focusing their philanthropic attenti
 ## Hong Kong picks firms to invest US$638m from New CIES cash-for-residency scheme
 Hong Kong selected 11 asset managers to invest at least HK$5 billion (US$638.2 million) of capital collected under the government’s enhanced cash-for-residency programme, with the aim of supporting the city’s development and sharpening its ability to compete with other global metropolises. The 11 su
 
-## Hong Kong, Japan eyed for investment options as global firms diversify away from US assets
-Global financial executives are looking increasingly beyond US assets for investment opportunities, picking Hong Kong, Japan and emerging markets as attractive destinations amid mounting concerns over government debt, stretched valuations and market volatility. Speaking at a panel discussion at Abu 
+## Beware a Frozen Water War
+Hormuz augurs a new era of enduring and destructive stalemates at sea.
 
-## Hefei Kuxin Microelectronics share price climbs in best first-day performance this quarter
-Shares of Hefei Kuxin Microelectronics, a Chinese chip designer backed by semiconductor giant GigaDevice Semiconductor, more than doubled in their Hong Kong trading debut on Tuesday, marking the best first-day performance for a Hong Kong listing this quarter, after raising HK$450 million (US$57.44 m
+## Israel Is Settling on Qatar as Its New Enemy
+As a new government takes office in Israel, its relationship with Doha remains on a downward trajectory.
 
-## Bizarre drama in China’s brokerage ‘Oscars’ as firms demand not to win awards
-Once regarded as China’s “Oscars of the brokerage industry”, the New Fortune Best Analyst Awards have been hit by a major scandal this year as a string of firms have demanded to be removed from the list of winners. In the past, the release of the awards list would spark much excitement and lively de
-
-## How Xiaomi International Internet helps partners measure and sustain growth with UMIADS
-[The content of this article has been produced by our advertising partner.] At the Xiaomi Internet Partner Conference in Phuket on 3 December, Qiang Song presented Xiaomi Internet's global commercial brand UMIADS. Song, General Manager of Xiaomi's International Internet Business Department, describe
-
-## China’s tax crackdown could weigh on Hong Kong stock market in 2027: Morgan Stanley
-China’s fiscally stretched local governments are expected to strengthen their tax enforcement efforts next year, which could create further headwinds for Hong Kong’s stock market, according to Morgan Stanley. Levies from companies and high-net-worth individuals would be a key source of funds for Chi
+## India’s Great Trade Pivot
+Breaking with decades of economic nationalism, New Delhi turns to the West for growth and modernization.
 
 ## Israel’s Eisenkot Is Close to Forming a Coalition Government
 But even one defection could stop the opposition leader from unseating Netanyahu.
@@ -144,38 +153,32 @@ Its wars with Israel have devastated their communities.
 ## How Liberal Is the Liberal International Order?
 Countries like India openly critiqued U.S. hypocrisy long before it was in vogue—and proved that only a liberal order could accommodate such debate.
 
-## To Filibuster Reform or Not to Filibuster Reform
-The process didn’t emerge until the 19th century and has been altered many times since then.
+## British High Court Demands Answers on the Abdukadyr Fortune
+The properties owned by the Abdukadyr family in the U.K. are at one end of a story that stretches deep into Central Asia.
 
-## Russia Cites Fake Phone Call to Nix European Role in Peace Talks
-Experts believe a conversation between Burnham and Macron was likely fabricated.
+## The Price of Protest in Pakistan-Administered Kashmir
+The protests began with the price of flour. Now 104 people are dead.
 
-## A ‘Black Mirror’-Inspired Book for the Age of Runaway AI
-Plus, an “imaginary memoir” by the godfather of Arabic hip-hop.
+## Can Pakistan and Russia Turn Political Goodwill Into an Economic Partnership?
+Despite regular high-level exchanges, the tangible dividends have been relatively modest.
 
-## Kazakhstani Billionaire Faces SEC Fraud Allegations, Vows to Fight Back
-The U.S. regulator’s lawsuit revives questions raised by Kazakhstani journalists who were themselves sued by Turlov’s brokerage company.
+## Beijing Is Woven into China’s AI Ecosystem, Even Without State Ownership
+Private Chinese tech giants have extensive ownership ties to state actors at the middle tiers of their corporate groups – right where U.S. export controls have a blind spot.
 
-## Chinese Professor Stirs up a Storm With South China Sea Proposal
-Angry Chinese netizens are denouncing a prominent academic as a “traitor” after he proposed a fisheries deal with Manila.
+## Rethinking Taiwan’s Opposition Strategy for 2028
+If the KMT hopes to achieve a transfer of power in 2028, it will not succeed through political accommodation of the CCP or by boxing itself into outdated political formulas.
 
-## The China+1 Blind Spot: Who Repairs the Machines?
-For companies attempting to diversify out of China, it might be easier to find new suppliers than to find new repair providers.
+## Modi’s 4 Nation Tour: India Reboots Its Trade Diplomacy
+New Delhi is hedging its bets, investing its energies in partnerships that are have the potential to deliver and diversify.
 
-## Why Afghanistan Is Turning North Toward Central Asia
-The Central Asian countries are increasingly becoming Afghanistan’s closest economic partners.
+## Pakistan Has Little Choice But to Secure and Restart Reko Diq
+Islamabad is treating the attack on the mining site as a temporary disruption rather than something that could fundamentally undermine its minerals strategy or ambitions.
 
-## Is Uzbekistan Rushing Toward a Dynastic Succession?
-Saida Mirziyoyeva has another new position as head of the rebranded ruling party.
+## Can AI Make Economic Policy Better in Southeast Asia?
+AI can perform extraordinary feats in verifiable fields, but it is less clear how it can cope with contested social and political domains.
 
-## Why Are So Few Foreign Leaders Visiting Bangladesh?
-Since Sheikh Hasina’s ouster, Bangladesh has received only five visits by foreign heads of state or government, excluding airport stopovers.
-
-## The Reko Diq Attack: China’s Gain, America’s Loss?
-A prolonged disruption at Reko Diq could reduce competition for Chinese mining companies and discourage other international investors from entering Pakistan.
-
-## The Curious Blindness of Jensen Huang
-The honeypot trap is the oldest story in the book. So how did one of the world's most powerful CEOs fall for it?
+## The Arsenal of Democracy Needs the Credit Market
+In the first months of the Iran War, the United States used up at least half of its missile defense interceptors. To their credit, Congress and the Pentagon are taking this problem seriously. Last summer, the Pentagon awarded a seven-year contract worth up to $58.6 billion to rebuild Patriot stocks 
 
 ## The Two Zelenskys, Part II
 Welcome to The Ukraine Compass, a weekly digest of Ukrainian commentary and analysis from across the political spectrum, only for War on the Rocks members. Each week, we bring you a curated selection of articles from Ukrainian media offering insight into how Ukrainians themselves debate the issues s
@@ -197,9 +200,6 @@ Michael Sulmeyer (Georgetown), Jennifer Hudleston (Cato), and Ben Buchanan (John
 
 ## Most of You Are Wrong: Bureaucracy Will Win Us the Next Drone War. Seriously.
 When people think about the state of U.S. military drones, they tend to zero-in on closing the manufacturing gap. And when people think about the obstacle to closing that gap, it’s not uncommon to point to regulations, bureaucracy, and the supply chain.At its heart, bureaucracy is a set of rules and
-
-## What Are the Real Risks of a Dirty Bomb Attack?
-In November, reports emerged that Iran was planning a potential radiological bomb attack in Washington. While the reliability of the reports is unclear, they highlighted the risk that state or nonstate actors might lace a conventional explosive with radiological material — sometimes called a dirty b
 
 ## The Bio-Pharma Industry and Society
 The Bio-Pharma Industry and Society Listing Summary Please join the CSIS Global Health Policy Center on March 17, from 10:00am – 11:30am, for an exploration of how private bio-pharmaceutical firms can better support the critically important societal goals of improved affordability, access, quality, 
@@ -225,29 +225,29 @@ Statesmen's Forum: The Right Honourable Theresa May, MP, Home Secretary, United 
 ## Strategic Opportunities in the Indo-Asia-Pacific with Admiral Harry B. Harris
 Strategic Opportunities in the Indo-Asia-Pacific with Admiral Harry B. Harris Listing Summary Please join us for a discussion with Admiral Harry B. Harris, Commander, U.S. Pacific Command, on the Strategic Opportunities in the Indo-Asia-Pacific. Drupal Admin Tue, 01/26/2016 - 11:20 Featured Image Im
 
-## Messi to consider football future ‘year by year’ after difficult period
-The star forward led Argentina to the World Cup final in July before losing his father, Jorge, the following month.
+## Syrians celebrate two years since ouster of Assad dynasty
+Syrians face poverty as international promises of investment remain unfulfilled.
 
-## Trump demands ‘retribution’ over fatal subway attack
-US President Donald Trump called a 13-year-old murder suspect an ‘animal’ in the fatal beating of a Chinese chef in NYC.
+## US surveillance agency pledges to work with AI firms against foreign actors
+The US National Security Agency has downplayed reports that it is seeking restrictions on AI cryptography research.
 
-## ICE officer kicked in head as their suspect escapes
-An ICE agent was kicked in the face by a bystander while pinning a man down during an arrest in Los Angeles.
+## Arsenal vs Real Madrid: Champions League – Teams, predictions, lineups, TV
+Record 15-time champions Real Madrid travel to London to face Premier League holders Arsenal in Wednesday's UCL fixture.
 
-## Pakistani air strike kills three Afghan soldiers in Nimroz, official says
-The attack heightens Afghan-Pakistani border tensions, which have stayed strained since deadly February clashes.
+## Netanyahu vows to lead protest against Eisenkot ‘government of disaster’
+Netanyahu urges supporters to protest against Eisenkot's government formation outside the Knesset.
 
-## Australia’s business conditions plummet amid recession fears, survey finds
-Conditions weakest since global financial crisis, excluding COVID-19 pandemic, National Australia Bank survey shows.
+## Germany’s far-right AfD takes power in a state, a first since WWII
+For the first time since the fall of Nazi Germany, a far-right party has taken power in a German state.
 
-## New York subway teens face murder over Chinese immigrant death
-New York’s Brooklyn District Attorney is charging a 17-year-old with murder in the fatal beating of chef ‘Jacky’.
+## US government accuses executive of diverting Nvidia AI chips to China
+Department of Justice accuses several businessmen of seeking to circumvent US export controls to send chips to China.
 
-## Brazilian scientists discover world’s largest tropical marine forest
-Scientists say they have mapped the world's largest tropical marine forest off Brazil's coast.
+## Pakistan’s desert communities face a deepening climate crisis
+Nearly 90% of crops in drought-hit areas of Pakistan’s Tharparkar have failed.
 
-## UK to enforce under-16 social media ban from May 2027
-Government says non-compliant platforms face fines of up to 10 percent of qualifying global revenue.
+## Convicted murderer escapes Belgian prison dressed as her daughter
+A manhunt is underway in Belgium for a convicted murderer who escaped prison after swapping places with her daughter.
 
 ## Private capex revival spreads beyond power and electronics to pharma, metals and automobiles
 The pipeline of announced projects stood at Rs 100 trillion in September 2026, up 39% year on year. IT-enabled services, a proxy for data-centre project announcements, and conventional power accounted for 87% of new project announcements.
@@ -273,6 +273,9 @@ The potential rules include requiring US government-issued security clearances f
 ## Crompton Greaves Consumer Electricals CFO Kaleeswaran Arunachalam resigns
 Crompton CFO Kaleeswaran Arunachalam resigns; Butterfly CFO V. A. Joseph to take interim charge
 
+## SEBI's AI surveillance tool boosts enforcement productivity by 40%, flags over 2.15 lakh misleading posts: Chairman Tuhin Kanta Pandey
+The Securities and Exchange Board of India (SEBI) has recorded a 40 per cent increase in enforcement productivity after upgrading its in-house surveillance system with an indigenous, multilingual artificial intelligence tool to identify misleading investment-related content across digital platforms,
+
 ## SEBI issues interim order against Spice Islands Industries, 43 entities over stock manipulation
 The Securities and Exchange Board of India (SEBI) has issued an interim order against Spice Islands Industries Ltd (SIIL) and 43 other entities and individuals, alleging a scheme involving preferential allotment of securities, diversion of issue proceeds and manipulation of the company's share price
 
@@ -293,7 +296,4 @@ India's comfortable wheat and rice stocks could provide the government room to c
 
 ## RBI's general-purpose bonds for banks to be costlier, carry refinancing risks: Experts
 The Reserve Bank of India has introduced a fresh framework that enables banks to issue general-purpose bonds. This initiative seeks to create supplementary funding channels, mitigate dependence on bulk deposits, and improve banks' liability diversity. However, experts caution that market borrowing m
-
-## Do not see inflation as a worry, Govt, RBI working to address it: FM Nirmala Sitharaman
-Finance Minister Nirmala Sitharaman recently discussed strategies for managing inflation and fiscal plans at an event in Mumbai. The government is taking steps to ease import restrictions and streamline supply chains to combat rising inflation. Sitharaman remains optimistic about achieving revenue t
 
