@@ -1,136 +1,139 @@
 # AION Intelligence
 
-## Nvidia shares fall 7% after delay to quarterly report
-Chipmaker’s declines put pressure on US tech stocks
+## FirstFT: Chinese smugglers reroute AI chips through Europe
+Also in today’s newsletter: Brexit overhaul support and clothing sector crisis
 
-## The BBC needs a sustainable financial future
-But the UK government badly blundered by floating a ‘Netflix tax’
+## Australia arrests citizen over alleged spying for China
+Federal police say accountant will be charged with providing information to Ministry of State Security
 
-## Tesla and SpaceX end talks over blockbuster merger
-Elon Musk’s companies failed to agree on terms including valuation
+## North America Innovative Lawyers
+The FT top 40 law firms, plus: law firm leaders look ahead after a brutal year. Also: how far and how fast will new law firm ownership formats go; is ‘build-your-own’ tech a potential source of revenue; and companies put Chapter 11 to novel use
 
-## Lula needs to do much more to save the Brazilian Amazon
-He may have reversed some damage done by Bolsonaro but will need to act more aggressively to face down a hostile Congress
+## M&S to boost non-executive pay to help directors buy more shares
+Retailer’s move comes amid broader debate about boardroom remuneration
 
-## Next ECB president vows to ‘act decisively’ in event of bond market turmoil
-Pablo Hernández de Cos stresses that the central bank’s fight against inflation must not be compromised by the financing needs of heavily indebted governments.
+## Making a splash: Copenhagen’s new starchitect-designed ‘Water Culture House’
+A rooftop soak with harbour views costs less than a coffee at KAI, a striking new public swimming pool and waterfront landmark by Kengo Kuma & Associates
 
-## Mexico raises minimum wage by double digits for ninth time
-Basic salary is almost four times 2018 levels at $17.55 per day, but some economists warn it could now hurt formal job creation
+## Who killed the teen Saturday job?
+Casual work in shops and cafés isn’t glamorous, but it has a powerfully positive effect on young people’s prospects
 
-## Burnham pledges new missiles for Ukraine during Zelenskyy visit
-Support comes as supplies of US-made Patriot missiles dwindle and Russia intensifies its bombardment of Kyiv and other cities
+## EU clothes industry faces ‘silent crisis’ as Chinese imports flood the market
+Industry group Euratex claims high US tariffs have diverted cheap China-made products from America to Europe
 
-## AI could break Nato’s encryption sooner than feared, chief warns
-Mark Rutte says alliance is taking threat to its military secrets ‘extremely seriously’
+## Elon Musk’s $3.6tn merger maths collapses
+Tesla and SpaceX have ended talks on a tie-up after failing to agree terms including a valuation
 
-## Submit your questions: What happens if AI cracks encryption?
-Take part in a live written Q&A with cyber security correspondent Tom Wilson and global tech correspondent Tim Bradshaw on Wednesday, December 9 at 2pm GMT
+## Europe’s corporate borrowers are leaning back into leverage
+The region’s CEOs are finally starting to regain their nerve
 
-## SpaceX-Tesla mega-merger is still more ‘when’ than ‘if’
-The maths of a $3.5tn merger didn’t stack up, but a future union of Elon Musk’s two listed companies could happen one day
+## Practice of law: case studies
+Examples of the most innovative work and legal services for clients in North America
 
-## Glencore boss: case for Rio Tinto mega-merger ‘hasn’t changed’
-Chief executive Gary Nagle was unable to seal a combination with rival this year but says ‘underlying thesis’ for tie-up remains
+## The book industry is riven with Pangram angst
+Controversies arising from the use of an AI detection tool are spreading across social media
 
-## French billionaire Vincent Bolloré slapped inside courthouse
-Rightwing media mogul hit by former rival as he arrives for trial on corruption charges
+## SEBI partners with WhatsApp on scam alerts
+The tie-up comes amid a ‌rise ⁠in online financial frauds in India, ⁠with scams spreading across apps and social media
 
-## TNERC hikes power tariff by 3.48% for 2026-27; State to absorb ₹1,054 crore cost to spare consumers
-According to the Minister, the annual tariff revision is being carried out in accordance with the TNERC order issued in 2022, under which electricity tariffs are revised every year from July 1 based on changes in the Consumer Price Index (CPI)
+## Sensex today | Stock Market Live: Sensex off day's high, up 350 pts, Nifty holds 26,000; Titan, Infy lead gainers
+Sensex, Nifty, Share Prices Live: Benchmark indices rose after a flat opening on Tuesday morning, with information technology (IT) stocks among the top losers a day after leading a market rally, as investors awaited the US Federal Reserve's policy decision
 
-## Bharat Forge consortium outbids Tata by 10%, bags ₹15,000-cr AMCA fighter jet deal
-The winning production team offers precision engineering and manufacturing capabilities, heavy engineering expertise, and defence electronics and avionics capabilities
+## Vietnam eyes 2 million Indian visitors by 2030 amid rising air connectivity: Ambassador Trinh Minh Manh
+Seeks greater co-operation in defence and new technologies
 
-## Letters to the Editor dated December 7, 2026
+## Nilgiris tea manufacturers face mounting financial stress as auction prices fall
+In the latest auction, of the approximately 23 lakh kg of leaf tea offered, only around 11 lakh kg were sold with half the quantity on sale in the dust category going unsold
 
+## Delhi breathes with clear skies, 'moderate' AQI of 129; minimum temperature dips to 9.2 deg C
+The maximum temperature on Tuesday is expected to stand at 24 degrees with a forecast of mainly clear skies
 
-## Telangana lands ₹1 lakh crore investment at ITGS 2026, vows protection of projects
-The three-day event, part of the Raising Telangana Vision 2047 drive, also showcased new policies and a push to attract investment across 25 sectors
+## Gold subdued as markets await US Fed decision
+Traders price in 95% chance ​of 25-bp Fed hike on Wednesday
 
-## Historic first for IAF: Wing Commander Khushboo Gupta takes command of frontline helicopter unit
-The IAF dubbed the achievement as a historic milestone in its journey towards women’s empowerment and operational excellence. She is now the first woman officer in the history of the IAF to command an operational flying unit
+## Godrej Properties books ₹2,300 crore on launch day of Bandra Bay project
+The project is jointly developed with RC Group
 
-## Maruti Suzuki’s five cars are among India’s top 5 best-selling vehicles in November
-The company’s only sedan, Dzire has become the country’s top selling PV with around 20,900 units in November, followed by compact cars Swift and WagonR and then Ertiga and Brezza
+## Britain will ban children under 16 from social media platforms from May
+Officials pledged to impose additional measures in coming months, including overnight curfews and restrictions on children livestreaming videos of themselves.
 
-## Auto retail faces December headwinds due to high base, RBI repo rate hike
-On monthly retail sales passenger vehicles and two-wheelers recorded best-ever November, mainly led by rural sales
+## Gold price prediction today: Should you buy gold on dips? Check December 8, 2026 outlook
+Gold price prediction today: Spot gold extended last week’s sharp rally at the start of the week before losing its altitude as traders remain cautious ahead of the Fed’s monetary policy decision. The metal, buoyed by a weaker-than-expected US monthly jobs report rose to $3823 in the overnight sessio
 
-## SC declines to interfere with HC order directing removal of song from Salman Khan-starrer ‘Maatrubhumi’
-The Bench took exception to the manner in which the soldiers had been portrayed in the song
+## Vande Bharat sleeper fares up to 95% higher, yet occupancy hits 112%; Mumbai route 122%
+Six Vande Bharat Sleeper services have been introduced so far, connecting Howrah with Guwahati (Kamakhya), Banaras with Delhi, and Mumbai with Bengaluru. The premium fares remain a key difference between these services and conventional trains on the same routes. On the Bengaluru-Mumbai route. The 16
 
-## SpiceJet crisis: Akasa seeks Dubai flights; IndiGo gets Mumbai slots
-SpiceJet's inability to operate scheduled flights is leading to a temporary allocation of its Dubai routes. This allocation may facilitate Akasa's entry into Dubai's airline market, which has high demand. Akasa is eager to utilize available capacity to serve Dubai and other international destination
+## Which are the top 5 stocks to buy on December 8, 2026?
+Stock market recommendations: JSW Steel, Naukri, Hindustan Petroleum Corp, Indian Bank, and Wipro are the top stocks to buy today on December 8, 2026 as picked by Somil Mehta, Head of Retail Research, Mirae Asset ShareKhan.
 
-## How two Indian brothers built an oil empire in Nigeria after $1.5bn fraud case
-An oil company founded by Indian brothers Nitin and Chetan Sandesara, once accused of a $1.5 billion bank fraud, is expanding its footprint in Nigeria. Sterling Oil has acquired a 5% stake in an oil joint venture previously held by Eni and a 14% interest in Seplat Energy. The brothers continue to de
+## 20 years after initial idea, India to get its first Rs 10, Rs 20 plastic notes in 2027
+Polymer banknotes could help India address persistent challenges associated with paper currency: frequent wear and tear, counterfeiting and the expense of replacing damaged notes. Their longer lifespan, built-in security features and potential environmental advantages make them an alternative worth 
 
-## Gold falls 30%, silver 61%: Is the rally over, and what should investors do?
-Gold and silver posted their strongest calendar-year gains on record last year, breaking previous highs. Gold’s rally was fuelled by mounting geopolitical tensions, purchases by central banks and a weakening dollar. These factors drove a substantial “fear premium” into its price. Silver, meanwhile, 
+## SpaceX, Tesla call off merger talks after valuation clash
+Tesla Inc and SpaceX discontinued merger discussions after failing to reach an agreement on valuation and terms. This decision led to the dissolution of special committees that were formed to explore the merger. Following the announcement, Tesla's shares fell by 12% while SpaceX shares dropped by 2.
 
-## Will RBI raise repo rates again in February? HSBC economist answers
-In its upcoming February meeting, the Reserve Bank of India is expected to maintain current interest rates. Economists believe that the timing, close to the Union Budget, is a decisive factor. With inflation climbing sharply, discussions concerning possible rate increases are intensifying. Economist
+## Tata Sons eyes stake sale by group firms for IPO
+Tata Sons is planning an initial public offering with contributions from several Tata Group companies. Discussions are ongoing regarding the sale of shares by these companies and the Shapoorji Pallonji Group. The IPO could be one of India’s largest, potentially rivaling Jio Platforms in proceeds. As
 
-## RBI's rate hikes could trigger slowdown despite strong GDP growth, Bernstein warns
-Bernstein raises alarms about the Reserve Bank of India's monetary policy, suggesting it could be excessively aggressive, potentially hindering growth. The recent escalation of the repo rate is questioned as economic momentum shows signs of slowing down. Despite seemingly robust GDP growth, it may n
+## Volatility up as revamped CAS takes effect
+On the first day of the revamped CAS process, both sensex and Nifty experienced substantial increases. Sensex closed 681 points higher while Nifty rose by 222 points in the trading session. The Securities and Exchange Board of India announced the revised CAS framework earlier in October. Market anal
 
-## What's the outlook for Nifty for December 7-December 11 week? Check top stocks
-Stock market recommendations: Axis Bank, and Bank of Baroda - these are the top stocks to buy for December 7, 2026 week as picked by Sudeep Shah, Head - Technical Research and Derivatives, SBI Securities.
+## Fortis to acquire Gleneagles in Rs 2,182 crore deal
+Fortis Healthcare plans to acquire a 99.2% stake in Gleneagles Healthcare India for Rs 2,182 crore. This acquisition will enhance Fortis’ presence in Hyderabad and Chennai, while also expanding their operational capabilities. IHH, the largest stakeholder of Fortis, will infuse an additional Rs 2,000
 
-## Vande Bharat food charges: Why IRCTC wants passengers to pay even if they don't eat
-Passengers traveling on select Vande Bharat trains will soon find that meal charges are included in their ticket prices. This initiative by Indian Railways is designed to simplify food service logistics while addressing passenger grievances. Catering will now be a requirement on 39 pairs of trains a
+## Tamil Nadu seeks NSG's help to trace missing tiger that escaped zoo near Chennai
+The tiger, designated GFD-22/T37, is linked to the deaths of two men in Gudalur near the Nilgiris, before it was captured and shifted to the zoo in September.
 
-## Rs 45 lakh cash found in cousin’s car, property dealer faces big tax addition; what ITAT ruled
-In 2019, a station house officer (SHO) of the New Delhi Police stopped a car belonging to the taxpayer’s cousin and recovered Rs 45 lakh in cash. When he learnt of the incident, the man, a property and used-car dealer, told the police that he had a legitimate business income of Rs 1.08 crore, which 
+## UN Water Conference: Why it matters for India amid El Niño threat and COP31 deadlock
+The conference aims to accelerate progress on SDG 6, which seeks to ensure access to water and sanitation for all
 
-## Congress plans nationwide stir against Constitution amendment bill’s passage
-The party plans to link it with the party’s ongoing campaign against alleged mass disenfranchisement of voters.
+## ‘Cyclone Kaani’ update: Deep depression strengthens, storm likely to form tomorrow
+Amid the developing weather system, the Indian High Commission in Colombo has issued an advisory for Indian nationals.
 
-## 'Internet was far too harsh': CJP's Abhijeet Dipke backs Anish Gawande after his resignation from NCP (SP)
-In a post on social media platform Instagram, Dipke asserted the personal attacks and hatred directed at Gawande were unwarranted.
+## India joins 'Group of Friends for Freedom of Navigation' launched at UN; Bahrain, Greece to co-chair
+The establishment of the Group was announced in the 'Manama Declaration' on freedom of navigation issued earlier in the day.
 
-## Telangana on alert after 2 suspected Nipah deaths, Centre deploys expert team; toddy sales halted
-Telangana health minister said the state government had constituted six dedicated committees to strengthen preparedness and coordinate the response.
+## HT morning brief Dec 8: Escaped Chennai tiger spotted on road, schools shut; Pakistan's airstrike kills 3 in Afghanistan
+Authorities issued an alert after a tiger escaped near Chennai, while Pakistani airstrikes in Afghanistan killed three security personnel.
 
-## SP asks Congress to name winnable candidates amid UP seat-sharing deadlock
-In a fresh development, the SP has asked the Congress to give a list containing the names of winnable candidates, going beyond the mere names of seats.
+## SC pulls up Indore, Surat development departments, civic bodies over spate of stray dog attacks
+The court issued notices to officials seeking explanations as to why they should not face action for contempt of court
 
-## Wing Commander Khushboo Gupta becomes first woman in IAF's history to lead operational flying unit
-Gupta previously served on deputation with the United Nations Institute for Training and Research (UNITAR) in Geneva.
+## 3 killed as ambulance rams trailer on Agra-Lucknow Expressway: Police
+The police said a detailed probe is underway but preliminary information suggested the ambulance driver may have dozed off while driving.
 
-## West Bengal Assembly passes bill seeking to allow shops to operate for 24 hours
-It will enable women to work during night hours, specifically before 6 am and after 7 pm, provided they give their written consent.
+## Karnataka to introduce twin bills on state flag, anthem and cultural protections
+The cabinet cleared the bills to regulate use of the state flag, emblem and anthem, and to establish legal protections for cultural figures, monuments and heritage symbols on Monday
 
-## Bharat Forge-led consortium selected to develop India’s stealth fighter
-The consortium, led by Bharat Forge, emerged as the lowest bidder to build five AMCA prototypes.
+## Wealth hub bet: Citi bolsters team as Hong Kong, mainland China rich ranks grow
+Citigroup’s wealth business has promoted two Hong Kong-based executives to managing director as the US bank seeks to deepen its local footprint amid ongoing wealth creation in the city and mainland China. Dana Chen, a business executive head of Citi Private Bank in Asia-Pacific, and Voon Hsien Lee, 
 
-## Andhra Pradesh unanimously ratifies Constitution amendment bill; Naidu calls it a historic decision
-The state legislative council also unanimously adopted the resolution, ratifying the central legislation after an intense discussion
+## China’s second-richest man donates US$1.5 billion Nongfu Spring stake to build university
+China’s top billionaires are increasingly focusing their philanthropic attention on private universities, as Beijing bolsters its science and tech strength through new ventures. The latest case was Zhong Shanshan, China’s second-richest person and founder of Nongfu Spring, who announced he would don
 
-## Trump fee, China strategy, security lapses: Nvidia CEO Jensen Huang’s closed-door grilling
-A 253-page transcript of Nvidia CEO Jensen Huang’s closed-door grilling by US lawmakers has added fresh fuel to congressional probes into how the country’s most valuable chipmaker navigated export controls on China. The record of the nearly 12-hour interview on December 1 has been made public by two
+## Hong Kong picks firms to invest US$638m from New CIES cash-for-residency scheme
+Hong Kong selected 11 asset managers to invest at least HK$5 billion (US$638.2 million) of capital collected under the government’s enhanced cash-for-residency programme, with the aim of supporting the city’s development and sharpening its ability to compete with other global metropolises. The 11 su
 
-## US suppliers land bigger roles in China’s C929 widebody project despite tech-ban risks
-More American aviation companies are set to play key roles in the development of China’s latest widebody passenger jet, the C929, in a move that opens fresh avenues for cooperation between Beijing and Washington, but could also leave future Chinese airliners exposed to US tech export controls, the S
+## Hong Kong, Japan eyed for investment options as global firms diversify away from US assets
+Global financial executives are looking increasingly beyond US assets for investment opportunities, picking Hong Kong, Japan and emerging markets as attractive destinations amid mounting concerns over government debt, stretched valuations and market volatility. Speaking at a panel discussion at Abu 
 
-## Hong Kong suspends trading in ContiOcean as IPO manipulation crackdown widens
-Hong Kong’s Securities and Futures Commission (SFC) has ordered the stock exchange to suspend trading in ContiOcean Environment Tech Group, the fourth company the watchdog has suspended in three months over suspected IPO manipulation. “The SFC has serious concerns that ContiOcean’s IPO may have been
+## Hefei Kuxin Microelectronics share price climbs in best first-day performance this quarter
+Shares of Hefei Kuxin Microelectronics, a Chinese chip designer backed by semiconductor giant GigaDevice Semiconductor, more than doubled in their Hong Kong trading debut on Tuesday, marking the best first-day performance for a Hong Kong listing this quarter, after raising HK$450 million (US$57.44 m
 
-## Yuan bonds edge ahead of euro market to become second largest in world
-The yuan bond market has edged ahead of the euro market to become the second largest in the world, according to a major global financial institution, marking a fresh milestone in Beijing’s push to elevate its currency’s global standing. Outstanding yuan-denominated debt stood at US$30.9 trillion at 
+## Bizarre drama in China’s brokerage ‘Oscars’ as firms demand not to win awards
+Once regarded as China’s “Oscars of the brokerage industry”, the New Fortune Best Analyst Awards have been hit by a major scandal this year as a string of firms have demanded to be removed from the list of winners. In the past, the release of the awards list would spark much excitement and lively de
 
-## Hong Kong bolsters offshore yuan arsenal with new tender scheme
-The Hong Kong Monetary Authority (HKMA) will introduce a 10 billion yuan (US$1.5 billion) seven-day offshore yuan liquidity tender facility from December 23, the city’s de facto central bank said on Monday. The new facility was designed to meet increasing demand for offshore yuan funding and support
+## How Xiaomi International Internet helps partners measure and sustain growth with UMIADS
+[The content of this article has been produced by our advertising partner.] At the Xiaomi Internet Partner Conference in Phuket on 3 December, Qiang Song presented Xiaomi Internet's global commercial brand UMIADS. Song, General Manager of Xiaomi's International Internet Business Department, describe
 
-## Asia-Pacific likely to see more sports, athleisure brands’ expansion in 2027, CBRE says
-Asia-Pacific’s retail property market is tipped to see more leasing demand coming from sports and athleisure brands amid consumers’ rising awareness of wellness and self-care, according to CBRE. The consultancy’s latest Asia-Pacific market sentiment survey of leasing market professionals showed that
+## China’s tax crackdown could weigh on Hong Kong stock market in 2027: Morgan Stanley
+China’s fiscally stretched local governments are expected to strengthen their tax enforcement efforts next year, which could create further headwinds for Hong Kong’s stock market, according to Morgan Stanley. Levies from companies and high-net-worth individuals would be a key source of funds for Chi
 
-## AI’s cybersecurity concerns just keep on growing
-DeepSeek signalled that it may no longer offer downloads of cutting-edge artificial intelligence (AI) models as it became the first Chinese AI developer to publish a formal risk-management framework amid rising global cybersecurity concerns. Public downloads would only be supported if an assessment 
+## Israel’s Eisenkot Is Close to Forming a Coalition Government
+But even one defection could stop the opposition leader from unseating Netanyahu.
 
-## China property stocks rally on Politburo pledge to stabilise housing market
-Chinese property stocks rallied on Monday after Beijing pledged to stabilise the housing market in 2027, signalling a shift towards implementing long-term reforms rather than relying on frequent short-term stimuli to revive the struggling sector. Sunac China rose as much as 13.4 per cent before clos
+## Lana Nusseibeh Should Not Lead the U.N.
+The diplomat has been the principal apologist for the UAE’s role in atrocities in Sudan.
 
 ## The U.S. Is Stuck in the Middle East Indefinitely
 Washington’s Iran disaster has left it more hopelessly entangled in the region than ever.
@@ -150,11 +153,17 @@ Experts believe a conversation between Burnham and Macron was likely fabricated.
 ## A ‘Black Mirror’-Inspired Book for the Age of Runaway AI
 Plus, an “imaginary memoir” by the godfather of Arabic hip-hop.
 
-## The Paradox of India’s Turn Toward Europe
-A war that still divides New Delhi and the West has helped reshape their partnership.
+## Kazakhstani Billionaire Faces SEC Fraud Allegations, Vows to Fight Back
+The U.S. regulator’s lawsuit revives questions raised by Kazakhstani journalists who were themselves sued by Turlov’s brokerage company.
 
-## The Trouble With ‘La Bola Negra’
-An ambitious film has a surprisingly shallow take on Spain’s buried history.
+## Chinese Professor Stirs up a Storm With South China Sea Proposal
+Angry Chinese netizens are denouncing a prominent academic as a “traitor” after he proposed a fisheries deal with Manila.
+
+## The China+1 Blind Spot: Who Repairs the Machines?
+For companies attempting to diversify out of China, it might be easier to find new suppliers than to find new repair providers.
+
+## Why Afghanistan Is Turning North Toward Central Asia
+The Central Asian countries are increasingly becoming Afghanistan’s closest economic partners.
 
 ## Is Uzbekistan Rushing Toward a Dynastic Succession?
 Saida Mirziyoyeva has another new position as head of the rebranded ruling party.
@@ -168,19 +177,7 @@ A prolonged disruption at Reko Diq could reduce competition for Chinese mining c
 ## The Curious Blindness of Jensen Huang
 The honeypot trap is the oldest story in the book. So how did one of the world's most powerful CEOs fall for it?
 
-## The Reko Diq Attack and Pakistan’s Evolving Security Landscape
-A year ago, the BLF had warned of attacks on Chinese and Western companies investing in Balochistan’s mining sector. Why did Pakistani authorities not act?
-
-## Would Japan Fight in a Taiwan Strait War?
-What would Japan actually do if China moved to invade Taiwan? And in a clash between two superpowers, would Japan’s contribution matter?
-
-## AI-Enabled Fraud and How to Prevent it
-A conversation with Bence Jendruszák about how to combat fraud in Southeast Asia and beyond.
-
-## Is It Time To Wind Up the Search For Flight MH370?
-The search for the doomed aircraft resumed in the southern Indian Ocean last week, but the chances of success remain very slim.
-
-## Ukraine Compass: The Two Zelenskys, Part II
+## The Two Zelenskys, Part II
 Welcome to The Ukraine Compass, a weekly digest of Ukrainian commentary and analysis from across the political spectrum, only for War on the Rocks members. Each week, we bring you a curated selection of articles from Ukrainian media offering insight into how Ukrainians themselves debate the issues s
 
 ## The Promise and Peril of Underwater Autonomy
@@ -228,29 +225,32 @@ Statesmen's Forum: The Right Honourable Theresa May, MP, Home Secretary, United 
 ## Strategic Opportunities in the Indo-Asia-Pacific with Admiral Harry B. Harris
 Strategic Opportunities in the Indo-Asia-Pacific with Admiral Harry B. Harris Listing Summary Please join us for a discussion with Admiral Harry B. Harris, Commander, U.S. Pacific Command, on the Strategic Opportunities in the Indo-Asia-Pacific. Drupal Admin Tue, 01/26/2016 - 11:20 Featured Image Im
 
-## Dozens reported killed in second day of clashes in Somalia
-Heavy fighting in southwestern Somalia has killed at least 20 people, although reports of casualty figures vary widely.
+## Messi to consider football future ‘year by year’ after difficult period
+The star forward led Argentina to the World Cup final in July before losing his father, Jorge, the following month.
 
-## Sudan’s army chief demands RSF disarm and UAE end its support
-Sudan’s army chief Abdel Fattah al-Burhan says the Rapid Support Forces (RSF) must disarm or face military defeat.
+## Trump demands ‘retribution’ over fatal subway attack
+US President Donald Trump called a 13-year-old murder suspect an ‘animal’ in the fatal beating of a Chinese chef in NYC.
 
-## What’s the endgame for Manchester City and the Premier League?
-‘Sham’ deals and ‘unreliable witnesses’ - just some of the headlines found in the latest Manchester City legal saga.
+## ICE officer kicked in head as their suspect escapes
+An ICE agent was kicked in the face by a bystander while pinning a man down during an arrest in Los Angeles.
 
-## Accenture fires Americas CEO over undisclosed employee relationship
-Walsh becomes the latest CEO to be caught having an undisclosed personal relationship with an employee.
+## Pakistani air strike kills three Afghan soldiers in Nimroz, official says
+The attack heightens Afghan-Pakistani border tensions, which have stayed strained since deadly February clashes.
 
-## UN increases 2027 aid appeal citing Ebola and El Nino
-The UN and its partners aim to reach 148 million people in 41 countries, 13 million more than this year’s target.
+## Australia’s business conditions plummet amid recession fears, survey finds
+Conditions weakest since global financial crisis, excluding COVID-19 pandemic, National Australia Bank survey shows.
 
-## Star pitcher found guilty in MLB ‘spot-fixing’ trial
-Cleveland Guardians reliever Emmanuel Clase convicted over rigging of bets on baseball pitches.
+## New York subway teens face murder over Chinese immigrant death
+New York’s Brooklyn District Attorney is charging a 17-year-old with murder in the fatal beating of chef ‘Jacky’.
 
-## Gadi Eisenkot’s incoming Israeli gov’t facing myriad challenges
-Israeli PM-in-waiting inherits a fragile coalition, deeply divided society and a country embroiled in regional conflict.
+## Brazilian scientists discover world’s largest tropical marine forest
+Scientists say they have mapped the world's largest tropical marine forest off Brazil's coast.
 
-## Rwanda’s foreign minister tells Al Jazeera that the US sided with the DRC
-In an exclusive interview with Al Jazeera, Rwanda’s foreign minister says the US has sided with the DRC
+## UK to enforce under-16 social media ban from May 2027
+Government says non-compliant platforms face fines of up to 10 percent of qualifying global revenue.
+
+## Private capex revival spreads beyond power and electronics to pharma, metals and automobiles
+The pipeline of announced projects stood at Rs 100 trillion in September 2026, up 39% year on year. IT-enabled services, a proxy for data-centre project announcements, and conventional power accounted for 87% of new project announcements.
 
 ## SpiceJet forfeits Rs 382 crore in expected warrant proceeds; monitoring agency flags missing board approval
 CARE Ratings also flags delays in utilisation of funds raised through SpiceJet’s preferential issues and Rs 3,000 crore QIP, including proceeds parked in fixed deposits pledged against bank guarantees.
@@ -273,8 +273,11 @@ The potential rules include requiring US government-issued security clearances f
 ## Crompton Greaves Consumer Electricals CFO Kaleeswaran Arunachalam resigns
 Crompton CFO Kaleeswaran Arunachalam resigns; Butterfly CFO V. A. Joseph to take interim charge
 
-## RBI's 50 bps rate hike may hit consumer demand, prompt companies to recalibrate capex, CFOs say
-In response to ongoing inflation worries, the Reserve Bank of India has raised the benchmark repo rate. CFOs from various industries note that increased borrowing expenses may hamstring consumer spending and stifle growth. Companies are expected to be more cautious with their capital investments. Th
+## SEBI issues interim order against Spice Islands Industries, 43 entities over stock manipulation
+The Securities and Exchange Board of India (SEBI) has issued an interim order against Spice Islands Industries Ltd (SIIL) and 43 other entities and individuals, alleging a scheme involving preferential allotment of securities, diversion of issue proceeds and manipulation of the company's share price
+
+## RBI announces Rs 34,000 crore auction of new 10-year government security
+The Reserve Bank of India (RBI) on Monday announced an auction of a new 10-year Government of India security worth Rs 34,000 crore, with the auction scheduled for December 11 and the security maturing on December 14, 2036, as per a statement by the Reserve Bank of India (RBI).
 
 ## RBI unlikely to hike rates in February, may maintain prolonged pause: HSBC Chief India Economist Pranjul Bhandari
 The RBI is likely to maintain a prolonged pause on interest rates at its February policy meeting despite elevated inflation and resilient economic growth, HSBC's Pranjul Bhandari said. With food prices driving much of the inflation, she believes the government must take the lead through open market 
@@ -293,10 +296,4 @@ The Reserve Bank of India has introduced a fresh framework that enables banks to
 
 ## Do not see inflation as a worry, Govt, RBI working to address it: FM Nirmala Sitharaman
 Finance Minister Nirmala Sitharaman recently discussed strategies for managing inflation and fiscal plans at an event in Mumbai. The government is taking steps to ease import restrictions and streamline supply chains to combat rising inflation. Sitharaman remains optimistic about achieving revenue t
-
-## SEBI's revised closing-auction rules to reshape F&O trading from Dec 7
-India's futures and options (F&O) traders will need to recalibrate their trading and hedging strategies from December 7 as the Securities and Exchange Board of India (SEBI) implements a revised Closing Auction Session (CAS) framework that changes how expiring stock and index derivatives contracts ar
-
-## Sebi revises exit offer norms for REITs, InvITs
-Sebi has updated its regulations on exit offers for dissenting unitholders involved in Real Estate Investment Trusts (REITs) and Infrastructure Investment Trusts (InvITs). With the new framework, unitholders who oppose sponsor changes now have exit options. Moreover, Sebi has also streamlined the ap
 
