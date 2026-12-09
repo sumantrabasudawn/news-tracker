@@ -1,142 +1,145 @@
 # AION Intelligence
 
-## Surging dollar hits lucrative carry trades
-Growing expectations of US interest rate rises have increased appeal of greenback and weighed on emerging market and commodity currencies
+## Andrew Tate charged with sexual offences against 15-year-old girl
+UK prosecutors have already been seeking to extradite ‘manosphere’ influencer from the US on other charges
 
-## Houthi attack on Saudi Arabia’s Kingdom Tower injures 13
-Strike is latest to target skyscrapers in the heart of Riyadh
+## Apollo chief warns Nvidia turmoil could undermine AI investment boom
+Marc Rowan highlights risks of Silicon Valley’s dependence on the chipmaker for capital as well as computing power
 
-## Samsung takes over US data centre cooling group in record $14.5bn swoop
-Modexus purchase set to be largest takeover by a South Korean company
+## Anduril to build helicopter drones for British Army
+Selection of US start-up could attract scrutiny at a time when the UK has promised to prioritise domestic defence suppliers
 
-## Trump’s communications director to step down in new year
-Steven Cheung announces departure weeks after Republicans’ heavy losses in midterm elections
+## US stocks waver ahead of Fed decision
+Major indices bounce between small gains and losses as investors await deadline for Nvidia’s delayed quarterly report
 
-## Pelosi calls for ‘transformational’ action in next Congress as she prepares to retire
-Democratic Party titan wants lawmakers to ‘change how our country works so that it works for everyone’
+## MPs warn Burnham over adding BBC licence fee to council tax bills
+Prime minister defends UK’s national broadcaster and says new funding plan will come next week
 
-## Alexandria Ocasio-Cortez blows Democratic presidential race ‘wide open’
-New York representative’s decision to run for the Senate leaves progressives without an obvious national champion
+## US existing home sales hit 16-year low in sign of housing market stress
+Annual pace of transactions involving previously built properties falls to lowest level since 2010 against backdrop of high borrowing costs
 
-## Churchill portrait thief seeks leniency from Canadian court
-‘The Roaring Lion’ was stolen from an Ottawa hotel in 2022
+## UK tech entrepreneur Lawrence Jones loses appeal over rape convictions
+Founder of tech company UKFast was found guilty three years ago of the rape of two women
 
-## US diesel prices expected to remain elevated in 2027 as Iran war reverberates
-Fuel costs remain more than 25% above prewar levels as the nation struggles to contain inflation
+## UK police drop investigation into four men arrested near RAF Fairford
+US has said that alleged attempt to attack Gloucestershire military base was directed by an Iranian-Iraqi national
 
-## Saudi Arabia nears deal to combine EA and Savvy Games
-Reorganisation would bring assets together after the Public Investment Fund completed its $55bn takeover of EA this year
+## Hargreaves Lansdown client data obtained in cyber attack
+Investment platform says customers’ money and investments had not been compromised
 
-## FirstFT: US charges Chinese businessman in Nvidia chip-smuggling probe
-Also in today’s newsletter: Citi’s latest setback and NSA says foreign actors are ‘actively targeting’ US AI companies
+## Private equity can pay more for a prize like Melrose
+If corporate Britain is for sale, it might as well get the best possible price
 
-## SEC charges brokers with fraud linked to alleged China ‘pump and dump’ schemes
-Move marks escalation of Wall Street regulator’s scrutiny of alleged market manipulation
+## Apollo puts John Zito in pole position to succeed Marc Rowan as CEO
+Move comes with shake-up of executive pay structure using all-or-nothing milestones
 
-## Market Huangst
-The Nvidia CEO’s comeback fails to calm jittery investors
+## Reliance Consumer Products, 13 others sign MoU with Bihar to invest over ₹6,600 crore
+This is one of the 14 MoUs signed, with a total investment proposal of over ₹6,600 crore and job potential of over 6,700
 
-## US regulators keep Citi under consent orders in blow to turnaround effort
-Watchdogs told the bank it had not done enough to have punitive measures lifted
+## NCLAT sets aside NCLT order rejecting GAIL's ₹390.6-cr claim against Videocon
+NCLAT orders RP to re-evaluate GAIL’s ₹390.6-crore claim under Supreme Court guidance, potentially altering Videocon’s insolvency proceedings
 
-## US charges link Megaspeed’s alleged Nvidia chip smuggling to Super Micro executive
-Justice department accuses a Chinese businessman of conspiring to ship advanced AI chips in violation of US export rules
+## Power utilities across 12 States gear up for public issue
+Power utilities in Bihar, Assam, Maharashtra, Chhattisgarh, Gujarat, Rajasthan, Odisha, Telangana, Punjab, West Bengal, Haryana and Andhra Pradesh are pursuing asset monetisation and disinvestment
 
-## Google debuts updated AI model for generating, editing images
-Nano Banana 3, the latest iteration of the model that Alphabet Inc.’s Google first debuted last year, includes new tools to make it easier to generate and edit photos
+## Should you subscribe to InCred Holdings’ IPO?
+InCred’s IPO looks reasonably priced and has a good asset quality history, but its unsecured-heavy loan book calls for a high risk appetite
 
-## Sensex today | Stock Market Live Updates: Sensex up 300 pts, Nifty at 25,980 after flat open
-Sensex, Nifty, Share Prices Live: Gift Nifty rules at 26,080 as against Nifty futures close of 26,095
+## Cement prices come under pressure as demand slows
+DOMINO EFFECT. Rise in lending rates will lead to an increase in home loans, further constraining real estate projects
 
-## Veritas Finance IPO opens today in ₹333-351 price band
-Bids can be made for a minimum of 42 equity shares
+## Bond rally gathers pace as markets see limited room for aggressive tightening
+Measured RBI guidance, softer crude prices and easing global yields support bond market sentiment
 
-## Global debt hits record $372 trillion as AI, sovereigns compete for cash
-Debt rose more than $16 trillion ‌year to date through September, led by borrowing in China and the United States
+## ‘Account aggregators to support cards business growth'
+Ashish Parthasarthy, Group Head of Branch Banking, Payments, Treasury, Liability Products, Marketing, Virtual Channels, and Infrastructure, and Rajanish Prabhu, who heads Payments and Direct Banking Channels at HDFC Bank, gives more details
 
-## India seeks Canada investment pledge in return for market access in trade deal, envoy says
-Prime Minister Narendra Modi starts his first bilateral visit to Canada since 2015 on Friday, with the two countries aiming to conclude a CEPA
+## Only a third of financial institutions surveyed by RBI maintain cryptographic inventory
+The study reveals significant gaps between awareness of quantum risks and operational readiness, underscoring the need for board-level action and rapid remediation
 
-## India, US seek to wrap up trade talks in days, diplomat says
-The ongoing Section 301 investigations will have a bearing on the agreement, although issues arising from their findings could be addressed later
-
-## InCred Holdings IPO opens today: Here’s all you need to know
-The offer comprises a fresh issue aggregating up to ₹750 crore and an offer for sale of up to 5,72,34,563 equity shares worth of face value of ₹10 each worth ₹744.05 crore
-
-## SP Apparels to invest ₹25 crore in retail subsidiary
-SP Apparels currently holds 72.99 lakh equity shares in SPRVL, which is engaged in apparel retailing and distribution
-
-## Stock market today: BSE Sensex jumps over 370 points, NSE Nifty50 nears 26,000 levels
+## India relaxes China-linked shipping curbs for state refiners amid Middle East crisis: Report
 
 
-## Top stocks to buy today: Stock recommendations for December 9, 2026; check list
-Stock market recommendations: Pennar Industries, Waaree Energies, and Tata Elxsi - these are the top stocks to buy today on December 9, 2026 as per Mehul Kothari, DVP of Technical Research at Anand Rathi Shares.
+## Wall Street muted ahead of Fed rate decision as chip stocks offset tech losses
+US stocks showed slight variations as shareholders look towards the Federal Reserve's upcoming decision on monetary policy and potential interest rate increases. While chip manufacturers such as Nvidia and Micron Technology saw a boost, significant tech players like Microsoft and Meta Platforms expe
 
-## India-Canada trade deal: $100 billion investment, easier visa access and more on table
-India aims to finalize a trade agreement with Canada during Prime Minister Narendra Modi's visit. The proposed deal includes over $100 billion in Canadian investment for improved access to India's agriculture market. Both nations are also discussing enhanced visa and immigration policies to facilita
+## Tata Sons to tell RBI of six-month listing timeline, subject to shareholder approval: Report
+Tata Sons intends to proceed with its stock market listing process while facing significant opposition from Tata Trusts. Initial talks have been conducted with domestic and foreign investment banks regarding the listing. The company aims to secure shareholder approval within the six-month timeline f
 
-## Crude prices cool as US oil stocks climb, but Hormuz risks keep traders cautious
-Oil prices saw a dip as US crude stockpiles increased more than expected, stirring concerns over oversupply in the market. Meanwhile, investor caution grows due to ongoing threats to shipping in the Middle East. A recent drone strike by Yemen's Houthis on a Saudi gas facility heightened tensions, al
+## Credit card minimum due trap: How small payments can snowball into big debt
+Paying only the minimum amount does not mean that you have cleared your credit card dues or avoided penalties. The remaining outstanding balance continues to attract finance charges, while you also lose your interest-free period on new purchases until you have cleared the entire outstanding balance.
 
-## GQG sells 3% in Adani Power for over 10,000 crore
-GQG Partners has sold over 56 crore shares of Adani Power, amounting to nearly 3% of the company. This sale was completed at a price of Rs 181.1 per share, totaling Rs 10,153 crore. Following the sale, Adani Power's stock dropped by 9% in early trading. GQG Partners originally invested Rs 15,500 cro
+## No consultation with President on major business decisions since he took office: Trump Media
+The Trump Media & Technology Group, under the leadership of interim CEO Kevin McGurn, is operating independently from Donald Trump's direction on key strategies. The company is diversifying its services beyond social media and faces financial challenges due to substantial losses in cryptocurrency in
 
-## Sebi, Meta join hands to launch ‘scam alert’ on WhatsApp
-Sebi and Meta collaborated to launch a new feature designed to alert WhatsApp users regarding potential scams. This initiative is aimed at protecting investors from securities and financial fraud. The launch emphasizes the importance of preventing financial scams to maintain trust in the market. Seb
+## Rs 8,872 cr for Sagarmala 2.0, railway expansion & more: Key Cabinet decisions
+The Union Cabinet approved significant infrastructure projects covering maritime connectivity and development for the North Eastern region. A new policy will attract private investment in heritage sites while increasing ticketed monuments from 144 to 500. The approved Sagarmala 2.0 scheme aims to en
 
-## Torrent takes 49% of L&T’s Panipat unit
-Torrent Power will invest Rs 130 crore for a 49% stake in the Panipat Green Hydrogen project. Larsen & Toubro will retain a 51% stake and manage the project through L&T Energy GreenTech. The plant aims to produce approximately 10,000 tonnes of green hydrogen annually for Indian Oil Corporation. Both
+## Blinkit, Instamart, Amazon Now cap butter, ghee sales in some markets: Report
+Industry executives and analysts attribute the supply crunch to a combination of factors: rising demand for branded dairy products, a weaker monsoon, escalating cattle feed costs, lower availability of unbranded products following a crackdown on adulteration, and a fall in milk production this year.
 
-## Customs relief for Scotch importers
-The Central Board of Indirect Taxes and Customs has decided to release seized bulk Scotch consignments provisionally. This decision follows investigations regarding the classification of these goods under different product codes. Importers such as Pernod Ricard and Diageo have been affected by these
+## Trump emails Fed governors ahead of rate decision; why he wants borrowing costs down
+Former President Donald Trump has ramped up his calls for the Federal Reserve to reduce interest rates to stimulate economic activity. However, projections indicate that the central bank is poised to increase its benchmark rate soon. Financial markets are preparing for more rate hikes in the future,
 
-## Roads blocked, tyres burnt: Odisha observes bandh called by BJD over 42 hooch deaths; party makes ‘non-negotiable’ demands
-BJD workers blocked roads and railway tracks, raised slogans and staged demonstrations in several parts of the state to protest the deaths of 42 people.
+## Delhi teen burns 4 newborn puppies alive, cop suspects anger over earlier dog bite
+The incident took place on December 7 in B-Block of Mangolpuri. One puppy sustained injuries, while another escaped unharmed.
 
-## PM Modi chairs BJP strategy meeting to review poll preparations in five states
-The meeting was scheduled to review preparations and finalise campaign strategies for the upcoming assembly elections in five states.
+## Kerala finds ethanol within permissible limits in petrol, says no 100% pure samples received yet
+Keralam food and civil supplies minister said the state is among the few other states who have come forward to conduct tests to check ethanol blending levels.
 
-## Methanol found in hooch linked to 42 deaths in Odisha
-Police have issued a lookout notice for the main accused, demolished another accused’s house and detained three suspected associates.
+## BJP leaders condemn Saurav Das's mimicry of PM Modi's temple gesture: ‘Can’t insult Tamil culture'
+BJP leaders Dr Tamilisai Soundararajan and Vinoj P Selvam hit out at CJP leader Saurav Das, accusing him of trying to insult Tamil culture.
 
-## ‘Do you think I’m Rahul Gandhi?’: Amit Shah takes dig at LoP amid Supriya Sule row
-Shah's swipe at Gandhi refers to an exchange in the Lok Sabha, where the Congress MP claimed that the BJP had threatened Supriya Sule into supporting the bills.
+## 60 seconds, 112 spins: Assam's Didriksha Sonowal sets world record through Bihu, draws union minister's praise
+Her accomplishment has brought the spotlight to Bihu, a vibrant folk dance deeply rooted in Assam's cultural traditions.
 
-## HT morning brief Dec 9: Cyclone Kani brews over Indian Ocean; Afghanistan hits ISI facility in Balochistan; Chennai tiger still at large and more
-Today’s big headlines in 5 minutes: Your quick brief on politics, national and global events, entertainment, and sports.
+## DMK MP signals support to FCRA Bill after party's delimitation backing: ‘If govt accepts amendments’
+A Raja, who is a member of the JPC on the FCRA, said opposition members had sought extension of the deadline for submitting the committee's final report.
 
-## Children born out of rape are also victims of crime, entitled to compensation: SC
-The court was hearing an appeal by a rape convict from Kerala when the counsel representing the survivor, who had intervened in the proceedings
+## Deputy NSA Pavan Kapoor named foreign secretary-designate, to replace Vikram Misri
+The government has extended Deputy NSA Pavan Kapoor’s service till December 2028 as he prepares to take over from Vikram Misri later this month.
 
-## Khemka empanelled as secretary more than a year after retirement
-Former IAS officer Ashok Khemka on Tuesday was empanelled as a secretary in the Union government almost a year and a half after he retired from service
+## Six held, including IOAGPL district head, in Guruvayur apartment blast that killed 3: Keralam police
+Police say lapses in PNG installation and supply led to the Guruvayur apartment blast that killed three, with six people, including an IOAGPL official, held.
 
-## Mere apology can’t discharge contempt notice: Supreme Court in Sanjay Raut case
-Stating that the dignity of the courts must be preserved in any contempt of court proceedings, the court allowed both Raut and Wagle an opportunity to present their arguments by submitting a legal note of submissions as Wagle’s lawyer contended that he has committed no contempt even as Raut accepted
+## ‘A in PDA stands for Ayodhya’: Akhilesh Yadav sharpens poll pitch after Ram Temple visit
+Yadav said SP would waive farmers' loans, provide ₹40,000 to women, distribute laptops and 10 grams of gold, and give an unemployment allowance of ₹5,000.
 
-## Hong Kong insurers could face mass payouts if rising costs lead to policy exits: report
-Hong Kong life insurers could face a surge in payouts if rising borrowing costs drive early policy exits, global credit rating agency Fitch Ratings said on Tuesday, after a rebound in loans used to pay insurance premiums helped boost sales in the first half of 2026. Premium financing, traditionally 
+## Hong Kong passes bill to give fund managers tax breaks on carried interest
+Hong Kong’s Legislative Council has passed a bill that grants certain fund managers tax breaks on carried interest, as the city steps up its efforts to attract global capital. Under the new tax exemption rules, passed on Wednesday, staff at asset managers including hedge funds and family offices wil
 
-## Li Ka-shing’s HutchMed sees US$1b China market for newly approved blood disorder drug
-HutchMed (China) is expecting a potential US billion-dollar market in China for its newly approved drug sovleplenib, as the Li Ka-shing-backed biopharmaceutical company expands beyond oncology treatments into medicines for autoimmune diseases. More than 620,000 patients in China have immune thromboc
+## China won’t achieve scale in memory chips for AI until at least 2028, research firm says
+China’s ambition to scale up shipments of advanced memory chips for artificial intelligence systems will remain constrained until at least 2028 as domestic chipmakers grapple with technical hurdles and the threat of tighter US export controls, according to analysts. Chinese memory makers were aggres
 
-## Hong Kong tycoon Dickson Poon faces HK$1.5m fine, 3-year ban for insider trading
-Dickson Poon has been banned from managing public companies and securities trading for three years, as Hong Kong’s Market Misconduct Tribunal (MMT) announced the penalties the local tycoon would face over his insider trading case. Poon has also been ordered to disgorge HK$3.48 million (US$440,000) i
+## Tesla posts a sales rebound in China, easing downturn concern in world’s largest EV market
+Tesla posted a sharp rebound in its deliveries to Chinese customers last month, easing concerns about a potential downward spiral facing the US carmaker in the world’s largest electric vehicle (EV) market. The company’s Shanghai Gigafactory sold 54,591 vehicles to mainland Chinese consumers last mon
 
-## As crypto sees poor performance this year, top investors remain split over bitcoin
-Cryptocurrencies have become one of this year’s worst-performing asset classes amid concerns over AI’s threat to encryption, hitting Hong Kong’s growing digital-asset investor base as market heavyweights remain divided over bitcoin’s future. Bitcoin, the world’s largest crypto token, is down more th
+## ‘This is not a bad sign’: Hong Kong’s IPO market forecast to weather a softer 2027
+Hong Kong’s initial public offering (IPO) fundraising is expected to decline from its 2026 peak, with momentum unlikely to rebound until the second quarter of next year at the earliest, according to KPMG. The auditing and consulting firm forecast on Wednesday that 130 to 150 deals would raise about 
 
-## Spending arms race: China’s US$5tr industrial push spurs US, global rivals to ‘run faster’
-China is fuelling a global “industrial policy spending arms race” as its outlays to bolster industrial development continue to outpace those of every other economy, reaching as much as US$5 trillion between 2019 and 2024, or five times the US total over the same period, according to a new report. Fa
+## Alibaba overhauls operations in AI-driven restructuring, uniting enterprise teams
+Alibaba Group Holding is bringing its workplace and developer software businesses into a single unit in a major artificial intelligence-driven restructuring. The new enterprise AI division, CEO Eddie Wu Yongming announced on Wednesday, would sit under Alibaba Token Hub – a top-level group created in
 
-## Hong Kong’s mid-sized developers have weathered worst of slump, FEC says
-Hong Kong’s mid-sized property developers are seeing signs of stabilisation, though high interest rates and slower home sales continue to weigh on their finances, according to David Chiu, chairman of Far East Consortium International. “I personally think Hong Kong’s residential market has stabilised
+## Despite surging exports, Chinese EVs lose global market share amid weak domestic demand
+Following a domestic sales slump, Chinese electric vehicle (EV) makers are witnessing a loss of global market share, despite surging exports that are helping to widen their customer bases worldwide. Deliveries by the country’s EV assemblers accounted for 63.7 per cent of the global total in the firs
 
-## Hong Kong fourth-most competitive financial hub as gap with Singapore narrows: NYU study
-Hong Kong is now the world’s fourth-most competitive financial centre, ahead of Tokyo, and has more than halved its gap with third-placed Singapore, helped by stronger equity trading, regulatory innovation and a rebound in initial public offerings, according to a new study. New York, London and Sing
+## Chinese carmakers eye Canada; BYD and Geely’s resilience in slowing markets: 7 EV reads
+We have put together stories from our coverage on electric and new energy vehicles from the past two weeks to help you stay informed. If you would like to see more of our reporting, please consider subscribing. 1. Why Chinese EV makers’ drive to cash in on Canada’s low tariffs has hit snags Warming 
 
-## China-built C909 jet to make Australian debut with new Darwin-Bali route
-Indonesian airline TransNusa is set to launch flights between Bali and Australia using the China-built C909 regional jet, potentially marking a milestone in the aircraft’s international expansion with its debut in the Australian market. The direct route would connect the Indonesian resort island wit
+## Tech over stimulus: why China may delay pro-business pivot until after 2027 party congress
+As geopolitical tensions persist, Beijing is likely to prioritise technological self-sufficiency and limit policy support to “just enough” in the run-up to the 21st party congress, while policymakers may adopt a more pragmatic, pro-business approach afterwards, according to economists. “Amid competi
+
+## The Dangerous Mirage of AI Dominance
+Beating China in the AI race can’t single-handedly secure a lasting geopolitical advantage on its own. But trying might come at a lasting cost.
+
+## How to Repair America’s Seismic Rupture With South Africa
+Decades of distrust have burst into the open. Here’s what to do now.
+
+## In Ukraine, the ‘King of Battle’ Fights for Its Crown
+Ukraine increasingly relies on drones, but old-school cannons have found a niche.
+
+## Anger Against Indonesia Erupts in Papua
+Jakarta’s top-down approach may have fueled the long-standing conflict.
 
 ## Jensen Huang’s Geopolitical Ignorance Is Implausible
 The beleaguered Nvidia CEO has done extensive business in Taiwan, where his scandal may have yet to fully sink in.
@@ -150,17 +153,8 @@ Hormuz augurs a new era of enduring and destructive stalemates at sea.
 ## Israel Is Settling on Qatar as Its New Enemy
 As a new government takes office in Israel, its relationship with Doha remains on a downward trajectory.
 
-## India’s Great Trade Pivot
-Breaking with decades of economic nationalism, New Delhi turns to the West for growth and modernization.
-
-## Israel’s Eisenkot Is Close to Forming a Coalition Government
-But even one defection could stop the opposition leader from unseating Netanyahu.
-
-## Lana Nusseibeh Should Not Lead the U.N.
-The diplomat has been the principal apologist for the UAE’s role in atrocities in Sudan.
-
-## The U.S. Is Stuck in the Middle East Indefinitely
-Washington’s Iran disaster has left it more hopelessly entangled in the region than ever.
+## What Does the Jensen Huang Affair Mean for China-US Relations?
+As Huang faced Senate questioning, the real revelation was how fragile China-U.S. relations truly are.
 
 ## British High Court Demands Answers on the Abdukadyr Fortune
 The properties owned by the Abdukadyr family in the U.K. are at one end of a story that stretches deep into Central Asia.
@@ -183,8 +177,8 @@ New Delhi is hedging its bets, investing its energies in partnerships that are h
 ## Pakistan Has Little Choice But to Secure and Restart Reko Diq
 Islamabad is treating the attack on the mining site as a temporary disruption rather than something that could fundamentally undermine its minerals strategy or ambitions.
 
-## Can AI Make Economic Policy Better in Southeast Asia?
-AI can perform extraordinary feats in verifiable fields, but it is less clear how it can cope with contested social and political domains.
+## Rethinking European Collective Defense, Without Relying as Much on America
+With increasing threats, sabotage, and disruptions traceable to Russia, Europeans increasingly wonder if they are living in peace anymore. Whether it is drones entering allied airspace or carrying explosives into the Leipzig airport of Leipzig in Germany, the threat has become increasingly tangible.
 
 ## Drones Are Only One Tool in the Cartel’s Expanding Lethal Arsenal
 In 2025, Henry Ziemer wrote “The Future of Criminal Drone Use in Latin America,” where he argued the dangers of criminal groups in Latin America innovating their drone tactics so quickly. A year later, we asked him to revisit his arguments.Image: MidjourneyIn 2025, you highlighted how Latin American
@@ -206,9 +200,6 @@ Welcome to The Adversarial. Every other week, we’ll provide you with expert an
 
 ## The Missing Evidence Behind Hegseth’s War College Reforms
 A lifetime of military experience is no guarantee of strategic wisdom, in part because winning battles does not necessarily translate into winning wars. This is why the senior service colleges exist: to prepare senior officers to think and act strategically to win wars. Over the past decades, succes
-
-## Money, Machines, and Malice: The AI Race Against Ourselves
-Michael Sulmeyer (Georgetown), Jennifer Hudleston (Cato), and Ben Buchanan (Johns Hopkins) spoke with Ryan about the implications of the AI race in terms of China, the NVIDIA/Jensen Huang Scandal, regulation, and more. An essential discussion for anyone interested in the future of … the world. This 
 
 ## The Bio-Pharma Industry and Society
 The Bio-Pharma Industry and Society Listing Summary Please join the CSIS Global Health Policy Center on March 17, from 10:00am – 11:30am, for an exploration of how private bio-pharmaceutical firms can better support the critically important societal goals of improved affordability, access, quality, 
@@ -234,29 +225,29 @@ Statesmen's Forum: The Right Honourable Theresa May, MP, Home Secretary, United 
 ## Strategic Opportunities in the Indo-Asia-Pacific with Admiral Harry B. Harris
 Strategic Opportunities in the Indo-Asia-Pacific with Admiral Harry B. Harris Listing Summary Please join us for a discussion with Admiral Harry B. Harris, Commander, U.S. Pacific Command, on the Strategic Opportunities in the Indo-Asia-Pacific. Drupal Admin Tue, 01/26/2016 - 11:20 Featured Image Im
 
-## AI is ‘slipping beyond our control’, top Microsoft executive warns
-Microsoft's second-ranking executive calls for ‘bolder approach’ to AI regulation, ‘comprehensive’ federal legislation.
+## Saudi-led coalition, Yemeni government attack Houthis after Riyadh strike
+Air strikes reportedly hit Sanaa, Taiz, Saada as Yemeni government forces intensify attacks on Houthis.
 
-## US Supreme Court weighs Arizona’s proof-of-citizenship voter requirements
-Republicans have largely backed the requirements, while advocacy groups warn they could disenfranchise eligible voters.
+## Child among two killed in Israeli drone attack on northern Gaza
+Local authorities say all displacement camps are disaster zones as more than 120,000 tents are flooded or damaged.
 
-## An economic ‘reckoning’? US Treasury’s Bessent announces new Iran sanctions
-The Treasury Department targets shipping companies, individuals and two tankers as part of Operation Economic Outcast.
+## Civilians wounded in strikes on eastern DRC
+Strikes on Luvungi in eastern Democratic Republic of the Congo wounded civilians and damaged homes early on Tuesday.
 
-## Houthi missile attack on Riyadh’s Kingdom Tower in Saudi Arabia injures 13
-The Houthis warned people to evacuate Kingdom Tower, calling it a 'legitimate target' ahead of Riyadh strike.
+## The 1980s in the Arab World: Politics, Economy and Society
+A pivotal decade in the Arab world: war, new Islamic movements and social change.
 
-## Brazilian crime boss expelled by Bolivia after hospital shootout
-Bolivia has expelled alleged Brazilian crime boss Engir Junior de Almeida Maia a day after a brazen hospital shootout.
+## Arsenal vs Real Madrid LIVE: UEFA Champions League
+Follow updates with live build-up and team news coverage from our text commentary stream as Kylian Mbappe headlines.
 
-## US says Iran’s economic collapse in ‘acceleration phase’
-US Treasury Secretary Scott Bessent says the world can live without Iranian oil.
+## UN rights chief renews call for tighter AI regulation
+The United Nations human rights chief Volker Turk has urged tighter regulation on the use of artificial intelligence.
 
-## PSG endure one of their ‘worst matches’ says Luis Enrique after Villa draw
-Holders Paris Saint-Germain rescue last 1-1 draw with Aston Villa in league phase of the UEFA Champions League.
+## Lawmakers strip US-Israel integration section from Pentagon funding package
+Advocates say new bill removes measure to integrate US-Israel military industries, in major victory.
 
-## Manchester United survive Leipzig onslaught to earn Champions League point
-Manchester United and RB Leipzig draw 1-1 in league phase of UEFA Champions League at Old Trafford.
+## Qatar sculpture sets Guinness World Record with 21,689 participants
+Qatar sculpture sets Guinness World Record with 21,689 participants
 
 ## Easier foreign access to corporate debt may benefit top Indian companies, but lower costs are not assured
 The RBI on December 4 introduced a Single Access Route for fresh foreign portfolio investment (FPI) in eligible corporate debt securities, replacing the existing General Route and Voluntary Retention Route (VRR). The new framework removes investment ceilings, issue-wise limits and minimum residual m
@@ -282,6 +273,12 @@ Hegde resigned to pursue an external professional opportunity, and the company a
 ## Razorpay draft IPO papers list financial losses from cyber incidents, RBI flags on rule violations
 According to the draft papers submitted to market regulator Sebi, Razorpay has suffered losses of about Rs 58 crore in two different incidents of system breaches.
 
+## Explained: What Demat 2.0 means for India's bond market, investors and settlement systems
+What is Demat 2.0, how does tokenisation work, and can linking digital bonds with the wholesale digital rupee enable faster settlement and lower transaction costs? ETBFSI explains how SEBI's pilot could change corporate bond issuance, trading and settlement in India, and what it means for retail inv
+
+## IRDAI may dilute proposed insurance distribution reforms, industry sources say
+India's Insurance Regulatory and Development Authority is reviewing proposed reforms due to industry concerns. Feedback indicates that proposed commission caps may disrupt existing distribution models and slow industry growth. The regulator is considering increasing caps on commissions for credit li
+
 ## India may cut taxes to bring more foreign money into corporate bonds: Report
 India is contemplating tax incentives aimed at foreign investors in corporate debt to enhance capital attraction. Policymakers are working to make Indian corporate bonds more appealing to global money managers. Recent measures have already eased foreign access to equity and debt markets for overseas
 
@@ -296,10 +293,4 @@ The Securities and Exchange Board of India (SEBI) has issued an interim order ag
 
 ## RBI announces Rs 34,000 crore auction of new 10-year government security
 The Reserve Bank of India (RBI) on Monday announced an auction of a new 10-year Government of India security worth Rs 34,000 crore, with the auction scheduled for December 11 and the security maturing on December 14, 2036, as per a statement by the Reserve Bank of India (RBI).
-
-## RBI unlikely to hike rates in February, may maintain prolonged pause: HSBC Chief India Economist Pranjul Bhandari
-The RBI is likely to maintain a prolonged pause on interest rates at its February policy meeting despite elevated inflation and resilient economic growth, HSBC's Pranjul Bhandari said. With food prices driving much of the inflation, she believes the government must take the lead through open market 
-
-## AEPC seeks policy support as RBI raises repo rate
-Following the RBI's recent rate increase, the Apparel Export Promotion Council has requested government assistance. They contend that rising borrowing costs pose significant challenges for apparel exporters, especially among micro, small, and medium-sized businesses. The council calls for more acces
 
