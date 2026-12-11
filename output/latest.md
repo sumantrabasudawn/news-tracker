@@ -1,187 +1,190 @@
 # AION Intelligence
 
-## How London became the world’s cocktail capital
-The secret ingredients? A remarkable mix of homegrown and international talent, with a generous splash of playful experimentalism
+## Nscale board considers selling off flagship West Virginia site
+Sale of 2,250-acre data centre campus would be one of a number of options to raise capital amid financial uncertainty
 
-## India’s Modi kicks off global trade diplomacy tour
-Prime minister looks to sign off deals with Canada and EU and push to finalise long-awaited US pact
+## Cost of Palantir’s NHS contract set to be more than three times original estimate
+National Audit Office found the cost had risen substantially despite uneven uptake of the software and a struggle to quantify its benefits
 
-## Hawks, flying in unison
-Plus, earnings are worryingly high
+## US regulators to scale back systemic risk designations for non-banks
+Trump administration to shift focus from individual institutions to risky practices across markets
 
-## US bid for Austrian engine maker exposes Europe’s sovereignty dilemma
-Also in this newsletter: A Nato field trip to visit France’s nuclear deterrent
+## Burnham orders Nandy to revisit funding options for BBC as backlash grows
+Prime minister still aims to release white paper on national broadcaster’s future before Christmas
 
-## FirstFT: Nvidia discloses subpoena over Megaspeed in overdue filing
-Also in today’s newsletter: Fed raises rates and Europe’s plastic peril
+## Eisenkot’s next test: ‘repair’ Israel
+The new prime minister and his unwieldy coalition must now try to unite a divided country and mend ties with the world
 
-## US stocks set to fall as forecasts show more rate rises to come
-Futures point to Nasdaq 100 and S&P 500 opening lower following hawkish interest rate projections
+## FirstFT: Gadi Eisenkot wins confidence vote to replace Netanyahu as Israel’s prime minister
+Also in today’s newsletter: US and China to extend trade truce and Nvidia proposes renting its chips to foreign customers
 
-## Nvidia says it was subpoenaed over Megaspeed in delayed financial filing
-Chip giant missed 10-Q filing deadline after flagging ‘material weaknesses’ following revelations of its CEO’s affairs
+## Gadi Eisenkot wins confidence vote to form new government in Israel
+Lawmakers back former general to establish coalition that breaks Benjamin Netanyahu’s grip on power
 
-## Vietnam plans Trump Tower as it pushes for trade deal
-With leader To Lam expected to travel to Miami in the coming days, Hanoi hopes it can avoid steep tariffs
+## Law firms Hogan Lovells and Cahill set to merge as hiring wars roil industry
+Move comes after Cahill has endured a series of partner defections this year in volatile US legal market
 
-## The London raider facing barbarians at its gate
-Melrose Industries received its own £8.8bn takeover offer from a private equity consortium
+## UK signs clinical trial deal with weight-loss drugmaker Novo
+Partnership is the most extensive between a pharmaceutical company and Our Future Health
 
-## RSM partners earn more than Big Four accounting rivals with £1mn payout
-Record average earnings at mid-tier UK audit firm
+## Nvidia proposes renting its chips to foreign customers to limit smuggling
+CEO Jensen Huang tells Congress mooted change to its business model would have avoided chip giant’s smuggling issues
 
-## Drone swarm start-up Auterion triples valuation to $1.75bn
-US company, which raised $150mn from a Valor Equity-led funding round, plans to expand production and geographic footprint
+## The true cost of the latest cyber-panic
+Alarmism might be the only way to galvanise the many who need to act to prevent today’s version of Y2K
 
-## UK banks must ‘urgently’ boost defences against AI, says City minister
-Warning from Lucy Rigby comes as fears grow about future of encryption systems
+## TVS family dispute: Venu Srinivasan, Sudarshan say no to mediation in assets row
+Lakshmi Venu claims father, brother acted collusively; kept documents from her
 
-## How Man City executives deceived their auditors for a decade
-An independent commission found fake invoices and doctored sponsorship agreements helped ‘pull the wool’ over the eyes of BDO
+## Milky Mist to invest ₹925 crore towards capacity expansions in Tamil Nadu and Maharashtra
+The proposed expansion in Perundurai will include an acquisition of 30 acres of land adjoining the company’s existing facility and will be utilised towards the establishment of whey protein concentrate and lactose manufacturing
 
-## Sensex today | Stock Market Live Updates: Sensex slips 200 pts, Nifty near 25,850 as IT stocks drag
-Sensex, Nifty, Share Prices Live: Equity benchmarks Sensex and Nifty traded in negative territory in afternoon deals on Thursday, giving up early gains as selling pressure in IT stocks weighed on sentiment.
-
-## JSW set to announce higher MG stake today, eyes majority ownership
-JSW Group is expected to announce an increase in its stake in JSW MG Motor India to 47.5%, alongside a proposed 60% voting control
-
-## HDFC Bank shares in focus as Macquarie flags management churn
-Stock trades largely flat after declining in early trade
-
-## SpiceJet moves SAT against BSE trading suspension
-Appeal to be heard on Friday; airline says pending Q1 results will be filed soon
-
-## Amazon announces new inventory model to bolster e-commerce exports
-Inks agreement with Indian Railways to expand its rail-based logistics network from 100 cities to nearly 200 cities
-
-## From Siberia and Central Asia to Kashmir’s wetlands: Can migratory birds open new avenues for winter tourism?
-From Hokersar to Wular Lake, Kashmir’s wetlands offer a unique experience for nature enthusiasts and wildlife photographers
-
-## Airlines to meet Civil Aviation Ministry officials on Mumbai airport slot issues on December 21
-The meeting has been convened following representations by the affected airlines and industry body International Air Transport Association.
-
-## D-Street pares gains amid US Fed rate hike and IT stocks slide, NSE mcap crosses ₹6 lakh crore
-Sensex declines 134.07 points, or 0.16%, to 84,378.38 from its previous closing level; Nifty 50 falls 85.90 points, or 0.33%, to 25,877.45
-
-## Gold price prediction: Will gold go to Rs 1.4 lakh & silver hit Rs 1.75 lakh
-Gold and silver price prediction today: MCX Gold has advanced, trading firmly after establishing a base near support formed by recent lows. Prices have now posted gains for a second consecutive week. Prices should sustain the support which could let prices move higher, whereas a breakdown could rene
-
-## India-US trade breaks monthly record at $14.9 billion ahead of PM Modi's G20 visit
-In October 2026, goods trade between India and the US soared to an impressive $14.9 billion, showcasing a robust trading relationship. American imports from India nearly reached $10 billion, while exports amounted to $4.98 billion. By the end of October, total trade for 2026 hit $131.04 billion, mar
-
-## The SpiceJet nosedive: Why the airline can't seem to catch a break
-SpiceJet is navigating a tumultuous financial landscape, facing unpaid dues and increasing net losses. Recently, trading of SpiceJet shares was suspended by the Bombay Stock Exchange due to non-compliance issues. All scheduled flights have been grounded until December 10, 2026, as the airline seeks 
-
-## BSE suspends trading in SpiceJet shares as cash-strapped airline grounds flights
-SpiceJet has suspended its scheduled flight operations until December 10, 2026, amidst ongoing financial difficulties. The company's shares have been suspended on the Bombay Stock Exchange due to significant audits concerns. SpiceJet reported a standalone net loss of Rs 705 crore for the March quart
-
-## Credit cards, mortgages, savings: How the Fed rate hike could hit American households
-The Federal Reserve's latest decision to hike interest rates is likely to lead to increased borrowing costs for those with credit card debt in the U.S. While mortgage rates aren't directly affected, the overall rise in borrowing expenses may cool interest from future home buyers and those looking to
-
-## Stock market today: BSE Sensex falls over 150 points, NSE Nifty50 trades below 25,900
+## Tariff switch, not rule change, causes customs row over Scotch import from UK, say sources
 
 
-## Oil prices today: Crude slips as US stockpiles rise, stronger dollar weighs
+## AU Small Finance Bank raises ₹6k cr equity capital via QIP
+The Capital Raising Committee (CRC) of the Bank fixed the issue price at ₹960 per share, representing a discount of 1.2% over closing price of ₹971.80 per equity share as of December 7, 2026
+
+## Govt rolls back mandatory SIM-binding rule for WhatsApp, other messaging apps
+Under the revised instructions, users already accessing WhatsApp, Telegram, Signal and other messaging applications will be allowed to continue using these services even if the SIM card registered to their accounts has been removed from their phones
+
+## India drops plan mandating WhatsApp, other apps to stop when SIM card removed
+The letter from the telecoms ministry ‌to the companies, dated December 10 and seen by Reuters, instead now urges ‌Meta's WhatsApp and other companies to take ‌only "graded" steps ⁠to comply
+
+## Carborundum Universal, Infineon to set up $114 million silicon carbide fab in India
+The facility, which will be built with an investment of $141 million, will supply substrate wafers to compound semiconductor device manufacturers
+
+## Tata Sons submits IPO roadmap to RBI
+In a letter sent on Thursday, Tata Sons shared details of the board resolution approving the proposed listing and provided an indicative timeline for the initial public offering (IPO)
+
+## Wall street tumbles 3% amid AI fears and interest hike; Trump blames Fed's 'insane' policy rates
+US stock markets plunged significantly, with all major indices experiencing a nearly 3 percent drop, fueled by escalating investor anxieties. Highlighting the turmoil, US President Donald Trump criticized the Federal Reserve's approach to interest rates, attributing the downturn to their policy. Tec
+
+## India, US launch energy pact: From oil to nuclear power, here's what deal covers
+India and the United States have established a groundbreaking energy partnership aimed at boosting trade and investment in key sectors such as oil, gas, power, and emerging fuels. This initiative highlights the necessity for seamless collaboration between businesses from both countries. Furthermore,
+
+## 'No progress, no setbacks': Canada PM Carney on trade negotiations with US
+Amidst ongoing negotiations, Canada and the United States face challenges in reaching consensus following discussions between Prime Minister Mark Carney and President Donald Trump. Key disagreements over tariffs and market access for critical exports, particularly steel and aluminum, remain unresolv
+
+## Tata Sons commits to IPO within 180 days of shareholder nod, tells RBI
+Tata Sons has notified the Reserve Bank of India of its plans to undertake a stock market listing within 180 days, contingent on shareholder approval. This move is prompted by the RBI's classification of Tata Sons as an upper-layer non-banking financial company. However, internal disputes between Ta
+
+## 'They will buy a lot more soybeans': Trump says US, China to extend trade deal expiring in Jan
 
 
-## EU cabinet clears 'mother of all deals'; PM Modi to sign pact in Brussels on Dec 16
-India and the European Union are on the brink of signing a transformative free trade agreement, boosting economic relationships with an estimated value of €180 billion. Set to be formalized in Brussels on December 16, Prime Minister Narendra Modi's ongoing international tour emphasizes cooperation, 
+## Trump visa policy fallout: What do techies returning from US mean for job prospects of Indian IT talent?
+Techies returning from the US are getting into a wide range of tech and techno-functional roles across the board. Returnees with proven core AI engineering skills are likely to be preferred and may get a premium, because India has only about 5,000-6,000 core AI engineers. So, are the US returnees gi
 
-## AAP MLA Laljit Bhullar dies by suicide: Why the former Punjab minister was in jail
-Laljit Bhullar, who was in jail in connection with the suicide of a Punjab State Warehousing Corporation District Manager, hanged himself in jail.
+## Nvidia chip smuggling row: Chinese exec says firm operating normally despite US charges
+Shuwei Shao, chairman of Lettall, stated that the company is operating normally and remains compliant with laws. He addressed allegations of facilitating illegal shipments of advanced Nvidia servers to China during an investor briefing. Megaspeed, a company linked to the case, emphasized that Shao w
 
-## PMK seeks immediate release of central funds as VB-G RAM G wage arrears touch ₹546 cr in TN
-PMK seeks immediate release of central funds as VB-G RAM G wage arrears touch ₹546 cr in TN
+## NSE hits Rs 6 lakh crore milestone as shares rally to record high despite market-wide losses
+The National Stock Exchange has reached a remarkable milestone, achieving a market value exceeding Rs 6 lakh crore for the first time. This achievement comes as NSE shares continue to rise, even amidst losses in major indices. Since crossing the Rs 5 lakh crore mark, the exchange has gained over Rs 
 
-## Supreme Court bars meat, animal sacrifice at Madurai hill; restricts dargah flag-hoisting
-However, the court allowed the committee to hoist the flag at another location within the dargah premises under the supervision of the CRPF.
+## PM Modi congratulates Eisenkot on becoming Israel's PM, calls for stronger ties with India
+Narendra Modi congratulates Gadi Eisenkot on becoming Israel's prime minister and calls for stronger India-Israel ties and regional cooperation.
 
-## ‘Trump did not want to anger India’: Ex-Pakistan envoy on Islamabad not being invited to G20 summit
-The US is hosting the 2026 G20 summit in Florida this year, with President Donald Trump set to welcome world leaders, including Prime Minister Narendra Modi.
+## PM Modi gets grand welcome from Czech PM Babis in Prague, issues joint statement after talks
+PM Modi began his four-nation tour in the Czech Republic, where he got a grand welcome in Prague.
 
-## Voting on delimitation bill in Parliament has sparked speculation over INDIA bloc's future: Kharge
-He alleged the Narendra Modi-led government was using the delimitation process “to weaken the opposition".
+## Allahabad HC rebukes Noida DM Medha Roopam for describing journalist as ‘andolan jeevi’
+The court said that the language used disclosed the DM's personality and was more akin to political discourse than the “cold, formal" language expected.
 
-## ‘How can Congress be trusted with Tamil Nadu?’ Stalin's 5 questions to Opposition parties over delimitation bill
-MK Stalin asked if people failed to see how Tamil Nadu stood to benefit most from the delimitation bill or were “pretending not to understand”.
+## Allahabad HC opens order on Noida DM Medha Roopam with quote from ‘How Democracies Die’
+The book, first published in 2018, notes that unlike the Cold War era, modern democracies often backslide through elections and legal mechanisms.
 
-## No Muslim can be barred from offering prayers in a mosque: Madras High Court
-BJP member M Syed Ibrahim had filed a plea alleging that Syed Moosa of the IUML prevented him from offering namaaz at two mosques over political affiliation.
+## Czech soprano sings ‘yeh dosti hum nahi todenge’ for PM Modi’s Prague welcome | Watch
+PM Modi also witnessed a special Bharatanatyam performance by accomplished dancer Rasabihari and her disciples, Marie Marková and Šárka Musilová.
 
-## Teachers must identify behavioural changes among students to prevent drug abuse: Union minister
-Teachers must identify behavioural changes among students to prevent drug abuse: Union minister
+## ‘Tomorrow they will say entire hill is holy’: What Thiruparankundram dargah panel told Supreme Court
+The flag-hoisting row also comes after Thiruparankundram hill was at the heart of a major legal battle over the lighting of a lamp atop a stone pillar recently.
 
-## Sour grapes or hard truths? Former Volkswagen CEO’s EV warning hits a nerve in China
-A warning by former Volkswagen Group CEO Herbert Diess that some Chinese electric vehicles (EVs) could be worth next to nothing within five years has sparked heated debate in China, where home-grown EVs are a source of national pride even as they fuel global trade tensions. While Diess’ remarks drew
+## Lawrence Bishnoi denied bail for father’s last rites; court cites MHA curbs, 2015 escape, gang violence risk
+The court cited 98 criminal cases, a Union home ministry order restricting his movement and the risk of gang violence while allowing him to attend via video link.
 
-## SpaceX rival GalaxySpace advances towards IPO lift-off amid Beijing’s commercial push
-Chinese commercial space unicorn GalaxySpace is moving closer to a stock market debut, as Beijing steps up efforts to boost the industry amid intensifying competition with the United States. The Beijing-based satellite internet developer has completed its pre-initial public offering (IPO) tutoring p
+## Karnataka Assembly passes Bill to repeal anti-conversion law; BJP calls it ‘death warrant for Hindus’
+The Bill seeks to repeal the 2022 law introduced by the previous BJP government. It must now clear the Legislative Council and receive the Governor’s assent.
 
-## Unauthorised UK ATM withdrawals from Hong Kong accounts not cyberattacks, HKMA says
-A spate of unauthorised ATM withdrawals in Britain involving HSBC Hong Kong customers is not related to cyberattacks, according to the chief of the Hong Kong Monetary Authority (HKMA) on Thursday. Police have been investigating at least 11 reports across Hong Kong of HSBC customers who have not left
+## China quant funds get Abu Dhabi sovereign capital in diversification move
+At least five Chinese quantitative investment managers have secured allocations of between US$200 million and US$1 billion from the Abu Dhabi Investment Authority (ADIA), one of the world’s largest sovereign wealth funds, according to an industry executive. The investments, part of a broader effort 
 
-## US stocks make good start in Asia during longer NYSE, Nasdaq hours, as quantum bets shine
-The extension of trading hours for US stocks got off to a positive start in Asia as volumes surged from previous overnight trading, dominated by off-exchange transactions and regional investors placing bets on stocks tied to quantum security. On Monday, when the New York Stock Exchange and the Nasda
+## China property developers face prolonged funding squeeze despite Beijing’s pledge
+China’s property developers face a prolonged funding squeeze despite Beijing’s renewed pledge to stabilise the housing market, as fresh equity raises and debt extensions offer little relief from accumulated liabilities, analysts say. Developments following the Politburo’s December 7 meeting, which c
 
-## Memory maker Rayson Hi-Tech opens books for US$137 million Hong Kong IPO
-Independent embedded memory maker Rayson Hi-Tech has opened books for a Hong Kong initial public offering (IPO), backed by cornerstone investors including a joint investment venture between Tencent Holdings and Hillhouse Capital. The company has started taking investor orders for a Hong Kong listing
+## Unlocking New Growth Pathways: How Hong Kong and Malaysia Are Deepening Ties for Regional Expansion
+[The content of this article has been produced by our advertising partner.] Changing global trade patterns force Asian businesses to pursue agile cross-border growth strategies. Against this backdrop, the Hong Kong Trade Development Council (HKTDC) brought its flagship promotion Think Business, Thin
 
-## NWD sells luxury flat for record HK$90m as it rushes to reduce debt load
-Embattled property firm New World Development has sold a luxury home at its Deep Water Pavilia project in Hong Kong’s Wong Chuk Hang for a record price, as the developer accelerates new launches in an effort to bolster liquidity. Such sales should help NWD “buy time”, but solving the firm’s debt pro
+## Trade surplus keeps China’s yuan on upward path despite softer export growth: analysts
+The yuan still has room to appreciate even as China’s export growth is expected to slow next year, according to analysts. The yuan has strengthened nearly 5 per cent against the US dollar so far this year, underpinned by a massive goods trade surplus that reached US$1.16 trillion in the first 11 mon
 
-## China’s new EV battery safety rules could accelerate shift to solid-state tech: analysts
-China is proposing strict new rules that would require new and current electric vehicle (EV) batteries not to catch fire or explode within one hour after a crash, a move that could push the country’s leading players to speed up the shift to more advanced solid-state batteries, according to analysts.
+## Huawei chip unit HiSilicon doubles smartphone market share, defying dip
+Huawei Technologies’ chip design arm, HiSilicon, doubled its global smartphone chipset market share in the third quarter, as rising sales of handsets powered by its proprietary Kirin processors defied a broader industry downturn, according to Counterpoint Research. The jump to 6 per cent of the mark
 
-## As Hong Kong, US raise base rates, HSBC sees first prime rate rise in more than 3 years
-Hong Kong’s biggest lender, HSBC, also the largest of the city’s three note-issuing banks, will raise its prime rate by 12.5 basis points to 5.125 per cent starting Friday, marking its first rate rise by the bank since July 2023. The lender was also set to increase the savings rate to 0.125 per cent
+## Chinese AI champion DeepSeek said to target US$250 billion valuation in Shanghai IPO
+Chinese ⁠artificial intelligence start-up DeepSeek is seeking a valuation of around US$250 billion in an initial public offering (IPO) and aims to file documents for the planned Shanghai listing by early February next year, according to people with knowledge of the matter. If achieved, the valuation
 
-## Are These Nihilistic Young People ‘Terrorists’?
-Defining the threat posed by the True Crime Community.
+## Eating out or travel? Most people prefer to spend on travel – except in China: Bain
+As the year-end bonus season approaches, travel tops consumers’ wish lists in countries around the world – except in China, where dining out is the top pick, a new survey by Bain & Company has found. The survey, released earlier this month, asked 16,000 consumers across Asia, Europe and the Americas
 
-## Modi’s Canada Detour Reflects Diplomatic U-Turn
-The Indian leader’s stopover en route to the G-20 would have been unthinkable a few years ago.
+## Major makeover: Shiseido to shut last self-owned China plant amid local beauty competition
+Japanese beauty giant Shiseido will end production at its Shanghai factory by the end of the year, bringing its self-owned manufacturing presence in China to an end amid the rise of home-grown beauty brands, corporate business restructuring and strained Sino-Japanese ties. Shiseido, the first intern
 
-## The Case for Chip Controls
-The AI expert who designed export restrictions for China explains why Nvidia’s Jensen Huang is wrong in opposing protectionism.
+## Is Eisenkot the Change Israel Needs?
+“He is everything that Bibi is not,” former Israeli Prime Minister Ehud Olmert said.
 
-## Iran Declares Nationwide Shutdown Over Fuel Shortages, Flu Outbreak
-The unexpected public holiday foreshadows a tough winter for Tehran’s economy.
+## Gaza Remains in Limbo as Eisenkot Takes Over
+There are open questions about what a new Israeli government means for Palestinians.
 
-## What About Myanmar’s Digital Genocide?
-The ICJ’s landmark ruling is a missed opportunity to highlight online violence.
+## Eisenkot Forms New Coalition Government in Israel
+Ousting Netanyahu could mark a turning point for the increasingly isolated country.
 
-## The Death of German Exceptionalism
-Germany is surveying the damage after the burning down of its far-right firewall.
+## What Eisenkot Must Do to Repair Relations With the United States
+The era of unconditional U.S. support for Israel is over.
 
-## Can the U.S.-Africa Business Summit Mend Economic Ties?
-The gathering comes at an awkward time, but it’s generating real optimism.
+## Sex, Spies, and ‘The Long Watch’
+A Chinese espionage series offers unusual insight into the Huang case.
 
-## Fed Hikes Rates—and Signals More to Come
-The inflation dragon has yet to be slain, and rates will keep rising next year.
+## To End the Iran War, Congress Needs to Cut Funding for Trump’s Blockade
+An imperfect peace is better than the risk of near-certain escalation.
 
-## China, Russia, Mongolia Hold Trilateral Security Meeting
-Countries like Mongolia risk being sucked into the orbit of great power problems.
+## Congress Needs to Hold a Reckoning on USAID’s Destruction
+The lawless and reckless demolition of a government agency cannot be allowed again.
 
-## China Wants to Build the JF-17 of the Stealth Age
-Will the Light Dual-Mode Fighter make fifth-generation fighters accessible to the world?
+## Can Taco Bell Save the U.S.-India Relationship?
+The Butter Chicken Chalupa is a soft power wrapped in a flaky flatbread shell.
 
-## The Quad Is Back. Now It Has to Learn to Play Its Hand.
-The China-U.S. rapprochement is dominating headlines, but the Quad can still strengthen Trump's hand with Xi.
+## Is Bangladesh’s India Policy Shifting?
+Nine months into its tenure, the BNP government appears to be taking a harder line toward both the AL and India.
 
-## China’s Test an Escalation in Space Weaponization
-China’s testing of an on-orbit kinetic anti-satellite system marks an important shift from its earlier ground-based ASAT capability.
+## The Maldives’ Environmental Credibility Gap
+For all its lofty rhetoric and ambitious commitments, what the Maldives practices at home stands starkly at odds with what it preaches abroad.
 
-## China’s AI Development Hits a Critical Crossroads
-As Washington continues to tighten technological restrictions, China’s AI industry is being squeezed on three fronts.
+## Hong Kongers Risk Falling Victim to the US Deportation Drive
+We can’t always help Hong Kongers in Hong Kong. Now is the time to help them here.
 
-## Why PM Modi Visited a Disputed Hill in Tamil Nadu on December 6
-Hindutva outfits appear to be replicating their “Ayodhya strategy” to gain a toehold in the southern Indian state.
+## China’s ‘Ethnic Unity’ Law Is Uniting the Very Groups It Wants to Suppress
+The new law has accentuated the efforts of Tibetans, Uyghurs, Mongolians, Hong Kongers, Chinese democracy activists, and Taiwanese to find common ground.
 
-## What Does the Jensen Huang Affair Mean for China-US Relations?
-As Huang faced Senate questioning, the real revelation was how fragile China-U.S. relations truly are.
+## Can the US Reassure Japan and South Korea About Its Nuclear Umbrella?
+In Tokyo, a senior U.S. official pointed to new military capabilities and arms control as ways to reassure allies, as a planned nuclear cruise missile raises questions about Japan’s non-nuclear principles.
 
-## British High Court Demands Answers on the Abdukadyr Fortune
-The properties owned by the Abdukadyr family in the U.K. are at one end of a story that stretches deep into Central Asia.
+## North Korea Fires Ballistic Missiles a Week After Kim’s China Trip
+North Korea launched short-range ballistic missiles on December 9 and 10, days after Kim Jong Un held a summit meeting with Xi Jinping.
+
+## Why Pakistan’s Balochistan Strategy Needs a Reset
+While Islamabad has held talks with the Tehreek-e-Taliban Pakistan, it has refused to negotiate with any Baloch insurgent group.
+
+## The Indonesian State’s Growing Control Over Online Expression
+Citizens' right to speak and to access information in the digital space now depends on the government's judgment of what is fit to circulate.
+
+## A Conversation with President Edgars Rinkēvičs of Latvia
+Just before Thanksgiving, Ryan sat down in New York with Latvian President Edgars Rinkēvičs, whose country was holding its one-month presidency of the United Nations Security Council. Rinkēvičs discusses Latvia’s bets on drones and electronic warfare, and the hard choices a small nation faces when i
+
+## How the Pentagon Opened Its Doors to Commercial Technology
+This exclusive Cogs of War interview is with Victor Deal, who developed the Pentagon’s commercial solutions opening approach as its first acquisition innovation advocate to the U.S. Office of Management and Budget, and now leads other transactions efforts at HII’s Mission Technologies division. Give
+
+## The 2026 War on the Rocks Holiday Reading List
+The holidays are here, and so is our annual reading list. Members of the War on the Rocks team share the books they couldn’t put down this year. Stock up on gifts, build out your winter reading stack, or find your next obsession. Happy reading!Kerry AndersonWorldmaking in the Long Great War: How Loc
 
 ## What Surprised Us in 2026
 The past year brought some major developments in international affairs, including the U.S. capture and removal of Venezuelan President Nicolás Maduro, war with Iran and its many consequences, the Houthis capturing more territory in Yemen, ongoing warfare between Russia and Ukraine, escalating fighti
@@ -197,15 +200,6 @@ In the first months of the Iran War, the United States used up at least half of 
 
 ## The Two Zelenskys, Part II
 Welcome to The Ukraine Compass, a weekly digest of Ukrainian commentary and analysis from across the political spectrum, only for War on the Rocks members. Each week, we bring you a curated selection of articles from Ukrainian media offering insight into how Ukrainians themselves debate the issues s
-
-## The Promise and Peril of Underwater Autonomy
-As the Navy rethinks the balance between crewed and unmanned platforms, a new crop of startups is building vehicles that must operate in the ocean’s depths with no GPS and minimal communications. Rep. Jack Bergman and Nelson Mills of Vatn Systems stop by the studio to discuss the missions unmanned u
-
-## How Iran Adapts to an Increasingly Hostile Iraq
-Iran’s influence in Iraq is showing signs of diminishment, but so far Tehran still holds the strategic upper hand, carefully managing the boundary between confrontation and negative peace between Baghdad and Iran’s powerful Shiite militia allies. Since the U.S.-Israeli war against Iran started in Fe
-
-## Bridges, Blockades, and (Political) Banishment
-Welcome to The Adversarial. Every other week, we’ll provide you with expert analysis on America’s greatest challengers: China, Russia, Iran, North Korea, and jihadists. Read more below.***IranAs the United States tries to squeeze Iran economically, Iran has been escalating in the Strait of Hormuz, i
 
 ## The Bio-Pharma Industry and Society
 The Bio-Pharma Industry and Society Listing Summary Please join the CSIS Global Health Policy Center on March 17, from 10:00am – 11:30am, for an exploration of how private bio-pharmaceutical firms can better support the critically important societal goals of improved affordability, access, quality, 
@@ -231,29 +225,29 @@ Statesmen's Forum: The Right Honourable Theresa May, MP, Home Secretary, United 
 ## Strategic Opportunities in the Indo-Asia-Pacific with Admiral Harry B. Harris
 Strategic Opportunities in the Indo-Asia-Pacific with Admiral Harry B. Harris Listing Summary Please join us for a discussion with Admiral Harry B. Harris, Commander, U.S. Pacific Command, on the Strategic Opportunities in the Indo-Asia-Pacific. Drupal Admin Tue, 01/26/2016 - 11:20 Featured Image Im
 
-## Storms claim more victims as they batter Gaza’s displaced population
-At least 15 people have died as a result of the winds and rain lashing the enclave.
+## World reacts as Gadi Eisenkot prepares to lead Israel
+Global leaders welcome new prime minister following Israel's international isolation under Netanyahu.
 
-## At least 12 dead as powerful storm hits Paraguay’s capital
-At least 12 people were killed after violent storms tore through Asuncion, Paraguay leaving most without power.
+## Kenya’s femicide crisis: When home is no longer safe
+Despite legal reforms, rights activists say gaps in protection and justice leave women at risk.
 
-## When Israeli raids in occupied West Bank homes kill
-There has been a spate of deaths caused by brain haemorrhages and other conditions following Israeli raids on homes.
+## Iran war live: Tehran closes some schools to save energy as shortages hit
+Tehran closes some schools and universities to save energy as shortages worsen during nine months of war with US.
 
-## Cyberattacks against Australia’s retailers expand
-At least 14 Australian companies, including Woolworths and Australia Post, have reported cyberattacks.
+## Raging floods deluge parts of northeast Afghanistan
+Afghanistan news outlets have published videos showing devastating floods in the northeastern province of Badakhshan.
 
-## ‘Lives are like hell’: Gaza’s children forced to grow up before their time
-Children in Gaza shoulder adult responsibilities amid loss, displacement, and trauma.
+## Trump awarded honorary FBI agent title despite felony convictions
+US President Donald Trump was named an honorary FBI special agent during a FBI graduation ceremony.
 
-## Bangladesh’s BNP is fighting the old regime with a self-inflicted handicap
-By resisting voter-approved reforms, the BNP is undermining the gains of the July revolution.
+## Can Brazil’s ‘panda bonds’ in China undercut the US dollar?
+Brazil becomes the first Latin American nation to issue panda bonds, boosting economic collaboration with China.
 
-## Tyson Fury wins coin toss during face-off with Anthony Joshua
-Joshua will walk first at Cardiff's Principality Stadium and then wait for 'Gypsy King' Fury on Saturday at 01:00 GMT.
+## Why is the UK blocking visitor visas for Eritreans?
+The most recent crackdown on immigration from the British government.
 
-## Israeli who lost parents on October 7 holds government accountable
-Gadi Eisenkot’s pledge to investigate the October 7 attacks would be a relief for victims’ families.
+## Navi Pillay defends Gaza genocide report as she accepts Nobel Peace Prize
+Pillay extolled UN genocide report criticised by US, Israel during Nobel Peace Prize ceremony in Oslo.
 
 ## 52% of Indian CEOs plan workforce cuts as AI reshapes jobs, CA firms face structural shift
 77% of Indian CEOs are hiring AI talent and 86% are reassessing entry level skills, while routine bookkeeping, reconciliation and tax compliance are expected to move towards automation by 2030, according to a CAFE Foundation and Rishihood University report.
