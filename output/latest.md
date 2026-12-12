@@ -1,115 +1,127 @@
 # AION Intelligence
 
-## 2027 to be the hottest year by far, Met predicts
-Average global temperature rise next year could reach 1.7C above pre-industrial levels
+## The divisions laid bare on Israel’s streets
+Election that ousted Benjamin Netanyahu exposed deep rifts in Israeli society
 
-## Swiss parliament delays crucial vote on UBS capital rules
-Postponement of decision until at least March will prolong uncertainty for bank
+## MPs’ pension fund pulls BlackRock equity investments
+The mandate accounted for more than 18% of the £895.9mn fund and was transferred to Legal & General in June
 
-## US officials optimistic about post-Netanyahu Israel
-Gadi Eisenkot vows to implement Trump’s peace plan for Gaza and work with Arab citizens
+## Hizbollah confronts Lebanon’s government in the streets of Beirut
+Iran-backed militant group sets up barricades of burning tyres in days-long stand-off over disarmament plan
 
-## Inflation and interest rates tracker: see how your country compares
-Explore the latest data through interactive charts
+## The unbearable loneliness of Flávio Bolsonaro
+Political influence of Brazil’s most powerful rightwing family is fading after their defeated presidential candidate fled to the US
 
-## Donald Trump Jr’s VC firm receives $94mn loan for first real estate project
-Funding provided by Arkansas-based lender to help begin work on a housing development in West Palm Beach
+## UK borrowers coming off five-year mortgages face ‘massive’ payment shock
+This year’s increases in fixed rates have dramatically sharpened the impact of when the previous deal was secured
 
-## Home Office refuses to tell universities new visa criteria
-Institutions will have to turn away more international students, industry body warns
+## How often do you pick up a pen?
+Writing by hand is an intimate form of expression — and one we shouldn’t take for granted
 
-## Dude, where’s my Santa rally?
-Despite AI worries, the real damage to markets now is coming from a more prosaic source — the Fed
+## The problem with the ‘big money’ Christmas gift
+If you’re doing it to lower an inheritance tax bill, there are better ways
 
-## UK accounting regulator probes BDO’s audit of Man City
-Investigations launched into accounting firm and four individuals involved in football club’s funding arrangements
+## The booming business of being alone
+Companies have discovered a lucrative market for solo leisure and living
 
-## ‘High-value’ Hargreaves Lansdown customers at risk of scams
-Warnings follow this week’s cyber attack on investment platform
+## Birkenstock’s anti-fashion pitch comes undone
+German sandal company expects to grow by just 5% to 6% next year, roughly half the rate analysts had pencilled in
 
-## Brazil backs ‘big tech tax’, inflaming US tensions
-More than a dozen tech titans including Meta and Google are likely to be hit with the levy
+## How bike maker Brompton can ride out the cycle
+The privately owned group still has a lot going for it
 
-## US stocks rebound after sharp sell-off
-Wall Street indices gain as fall in oil price helps to halt tech-led decline
+## Stop the Waymo — I want to get off
+Robotaxis threaten hundreds of thousands of jobs and will cost taxpayers millions without providing any tangible benefits
 
-## Lego owners take control of troubled theme park group Merlin
-Kristiansen family agrees deal to buy out Blackstone and CPPIB from Legoland owner Merlin Entertainments
+## Vistry shareholders balk at housebuilder’s £500mn cash call
+Some investors say they will not support Bovis Homes owner’s fundraising
 
-## Cyber attack at Hargreaves Lansdown prompts rivals to check their security
-Wealth managers say hack underscores need to urgently increase spending on cyber defences amid escalating threat from AI
+## Offices are busy again — so why won’t investors buy them?
+The best buildings are busy again, but the institutions willing to invest in them might have shrunk for good
 
-## The Hindu Businessline Cerebration quiz sees good numbers with over 4,000 participating in prelims; all set for regional rounds
-On Saturday, it will be held in Chennai at the DG Vaishnav College Chennai
+## Early Anthropic backer accuses AI labs of putting profits over safety
+Jaan Tallinn, billionaire co-founder of Skype and early DeepMind investor, says AI companies are walking humanity off a cliff
 
-## Large-caps lead recovery as falling crude lifts sentiment; Nifty, Sensex end near day’s high
-The rupee surges 34 paise to close at 92.42 against the US dollar
+## Today’s Gold Rate in India December 12: Gold prices up in Delhi, Mumbai, Kolkata, Chennai, Bengaluru
+22, 24 carat Gold prices up across metro cities on December 12
 
-## India’s leather and leather product exports decline 2.11% in H1’27; non-leather footwear leads growth
-Non-leather footwear emerged as the fastest-growing segment in the export basket, registering 13.53 per cent growth to $143.57 million ($126.46 million), according to Directorate General of Commercial Intelligence and Statistics (DGCIS) data
+## Shriram Properties appoints Adimoolam Lakshmipathy as independent director
+Lakshmipathy has over 40 years of experience in newspaper publishing, media management, business operations, and technology-driven transformation
 
-## AAI encashes SpiceJet’s bank guarantees to recover dues
-Recovery follows final notice over ₹23.25 crore dues
+## Today’s Gold Rate in India December 12: Gold prices up in Coimbatore, Nagpur, Visakhapatnam, Surat, Jaipur
+22, 24 carat Gold prices up across other cities on December 12
 
-## InCred Holdings IPO subscription cross 4X, Veritas Finance sails through
-InCred Holdings’ ₹1,494-crore IPO was subscribed 2.49 times as of 3 pm on the final day of bidding
+## For angry Gen Z, only one thing seems certain: more trouble ahead
+Opinion polls show climate change is not the top concern for Gen Z anymore; it has been overtaken by high living costs, job insecurity, austerity and corruption
 
-## India’s holdings of US treasury securities up 12% in a year
-While part of the increase is due to the purchase of US treasury bonds, the 7 per cent appreciation in the US dollar during the period could also have helped
+## Two Alang ship recycling yards set to join European list of approved facilities
+European Commission says member states had backed its proposal to include Shree Ram Vessel Scrap and YSI Recyclers in the list, despite the European Parliament voting against their inclusion
 
-## HLL Lifecare pays ₹91.91 crore dividend to Centre; revenue rises 30% to ₹5,808 cr
-The company’s standalone revenue from operations rose to Rs ₹5,808 crore in FY26, compared with the previous financial year, while profit after tax (PAT) increased 34 per cent% to Rs ₹306 crore
+## ‘We dream, we deliver’: Modi says India-Canada trade pact in final stages
+Addressing the diaspora in Toronto, the Indian PM credits Carney for ‘fresh momentum’ in bilateral ties; leaders meet in Ottawa on Saturday with C$70-billion trade target by 2030 in focus
 
-## Ahmedabad startup eNeg Mobility signs ₹700 crore MoU with Gujarat to set up electric car plant
-The proposed facility is expected to have an installed annual production capacity of 30,000 electric passenger vehicles and generate 300-500 direct jobs
+## Maryland governor declares state of emergency amid cyberattacks on unemployment insurance system
+Cybersecurity incidents have led to at least a dozen US states taking their online unemployment insurance or benefits systems ⁠at least partially offline this week
 
-## India to diversify crude oil imports in 2027 as demand set to rise: S&P Global
+## India-Bangladesh Ganges Water Treaty expires without renewal
+India and Bangladesh share 54 common rivers, with the Ganga being the only one governed by a dedicated water-sharing treaty between the two countries
 
+## From record IPO to Nasdaq 100: Anthropic to join tech heavy index on December 21
+Anthropic’s December 21 addition to the Nasdaq 100 places it alongside General Motors, Hilton Worldwide, Kimberly-Clark and Medline. The change may lead funds tracking the index to buy shares, increasing trading around inclusion. Anthropic debuted November 19 at $83 per share and closed at $97.17. I
 
-## Tata Sons listing: Sitharaman responds to Rahul Gandhi's 'you're next' warning
-
-
-## SpiceJet had no CFO for six months: Sebi probes airline over disclosure violations
-SpiceJet is under the microscope of the Securities and Exchange Board of India for failing to disclose necessary information. The airline may face a trading suspension as a result of its tardy financial reporting. Recently, SpiceJet's auditor stepped down, citing worries regarding undisclosed financ
-
-## Gold falls after Fed hike, but buyers return for coins & bars; WGC warns of 15% drop
-Gold’s performance in 2026 has been marked by considerable volatility and crashes. Consumer sentiment is another factor influencing purchases, with buyers often taking advantage of price dips to make their purchases. The wedding season is expected to provide support to demand, although some consumer
-
-## DeepSeek's big IPO bet: Chinese AI startup targets $250 billion valuation by next year
-DeepSeek is gearing up for an initial public offering in Shanghai, potentially reaching a staggering valuation of $250 billion. The tech startup intends to file its IPO application by February 6 this year, reflecting skyrocketing investor enthusiasm, even amid a downturn in tech valuations. The fund
-
-## RIL agrees to pay undisclosed amount to Centre to settle $2.81 bn gas KG dispute
-Reliance Industries Ltd and the Union government have successfully settled allegations of gas pilfering concerning an ONGC block. This mediation, steered by former Supreme Court Justice Ranjana Prakash Desai, culminated in a mutually beneficial agreement. Ongoing talks continue with BP Exploration (
-
-## Stock marktet today: BSE Sensex rises 150 points, NSE Nifty50 trades near 25,650
+## India, Canada sign pact to ease movement of students, skilled workers and professionals
 
 
-## Man misses Rs 4.49 lakh bank interest in ITR, faces Rs 3.08 lakh penalty; but ITAT gives relief
-The case concerns a salaried individual who filed his original income tax return for the assessment year 2020-21 on October 16, 2020. He declared a total income of Rs 81,35,200, comprising salary income and bank interest. Ater receiving a notice under Section 148, he filed a return in April 2024, de
+## India-EU FTA: Von der Leyen confirms signing 'mother of all deals' next week
+India and the European Union are set to sign their free trade agreement during Prime Minister Narendra Modi’s visit to Brussels. The pact will reduce tariffs on 90 per cent of goods and broaden access to services. Modi will meet EU leaders and attend business and diplomatic events, as both sides see
 
-## Nimisha Priya partially paralysed in Yemen prison, claims Chandy Oommen; seeks urgent intervention
-Speaking to reporters, Oommen said he had received information about Priya's condition and that she required immediate medical attention.
+## From UPI to solar power: PM Modi showcases India's economic progress in Canada
+Modi told Toronto’s Indian diaspora that India was advancing in growth, poverty reduction, payments and manufacturing. India recorded 7.9% growth from July to September and aims to join the world’s three largest economies. He cited a World Bank estimate that nearly 500 million people escaped poverty
 
-## Congress's ‘bye-bye’ dig at BJP as Rahul Gandhi relishes Vrindavan’s popular chat | Watch
-Sharing a video of Rahul Gandhi, Congress party on X said, “Ek tikki, 2 chai, BJP ko Bye-Bye”
+## IMF approves $1.2 billion funding for Pakistan even as economic risks remain high
+Following reviews of two lending programmes, the IMF cleared about $1.2 billion in financing for Pakistan. This raises disbursements under the programmes to nearly $6 billion. The Fund said policy measures had bolstered stability despite Middle East conflict disruptions, but warned that geopolitical
 
-## Rajasthan Assembly passes resolution backing women’s quota, delimitation Bills amid Congress protest
-CM Bhajan Lal Sharma accused the Congress of obstructing women’s reservation, while Leader of Opposition Tikaram Jully questioned the BJP’s record.
+## It’s Rahul vs Nirmala on Tata Sons listing
 
-## Two workers die after soil caves in at drain construction site in Ujjain
-Two workers died after soil caved in on them during levelling work at a drain construction site in Ujjain's Wazir Park Colony, police said on Friday.
 
-## Prashant Kishor open to alliance with Congress in Bihar if party snaps ties with RJD: ‘It must atone for mistakes’
-In an interview, Prashant Kishor expressed openness to discussions on a possible alliance between his Jan Suraaj Party (JSP) and the Congress.
+## RBI backs centralised complaint mgt system
 
-## Adityanath, Pankaj Chaudhary, Smriti Irani named in BJP’s 16-member core committee for UP
-The list also includes state general secretary (organisation) Dharmapal, minister Swatantra Dev Singh, and Rajya Sabha MP Laxmikant Bajpai.
 
-## PM Modi’s diplomatic visa data exposed abroad, MeitY looking into it: Official
-MeitY says the data appears to have leaked from a third-country system; Nigeria has confirmed a breach of its migration database in 2025.
+## RBI draft rules may put Tata Trusts under scrutiny
+RBI consent would be needed for new trustee appointments
 
-## PM Modi Canada visit LIVE: Billboards featuring Modi come up at Toronto’s Sankofa Square ahead of arrival
-PM Modi Canada visit LIVE: PM Modi will be in Canada for an official state visit as New Delhi and Ottawa look to reset their ties. According to the ministry of external affairs, this visit marks PM Modi's first since 2015.
+## Amit Shah calls Sharad Pawar to greet him on 86th birthday, enquires about his health
+Amit Shah calls Sharad Pawar to greet him on 86th birthday, enquires about his health
+
+## India, Sri Lanka, their Air Forces share enduring friendship: SLAF Commander
+India, Sri Lanka, their Air Forces share enduring friendship: SLAF Commander
+
+## Nagaland assembly panel withdraws report on compulsory playing of Vande Mataram
+This comes in the backdrop of a protest by the Naga Students’ Federation (NSF), an influential student body covering Naga inhabited areas
+
+## CBI announces cash reward of ₹1 lakh for information on fugitive wanted for murder in Kerala
+A Thiruvananthapuram court declared Fakrudeen a proclaimed offender on July 12, 2023, after he failed to appear despite being summoned.
+
+## Live bullet found in passenger’s baggage at Cochin International Airport
+The passenger was travelling to Ras Al Khaimah in the UAE when the bullet was detected during security screening on Friday.
+
+## Bricks, sticks and eggs hurled at Abhishek Banerjee’s convoy in Kolkata; TMC alleges ‘life threatening' attack
+Abhishek was on way to Diamond Harbour SP's office for questioning in connection with the alleged irregularities in medical camps under his 'Sebashray' scheme.
+
+## Congress deputes Surjewala to Bihar as ties with RJD come under strain
+Surjewala’s role, people aware of the details said, will not be limited to gathering feedback from party workers.
+
+## IMA questions AYUSH ministry's authority to chair joint meeting of medical regulators
+IMA questions AYUSH ministry's authority to chair joint meeting of medical regulators
+
+## New York mayor’s tax-the-rich rally gives tailwind to Hong Kong’s wealth ambitions
+As New York City Mayor Zohran Mamdani took aim at the world’s first trillionaire Elon Musk and rallied mass support for his tax-the-rich plan, Hong Kong is opening its arms to global capital by expanding tax relief on qualifying carried interest for fund managers. Mamdani hosted a “Tax the Rich to C
+
+## Tech firm snaps up Hong Kong offices at discount amid high Kowloon Bay vacancy
+Hong Kong-founded manufacturing-technology firm Laservall bought three grade-A office units in Kowloon Bay for HK$35.56 million (US$4.5 million), acquiring the space at a discount from a descendant of the founder of Liu Chong Hing Bank as the district suffers the city’s highest office vacancy rate. 
+
+## China’s cinemas turn to live NBA and esports screenings to offset box office slump
+As mainland China’s box office sharply declined over the last two months, cinemas have turned to a new income stream by screening live NBA games on the big screen, with plans to also feature Christmas Day matchups, the All‑Star Game, playoffs and the finals. Chinese sports platform Migu, together wi
 
 ## Who wins a place on China’s C929? For Comac, supplier quality beats origin
 Chinese suppliers who missed the boat on the C919 programme are eager to get on board the C929 widebody jetliner project, riding the tailwind of Beijing’s push for greater aviation self-sufficiency. But industry insiders say the country’s leading planemaker will continue to source the best products 
@@ -126,62 +138,53 @@ Hong Kong’s new gold clearing system will use London’s benchmark list of acc
 ## New World Development touts K11 Musea sales record as it seeks to restructure debt
 Indebted developer New World Development (NWD) highlighted record sales at its K11 Musea shopping centre in Tsim Sha Tsui and the opening of a major new Louis Vuitton store as it set out details of a HK$24.9 billion (US$3.17 billion) rights issue aimed at easing its mounting debt burden. But analyst
 
-## HKEX launches consultation on merging GEM with main board
-The GEM board is a step closer to being merged with the main board of Hong Kong Exchanges and Clearing (HKEX), after the bourse operator on Friday issued a consultation paper on a proposal to do so. The official announcement confirms the South China Morning Post’s exclusive report in August that HKE
+## Hacker Exposes Security Flaws in Six Countries’ Immigration Systems
+The apparent data breach highlights growing concern over cyber-vulnerabilities in the AI age.
 
-## HKMA strikes 10-year deal to lease 18 floors of IGC tower in West Kowloon
-The Hong Kong Monetary Authority, the city’s de facto central bank, has struck a major deal with Sun Hung Kai Properties to lease 18 floors of The International Gateway Centre (IGC) Tower Three in West Kowloon, with staff set to move in from next year. The 10-year lease for the 530,000-square-foot s
+## The Authoritarian AI Paradox
+AI will make dictatorships stronger, but not necessarily more stable.
 
-## A European fortress is unlikely even as EU wakes up to ‘China shock 2.0’
-Europe is finally waking up to the challenge of global competition and, in particular, to that posed by China’s export juggernaut. For years, Europe viewed competition from within the blinkered confines of its single market. It failed to anticipate and appreciate the seismic changes taking place in 
+## Here Comes a ‘Dr. Strangelove’ for AI
+‘Artificial’ sprinkles absurdity over a very serious topic.
 
-## Is Mercosur Unraveling?
-Tensions within the bloc were on full display at a recent summit in Uruguay.
+## What in the World?
+Test yourself on the week of Dec. 5: Trump makes demands, the AfD takes power in a German state, and Iran shuts down for a day.
 
-## Saudi Arabia Is Trying Shock Therapy With Iran
-Riyadh may now see rapprochement—rather than just detente—with Tehran as its best option.
+## The Jews Who Rejected Zionism
+Two new books look back at opponents of Jewish statehood.
 
-## An Overcorrection in Miami
-Washington’s “back to basics” push for the G-20 makes sense, but it has sidelined some important issues.
+## Why Declining Immigration Is Bad for America
+Its effects on the U.S. economy will be dramatic and devastating.
 
-## Is Eisenkot the Change Israel Needs?
-“He is everything that Bibi is not,” former Israeli Prime Minister Ehud Olmert said.
+## Trump Is Turning the Screws on Japan (Again)
+Giving in to this White House is never enough—so Tokyo should drive a harder bargain.
 
-## Gaza Remains in Limbo as Eisenkot Takes Over
-There are open questions about what a new Israeli government means for Palestinians.
+## Latin America’s Prison Fever Is a Security Risk
+As Ecuador shows, control can collapse with frightening speed.
 
-## Eisenkot Forms New Coalition Government in Israel
-Ousting Netanyahu could mark a turning point for the increasingly isolated country.
+## Russia Can’t Escape China – But in the Arctic, Beijing May Need Moscow
+The Kremlin is betting that one scarce asset can give it leverage in an increasingly lopsided partnership.
 
-## What Eisenkot Must Do to Repair Relations With the United States
-The era of unconditional U.S. support for Israel is over.
+## The New US Congress Will Continue the Washington Consensus on China
+The Washington Consensus has faced its most serious challenge during Trump’s second term. The incoming Democratic-controlled Congress will demand a more proactive response.
 
-## Sex, Spies, and ‘The Long Watch’
-A Chinese espionage series offers unusual insight into the Huang case.
+## German Foreign Minister’s Visit to Pakistan Discusses Iran, Ukraine, Critical Minerals
+Johann Wadephul’s visit to Pakistan shows the country’s growing importance in regional geopolitics.
 
-## Papuan Protesters Call For Indonesian Troop Withdrawal After Deadly Riots
-At least 62 people were killed and more than 11,000 displaced when violence erupted last week across the eastern region.
+## Can Australia Deliver on Its Regional Leadership Ambitions?
+The more often Australia presents itself as a security partner its neighbors can turn to, the more those neighbors will reasonably expect of it
 
-## Why Was the Philippines Left Out of Washington’s Latest Tariff Offensive?
-The Philippines’ exclusion highlights the friction between Trump’s protectionism and Washington’s efforts to maintain strategic partnerships in the region.
+## China-Turkiye Rail Cooperation Is Changing the Economics of the Middle Corridor
+Some of China’s most valuable commercial opportunities along the Middle Corridor may eventually lie in the countries its trains pass through on their way to Europe.
 
-## Opium Poppy Cultivation in Myanmar Surges to 21-Year High, UN Says
-The UNODC again highlighted the impact of the 2021 coup, which has inflamed Myanmar’s conflicts and pushed increasing numbers of farmers into the opiate economy.
+## India-ASEAN Axis Critical to Break China’s Minerals Monopoly
+The West’s economic security calculus seems to be recalibrating around an India-ASEAN critical minerals axis.
 
-## Why December is a Critical Month for India-Bangladesh Ties
-The 1996 Ganges Water Treaty expires on December 12. Besides, Hasina has pledged to return home this month.
+## Who Will Bear the Environmental Costs of Uzbekistan’s Uranium Boom?
+At COP31, Uzbekistan’s representatives spoke of the need to avoid leaving unresolved environmental problems and financial liabilities to future generations.
 
-## Downstream and Depleted: How China is Siphoning the Kazakh Steppe
-Beijing's overextraction of its cross-border rivers is creating water stress and diplomatic strain.
-
-## What Makes a Genocide? A Survivor and Legal Experts Discuss the ICJ Rohingya Verdict
-Matthew Smith, Penny Green, and Rohingya journalist Rohim Ullah join the podcast to discuss the decades of persecution and field evidence behind the landmark case.
-
-## What Can Kazakhstan and Uzbekistan Expect From the G20?
-The U.S. priorities within the context of the G20 fit cleanly into those of the Central Asian leaders.
-
-## Is Bangladesh’s India Policy Shifting?
-Nine months into its tenure, the BNP government appears to be taking a harder line toward both the AL and India.
+## The India-EU FTA: Building Multipolarity From the Middle
+While the G3 offered a great power photo-op, India and the EU are offering rules of the road for a competitive multipolar world.
 
 ## Firepower, Signature, Endurance: Primary Factors in Naval Platform Design
 American command of the sea has degraded to its lowest point in 80 years. China has the world’s largest fleet, supported by anti-ship ballistic missiles that have fundamentally changed naval warfare. Third-rate continental forces are contesting American sea control regionally. The U.S. Navy’s waning
@@ -231,32 +234,35 @@ Statesmen's Forum: The Right Honourable Theresa May, MP, Home Secretary, United 
 ## Strategic Opportunities in the Indo-Asia-Pacific with Admiral Harry B. Harris
 Strategic Opportunities in the Indo-Asia-Pacific with Admiral Harry B. Harris Listing Summary Please join us for a discussion with Admiral Harry B. Harris, Commander, U.S. Pacific Command, on the Strategic Opportunities in the Indo-Asia-Pacific. Drupal Admin Tue, 01/26/2016 - 11:20 Featured Image Im
 
-## Jerusalem Daily: Eisenkot Takes Power in Israel
-Gadi Eisenkot becomes Israel’s new prime minister, ending Benjamin Netanyahu’s long grip on power.
+## US Senate passes bill to avert government shutdown, sending it to Trump
+The bill extends funding for federal agencies through March 19, when Democrats will control both the House and Senate.
 
-## Indonesia picks agriculture minister Amran Sulaiman as new vice president
-Agriculture minister replaces Gibran as authorities probe alleged plot to undermine President Prabowo's administration.
+## Hezbollah supporters close Beirut roads overnight before planned march
+Standoff with the Lebanese government continues as protesters clash with security forces.
 
-## Al Jazeera reports from scene of suspected Kyiv car bomb
-Reports from Ukraine say three senior military figures were among four people killed in an explosion that struck Kyiv
+## Palestinian basketball player Musa killed in Israeli attack on Gaza
+Musa Khaled Musa, who had represented Palestine, was killed in an attack on the Maghazi refugee camp in central Gaza.
 
-## DR Congo Ebola cases top 13,000 as insecurity plagues affected areas
-Escalating violence and lack of vaccine for Bundibugyo strain are hampering efforts to control the spread.
+## Real-life ‘Up’ house lifts off in California with 600+ balloons
+Pilot Jonathan Trappe launched ‘The Challenge Cluster’, a house with 600+ helium balloons tied to it.
 
-## ‘The era of colonial domination is over’ says Ghana’s president
-Ghana’s President John Mahama urged Africa to reap the rewards of its own mineral wealth.
+## Deported from Malaysia, 1,450 Myanmar nationals arrive in Yangon
+UNHCR and rights groups have warned that returnees face serious risks, including persecution.
 
-## Muslim student referred to counter-terrorism unit after Palestine protests
-University student Niamh Grant told Al Jazeera she was referred to the UK’s Prevent programme by King’s College London.
+## ECOWAS must reclaim authority in West Africa
+The bloc’s ability to tackle insecurity and democratic erosion is being undermined by its own member states.
 
-## Putin claims Ukraine conquests as CIA chief says ‘Russia’s not doing well’
-War monitors also doubt Russian claims about land grabs in Ukraine as dozens more are killed.
+## Huge blasts at Serbian explosives factory force evacuation of residents
+There have been no immediate reports of casualties from the incident in Baric, a southwestern suburb of the capital.
 
-## Man City boss Maresca ‘cannot speak’ about Chelsea exit ahead of reunion
-Manchester City face Chelsea in the Premier League, but Enzo Maresca cannot expand on his 'worst 48 hours' at the Blues.
+## Muslims are (allegedly) cancelling Christmas again
+The annual pantomime of manufactured outrage reveals how little the far right cares about Christian values.
 
 ## India Inc's financial powerhouse
 India's ability to attract capital will depend on whether businesses can build a pipeline of projects that investors can evaluate with confidence. Capital will flow sustainably only when companies can demonstrate commercial viability and returns commensurate with the risks.
+
+## CFO churn: Godrej, Bosch, Jubilant among companies reshuffling finance leadership
+The week saw CFO resignations, succession announcements and tenure extensions across companies, reflecting a mix of leadership exits and planned transitions.
 
 ## 52% of Indian CEOs plan workforce cuts as AI reshapes jobs, CA firms face structural shift
 77% of Indian CEOs are hiring AI talent and 86% are reassessing entry level skills, while routine bookkeeping, reconciliation and tax compliance are expected to move towards automation by 2030, according to a CAFE Foundation and Rishihood University report.
@@ -275,9 +281,6 @@ CARE Ratings also flags delays in utilisation of funds raised through SpiceJet�
 
 ## SpiceJet auditor flags survival risks, questions viability of Rs 5,500 crore fundraise and revival plan
 Statutory auditor Kalyaniwalla & Mistry LLP issues disclaimer of opinion on FY26 standalone results, citing uncertainty over funding commitments, aircraft restoration and creditor settlements as the airline battles heavy losses and negative net worth.
-
-## P&G Hygiene CFO Srividya Srinivasan resigns, Jamaleddine to take charge
-Srinivasan is moving to a new assignment as Senior Vice President – Finance & Accounting, Greater China, while Jamaleddine will succeed her as the company's CFO, subject to receipt of the requisite employment permit.
 
 ## Amid Tata row, RBI proposes tweaks to rules for trust-run NBFCs; new trustees to need prior nod
 In a notable move, the Reserve Bank of India has proposed significant changes to regulations governing trusts involved with Non-bank Finance Companies. Under the new guidelines, any trustee seeking to take up their role must obtain RBI approval, which also extends to existing trustees. Moreover, tru
