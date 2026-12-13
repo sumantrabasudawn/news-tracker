@@ -1,118 +1,130 @@
 # AION Intelligence
 
-## Vance declares end of globalism as he hones populist pitch
-Vice-president tells business executives they face socialist ‘retribution’ if workers do not share in economic success
+## A year of unintended consequences
+2026 is a reminder of how simplistic and well-intentioned policies can boomerang
 
-## Canada and India sign deal to cut or lower 95% of tariffs
-Agreement comes at the close of Narendra Modi’s visit and marks a turnaround in relations between the two nations
+## A desperately needed reset in Israel
+Gadi Eisenkot has promised a fresh chapter for the country. He needs to deliver
 
-## Trump accuses Zelenskyy of obstructing peace efforts in tense call
-US president urges Ukrainian counterpart to travel to Moscow for direct negotiations with Vladimir Putin in 50-minute call between the leaders
+## Will markets deliver a ‘Santa rally’ this Christmas?
+Market Questions is the FT’s guide to the week ahead
 
-## 11 dead and over 1,700 injured in Serbian arms factory explosions
-Authorities are investigating potential sabotage as incident devastates small town south-west of Belgrade
+## Exxon to approve LNG plants in $45bn push to become global gas ‘powerhouse’
+Investments in Mozambique and Papua New Guinea to come as industry diversifies production away from Middle East
 
-## Belgian government collapses over budget crisis
-Prime Minister Bart De Wever’s resignation is accepted by King Philippe
+## Burnham’s 10-year plan looks to squeeze empty shops and revive libraries
+UK prime minister proposes charging landlords higher business rates if their properties remain unoccupied, alongside other reforms to create ‘thriving high streets’
 
-## US Senate averts shutdown by passing short-term funding bill
-Donald Trump signs deal to maintain government spending at current levels until next year
+## Cameron could be removed from Lords for low attendance
+Former Tory prime minister among those peers at risk of being ejected from chamber under government plans
 
-## Iran expands attacks to throttle Gulf oil exports
-Shipowners rethink transhipment system after vessels struck off Fujairah in Gulf of Oman
+## France’s free-market radical taking on Marine Le Pen
+Cannes mayor David Lisnard’s rapid rise in the polls faces a test at a rally in Lyon on Sunday as he seeks to win over a country wedded to the state
 
-## Meloni scuppers extension of EU carbon trading system
-Italian prime minister among opponents of extending the cap-and-trade system
+## Gadi Eisenkot expected to take more ‘strategic’ approach to Iran
+The new Israeli prime minister will focus on preventing Iran from acquiring nuclear capability
 
-## Virgin Atlantic latest airline snared in data breach
-Carrier says some of its data was affected during the attack on aviation payment processor Apexx that also hit Ryanair and Jet2
+## Serbia seeks cause of arms factory explosions as death toll rises
+Thirteen people confirmed dead as a result of blasts outside Belgrade, with almost 2,000 injured
 
-## UK Atomic Energy Authority hit by cyber incident
-The organisation spearheading British nuclear fusion efforts is the latest victim of a suspected attack
+## AstraZeneca nears $10bn deal to buy rare disease biotech Rhythm
+Addition of obesity treatment Imcivree would boost UK drugmaker’s efforts to increase revenues
 
-## Struggling endowment’s aggressive turnaround bets draw scrutiny
-University of Illinois orders review of $3.3bn fund after two professors question investment strategy
+## Gen Z turns to iced drinks as cheap alternative to the pub
+Fast-food chains say that cold beverage sales are growing even in winter
 
-## US consumers stockpile goods and cancel flights in response to tech mayhem
-Companies report panic-buying and travel cancellations following weeks of computer outages
+## At least there’s one UK company that will not get taken over on the cheap
+Insurance group Hiscox’s shares have become reassuringly expensive
 
-## Coatue co-president’s exit triggers shake-up at $100bn hedge fund
-Peter Wallace was hired by Philippe Laffont’s group after almost three decades at Blackstone
+## Reform starts spending its £72mn war chest — on Christmas cards
+Nigel Farage’s party is fighting falling poll numbers and has become more critical of traditional media
 
-## Birkenstock’s anti-fashion pitch comes undone
-German sandal company expects to grow by just 5% to 6% next year, roughly half the rate analysts had pencilled in
+## Europe vies for space at Davos to counter US dominance
+The UK, Germany and Italy will have their own venues at World Economic Forum after the US dominated this year’s event
 
-## Winning alpha game in active small-cap funds
-Active funds enjoy structural advantages over passive peers, from wider stock choices to downside protection
+## Defence deals hit a high as race for modern battlefield tech heats up
+Arms groups and investors deploy cash from booming order books to step up M&A
 
-## CDMO sector in spotlight
-Strong capabilities and policy tailwinds supporting the high growth sector
+## Shashwat Sinai Salgaocar wins Bengaluru round of The Hindu businessline Cerebration Corporate Quiz 2026
+The contest covered a wide range of subjects, from Nathan Fielder’s new documentary on Elizabeth Holmes to Bengaluru’s iconic Veena Stores
 
-## Sans a ‘Fed Shock’ structural gold bull run has less to worry
-Historical analysis of the yellow metal’s best and worst years indicate real interest rate regimes underlie the direction it takes
+## FLY91 to set up third base in Navi Mumbai, double fleet by Dec 27
+The fresh additions will include both dry leases from the market and aircraft from it’s own order book
 
-## What RBI’s proposed wilful defaulter rules mean
-The draft directions aim to streamline the process of identification of wilful defaulters to make it operationally efficient, while preserving the principles of natural justice
+## India-Canada CEPA: Exporters eye gains in textiles, leather, footwear, jewellery
+With Indian goods holding just over 1% of Canada’s $550-billion import market, exporters see big opportunities in upcoming zero-tariff access
 
-## F&O Strategy: Buy Canara Bank futures
+## UP leads States in SASCI funds with over ₹8,900 crore
+Bihar and Assam follow with ₹7,900 crore and ₹6,000 crore, respectively; Overall, Centre releases nearly half of allocated funds
 
+## Modi, Carney hail ‘historic’ free trade pact, set C$70 billion trade goal
+CEPA to be signed and implemented in first half of 2027; tariff cuts expected to boost Indian exports across labour-intensive, MSME sectors
 
-## Data centres to account for 1/3rd of power demand in Mumbai, Hyderabad, Chennai by 2030
-The forecast highlights the need for timely generation, transmission, and storage capacity to meet steady, 6–7% annual growth in demand, with battery and grid links critical to avoid bottlenecks
+## India sees sharp rise in year-end airfares; domestic fares up 56%, international rise 31%
+Average domestic one-way fare touches ₹8,700; metro routes see sharp increases as travellers become more price-conscious
 
-## NRIs, your India finances need a home visit too
-Visiting family this December? A few afternoons spent on paperwork can save NRIs months of trouble later
+## Tech Query: Godrej Agrovet, Kansai Nerolac Paints, R R Kabel, Persistent Systems - What is the outlook? Where are these stocks headed?
+We look at the prospects of Godrej Agrovet, Kansai Nerolac Paints, R R Kabel and Persistent Systems
 
-## Bandu’s Blockbusters for December 13, 2026
-Guess the stock that will give the best return by next Friday
+## Food prices may push November retail inflation to 6.3% or higher
+Retail inflation crossed the 6% mark in October, breaching the upper policy tolerance threshold for the first time since October 2024
+
+## How trade deal with Canada marks a milestone for India’s exports ambition
+India-Canada trade deal finalised: The India-Canada Comprehensive Economic Partnership Agreement (CEPA) gives Indian exporters zero tariff or duty-free access to Canadian markets for almost 100% of exports. The deal is expected to be signed sometime in 2027. Canada will also promote over $100 billio
+
+## Rupee's rocky ride: RBI's currency measures over two years under governor Sanjay Malhotra
+The rupee weakened during Sanjay Malhotra’s tenure despite repeated RBI measures to manage market pressure. The RBI used swaps and overseas deposit incentives to attract foreign currency and support liquidity. It capped bank positions, restricted derivatives, and opened a dollar window for state-own
+
+## Stock market outlook: Inflation data, crude oil & FII flows to guide markets this week
+Investors will monitor CPI and WPI inflation in India, crude prices, foreign flows and rupee movements this week. Markets will also assess European Central Bank and Bank of Japan policy decisions for implications for liquidity and currencies. United States jobless claims, PMI readings and industrial
+
+## India-Canada FTA: Textiles, auto components likely to gain most from tariff cuts
+Tariff reductions under the proposed India-Canada agreement could benefit Indian clothing, textile made-ups and automobile component exporters. Canada already admits many imports duty-free, limiting gains elsewhere and making quality, regulatory compliance and value addition important. India exporte
+
+## RBI shredded 100 billion soiled notes in 5 years; could plastic notes cut waste?
+The RBI expects longer-lasting polymer banknotes to offer some relief from frequent currency replacement, with a possible pilot beginning in April. If adopted, such notes could help reduce the frequency of banknote disposal over time. In FY20, 14.7 billion notes were shredded, falling to 10 billion 
+
+## 63-year old mother gifts flats to 3 daughters; HC cancels deeds over failure to care for her
+The dispute involved a 63-year-old senior citizen widow who decided to distribute her inherited properties among her children after retirement. She received a monthly pension of Rs 40,000 after retiring from service. She has six children and executed gift deeds transferring apartments to five of the
+
+## Man finds another family in flat that he bought; Patna HC orders refund with 9% interest
+A man purchased a 1,750-sq-ft flat with a covered parking space in 2012 from a reputed builder for Rs 42.71 lakh. The purchase was formalised through a registered sale deed. The man had taken a home loan of Rs 28.4 lakh to finance part of the flat purchase and was regularly paying the EMIs. However,
 
 ## AI could put $12 trillion in economic value up for grabs by 2035: Report
 McKinsey estimates AI could create or disrupt $12 trillion in value by 2035, with innovation driving much of the change. Less than 40 per cent may come from efficiency; new products and business models could contribute more. Driverless cars and AI agents shifting deposits for better rates illustrate
 
-## The difficult business of succession: Why handing over the reins is no easy task
-Leadership transitions test whether a business can outlast its founder. Naming a successor is only a start: companies need prepared leaders, clear authority and plans that reassure stakeholders. In India and overseas, family disputes over inheritance, ownership and control have unsettled handovers. 
+## 5 of NCP(SP)’s 10 MLAs write to Fadnavis seeking entry into Mahayuti govt
+The MLAs have sought recognition as a separate group in the legislature or an “alternative political arrangement” which enables them to join the ruling alliance
 
-## India's frontline hiring shifts beyond big metros, smaller cities account for 75% of new jobs: Report
-Smaller towns supplied nearly three-quarters of India’s frontline job opportunities last year, with their market share rising from 12% to 19% as metros declined. Delivery and driver postings grew 81% in smaller cities, versus 2% in metros. WorkIndia reviewed 1.25 million postings and 42 million cand
+## Algorithm cannot substitute judicial mind: SC judge Vikram Nath
+“A lawyer must remain accountable for the material placed before a court and a judge must independently assess the facts and the law,” he said
 
-## When your PAN becomes their plan: How Indians are becoming unwitting faces of fraud
-Cases across India showed how stolen Aadhaar and PAN details were used to obtain loans, register firms and open accounts. A delivery worker, potter and engineer discovered fraud after notices, loan demands and checks exposed transactions in their names. Students were recruited through job offers, th
+## Delhi cancels licences of 2 establishments over food safety violations amid wedding season inspections
+A four-day Delhi inspection drive covered 37 banquet halls, hotels and caterers, with 48 food samples collected and 18 kg of spoiled paneer destroyed.
 
-## Advance tax made simple: Who must pay, how to calculate it, deadlines and FAQs
-Taxpayers whose estimated annual tax liability is at least Rs 10,000 after credits must pay advance tax, with the third installment due by December 15. Salaried earners may owe extra if rent, interest, dividends, investments, or freelance income exceed amounts covered by deductions. Estimate total i
+## Actor Prakash Raj booked in Telangana over alleged hate speech against PM Modi, Amit Shah
+A BJP leader alleged Prakash Raj made derogatory remarks at a Kothagudem event and instigated an attack that left a party worker with fractured ribs.
 
-## Couple pay Rs 1.68 cr for flat; but win Rs 6 lakh for defects despite settlement deed with builder
-The couple complained of construction defects and approached the RERA adjudicating officer. Their claim was supported by a certificate issued by an interior designer. The adjudicating officer directed the promoter and the landowner jointly to pay the couple Rs 6 lakh in compensation within 45 days.
+## HT Interview | Nitish Kumar remains the undisputed force, his ideology guides us: New JD(U) chief Sanjay Jha
+Speaking to HT, Jha talks about the significance of his new role, the future of the party, the role of Nitish Kumar’s son Nishant Kumar and more.
 
-## Rupee could rise to 90 against dollar after hitting nearly 97 as RBI curbs aid recovery
-Market experts expect the bias towards rupee appreciation to continue as the Reserve Bank of India’s currency-related restrictions remain in force. The central bank is unlikely to withdraw these measures in a hurry, considering the ongoing volatility in global markets. It also wants exporters to hed
+## Cut social media, classify files by importance, not by FIFO: Cabinet secretary's mantra for babus
+Cut social media, classify files by importance, not by FIFO: Cabinet secretary's mantra for babus
 
-## From record IPO to Nasdaq 100: Anthropic to join tech heavy index on December 21
-Anthropic’s December 21 addition to the Nasdaq 100 places it alongside General Motors, Hilton Worldwide, Kimberly-Clark and Medline. The change may lead funds tracking the index to buy shares, increasing trading around inclusion. Anthropic debuted November 19 at $83 per share and closed at $97.17. I
+## Three associates of man killed in Mumbai shooting arrested; prime suspect absconding
+The arrests were made based on the complaint filed by one of the two people who were injured in the shooting.
 
-## Modi says India and Canada to strengthen long-term energy partnership with greater cooperation in nuclear energy
-Narendra Modi also revealed that the Nuclear Cooperation Working Group would be elevated to the level of the two countries' National Security Advisers (NSAs).
+## Congress ‘hurt’ by RJD MPs’ cross-voting, yet to decide on future of Bihar alliance
+He described the delimitation law as a direct assault on the rights of Dalits, Adivasis, backward classes and minorities in Bihar
 
-## PM Modi sets stage for ‘Festival of India’ in Canada as diplomatic ties reach 80-year milestone
-PM Narendra Modi said India and Canada will mark 80 years of diplomatic ties in 2027 with a public celebration, including a 'Festival of India' in Canada.
+## Beijing summons US carmakers on support for bill to ban Chinese cars, tech
+China has summoned representatives of General Motors (GM) and other US carmakers over proposed legislation that would bar Chinese-linked vehicles from the American market, in a move that analysts say serves as a ‘verbal warning’ on bilateral trade ties. A ministry spokesperson said on Saturday that 
 
-## India, Canada conclude negations on bilateral trade deal expected to take effect next year
-India and Canada concluded a landmark trade deal eliminating 99.8% of tariffs on Indian goods, boosting market access and strengthening economic ties.
+## Can Hongkong Land’s US$1 billion Landmark overhaul defend its Central rental empire?
+On Chater Road in Central, a building-sized imitation of an elaborate transit hall wraps around an exterior section of the Landmark mall. The hoarding, which is complete with a Louis Vuitton signature monogram, is a temporary barrier constructed as part of a large-scale renovation of the mall’s luxu
 
-## Trump says he'll hold bilateral meeting with PM Modi, trade deal 'going fine'
-Trump says he will meet PM Modi at the G20 summit in Miami and that the India-US trade deal is going fine.
-
-## BSF foils infiltration bid by suspected terrorists along J&K's Samba border
-The security forces detected movement in Samba district's Ghagwal, which prompted the personnel to open fire.
-
-## Telangana reports one new Nipah virus case; total tally reaches 7
-According to the Office of the Minister for Health, the individual who tested positive today has been in institutional quarantine in Karimnagar.
-
-## Fresh tensions erupt as Abhishek Banerjee reaches Thakurpukur police station over Joka convoy attack
-Protesters raised "go back" slogans and demanded that the TMC leader and his entourage leave the police station premises.
-
-## Tanker carrying 19 Indian seafarers targeted in projectile attack in Strait of Hormuz, all crew safe: Minister
-The minister, in a post on X, confirmed that all 19 Indian crew members were completely safe and accounted for, with no injuries.
+## Amid slow sales, Chinese carmakers steer around price-war scrutiny with aggressive perks
+Chinese carmakers, under pressure to meet their full-year sales targets, are doubling down on promotional packages, raising the prospect of a new round of discount wars in an already sluggish market. Major automotive companies from Tesla to Leapmotor were offering interest-free loans, insurance subs
 
 ## Why hotel investors remain bullish on Asia despite surging fuel costs
 Hotel and hospitality operators are seeing more opportunities in Asia despite higher travel costs amid the US-Israel war on Iran, which has sent fuel prices surging. From Hong Kong-based Swire Hotels, Marriott International and Minor Hotels to Bangkok Dusit Medical Services (BDMS), the region’s tour
@@ -128,15 +140,6 @@ As mainland China’s box office sharply declined over the last two months, cine
 
 ## Who wins a place on China’s C929? For Comac, supplier quality beats origin
 Chinese suppliers who missed the boat on the C919 programme are eager to get on board the C929 widebody jetliner project, riding the tailwind of Beijing’s push for greater aviation self-sufficiency. But industry insiders say the country’s leading planemaker will continue to source the best products 
-
-## US ‘know your customer’ proposal for open models spurs backlash from China’s AI sector
-Leading figures in China’s artificial intelligence industry have spoken out against proposed US restrictions that would require real-name “know your customer” (KYC) verification for users downloading and accessing Chinese open-weight AI models in the United States. Ryan Lee, open-source lead at Shan
-
-## Hong Kong IPOs set to remain steady in 2027 as investors explore beyond AI sector: UBS
-Hong Kong’s initial public offering (IPO) issuers should get more opportunities next year as investor interest spreads from AI technology into a wider range of sectors, according to UBS. The Swiss bank expects IPOs in Hong Kong to raise HK$300 billion to HK$350 billion in 2027, slightly below the ro
-
-## Hong Kong taps London bullion standards as gold hub ambitions gather pace
-Hong Kong’s new gold clearing system will use London’s benchmark list of accredited refiners in managing its own register, embedding international standards into its infrastructure as the city pushes to become a global bullion hub. Hong Kong Precious Metals Central Clearing Company Limited (HKPMCC) 
 
 ## Hacker Exposes Security Flaws in Six Countries’ Immigration Systems
 The apparent data breach highlights growing concern over cyber-vulnerabilities in the AI age.
@@ -234,29 +237,29 @@ Statesmen's Forum: The Right Honourable Theresa May, MP, Home Secretary, United 
 ## Strategic Opportunities in the Indo-Asia-Pacific with Admiral Harry B. Harris
 Strategic Opportunities in the Indo-Asia-Pacific with Admiral Harry B. Harris Listing Summary Please join us for a discussion with Admiral Harry B. Harris, Commander, U.S. Pacific Command, on the Strategic Opportunities in the Indo-Asia-Pacific. Drupal Admin Tue, 01/26/2016 - 11:20 Featured Image Im
 
-## Israelis hold rival rallies for and against Eisenkot’s new government
-Thousands-strong demonstrations take place at the end of Gadi Eisenkot's second full day as Israel's new prime minister.
+## Residents remain in shock after Serbia’s Baric explosion
+Residents in the town of Baric described the damage of the Prva Iskra-Namenska factory blast.
 
-## Iran war live: Tehran says air defences rebuilt; Israel kills 9 in Gaza
-Iranian commander says Iran has rebuilt its air defences as US says its blockade has cut off oil exports to China.
+## Malcolm X: Justice by any means
+From a troubled youth to an influential leader whose life and assassination reshaped Black politics in the US.
 
-## Ben-Gvir sprayed by water cannon during anti-Eisenkot protest
-Israel’s ex-National Security Minister Itamar Ben-Gvir was sprayed by a water cannon at anti-Eisenkot protests.
+## Mamelodi Sundowns vs PSG: All to know about the Intercontinental Cup final
+South African side beat Brazil’s Palmeiras 5-4 on penalties to set up final with holders PSG.
 
-## Trump condemns Milwaukee mosque shooting
-US President Donald Trump condemned the deadly Milwaukee mosque shooting, describing it as a "terrible thing".
+## Why Hezbollah explosives case triggered Beirut street protests and crisis
+Hezbollah is worried the referral of the case is 'existential', analysts say.
 
-## Ben-Gvir sprayed with sewage water during anti-Eisenkot protest
-Israel’s ex-National Security Minister Ben-Gvir was sprayed by a water cannon at protests against Eisenkot’s government.
+## How war is reshaping business, trade and the economy in Sudan
+Companies in Sudan are struggling to do business in a country divided by war.
 
-## Tens of thousands rally against far-right AfD across Germany
-Mass protests held after a far-right politician was elected state premier for the first time since the Nazi era.
+## Serbia mourns as factory explosions death toll rises to 13
+Three days of mourning begin after blasts near Belgrade also injure more than 1,700 people.
 
-## Milwaukee Muslim leaders speak out after shooting: ‘Faiths are in danger’
-Local Muslim leaders say anti-Muslim rhetoric helped fuel the attack and call for elected officials to act.
+## ‘Sheer luck we’re still alive’: Serbia blast survivors recall shock, horror
+Scenes of destruction for kilometres around the blast site, as shaken communities wonder when they can return home.
 
-## Belgrade rallies to help victims of deadly factory explosions
-Residents across Belgrade are donating blood and organising emergency supplies after a series of explosions.
+## Nigerian presidential candidate survives assassination attempt, party says
+Former Vice President Atiku Abubakar is set to challenge President Bola Tinubu in January's election.
 
 ## Exclusive: Andersen Group appoints tax veteran Sandeepp Jhunjhunwala to lead new India practice
 The NYSE listed professional services group is setting up a dedicated tax firm in Bangalore, with Jhunjhunwala tasked with building the practice and serving domestic and multinational clients.
