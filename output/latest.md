@@ -1,118 +1,121 @@
 # AION Intelligence
 
-## The divisions laid bare on Israel’s streets
-Election that ousted Benjamin Netanyahu exposed deep rifts in Israeli society
+## Vance declares end of globalism as he hones populist pitch
+Vice-president tells business executives they face socialist ‘retribution’ if workers do not share in economic success
 
-## MPs’ pension fund pulls BlackRock equity investments
-The mandate accounted for more than 18% of the £895.9mn fund and was transferred to Legal & General in June
+## Canada and India sign deal to cut or lower 95% of tariffs
+Agreement comes at the close of Narendra Modi’s visit and marks a turnaround in relations between the two nations
 
-## Hizbollah confronts Lebanon’s government in the streets of Beirut
-Iran-backed militant group sets up barricades of burning tyres in days-long stand-off over disarmament plan
+## Trump accuses Zelenskyy of obstructing peace efforts in tense call
+US president urges Ukrainian counterpart to travel to Moscow for direct negotiations with Vladimir Putin in 50-minute call between the leaders
 
-## The unbearable loneliness of Flávio Bolsonaro
-Political influence of Brazil’s most powerful rightwing family is fading after their defeated presidential candidate fled to the US
+## 11 dead and over 1,700 injured in Serbian arms factory explosions
+Authorities are investigating potential sabotage as incident devastates small town south-west of Belgrade
 
-## UK borrowers coming off five-year mortgages face ‘massive’ payment shock
-This year’s increases in fixed rates have dramatically sharpened the impact of when the previous deal was secured
+## Belgian government collapses over budget crisis
+Prime Minister Bart De Wever’s resignation is accepted by King Philippe
 
-## How often do you pick up a pen?
-Writing by hand is an intimate form of expression — and one we shouldn’t take for granted
+## US Senate averts shutdown by passing short-term funding bill
+Donald Trump signs deal to maintain government spending at current levels until next year
 
-## The problem with the ‘big money’ Christmas gift
-If you’re doing it to lower an inheritance tax bill, there are better ways
+## Iran expands attacks to throttle Gulf oil exports
+Shipowners rethink transhipment system after vessels struck off Fujairah in Gulf of Oman
 
-## The booming business of being alone
-Companies have discovered a lucrative market for solo leisure and living
+## Meloni scuppers extension of EU carbon trading system
+Italian prime minister among opponents of extending the cap-and-trade system
+
+## Virgin Atlantic latest airline snared in data breach
+Carrier says some of its data was affected during the attack on aviation payment processor Apexx that also hit Ryanair and Jet2
+
+## UK Atomic Energy Authority hit by cyber incident
+The organisation spearheading British nuclear fusion efforts is the latest victim of a suspected attack
+
+## Struggling endowment’s aggressive turnaround bets draw scrutiny
+University of Illinois orders review of $3.3bn fund after two professors question investment strategy
+
+## US consumers stockpile goods and cancel flights in response to tech mayhem
+Companies report panic-buying and travel cancellations following weeks of computer outages
+
+## Coatue co-president’s exit triggers shake-up at $100bn hedge fund
+Peter Wallace was hired by Philippe Laffont’s group after almost three decades at Blackstone
 
 ## Birkenstock’s anti-fashion pitch comes undone
 German sandal company expects to grow by just 5% to 6% next year, roughly half the rate analysts had pencilled in
 
-## How bike maker Brompton can ride out the cycle
-The privately owned group still has a lot going for it
+## Winning alpha game in active small-cap funds
+Active funds enjoy structural advantages over passive peers, from wider stock choices to downside protection
 
-## Stop the Waymo — I want to get off
-Robotaxis threaten hundreds of thousands of jobs and will cost taxpayers millions without providing any tangible benefits
+## CDMO sector in spotlight
+Strong capabilities and policy tailwinds supporting the high growth sector
 
-## Vistry shareholders balk at housebuilder’s £500mn cash call
-Some investors say they will not support Bovis Homes owner’s fundraising
+## Sans a ‘Fed Shock’ structural gold bull run has less to worry
+Historical analysis of the yellow metal’s best and worst years indicate real interest rate regimes underlie the direction it takes
 
-## Offices are busy again — so why won’t investors buy them?
-The best buildings are busy again, but the institutions willing to invest in them might have shrunk for good
+## What RBI’s proposed wilful defaulter rules mean
+The draft directions aim to streamline the process of identification of wilful defaulters to make it operationally efficient, while preserving the principles of natural justice
 
-## Early Anthropic backer accuses AI labs of putting profits over safety
-Jaan Tallinn, billionaire co-founder of Skype and early DeepMind investor, says AI companies are walking humanity off a cliff
+## F&O Strategy: Buy Canara Bank futures
 
-## Today’s Gold Rate in India December 12: Gold prices up in Delhi, Mumbai, Kolkata, Chennai, Bengaluru
-22, 24 carat Gold prices up across metro cities on December 12
 
-## Shriram Properties appoints Adimoolam Lakshmipathy as independent director
-Lakshmipathy has over 40 years of experience in newspaper publishing, media management, business operations, and technology-driven transformation
+## Data centres to account for 1/3rd of power demand in Mumbai, Hyderabad, Chennai by 2030
+The forecast highlights the need for timely generation, transmission, and storage capacity to meet steady, 6–7% annual growth in demand, with battery and grid links critical to avoid bottlenecks
 
-## Today’s Gold Rate in India December 12: Gold prices up in Coimbatore, Nagpur, Visakhapatnam, Surat, Jaipur
-22, 24 carat Gold prices up across other cities on December 12
+## NRIs, your India finances need a home visit too
+Visiting family this December? A few afternoons spent on paperwork can save NRIs months of trouble later
 
-## For angry Gen Z, only one thing seems certain: more trouble ahead
-Opinion polls show climate change is not the top concern for Gen Z anymore; it has been overtaken by high living costs, job insecurity, austerity and corruption
+## Bandu’s Blockbusters for December 13, 2026
+Guess the stock that will give the best return by next Friday
 
-## Two Alang ship recycling yards set to join European list of approved facilities
-European Commission says member states had backed its proposal to include Shree Ram Vessel Scrap and YSI Recyclers in the list, despite the European Parliament voting against their inclusion
+## AI could put $12 trillion in economic value up for grabs by 2035: Report
+McKinsey estimates AI could create or disrupt $12 trillion in value by 2035, with innovation driving much of the change. Less than 40 per cent may come from efficiency; new products and business models could contribute more. Driverless cars and AI agents shifting deposits for better rates illustrate
 
-## ‘We dream, we deliver’: Modi says India-Canada trade pact in final stages
-Addressing the diaspora in Toronto, the Indian PM credits Carney for ‘fresh momentum’ in bilateral ties; leaders meet in Ottawa on Saturday with C$70-billion trade target by 2030 in focus
+## The difficult business of succession: Why handing over the reins is no easy task
+Leadership transitions test whether a business can outlast its founder. Naming a successor is only a start: companies need prepared leaders, clear authority and plans that reassure stakeholders. In India and overseas, family disputes over inheritance, ownership and control have unsettled handovers. 
 
-## Maryland governor declares state of emergency amid cyberattacks on unemployment insurance system
-Cybersecurity incidents have led to at least a dozen US states taking their online unemployment insurance or benefits systems ⁠at least partially offline this week
+## India's frontline hiring shifts beyond big metros, smaller cities account for 75% of new jobs: Report
+Smaller towns supplied nearly three-quarters of India’s frontline job opportunities last year, with their market share rising from 12% to 19% as metros declined. Delivery and driver postings grew 81% in smaller cities, versus 2% in metros. WorkIndia reviewed 1.25 million postings and 42 million cand
 
-## India-Bangladesh Ganges Water Treaty expires without renewal
-India and Bangladesh share 54 common rivers, with the Ganga being the only one governed by a dedicated water-sharing treaty between the two countries
+## When your PAN becomes their plan: How Indians are becoming unwitting faces of fraud
+Cases across India showed how stolen Aadhaar and PAN details were used to obtain loans, register firms and open accounts. A delivery worker, potter and engineer discovered fraud after notices, loan demands and checks exposed transactions in their names. Students were recruited through job offers, th
+
+## Advance tax made simple: Who must pay, how to calculate it, deadlines and FAQs
+Taxpayers whose estimated annual tax liability is at least Rs 10,000 after credits must pay advance tax, with the third installment due by December 15. Salaried earners may owe extra if rent, interest, dividends, investments, or freelance income exceed amounts covered by deductions. Estimate total i
+
+## Couple pay Rs 1.68 cr for flat; but win Rs 6 lakh for defects despite settlement deed with builder
+The couple complained of construction defects and approached the RERA adjudicating officer. Their claim was supported by a certificate issued by an interior designer. The adjudicating officer directed the promoter and the landowner jointly to pay the couple Rs 6 lakh in compensation within 45 days.
+
+## Rupee could rise to 90 against dollar after hitting nearly 97 as RBI curbs aid recovery
+Market experts expect the bias towards rupee appreciation to continue as the Reserve Bank of India’s currency-related restrictions remain in force. The central bank is unlikely to withdraw these measures in a hurry, considering the ongoing volatility in global markets. It also wants exporters to hed
 
 ## From record IPO to Nasdaq 100: Anthropic to join tech heavy index on December 21
 Anthropic’s December 21 addition to the Nasdaq 100 places it alongside General Motors, Hilton Worldwide, Kimberly-Clark and Medline. The change may lead funds tracking the index to buy shares, increasing trading around inclusion. Anthropic debuted November 19 at $83 per share and closed at $97.17. I
 
-## India, Canada sign pact to ease movement of students, skilled workers and professionals
+## Modi says India and Canada to strengthen long-term energy partnership with greater cooperation in nuclear energy
+Narendra Modi also revealed that the Nuclear Cooperation Working Group would be elevated to the level of the two countries' National Security Advisers (NSAs).
 
+## PM Modi sets stage for ‘Festival of India’ in Canada as diplomatic ties reach 80-year milestone
+PM Narendra Modi said India and Canada will mark 80 years of diplomatic ties in 2027 with a public celebration, including a 'Festival of India' in Canada.
 
-## India-EU FTA: Von der Leyen confirms signing 'mother of all deals' next week
-India and the European Union are set to sign their free trade agreement during Prime Minister Narendra Modi’s visit to Brussels. The pact will reduce tariffs on 90 per cent of goods and broaden access to services. Modi will meet EU leaders and attend business and diplomatic events, as both sides see
+## India, Canada conclude negations on bilateral trade deal expected to take effect next year
+India and Canada concluded a landmark trade deal eliminating 99.8% of tariffs on Indian goods, boosting market access and strengthening economic ties.
 
-## From UPI to solar power: PM Modi showcases India's economic progress in Canada
-Modi told Toronto’s Indian diaspora that India was advancing in growth, poverty reduction, payments and manufacturing. India recorded 7.9% growth from July to September and aims to join the world’s three largest economies. He cited a World Bank estimate that nearly 500 million people escaped poverty
+## Trump says he'll hold bilateral meeting with PM Modi, trade deal 'going fine'
+Trump says he will meet PM Modi at the G20 summit in Miami and that the India-US trade deal is going fine.
 
-## IMF approves $1.2 billion funding for Pakistan even as economic risks remain high
-Following reviews of two lending programmes, the IMF cleared about $1.2 billion in financing for Pakistan. This raises disbursements under the programmes to nearly $6 billion. The Fund said policy measures had bolstered stability despite Middle East conflict disruptions, but warned that geopolitical
+## BSF foils infiltration bid by suspected terrorists along J&K's Samba border
+The security forces detected movement in Samba district's Ghagwal, which prompted the personnel to open fire.
 
-## It’s Rahul vs Nirmala on Tata Sons listing
+## Telangana reports one new Nipah virus case; total tally reaches 7
+According to the Office of the Minister for Health, the individual who tested positive today has been in institutional quarantine in Karimnagar.
 
+## Fresh tensions erupt as Abhishek Banerjee reaches Thakurpukur police station over Joka convoy attack
+Protesters raised "go back" slogans and demanded that the TMC leader and his entourage leave the police station premises.
 
-## RBI backs centralised complaint mgt system
+## Tanker carrying 19 Indian seafarers targeted in projectile attack in Strait of Hormuz, all crew safe: Minister
+The minister, in a post on X, confirmed that all 19 Indian crew members were completely safe and accounted for, with no injuries.
 
-
-## RBI draft rules may put Tata Trusts under scrutiny
-RBI consent would be needed for new trustee appointments
-
-## Amit Shah calls Sharad Pawar to greet him on 86th birthday, enquires about his health
-Amit Shah calls Sharad Pawar to greet him on 86th birthday, enquires about his health
-
-## India, Sri Lanka, their Air Forces share enduring friendship: SLAF Commander
-India, Sri Lanka, their Air Forces share enduring friendship: SLAF Commander
-
-## Nagaland assembly panel withdraws report on compulsory playing of Vande Mataram
-This comes in the backdrop of a protest by the Naga Students’ Federation (NSF), an influential student body covering Naga inhabited areas
-
-## CBI announces cash reward of ₹1 lakh for information on fugitive wanted for murder in Kerala
-A Thiruvananthapuram court declared Fakrudeen a proclaimed offender on July 12, 2023, after he failed to appear despite being summoned.
-
-## Live bullet found in passenger’s baggage at Cochin International Airport
-The passenger was travelling to Ras Al Khaimah in the UAE when the bullet was detected during security screening on Friday.
-
-## Bricks, sticks and eggs hurled at Abhishek Banerjee’s convoy in Kolkata; TMC alleges ‘life threatening' attack
-Abhishek was on way to Diamond Harbour SP's office for questioning in connection with the alleged irregularities in medical camps under his 'Sebashray' scheme.
-
-## Congress deputes Surjewala to Bihar as ties with RJD come under strain
-Surjewala’s role, people aware of the details said, will not be limited to gathering feedback from party workers.
-
-## IMA questions AYUSH ministry's authority to chair joint meeting of medical regulators
-IMA questions AYUSH ministry's authority to chair joint meeting of medical regulators
+## Why hotel investors remain bullish on Asia despite surging fuel costs
+Hotel and hospitality operators are seeing more opportunities in Asia despite higher travel costs amid the US-Israel war on Iran, which has sent fuel prices surging. From Hong Kong-based Swire Hotels, Marriott International and Minor Hotels to Bangkok Dusit Medical Services (BDMS), the region’s tour
 
 ## New York mayor’s tax-the-rich rally gives tailwind to Hong Kong’s wealth ambitions
 As New York City Mayor Zohran Mamdani took aim at the world’s first trillionaire Elon Musk and rallied mass support for his tax-the-rich plan, Hong Kong is opening its arms to global capital by expanding tax relief on qualifying carried interest for fund managers. Mamdani hosted a “Tax the Rich to C
@@ -134,9 +137,6 @@ Hong Kong’s initial public offering (IPO) issuers should get more opportunitie
 
 ## Hong Kong taps London bullion standards as gold hub ambitions gather pace
 Hong Kong’s new gold clearing system will use London’s benchmark list of accredited refiners in managing its own register, embedding international standards into its infrastructure as the city pushes to become a global bullion hub. Hong Kong Precious Metals Central Clearing Company Limited (HKPMCC) 
-
-## New World Development touts K11 Musea sales record as it seeks to restructure debt
-Indebted developer New World Development (NWD) highlighted record sales at its K11 Musea shopping centre in Tsim Sha Tsui and the opening of a major new Louis Vuitton store as it set out details of a HK$24.9 billion (US$3.17 billion) rights issue aimed at easing its mounting debt burden. But analyst
 
 ## Hacker Exposes Security Flaws in Six Countries’ Immigration Systems
 The apparent data breach highlights growing concern over cyber-vulnerabilities in the AI age.
@@ -234,29 +234,32 @@ Statesmen's Forum: The Right Honourable Theresa May, MP, Home Secretary, United 
 ## Strategic Opportunities in the Indo-Asia-Pacific with Admiral Harry B. Harris
 Strategic Opportunities in the Indo-Asia-Pacific with Admiral Harry B. Harris Listing Summary Please join us for a discussion with Admiral Harry B. Harris, Commander, U.S. Pacific Command, on the Strategic Opportunities in the Indo-Asia-Pacific. Drupal Admin Tue, 01/26/2016 - 11:20 Featured Image Im
 
-## US Senate passes bill to avert government shutdown, sending it to Trump
-The bill extends funding for federal agencies through March 19, when Democrats will control both the House and Senate.
+## Israelis hold rival rallies for and against Eisenkot’s new government
+Thousands-strong demonstrations take place at the end of Gadi Eisenkot's second full day as Israel's new prime minister.
 
-## Hezbollah supporters close Beirut roads overnight before planned march
-Standoff with the Lebanese government continues as protesters clash with security forces.
+## Iran war live: Tehran says air defences rebuilt; Israel kills 9 in Gaza
+Iranian commander says Iran has rebuilt its air defences as US says its blockade has cut off oil exports to China.
 
-## Palestinian basketball player Musa killed in Israeli attack on Gaza
-Musa Khaled Musa, who had represented Palestine, was killed in an attack on the Maghazi refugee camp in central Gaza.
+## Ben-Gvir sprayed by water cannon during anti-Eisenkot protest
+Israel’s ex-National Security Minister Itamar Ben-Gvir was sprayed by a water cannon at anti-Eisenkot protests.
 
-## Real-life ‘Up’ house lifts off in California with 600+ balloons
-Pilot Jonathan Trappe launched ‘The Challenge Cluster’, a house with 600+ helium balloons tied to it.
+## Trump condemns Milwaukee mosque shooting
+US President Donald Trump condemned the deadly Milwaukee mosque shooting, describing it as a "terrible thing".
 
-## Deported from Malaysia, 1,450 Myanmar nationals arrive in Yangon
-UNHCR and rights groups have warned that returnees face serious risks, including persecution.
+## Ben-Gvir sprayed with sewage water during anti-Eisenkot protest
+Israel’s ex-National Security Minister Ben-Gvir was sprayed by a water cannon at protests against Eisenkot’s government.
 
-## ECOWAS must reclaim authority in West Africa
-The bloc’s ability to tackle insecurity and democratic erosion is being undermined by its own member states.
+## Tens of thousands rally against far-right AfD across Germany
+Mass protests held after a far-right politician was elected state premier for the first time since the Nazi era.
 
-## Huge blasts at Serbian explosives factory force evacuation of residents
-There have been no immediate reports of casualties from the incident in Baric, a southwestern suburb of the capital.
+## Milwaukee Muslim leaders speak out after shooting: ‘Faiths are in danger’
+Local Muslim leaders say anti-Muslim rhetoric helped fuel the attack and call for elected officials to act.
 
-## Muslims are (allegedly) cancelling Christmas again
-The annual pantomime of manufactured outrage reveals how little the far right cares about Christian values.
+## Belgrade rallies to help victims of deadly factory explosions
+Residents across Belgrade are donating blood and organising emergency supplies after a series of explosions.
+
+## Exclusive: Andersen Group appoints tax veteran Sandeepp Jhunjhunwala to lead new India practice
+The NYSE listed professional services group is setting up a dedicated tax firm in Bangalore, with Jhunjhunwala tasked with building the practice and serving domestic and multinational clients.
 
 ## India Inc's financial powerhouse
 India's ability to attract capital will depend on whether businesses can build a pipeline of projects that investors can evaluate with confidence. Capital will flow sustainably only when companies can demonstrate commercial viability and returns commensurate with the risks.
@@ -278,9 +281,6 @@ The pipeline of announced projects stood at Rs 100 trillion in September 2026, u
 
 ## SpiceJet forfeits Rs 382 crore in expected warrant proceeds; monitoring agency flags missing board approval
 CARE Ratings also flags delays in utilisation of funds raised through SpiceJet’s preferential issues and Rs 3,000 crore QIP, including proceeds parked in fixed deposits pledged against bank guarantees.
-
-## SpiceJet auditor flags survival risks, questions viability of Rs 5,500 crore fundraise and revival plan
-Statutory auditor Kalyaniwalla & Mistry LLP issues disclaimer of opinion on FY26 standalone results, citing uncertainty over funding commitments, aircraft restoration and creditor settlements as the airline battles heavy losses and negative net worth.
 
 ## Amid Tata row, RBI proposes tweaks to rules for trust-run NBFCs; new trustees to need prior nod
 In a notable move, the Reserve Bank of India has proposed significant changes to regulations governing trusts involved with Non-bank Finance Companies. Under the new guidelines, any trustee seeking to take up their role must obtain RBI approval, which also extends to existing trustees. Moreover, tru
