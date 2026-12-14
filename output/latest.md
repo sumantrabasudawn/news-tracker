@@ -1,31 +1,40 @@
 # AION Intelligence
 
-## A year of unintended consequences
-2026 is a reminder of how simplistic and well-intentioned policies can boomerang
+## Stocks rise as traders hold out hope for ‘Santa rally’
+Asian equities are in positive territory and Wall Street is poised to gain at start of last full trading week of 2026
 
-## A desperately needed reset in Israel
-Gadi Eisenkot has promised a fresh chapter for the country. He needs to deliver
+## China’s Xi warns EU against ‘de-Sinicising’ trade as G20 opens
+Comments include rare acknowledgment of Beijing’s trade ‘imbalances’ with bloc
 
-## Will markets deliver a ‘Santa rally’ this Christmas?
-Market Questions is the FT’s guide to the week ahead
+## Japan Inc reports most bullish sentiment in three decades
+Bank of Japan’s quarterly business confidence survey notches longest streak of optimism in 25 years
+
+## Property asking prices fall as sellers offer Christmas bargains
+Larger than usual seasonal decline reflects high mortgage rates and a glut of supply
+
+## Putin ‘highly likely’ to intensify Ukraine attacks, says UK military chief
+Top commander sounds alarm over rising Russian threat, including escalation of hybrid warfare against Nato countries
+
+## FirstFT: Glitz and low expectations at Trump’s Miami G20 summit
+Also in today’s newsletter: Kremlin-backed fintech laundered $10bn using Tether and Serbia steps up security after arms factory explosions
+
+## Chip-backed AI debt deals surpass $200bn
+New asset class to outpace data centre debt in coming years but lenders could be exposed to risk of depreciation
+
+## Burnham says he probably met Man United more than Man City
+Prime minister seeks to defuse accusations that he was too close to City’s Emirati owners
+
+## BP brings down curtain on six decades in North Sea with $3.6bn asset sale
+Oil major’s deal with London-listed Serica Energy will create the largest publicly owned company operating in UK waters
+
+## Serbia steps up security as it seeks cause of arms factory explosions
+Increased protection of military and defence sites comes after 13 people confirmed dead as a result of blasts outside Belgrade, with almost 2,000 injured
+
+## Stop moving the goalposts on the green transition
+Unpredictable government decisions on targets for sustainable fuels and vehicles threaten investment
 
 ## Exxon to approve LNG plants in $45bn push to become global gas ‘powerhouse’
 Investments in Mozambique and Papua New Guinea to come as industry diversifies production away from Middle East
-
-## Burnham’s 10-year plan looks to squeeze empty shops and revive libraries
-UK prime minister proposes charging landlords higher business rates if their properties remain unoccupied, alongside other reforms to create ‘thriving high streets’
-
-## Cameron could be removed from Lords for low attendance
-Former Tory prime minister among those peers at risk of being ejected from chamber under government plans
-
-## France’s free-market radical taking on Marine Le Pen
-Cannes mayor David Lisnard’s rapid rise in the polls faces a test at a rally in Lyon on Sunday as he seeks to win over a country wedded to the state
-
-## Gadi Eisenkot expected to take more ‘strategic’ approach to Iran
-The new Israeli prime minister will focus on preventing Iran from acquiring nuclear capability
-
-## Serbia seeks cause of arms factory explosions as death toll rises
-Thirteen people confirmed dead as a result of blasts outside Belgrade, with almost 2,000 injured
 
 ## AstraZeneca nears $10bn deal to buy rare disease biotech Rhythm
 Addition of obesity treatment Imcivree would boost UK drugmaker’s efforts to increase revenues
@@ -33,91 +42,94 @@ Addition of obesity treatment Imcivree would boost UK drugmaker’s efforts to i
 ## Gen Z turns to iced drinks as cheap alternative to the pub
 Fast-food chains say that cold beverage sales are growing even in winter
 
-## At least there’s one UK company that will not get taken over on the cheap
-Insurance group Hiscox’s shares have become reassuringly expensive
+## Sensex today | Stock Market Live Updates: Nifty, Sensex open higher, gave up gains
+Sensex, Nifty, Share Prices Live: Benchmark indices opened higher on Monday but surrendered most of the gains in early trade
 
-## Reform starts spending its £72mn war chest — on Christmas cards
-Nigel Farage’s party is fighting falling poll numbers and has become more critical of traditional media
+## IndiGo flight cancellations: CTI seeks DGCA probe, mandatory backup systems after Azure outage
+The traders’ body has raised concerns over aviation resilience, passenger hardships and the business impact of disruptions to critical services.
 
-## Europe vies for space at Davos to counter US dominance
-The UK, Germany and Italy will have their own venues at World Economic Forum after the US dominated this year’s event
+## Nifty Prediction Today – December 14, 2026: Nifty 50 Futures: Can go either way from here. Stay out
+Nifty 50 December Futures contract has to sustain above 25,900
 
-## Defence deals hit a high as race for modern battlefield tech heats up
-Arms groups and investors deploy cash from booming order books to step up M&A
+## Carlsberg India to launch ₹3,673-cr IPO on Dec 17; price band fixed at ₹404-425
+The company's IPO will close on December 21, while bidding by anchor investors will take place on December 16
 
-## Shashwat Sinai Salgaocar wins Bengaluru round of The Hindu businessline Cerebration Corporate Quiz 2026
-The contest covered a wide range of subjects, from Nathan Fielder’s new documentary on Elizabeth Holmes to Bengaluru’s iconic Veena Stores
+## Rupee rises 30 paise to 92.21 against US dollar in early trade
+Forex traders said factors like steady foreign portfolio inflows and an improving external trade outlook are also supporting the domestic currency.
 
-## FLY91 to set up third base in Navi Mumbai, double fleet by Dec 27
-The fresh additions will include both dry leases from the market and aircraft from it’s own order book
+## India proposes pre-shipment quality inspections for non-basmati rice exports
+The draft order issued last week plans compliance with national and global standards in production, storage and transportation
 
-## India-Canada CEPA: Exporters eye gains in textiles, leather, footwear, jewellery
-With Indian goods holding just over 1% of Canada’s $550-billion import market, exporters see big opportunities in upcoming zero-tariff access
+## Crude oil prices rise as reports of attacks on Saudi energy targets emerge
+Markets tracked fresh developments around key Middle East energy infrastructure and shipping routes as crude futures advanced during early trade.
 
-## UP leads States in SASCI funds with over ₹8,900 crore
-Bihar and Assam follow with ₹7,900 crore and ₹6,000 crore, respectively; Overall, Centre releases nearly half of allocated funds
+## Black Box bags $500 million data centre order from global hyperscaler in US
+The project will strengthen the company’s digital infrastructure business and support its ambition to expand its order backlog during FY27
 
-## Modi, Carney hail ‘historic’ free trade pact, set C$70 billion trade goal
-CEPA to be signed and implemented in first half of 2027; tariff cuts expected to boost Indian exports across labour-intensive, MSME sectors
+## Banks are raising interest rates on FDs; is this the right time to start an FD?
+For savers across India, tighter bank funding could bring better returns on fixed deposits. Credit grew 20.3% year-on-year, outpacing deposit growth of 16.8%, while surplus liquidity fell. Banks have begun raising select rates, with October data showing higher term deposit offers as the repo rate in
 
-## India sees sharp rise in year-end airfares; domestic fares up 56%, international rise 31%
-Average domestic one-way fare touches ₹8,700; metro routes see sharp increases as travellers become more price-conscious
+## Which are the top stocks to buy in December 14, 2026 week?
+Stock market recommendations: Coforge, and EAAA India Alternatives are the top stocks that have been picked by Motilal Oswal Wealth Management Research as buy recommendations for the week starting December 14, 2026.
 
-## Tech Query: Godrej Agrovet, Kansai Nerolac Paints, R R Kabel, Persistent Systems - What is the outlook? Where are these stocks headed?
-We look at the prospects of Godrej Agrovet, Kansai Nerolac Paints, R R Kabel and Persistent Systems
+## Kotak Bank hit by major outage: UPI, ATMs & all banking services down
+Kotak Mahindra Bank customers faced disruptions Monday across mobile applications, net banking and UPI services. The bank confirmed technical issues affecting Net Banking, new app, Kotak 811 and UPI payments. Downdetector logged 627 complaints at 8:27 am on December 14, after maintenance on December
 
-## Food prices may push November retail inflation to 6.3% or higher
-Retail inflation crossed the 6% mark in October, breaching the upper policy tolerance threshold for the first time since October 2024
+## Stock market today: BSE Sensex jumps over 150 points, Nifty50 nears 26,000 mark
 
-## How trade deal with Canada marks a milestone for India’s exports ambition
-India-Canada trade deal finalised: The India-Canada Comprehensive Economic Partnership Agreement (CEPA) gives Indian exporters zero tariff or duty-free access to Canadian markets for almost 100% of exports. The deal is expected to be signed sometime in 2027. Canada will also promote over $100 billio
 
-## Rupee's rocky ride: RBI's currency measures over two years under governor Sanjay Malhotra
-The rupee weakened during Sanjay Malhotra’s tenure despite repeated RBI measures to manage market pressure. The RBI used swaps and overseas deposit incentives to attract foreign currency and support liquidity. It capped bank positions, restricted derivatives, and opened a dollar window for state-own
+## Accenture drops IIT job picks; students receive emails saying hiring will not proceed
+The decision has raised concerns because the students had already been informed by their respective institutes that they had been selected. While formal offer letters had not yet been issued, the selection announcements had effectively removed these candidates from consideration for opportunities at
 
-## Stock market outlook: Inflation data, crude oil & FII flows to guide markets this week
-Investors will monitor CPI and WPI inflation in India, crude prices, foreign flows and rupee movements this week. Markets will also assess European Central Bank and Bank of Japan policy decisions for implications for liquidity and currencies. United States jobless claims, PMI readings and industrial
+## Crude oil price today: Brent trades near $85 per barrel; what's the outlook
+Despite Monday’s modest uptick, oil remained under pressure as rising stockpiles and ample global supply clouded the market. Brent and WTI lost over 7% during the week, reaching August lows. Supply disruptions cut November output, but ING expects flows to recover and a surplus to return in 2027. Chi
 
-## India-Canada FTA: Textiles, auto components likely to gain most from tariff cuts
-Tariff reductions under the proposed India-Canada agreement could benefit Indian clothing, textile made-ups and automobile component exporters. Canada already admits many imports duty-free, limiting gains elsewhere and making quality, regulatory compliance and value addition important. India exporte
+## How shedding Birla tag unlocked Svatantra IPO
 
-## RBI shredded 100 billion soiled notes in 5 years; could plastic notes cut waste?
-The RBI expects longer-lasting polymer banknotes to offer some relief from frequent currency replacement, with a possible pilot beginning in April. If adopted, such notes could help reduce the frequency of banknote disposal over time. In FY20, 14.7 billion notes were shredded, falling to 10 billion 
 
-## 63-year old mother gifts flats to 3 daughters; HC cancels deeds over failure to care for her
-The dispute involved a 63-year-old senior citizen widow who decided to distribute her inherited properties among her children after retirement. She received a monthly pension of Rs 40,000 after retiring from service. She has six children and executed gift deeds transferring apartments to five of the
+## EU nod for 2 Gujarat ship recycling yards
 
-## Man finds another family in flat that he bought; Patna HC orders refund with 9% interest
-A man purchased a 1,750-sq-ft flat with a covered parking space in 2012 from a reputed builder for Rs 42.71 lakh. The purchase was formalised through a registered sale deed. The man had taken a home loan of Rs 28.4 lakh to finance part of the flat purchase and was regularly paying the EMIs. However,
 
-## AI could put $12 trillion in economic value up for grabs by 2035: Report
-McKinsey estimates AI could create or disrupt $12 trillion in value by 2035, with innovation driving much of the change. Less than 40 per cent may come from efficiency; new products and business models could contribute more. Driverless cars and AI agents shifting deposits for better rates illustrate
+## IndiGo system outage throws Pune flyers into chaos; five flights cancelled
+While IndiGo said it restored its systems by 6.10 am and resumed normal operations, the disruption had a cascading impact on its schedule
 
-## 5 of NCP(SP)’s 10 MLAs write to Fadnavis seeking entry into Mahayuti govt
-The MLAs have sought recognition as a separate group in the legislature or an “alternative political arrangement” which enables them to join the ruling alliance
+## PM Modi, Carney, Albanese to hold trilateral meeting at G20 Leaders’ Summit
+The agenda for the meeting will focus on taking forward the trilateral Australia-Canada-India Technology and Innovation Partnership (ACITI) that was launched by the three leaders in 2025
 
-## Algorithm cannot substitute judicial mind: SC judge Vikram Nath
-“A lawyer must remain accountable for the material placed before a court and a judge must independently assess the facts and the law,” he said
+## Centre's RAMP conclave, aimed at strengthening the country’s MSME ecosystem, today
+The conclave will be chaired by Union MSME minister Jitan Ram Manjhi, with minister of state Shobha Karandlaje serving as vice-chairperson of the council.
 
-## Delhi cancels licences of 2 establishments over food safety violations amid wedding season inspections
-A four-day Delhi inspection drive covered 37 banquet halls, hotels and caterers, with 48 food samples collected and 18 kg of spoiled paneer destroyed.
+## The numbers behind India-Bangladesh Ganga water treaty amid dispute
+Though flow shortfalls were common, the treaty’s rules often shielded India while Bangladesh bore much of the impact.
 
-## Actor Prakash Raj booked in Telangana over alleged hate speech against PM Modi, Amit Shah
-A BJP leader alleged Prakash Raj made derogatory remarks at a Kothagudem event and instigated an attack that left a party worker with fractured ribs.
+## 8 killed, 18 injured as goods vehicle carrying passengers collides with truck in Karnataka's Belagavi
+The passengers, all residents of Obalapur village, were returning from Sattigeri village in Yaragatti taluk, where they had attended a baby-naming ceremony.
 
-## HT Interview | Nitish Kumar remains the undisputed force, his ideology guides us: New JD(U) chief Sanjay Jha
-Speaking to HT, Jha talks about the significance of his new role, the future of the party, the role of Nitish Kumar’s son Nishant Kumar and more.
+## 'Just want him to come out alive': Families of trapped Bengal mine workers endure anxious wait
+A family member alleged people who questioned officials about the situation were driven away with sticks.
 
-## Cut social media, classify files by importance, not by FIFO: Cabinet secretary's mantra for babus
-Cut social media, classify files by importance, not by FIFO: Cabinet secretary's mantra for babus
+## Delhi notifies first playschool policy, gives private centres 30 days to seek recognition
+The move aims to improve safety and standards in a sector that has operated without clear rules.
 
-## Three associates of man killed in Mumbai shooting arrested; prime suspect absconding
-The arrests were made based on the complaint filed by one of the two people who were injured in the shooting.
+## 33-year-old woman hacked to death in Punjab for objecting to neighbours’ loud music
+A murder case has been registered against three brothers and three unidentified accomplices; raids are underway.
 
-## Congress ‘hurt’ by RJD MPs’ cross-voting, yet to decide on future of Bihar alliance
-He described the delimitation law as a direct assault on the rights of Dalits, Adivasis, backward classes and minorities in Bihar
+## In its South Korean venture, China’s Zeekr seeks a spot in the luxury car market
+This article was first published by The Korea Times in a partnership with the South China Morning Post. South Korea has long been a lucrative market for foreign luxury carmakers, from German stalwarts BMW and Mercedes-Benz to electric vehicle pioneer Tesla – and now China’s Zeekr wants a place in th
 
-## Beijing summons US carmakers on support for bill to ban Chinese cars, tech
+## China Evergrande’s long unravelling continues as EV unit kicked off Hong Kong exchange
+The delisting of Evergrande Auto from the Hong Kong stock exchange on Monday marks another step in its parent company’s retreat from the capital markets, but the scars of its collapse remain as liquidation proceedings and debt-recovery efforts continue. The company, officially known as China Evergra
+
+## Fall of the ‘aristocrats’: how surging supply sank China’s luxury fruit prices
+Profits at the blueberry grower where Chen Canling works have fallen by more than 30 per cent over the past three years. “Domestic demand has peaked and supply is saturated,” said the sales director, whose company produces more than 3,000 tonnes of blueberries annually in southwestern China’s Yunnan
+
+## China’s Li Auto doubles down on in-house chip R&D as US curbs exports
+Chinese electric vehicle (EV) maker Li Auto has vowed to double down on investing in in-house self-driving chips, aiming for greater supply chain independence for its global expansion amid tightening US export controls. After officially launching its self-designed MACH M100 chip for autonomous drivi
+
+## With high interest rates likely to persist, how will Asia-Pacific Reits fare next year?
+While Asia’s real estate investment trusts (Reits) are likely to encounter more challenges next year, with higher interest rates in many markets, analysts say there are some bright spots and an upside in the sector. An index compiled by British, European and American organisations – the FTSE EPRA Na
+
+## Beijing summons US carmakers over bill to ban Chinese cars, tech
 China has summoned representatives of General Motors (GM) and other US carmakers over proposed legislation that would bar Chinese-linked vehicles from the American market, in a move that analysts say serves as a ‘verbal warning’ on bilateral trade ties. A ministry spokesperson said on Saturday that 
 
 ## Can Hongkong Land’s US$1 billion Landmark overhaul defend its Central rental empire?
@@ -125,21 +137,6 @@ On Chater Road in Central, a building-sized imitation of an elaborate transit ha
 
 ## Amid slow sales, Chinese carmakers steer around price-war scrutiny with aggressive perks
 Chinese carmakers, under pressure to meet their full-year sales targets, are doubling down on promotional packages, raising the prospect of a new round of discount wars in an already sluggish market. Major automotive companies from Tesla to Leapmotor were offering interest-free loans, insurance subs
-
-## Why hotel investors remain bullish on Asia despite surging fuel costs
-Hotel and hospitality operators are seeing more opportunities in Asia despite higher travel costs amid the US-Israel war on Iran, which has sent fuel prices surging. From Hong Kong-based Swire Hotels, Marriott International and Minor Hotels to Bangkok Dusit Medical Services (BDMS), the region’s tour
-
-## New York mayor’s tax-the-rich rally gives tailwind to Hong Kong’s wealth ambitions
-As New York City Mayor Zohran Mamdani took aim at the world’s first trillionaire Elon Musk and rallied mass support for his tax-the-rich plan, Hong Kong is opening its arms to global capital by expanding tax relief on qualifying carried interest for fund managers. Mamdani hosted a “Tax the Rich to C
-
-## Tech firm snaps up Hong Kong offices at discount amid high Kowloon Bay vacancy
-Hong Kong-founded manufacturing-technology firm Laservall bought three grade-A office units in Kowloon Bay for HK$35.56 million (US$4.5 million), acquiring the space at a discount from a descendant of the founder of Liu Chong Hing Bank as the district suffers the city’s highest office vacancy rate. 
-
-## China’s cinemas turn to live NBA and esports screenings to offset box office slump
-As mainland China’s box office sharply declined over the last two months, cinemas have turned to a new income stream by screening live NBA games on the big screen, with plans to also feature Christmas Day matchups, the All‑Star Game, playoffs and the finals. Chinese sports platform Migu, together wi
-
-## Who wins a place on China’s C929? For Comac, supplier quality beats origin
-Chinese suppliers who missed the boat on the C919 programme are eager to get on board the C929 widebody jetliner project, riding the tailwind of Beijing’s push for greater aviation self-sufficiency. But industry insiders say the country’s leading planemaker will continue to source the best products 
 
 ## Hacker Exposes Security Flaws in Six Countries’ Immigration Systems
 The apparent data breach highlights growing concern over cyber-vulnerabilities in the AI age.
@@ -165,6 +162,9 @@ Giving in to this White House is never enough—so Tokyo should drive a harder b
 ## Latin America’s Prison Fever Is a Security Risk
 As Ecuador shows, control can collapse with frightening speed.
 
+## APEC 2026: China’s Nostalgic Overtones to Japan
+Attention has been focused on the snubs the Japanese PM endured; there may be more to the story.
+
 ## Russia Can’t Escape China – But in the Arctic, Beijing May Need Moscow
 The Kremlin is betting that one scarce asset can give it leverage in an increasingly lopsided partnership.
 
@@ -185,9 +185,6 @@ The West’s economic security calculus seems to be recalibrating around an Indi
 
 ## Who Will Bear the Environmental Costs of Uzbekistan’s Uranium Boom?
 At COP31, Uzbekistan’s representatives spoke of the need to avoid leaving unresolved environmental problems and financial liabilities to future generations.
-
-## The India-EU FTA: Building Multipolarity From the Middle
-While the G3 offered a great power photo-op, India and the EU are offering rules of the road for a competitive multipolar world.
 
 ## Firepower, Signature, Endurance: Primary Factors in Naval Platform Design
 American command of the sea has degraded to its lowest point in 80 years. China has the world’s largest fleet, supported by anti-ship ballistic missiles that have fundamentally changed naval warfare. Third-rate continental forces are contesting American sea control regionally. The U.S. Navy’s waning
@@ -237,29 +234,32 @@ Statesmen's Forum: The Right Honourable Theresa May, MP, Home Secretary, United 
 ## Strategic Opportunities in the Indo-Asia-Pacific with Admiral Harry B. Harris
 Strategic Opportunities in the Indo-Asia-Pacific with Admiral Harry B. Harris Listing Summary Please join us for a discussion with Admiral Harry B. Harris, Commander, U.S. Pacific Command, on the Strategic Opportunities in the Indo-Asia-Pacific. Drupal Admin Tue, 01/26/2016 - 11:20 Featured Image Im
 
-## Residents remain in shock after Serbia’s Baric explosion
-Residents in the town of Baric described the damage of the Prva Iskra-Namenska factory blast.
+## Trump ‘not happy’ with Houthi targeting of Saudi Arabia
+US President Donald Trump said he was ‘not happy’ with Houthi attacks on Saudi Arabia.
 
-## Malcolm X: Justice by any means
-From a troubled youth to an influential leader whose life and assassination reshaped Black politics in the US.
+## Australia’s Albanese calls for human oversight as AI cyberattacks escalate
+Opposition says Australia is 'under cyber siege' as data of millions exposed in tsunami of hacks.
 
-## Mamelodi Sundowns vs PSG: All to know about the Intercontinental Cup final
-South African side beat Brazil’s Palmeiras 5-4 on penalties to set up final with holders PSG.
+## Earthquake in northwest China kills at least 39
+The quake in Gansu kills 37 in the province and two more in the neighbouring region of Ningxia, state media report.
 
-## Why Hezbollah explosives case triggered Beirut street protests and crisis
-Hezbollah is worried the referral of the case is 'existential', analysts say.
+## New dawn for Italian football after under-17 World Cup win
+Italy have won the FIFA under-17 world cup for the very first time beating Spain in the final 3-1.
 
-## How war is reshaping business, trade and the economy in Sudan
-Companies in Sudan are struggling to do business in a country divided by war.
+## Forty Indian coal miners feared trapped after mine explosion
+Officials say rescue operations under way after Sunday evening blast in West Bengal; local media report two deaths
 
-## Serbia mourns as factory explosions death toll rises to 13
-Three days of mourning begin after blasts near Belgrade also injure more than 1,700 people.
+## Israeli teens confronted after spitting at Armenian monastery
+Video shows two Israeli teenagers spitting at St. James Monastery in Jerusalem.
 
-## ‘Sheer luck we’re still alive’: Serbia blast survivors recall shock, horror
-Scenes of destruction for kilometres around the blast site, as shaken communities wonder when they can return home.
+## Le Pen’s curious far-right campaign in France’s far-flung Mayotte
+France’s far-right leader Marine Le Pen lashed out at undocumented migrants during a visit to the island of Mayotte.
 
-## Nigerian presidential candidate survives assassination attempt, party says
-Former Vice President Atiku Abubakar is set to challenge President Bola Tinubu in January's election.
+## Elephant deaths raise alarm over Kenya’s shrinking wildlife habitats
+Expanding farms and settlements threaten migration routes across the Amboseli ecosystem.
+
+## India asserts strategic autonomy in AI as US tech firms pledge billions in investment
+India says it will protect autonomy across AI technologies while expanding work with Washington. Kwatra cited India's Pax Silica participation and investments by Google, Microsoft and Amazon. AMD's Keith Strier advocated diversified chip and computing partners, naming semiconductors, data centres, r
 
 ## Exclusive: Andersen Group appoints tax veteran Sandeepp Jhunjhunwala to lead new India practice
 The NYSE listed professional services group is setting up a dedicated tax firm in Bangalore, with Jhunjhunwala tasked with building the practice and serving domestic and multinational clients.
@@ -282,8 +282,8 @@ Half of those surveyed said their organisations maintain selective exposure to m
 ## Private capex revival spreads beyond power and electronics to pharma, metals and automobiles
 The pipeline of announced projects stood at Rs 100 trillion in September 2026, up 39% year on year. IT-enabled services, a proxy for data-centre project announcements, and conventional power accounted for 87% of new project announcements.
 
-## SpiceJet forfeits Rs 382 crore in expected warrant proceeds; monitoring agency flags missing board approval
-CARE Ratings also flags delays in utilisation of funds raised through SpiceJet’s preferential issues and Rs 3,000 crore QIP, including proceeds parked in fixed deposits pledged against bank guarantees.
+## US, India 'getting very close' to trade deal, Trump says ahead of bilateral with PM Modi
+
 
 ## Amid Tata row, RBI proposes tweaks to rules for trust-run NBFCs; new trustees to need prior nod
 In a notable move, the Reserve Bank of India has proposed significant changes to regulations governing trusts involved with Non-bank Finance Companies. Under the new guidelines, any trustee seeking to take up their role must obtain RBI approval, which also extends to existing trustees. Moreover, tru
