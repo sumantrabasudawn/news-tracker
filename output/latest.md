@@ -1,136 +1,139 @@
 # AION Intelligence
 
-## Trump says US and Turkey agree a deal on F-35 jets
-Burnham hosts meeting with tech leaders on eve of summit in Miami
+## Trump-Xi bonhomie conceals deep US-China tensions
+Historic four meetings in 12 months produce plenty of pomp but little substance
 
-## Oracle says it has completed major OpenAI data centre early
-Database group reports better than expected revenue in the latest quarter
+## UK regulator ditches £9.1bn car finance compensation scheme
+Financial Conduct Authority will no longer defend legal challenges to under-fire scheme
 
-## Judge throws out second case against James Comey
-Former FBI director has been pursued by the Department of Justice after clashing with Trump
+## UK government scraps low-emissions hydrogen target
+Energy department says goal set by Boris Johnson in 2022 to produce 10GW of low-carbon hydrogen by 2030 was ‘misaligned’
 
-## FirstFT: European leaders and Vladimir Putin trade barbs at G20
-Also in today’s newsletter: Japan’s Sanae Takaichi pushes through food tax cut and key Nvidia China partner cuts financing for chip purchases
+## Putin steals Trump’s thunder in Miami
+Also in today’s newsletter: a Trump merger success and the winning streak for US banks fades
 
-## US stocks sink as ‘Santa rally’ fades
-Wall Street reverses early gains at start of last full trading week of 2026
+## Thames Water falls behind on critical infrastructure upgrades
+Water regulator Ofwat says embattled utility is tackling a significant backlog of work
 
-## $11bn deal exposes battle to consolidate chip supply chain
-Critics say JSR’s acquisition by Mitsui Chemicals risks squandering Japan’s lead in next-generation semiconductor technology
+## Punting on a Santa rally?
+All I want for Christmas is equities
 
-## Putin appearance at G20 overshadows Trump’s Miami summit
-Russian president’s hardline comments condemned by European leaders
+## UK state pension may be too low due to pay data errors
+ONS discloses possible ‘small understatement of recent earnings growth’, which means next April’s increase could be £26 a year lower than it should have been
 
-## Chip-backed AI debt deals surpass $200bn
-New asset class to outpace data centre debt in coming years but lenders could be exposed to risk of depreciation
+## Tesla gets EU approval for ‘hands-off’ driving technology
+Carmaker will roll out assisted driving software after countries representing two-thirds of EU population vote in favour
 
-## Jefferies boss Rich Handler bets on NYC nightlife with Zero Bond stake
-Wall Street’s colourful bank chief takes a stake in private members’ club
+## BP to shrink oil output in chief Meg O’Neill’s strategy overhaul
+CEO lays out plans for restoring investor confidence in UK oil major
 
-## Wall Street banks bullish on Anthropic as quiet period ends
-A total of 46 out of 50 lenders and research groups open coverage with ‘buy’ ratings
+## Italian judge censured for using AI to help write rulings
+Decision comes amid growing international concern about the misuse of the technology in courtrooms
 
-## UK waters down green jet fuel rules after airline lobbying
-Government says it ‘will continue our work with industry to deliver on our ambitions to reach 10% sustainable fuel by 2030’
+## Nvidia’s weak governance should act as a warning
+If tech founders were sensible, they would give up controlling shares and urge regulators to protect companies from themselves
 
-## Trump Media group’s merger with nuclear fusion company approved
-Lossmaking companies to merge in bid to commercialise reaction that powers the Sun in latest pivot for the entity behind Truth Social
+## Armani nears stake sale deal valuing group at up to €5.5bn
+Fashion group close to selling 15% to buyers including L’Oréal in accordance with late founder’s will
 
-## India-US trade deal is done, says Piyush Goyal
-The interim pact combines expanded market access with safeguards for sensitive sectors, while opening opportunities across manufacturing, agriculture and technology
+## India’s $500-billion buying intent a win-win for both sides, says Commerce Secretary
+The proposed purchases would depend on the availability of goods, technical feasibility and commercially viable terms, says Agrawal
 
-## ixigo to acquire controlling stake in Yatra.com for ₹959.55 crore
-The proposed deal will combine complementary travel businesses, bringing together corporate relationships, hotel inventory and consumer-focused travel platforms
+## Jewellers eye $10 bn export on India-US trade pact
+The stable duty structure will bring greater stability and confidence in India’s largest gem and jewellery export market
 
-## Xi concedes EU trade imbalances as G20 diplomacy begins
-Xi held talks with European Commission President Ursula von der Leyen and European Council President Antonio Costa hours after arriving in Florida
+## Trump, Modi announce substantial conclusion of India-US interim trade pact negotiations
+Entry into force will follow the signing of the final text and completion of domestic processes; pact aims to more than double bilateral trade to $500 billion by 2030
 
-## Bank of Baroda increases deposits rates in select maturity buckets by up to 35 bps
-The bank has increased interest rates on its special 555-day BoB Golden Goal Deposit Scheme by 10 bps to 6.95%
+## Farm organisations demand explanation for USTR statement that trade deal opens Indian market for American farmers
+The US released a joint statement saying the Interim Agreement will strengthen bilateral economic ties and is the first step in the broader US-India BTA talks
 
-## Trump gathers world leaders in south Florida for G20 summit
-The Republican president will be looking for a positive summit at Trump National Doral Miami despite tensions over his tariff policies in many parts of the world
+## Gujarat approves ₹37,572-cr Namo Shakti Expressway from Pipavav port to Deesa
+Four-lane corridor expected to cut travel time by 50%
 
-## Modi-Trump meeting in Miami may see announcement on substantial conclusion of trade pact
-India-US trade deal nears finish line, says Commerce Secretary; tariff clarity needed before it is sealed, sources say
+## RBI creates two-tier BC structure, proposes fixed pay framework
+The directions, which come into effect from April 1, 2027, have done away with the Business Facilitator channel of financial inclusion as they undertake functions similar to those of BCs
 
-## UltraTech Cement to invest ₹13,779 crore in 30 mtpa of new capacity
-The company’s cement capacity to reach 273 mtpa by FY31
+## India-US interim deal: Experts flag one-sided concessions, warn of precedent for future trade deals
+While New Delhi has agreed to sharply reduce tariffs on US goods, Indian exporters may continue to face a 17 per cent additional US levy, raising questions over the balance of gains from the first tranche
 
-## Microsoft Azure, Meta outages trigger widespread disruption across India’s digital ecosystem
+## Playbook Partners to invest over ₹100 crore in RCB through Times Cricket LLP
+The investment marks a notable entry of domestic institutional capital into the ownership ecosystem of a major Indian sporting franchise
+
+## India-US FTA: FM says pact will open opportunities for MSMEs, farmers & exporters
+India and the United States concluded interim trade agreement negotiations, which officials said would deepen economic ties and support exports. India excluded dairy, poultry, cereals, genetically modified foods and other sensitive farm goods, while offering selected agricultural concessions. The mi
+
+## Dairy, cereals and sugar off the table: Understanding India's red lines in US trade deal
+India is expanding trade access through agreements while shielding sensitive sectors such as agriculture and dairy. An interim deal with the United States targets $500 billion in bilateral trade by 2030, with improved opportunities for exporters. Similar agreements with the EU, New Zealand, Oman and
+
+## India's labour force participation rate rises to 56.3% in Nov, female participation up
+Overall India’s participation rate rose to 56.3% in November 2026, from 55.7% in October. Unemployment among those aged 15-plus declined from 4.9% in October to 4.7% in November. Female participation climbed 1.1 points to 36.1%, with rural and urban rates also rising. The worker population ratio inc
+
+## Gold imports drop 40% after duty hike, but smuggling may be rising
+Official gold imports fell 40% year-on-year to $25 billion in the first seven months of FY27. Although the decline could suggest that higher duties have helped restrain gold demand and reduce pressure on India's current account deficit (CAD), Kotak cautioned that official data may not capture the ac
+
+## Sebi proposes 24-month dormancy period for demat accounts, debit freeze after 5 years
+Sebi proposed treating demat accounts as dormant after 24 inactive months, aligning them with trading accounts. The plan would freeze debits after five inactive years but permit credits and require investor notifications. Zero-balance accounts with no linked trading account could close after seven y
+
+## Markets end in red; Sensex falls 143 points, Nifty slips 31 points to 25,901
 
 
-## India-US trade deal signed after PM Modi, Trump’s bilateral meet at G20 Summit
-US is India's largest trading partner. Merchandise trade between the two countries reached $149 billion in 2025, while their combined trade in goods and services was close to $250 billion. The agreement is expected to help Indian businesses strengthen their presence in the US market, which imports g
+## Farmers' interests fully protected in India-US FTA, says Shivraj; hits back at Rahul
+Shivraj Singh Chouhan said India’s interim trade agreement with the United States protected key agricultural products. He said dairy, poultry, wheat, rice, maize, soybeans, pulses and oilseeds received no tariff concessions. Chouhan said selected Indian exports, including spices, tea and coffee, wou
 
-## Ahead of bilateral with PM Modi, Trump says signing trade deal with India
-India and the US have been working towards a trade agreement since February last year. Both countries have repeatedly indicated that an announcement on the deal could come soon. Trade negotiations between India and the US began in March 2025. The two sides finalised the framework for an interim agre
+## Another blow to crisis-hit SpiceJet; Tribunal rejects plea to resume share trading
+SAT dismissed SpiceJet’s appeal against BSE’s trading suspension after two missed financial-results deadlines. The airline said it had appointed SRGA as statutory auditor and would file June-quarter results by December 31. Sebi was examining former auditor Kalyaniwalla and Mistry’s resignation after
 
-## Three global initiatives: PM Modi proposes reforms, ratings and remittance plans at G20
-Addressing the 21st G20 Leaders Summit, hosted by the United States for the first time since 2008, PM Modi argued that while the grouping has traditionally emphasised GDP growth, the new cycle should direct that focus toward tangible outcomes for citizens.
+## Chhattisgarh govt removes intelligence chief, Raipur collector, rural SP after protesters storm state Assembly
+Chhattisgarh govt removes intelligence chief, Raipur collector, rural SP after protesters storm state Assembly
 
-## India-Canada trade agreement: Carney thanks PM Modi at G20; pact aims to cut tariffs
+## Italian PM Meloni shares selfie with PM Modi on G20 sidelines, caption says 'strong bond of friendship and cooperation'
+This comes as PM Modi is visiting the US to attend the two-day 21st G20 Leaders' Summit, which is being held at the Trump National Doral resort in Miami.
 
+## Chinakuri coal mine blast toll rises to 5 as NDRF finds 4 more bodies: CM Suvendu Adhikari
+Four bodies found inside blast-hit Chinakuri coal mine in Asansol: Bengal CM Suvendu Adhikari
 
-## Kotak Bank says no customer data breach or financial loss after service disruption
-Kotak Mahindra Bank restored banking services after suspending facilities amid activity detected in parts of its cloud infrastructure. The bank said monitoring systems detected the activity, prompting teams to investigate with its cloud provider and protect customers. It reported no customer data co
+## Shots fired near offices of Balaji Telefilms and Yash Raj Studios in Mumbai: Police
+This is the fourth incident in which members of the Lawrence Bishnoi gang have targeted a film or television personality.
 
-## ‘Our country needs airlines’: Govt wants SpiceJet to revive, will offer support
-Aviation Minister K Rammohan Naidu said the government would support SpiceJet and wanted it to resume flights. He said India needs more airlines and authorities do not want any carrier to shut down. SpiceJet appointed chartered accountants SRGA as statutory auditor after its previous auditor resigne
+## Chinakuri 1, India’s deepest coal mine, deserted after blast at sister mine
+A yellow-coloured signboard near pit-2 of the mine says that the depth of the shaft of Chinakuri 1 mine is 611.3 metres
 
-## Myntra faces potential $535m penalty in India over alleged e-commerce rule violations
-Myntra faced a penalty of up to $535 million in India over alleged rule violations. The Enforcement Directorate said Myntra used a staff-controlled company to sell goods directly to consumers. Rules barred foreign-funded online firms from selling directly to consumers during the period under investi
+## India-US interim trade deal safeguards farmers' interests, says Shivraj Singh Chouhan
+Dismissing the remarks, Shivraj Chouhan said Congress leaders neither understand agriculture nor have an understanding of farmers and rural realities.
 
-## Man sells property, claims Rs 1.09 crore exemption but faces 200% penalty; what ITAT ruled
-In one such case, a landlord who sold land for Rs 1.09 crore claimed income tax relief under Section 54F after investing in a residential property. However, the Income Tax Department rejected the exemption because he already owned three properties and imposed a 200% penalty for alleged misreporting 
+## Five IndiGo flights cancelled at Goa airport amid Microsoft Azure outage
+Five IndiGo departures and five scheduled arrivals at Goa's Dabolim airport were cancelled after a Microsoft Azure outage disrupted the airline's operations.
 
-## India-US trade deal opens new chapter in ties, creates opportunities for farmers, youth: PM Modi
-“This deal marks a new chapter in the history of India-US relations. It guarantees a wealth of new opportunities for India’s farmers, and youth," PM Modi said.
+## Around 70 girl students fall ill after suspected food poisoning at hostel in Telangana
+The students of a state-run Kasturba Gandhi Balika Vidyalaya reportedly developed vomiting after eating egg curry and cabbage for dinner on Monday.
 
-## India, US sign interim trade deal as PM Modi, Donald Trump announce new chapter in bilateral ties
-The announcement follows months of negotiations between New Delhi and Washington over tariffs, market access and other trade-related issues.
+## Trump’s oil-for-fuels swap with China would be a win-win, analysts say
+From a symbolic agreement at Shenzhen’s recent Apec summit to a refining proposal at the G20 summit in Miami on Monday, oil has emerged as a new potential diplomatic bridge between Chinese and US leaders. An emerging plan to swap crude oil from the US for refined fuels from China would be a win-win 
 
-## Trade, tariffs and India-US negotiations: A look back at the 20-month rollercoaster
-The agreement comes after months of tariff disputes and negotiations between the two countries.
+## ICC partners with HKMA to set up trade finance hub in Hong Kong
+The Hong Kong Monetary Authority (HKMA) has signed an agreement with one of the world’s largest business organisations to establish an international trade finance hub in the city to promote global trade and further enhance Hong Kong’s role as an international financial centre. Under the agreement si
 
-## Aspiring actor Anjali Verma's sister shared copy of FIR with Pakistan, cops tell court in arms smuggling case
-The investigating agency sought more time to question the accused, saying it wanted to examine this possible link.
+## Hong Kong Gold Exchange enlists Ant Bank Macau chairman ahead of digital platform roll-out
+The Hong Kong Gold Exchange (HKGX) has added the chairman of Alibaba Group Holding-backed Ant Bank Macau to its board, as the bullion bourse prepares to launch a new digital trading platform amid the city’s gold hub push. Sun Ho, chairman of digital lender Ant Bank Macau, was among three new additio
 
-## Trump announces trade deal with India ahead of bilateral meeting with PM Modi
-India and the US have been negotiating a trade agreement amid differences over tariffs, market access and other trade-related issues.
+## Ningbo joins trillion-yuan export club as China’s trade machine defies Western pushback
+Ningbo has become the fourth Chinese city to surpass 1 trillion yuan (US$150 billion) in exports this year, underscoring how China’s export machine continues to drive national growth even as it risks fresh pushback amid fraught trade ties with the West. In a historic first for the city south of Shan
 
-## PM Modi proposes 3 new G20 initiatives: DEEP, FAIR and FAST at Miami summit
-G20 DEEP seeks to establish a global platform where countries can exchange successful reforms and best practices in deregulation.
+## State Street taps HSBC veteran Daisy Ho to lead Asia-Pacific business from Hong Kong
+State Street Investment Management, one of the world’s largest asset managers, has appointed Daisy Ho as its Asia-Pacific head amid continued growth in investment pools across the region. Ho, who would be based in Hong Kong, was set to take up the role on February 1 next year, overseeing regional st
 
-## 7.9% growth, 500 million lifted out of poverty: PM Modi touts India’s economic growth at G20 summit
-Prime Minister Narendra Modi said India's guiding principle over the last 12 years had been “minimum government, maximum governance”.
+## Hong Kong stocks near 3-week low on AI investment angst and slow China economy
+Hong Kong stocks retreated on Tuesday, with the benchmark gauge hovering around a three-week low, as Oracle’s quarterly results underscored concerns about the durability of artificial-intelligence infrastructure investments and the latest data from China showed growth remained sluggish. The Hang Sen
 
-## Waris Punjab De submits Visnagar gurdwara demolition report to Akal Takht jathedar
-It alleges the Guru Granth Sahib was not safely relocated before demolition, and that the FIR omits sacrilege and names only lower-level employees.
+## Hong Kong banks resume retail shop mortgages after 2-year freeze as valuations bottom out
+Several lenders have resumed underwriting mortgages for retail shops in Hong Kong for the first time since tightening credit in mid-2024, according to market sources. Bank of Singapore, OCBC and Shanghai Commercial Bank have recently started offering retail shop mortgages again, while Bank of China 
 
-## CATL CEO’s gift joins wave of education support as Beijing prioritises home-grown talent
-While US billionaires pledge billions of dollars to President Donald Trump’s tax-advantaged investment accounts for children, wealthy Chinese entrepreneurs are directing their fortunes directly towards education amid Beijing’s growing emphasis on scientific and technological innovation. On Friday, Z
+## Chinese clothing line Tanboer makes volatile market debut after US$78 million IPO
+Chinese outdoor apparel maker Tanboer Group endured a volatile Hong Kong trading debut on Tuesday after raising HK$613.4 million (US$78.3 million) in its initial public offering (IPO), as sluggish domestic consumption dampened investor appetite for consumer listings. The shares tumbled as much as 7.
 
-## Turning Asia’s Payment Complexity Into a Competitive Edge
-For businesses expanding across Asia, accepting and moving money can be more complicated than winning customers. Different currencies, payment networks and regulatory requirements mean that a model working in one market may not travel easily to the next. Michele Fung, Head of APAC at Unlimit, sees o
-
-## China signals stronger support for stock market through ‘national team’ of buyers
-China has pledged to strengthen its support for the stock market, calling for a larger role for the so-called “national team” of state-backed buyers as Beijing pursues a broader strategy to stabilise capital markets, according to the country’s top economic policy office. “We should step up the role 
-
-## China’s phone shipments post steepest drop of 2026 in November despite Singles’ Day
-Handset shipments destined for mainland China’s domestic market plunged 30.7 per cent year-on-year in November, the steepest monthly decline this year despite the annual Singles’ Day shopping festival, as consumption woes and a memory crunch deepened. Shipments in the world’s largest smartphone mark
-
-## Mainland China, Hong Kong lose wealthy households as property downturn bites: report
-The number of wealthy households in mainland China and Hong Kong has fallen over the past year, with the real estate downturn remaining the main drag, according to a survey by Hurun Report and the Bank of East Asia. New home sales could also decline further over the next two years while a broad-base
-
-## New World shareholders face bitter pill as vote on US$3.2b debt rescue plan nears
-New World Development’s HK$24.9 billion (US$3.2 billion) rescue plan could avert a refinancing crisis but could also allow the controlling Cheng family to increase its stake to nearly 73 per cent without making a general offer, putting minority investors in a difficult position ahead of a January 6 
-
-## From APEC to action: Business leaders explore closer economic ties between Thailand and the Greater Bay Area
-The closed-door SCMP C-Suite roundtable was held in conjunction with the Chinese Mainland and Hong Kong SAR, China Joint Business Mission to Thailand, co-organised by the Ministry of Commerce of the People’s Republic of China and the Belt and Road Office of the Government of the Hong Kong Special Ad
-
-## HKMA explores extending interbank settlement hours, paving way for longer stock trading
-The Hong Kong Monetary Authority is exploring extending the operating time of the interbank settlement system, paving the way for potential extension of trading hours of the Hong Kong stock market, several banking sources told the South China Morning Post. The authority is in talks with the banking 
+## Trump Wants a Stronger Government in Baghdad to Counter Iran—But It Could Backfire
+Stability in Iraq has rested on a federalist system that diffuses power.
 
 ## Empty Chairs Foster Divisions at G-20
 Trump defends inviting Putin to the summit while snubbing Zelensky and Ramaphosa.
@@ -153,8 +156,20 @@ The Iran-Contra scandal came close to devastating his administration.
 ## Hacker Exposes Security Flaws in Six Countries’ Immigration Systems
 The apparent data breach highlights growing concern over cyber-vulnerabilities in the AI age.
 
-## The Authoritarian AI Paradox
-AI will make dictatorships stronger, but not necessarily more stable.
+## US, Vietnam Conclude Trade Agreement on Sidelines of G20 Summit
+The signing marks an apparent end to 18 months of sometimes thorny negotiations, although Hanoi's final tariff rate has yet to be determined.
+
+## Myanmar Military Preparing New Peace Negotiation Framework, Report Claims
+The reported plan would hold out the possibility of ​economic incentives for armed groups that choose to reenter “the legal fold.”
+
+## How Lithuania’s Ties With Taiwan Could Impact Its New Government
+As is often the case, relations with Taiwan and China have become a subject of domestic political debate.
+
+## Europe Needs a More Ambitious ASEAN Strategy
+“Europe and ASEAN have compelling reasons to deepen their partnership. The 50th anniversary of EU–ASEAN dialogue relations in 2027 provides an opportunity to do precisely that.”
+
+## Rising Fed Rates and Oil Prices Are a Pincer on Developing Asia
+For net energy importers across Asia, the energy shock from the Middle East conflict has collided directly with a tightening U.S. rate cycle.
 
 ## Big Pharma’s Role in China’s Biopharmaceutical Rise
 China’s biopharmaceutical ascent has not been achieved through domestic investments alone. It has relied substantially on external support, and that reliance may be about to intensify.
@@ -165,20 +180,8 @@ Sanseito intends to establish itself as a lasting political force – starting b
 ## Kyrgyzstan’s Presidential Race Nears Starting Line
 Police have visited at least three candidates ahead of the official December 23 registration deadline, which marks the start of campaigning for the January 27 election.
 
-## South Korea Impeached Its Chief Justice For His Conduct, Not His Rulings
-A chief justice who called martial law unconstitutional only behind closed doors now faces his own impeachment trial.
-
-## Sam Dalrymple on the 5 Partitions that Tore Up the British Indian Empire
-“One passport in 1926 became, 50 years later, 12 passports: Yemen, Oman, the UAE, Qatar, Bahrain, Kuwait, India, Pakistan, Bangladesh, Nepal, Bhutan, and Myanmar.”
-
-## Central Asia Should Speak with a Unified Voice in the Economic Cooperation Organization
-Without proper coordination, conflicts of interest may arise when states start implementing their own cross-border logistics development plans and seek to outpace other regional actors rather than collaborate with them.
-
-## From Beijing Jeep to Nvidia: How the CCP Tamed Foreign Multinationals
-Four decades of trade concessions have led industrial democracies to grapple with the national security implications of their companies’ ambitions in China.
-
-## As India Urbanizes, Man-animal Conflict Rises
-A tiger recently escaped from its enclosure in a zoo in Chennai. The initial response of the authorities was to shoot the so-called “man-eater.” Court intervention prevented that.
+## Under Prabowo, Indonesia’s Foreign Policy is Failing
+Mohammad Hatta, Indonesia’s first vice president, described his country’s foreign policy during the Cold War as “rowing between two reefs.” Successive leaders, including President Prabowo Subianto, have repeated Hatta’s guiding mantra of a “free and active” (bebas aktif) Indonesia as the country nav
 
 ## The Information Front: Ukraine Looks to Europe as Elections Near
 Welcome to The Ukraine Compass, a weekly digest of Ukrainian commentary and analysis from across the political spectrum, only for War on the Rocks members. Each week, we bring you a curated selection of articles from Ukrainian media offering insight into how Ukrainians themselves debate the issues s
@@ -200,9 +203,6 @@ This exclusive Cogs of War interview is with Victor Deal, who developed the Pent
 
 ## The 2026 War on the Rocks Holiday Reading List
 The holidays are here, and so is our annual reading list. Members of the War on the Rocks team share the books they couldn’t put down this year. Stock up on gifts, build out your winter reading stack, or find your next obsession. Happy reading!Kerry AndersonWorldmaking in the Long Great War: How Loc
-
-## What Surprised Us in 2026
-The past year brought some major developments in international affairs, including the U.S. capture and removal of Venezuelan President Nicolás Maduro, war with Iran and its many consequences, the Houthis capturing more territory in Yemen, ongoing warfare between Russia and Ukraine, escalating fighti
 
 ## The Bio-Pharma Industry and Society
 The Bio-Pharma Industry and Society Listing Summary Please join the CSIS Global Health Policy Center on March 17, from 10:00am – 11:30am, for an exploration of how private bio-pharmaceutical firms can better support the critically important societal goals of improved affordability, access, quality, 
@@ -228,38 +228,44 @@ Statesmen's Forum: The Right Honourable Theresa May, MP, Home Secretary, United 
 ## Strategic Opportunities in the Indo-Asia-Pacific with Admiral Harry B. Harris
 Strategic Opportunities in the Indo-Asia-Pacific with Admiral Harry B. Harris Listing Summary Please join us for a discussion with Admiral Harry B. Harris, Commander, U.S. Pacific Command, on the Strategic Opportunities in the Indo-Asia-Pacific. Drupal Admin Tue, 01/26/2016 - 11:20 Featured Image Im
 
-## Qatar’s PM says country is committed to being an investor and mediator
-At the G20 summit, Qatar's PM affirmed Qatar’s commitment to its role as an international investor and mediator.
+## Stellantis cuts North American production amid vehicle backlog
+Production cutbacks will affect plants in Michigan, Ohio, Mexico, and Canada as unsold inventory rises.
 
-## US lawmakers, advocates push for reforms to prevent military suicides
-The US Navy has acknowledged 124 suicide attempts since the Iran war began, spurring questions about mental healthcare.
+## Russia and Ukraine conduct largest prisoner swap of war
+The exchange of 500 prisoners from each side was mediated by the US and the United Arab Emirates.
 
-## What are the powers of Israel’s new October 7 commission?
-The inquiry announced by Prime Minister Gadi Eisenkot's government is due to have a broad scope and consequences.
+## EU and Israel to reset ties as Kallas says new government ‘wants change’
+Israel's foreign minister says the Eisenkot government will change policy towards the occupied West Bank.
 
-## David Alston’s sister remembers him as a hero after deadly mosque shooting
-‘He is my hero. That’s my baby brother.’ David Alston’s sister remembers the 21-year-old Milwaukee mosque victim.
+## Planes collide at JFK Airport, injuring three
+At least three people were injured after the tails of two aircraft collided at the JFK International Airport.
 
-## US and India announce trade deal at G20 summit
-A deal had been in the works for months and will have India buy goods worth $500bn in the next five years.
+## Jerusalem Daily: Israel arrests 100 Palestinians including two journalists
+Arbitrary arrests and home demolitions continue in the occupied West Bank, despite a new Israeli government.
 
-## Lebanon judge acts on Beirut port blast: Who could be held responsible?
-Embattled judge has issued multiple summonses in the highly sensitive case, six years after the devastating blast.
+## Same city, new fight for Algeria’s Olympic champion Imane Khelif
+Same city, new fight for Algeria’s Olympic champion Imane Khelif
 
-## EU’s Kallas headed to Israel for talks with new gov’t on potential reset
-EU's chief diplomat calls first signs from new Israeli government on Gaza and occupied West Bank 'positive'.
+## More than 50 injured in explosion at concert in Colombia
+The attack comes amid a surge in fighting between armed groups and Colombia’s new right-wing government.
 
-## How do the Houthis keep attacking Saudi Arabia?
-Yemen’s Houthis are attacking Saudi Arabia with increasing frequency and intensity.
+## How Florida’s crackdown on CAIR could have consequences beyond US Muslims
+Civil rights group forced to shut down in Florida after 'terrorism' designation, impact may not be limited to Muslims.
+
+## Rs 11,526 crore Skoda customs case: HC says delays won't close assessments, experts urge importers to review duty exposure
+Court rules that missing timelines under customs manuals and circulars does not automatically make provisional assessments final; clarifies that two year finalisation deadline under Finance Act 2025 covers all provisional assessments pending on March 29, 2025.
 
 ## India Canada CEPA to eliminate tariffs on 97.77% of Canadian tariff lines; experts see MSME, services gains
 Canada to offer preferential access covering 99.64% of trade value, opening opportunities for Indian exporters across textiles, gems and jewellery, leather and footwear; experts say pact could help diversify North American market presence amid US tariff uncertainties.
 
-## India asserts strategic autonomy in AI as US tech firms pledge billions in investment
-India says it will protect autonomy across AI technologies while expanding work with Washington. Kwatra cited India's Pax Silica participation and investments by Google, Microsoft and Amazon. AMD's Keith Strier advocated diversified chip and computing partners, naming semiconductors, data centres, r
+## JSW Dulux appoints Ritesh Bhansali as CFO
+The company has appointed Bhansali for a five-year term effective December 15, 2026. It has also appointed Rahul Mahajan as chief business officer and whole-time director.
 
 ## Exclusive: Andersen Group appoints tax veteran Sandeepp Jhunjhunwala to lead new India practice
 The NYSE listed professional services group is setting up a dedicated tax firm in Bangalore, with Jhunjhunwala tasked with building the practice and serving domestic and multinational clients.
+
+## India asserts strategic autonomy in AI as US tech firms pledge billions in investment
+India says it will protect autonomy across AI technologies while expanding work with Washington. Kwatra cited India's Pax Silica participation and investments by Google, Microsoft and Amazon. AMD's Keith Strier advocated diversified chip and computing partners, naming semiconductors, data centres, r
 
 ## India Inc's financial powerhouse
 India's ability to attract capital will depend on whether businesses can build a pipeline of projects that investors can evaluate with confidence. Capital will flow sustainably only when companies can demonstrate commercial viability and returns commensurate with the risks.
@@ -270,11 +276,14 @@ The week saw CFO resignations, succession announcements and tenure extensions ac
 ## 52% of Indian CEOs plan workforce cuts as AI reshapes jobs, CA firms face structural shift
 77% of Indian CEOs are hiring AI talent and 86% are reassessing entry level skills, while routine bookkeeping, reconciliation and tax compliance are expected to move towards automation by 2030, according to a CAFE Foundation and Rishihood University report.
 
-## Easier foreign access to corporate debt may benefit top Indian companies, but lower costs are not assured
-The RBI on December 4 introduced a Single Access Route for fresh foreign portfolio investment (FPI) in eligible corporate debt securities, replacing the existing General Route and Voluntary Retention Route (VRR). The new framework removes investment ceilings, issue-wise limits and minimum residual m
+## Trade pacts, FPI rebound and retail maturity to anchor Indian equities in 2027: Kotak Neo's Shrikant Chouhan
+India's recently concluded bilateral trade agreements-led by the interim Bilateral Trade Agreement (BTA) with the United States alongside pacts with Canada and the European Union-will bolster macroeconomic stability and unlock medium-to-long-term growth for domestic manufacturing and MSMEs, accordin
 
-## Over eight in 10 Indian businesses adapting treasury operations to evolving trade corridors: DBS survey
-Half of those surveyed said their organisations maintain selective exposure to multiple currencies for specific trade corridors or markets, reflecting the need for greater flexibility in managing international transactions.
+## India-US trade deal improves export competitiveness; GDP growth seen at 7.4% in FY27: CareEdge's Rajani Sinha
+The interim India-US trade deal sets a 17 per cent tariff, lower than earlier proposals and rates faced by several Asian competitors. CareEdge economist Raj Sinha says greater certainty may help exporters, but productivity gains remain vital. Canada’s pact removes tariffs on nearly 98 per cent of li
+
+## India, EU to sign landmark trade deal on Wednesday; poised to reshape ties
+India and the European Union are preparing to sign a trade agreement in Brussels that would widen market access and lower tariffs on most exports. Indian sectors such as textiles, footwear, leather, marine products, and handicrafts could benefit, while European firms may gain in wine, automobiles, c
 
 ## RBI proposes stricter ownership and control rules for shadow lenders: What does it mean for India's big business groups?
 India's central bank has proposed rules requiring trusts that control shadow lenders to seek approval before trustee or beneficiary changes. The rules also require reports on beneficial ownership and allow RBI reviews of people with major stakes in lenders. Tata Trusts, which hold 66% of Tata Sons, 
@@ -287,13 +296,4 @@ Indian traders expect that the RBI’s rate hike this month may signal a pause i
 
 ## Amid Tata row, RBI proposes tweaks to rules for trust-run NBFCs; new trustees to need prior nod
 In a notable move, the Reserve Bank of India has proposed significant changes to regulations governing trusts involved with Non-bank Finance Companies. Under the new guidelines, any trustee seeking to take up their role must obtain RBI approval, which also extends to existing trustees. Moreover, tru
-
-## YES bank raises RBI terminal repo rate forecast to 6.5%, sees two more hikes amid Fed tightening
-YES Bank has raised its terminal repo rate forecast for the Reserve Bank of India (RBI) to 6.50 per cent, anticipating two more rate hikes of 25 basis points each, as further monetary tightening by the US Federal Reserve could put pressure on emerging market central banks.
-
-## RBI invites public comments on draft NBFC shareholding and control norms
-The Reserve Bank of India (RBI) invited public comments on the draft "Reserve Bank of India (Non-Banking Financial Companies - Acquisition of Shareholding or Control) Amendment Directions, 2026" on Thursday.
-
-## RBI payments regulatory board reviews digital payment security measures, cross-border payment developments
-The Reserve Bank of India's (RBI) Payments Regulatory Board (PRB) on Wednesday reviewed major policy changes in payment systems, developments in domestic and cross-border payments, and measures being explored to strengthen digital payment security and curb fraud.
 
