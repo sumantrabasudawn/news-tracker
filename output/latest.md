@@ -1,28 +1,28 @@
 # AION Intelligence
 
+## Cash App owner Block pays nearly $1bn to settle US money laundering probe
+Company admits criminal conduct over failures to prevent transactions financing offences including child exploitation
+
+## FirstFT: Nasdaq soars as AI optimism returns
+Also in today’s newsletter: Philippines’ Sara Duterte removed from vice-presidency and Congress overrides Trump veto over Epstein bill
+
+## New York passes bill targeting Amazon delivery model
+Legislation backed by mayor Zohran Mamdani will make it mandatory for delivery operators to be licensed
+
 ## Nasdaq soars as traders pivot back into AI stocks in late-year rally
 Nvidia leads way higher after weeks of volatile trading on Wall Street
-
-## Peers lash out at Burnham’s plans to abolish House of Lords
-King Charles publicly signals concerns about proposal for new ‘senate of the nations and regions’ in PM’s 10-year plan
-
-## Burnham’s ambitions for UK state face test of fiscal reality
-Blueprint promises ‘public control’ in a range of areas but economists point to squeezed public finances
 
 ## Lutnick blames Bessent and other Trump officials over Nvidia scandal
 US attorney-general casts doubt on commerce secretary’s claim that the suspected spy Alice Huang will soon be indicted
 
-## Why Trump’s Board of Peace will fail in Gaza
-Until Israel is held accountable, reconstruction efforts in the strip cannot succeed
+## Two top Perella Weinberg rainmakers set to depart for rival Evercore
+Wall Street boutique is struggling to retain talent after the collapse of merger talks with Piper Sandler earlier this year
 
-## Don’t expect the Lords to go quietly
-Burnham’s plan for a new UK ‘senate of the nations and regions’ will prove easier said than done
+## Peers lash out at Burnham’s plans to abolish House of Lords
+King Charles signals concern about proposal for new ‘senate of the nations and regions’ in PM’s 10-year plan
 
-## Democrats probe Trump DoJ’s ‘failure’ to investigate Jensen Huang case
-Jamie Raskin, who is set to lead the House judiciary committee, demands interviews with FBI and justice department officials
-
-## ECB raises interest rates a quarter point to 2.75%
-Central bank revises up inflation forecasts despite sharp fall in energy prices
+## Congress overrides Trump’s Epstein bill veto
+Republican-controlled House and Senate overwhelmingly back legislation to force the release of more files
 
 ## Moderna shares jump on promising bladder cancer results
 Preliminary findings from mid-stage study boost prospects for personalised oncology vaccine beyond melanoma
@@ -36,14 +36,8 @@ Capping the cost of long-distance journeys could diminish financial incentive fo
 ## US passes bill to ban Chinese cars
 Legislation prevents ‘extinction’ of American carmaking industry, say lawmakers
 
-## Accenture revenues boosted by surge in cyber attacks
-Consulting group says cyber defence is one of its fastest-growing units
-
-## The secrets to entrepreneurial success
-Experience can matter more than wealth
-
-## AI’s new model: Breaking windows and then getting paid to fix them
-The cost of defending against proliferating cyber threats will eat into the tech’s much trumpeted economic gains
+## Anjali Labtech secures Rs 330 cr from anchor investors; Rs 1,100-cr IPO opens on Dec 18
+The Surat-based manufacturer plans to expand production capacity, develop a corporate facility and repay debt using proceeds from the public issue
 
 ## Hatsun Agro promoter group member and Chairman's wife Lalitha C dies
 The Chennai-based dairy company informed stock exchanges of her death, noting her association with the promoter group and her shareholding
@@ -66,32 +60,29 @@ Real gains hinge on regulatory alignment and tech collaboration, say industry ex
 ## Fading hopes
 Storage in the country’s 178 major reservoirs dropped to 55% of capacity this week
 
-## Rupee may hit ₹100 by December 2027 on shrinking core BoP: Axis Bank
-Further, a higher expected depreciation in the NDF market is expected to push the rupee lower than the fair value and hit ₹98.5 a dollar in June 2027 and ₹100 by the end of 2027
+## RIL, ONGC Videsh join hands for oil project in Venezuela
+After sanctions and operational challenges slowed development, Reliance has joined OVL and Repsol to advance Venezuela’s Carabobo block, targeting output of 210,000 barrels daily. OVL retains a one-third interest through Ovio PCB BV, while the other two partners hold equal shares. The companies will
 
-## Tata Sons IPO: A battle beyond listing, raises questions over who controls Tata empire
-Tata Sons’ proposed IPO has set Tata Trusts chairman Noel Tata against company chairman N Chandrasekaran. The Trusts own 66% of the holding company, compared with the Shapoorji Pallonji Group’s 18.4%. A November 30 board vote backed pursuing a listing, but the Trusts are challenging the casting vote
+## Only 30% exports to face 17% additional US tariff: Comm secretary Rajesh Agrawal
+Commerce secretary Rajesh Agrawal said the US deal would impose tariffs on about 30% of exports. More than half of exports would face no additional duties, while Section 232 tariffs would apply to others. Agrawal said the agreement gave businesses predictability and supported diversified sourcing to
 
-## Adani eyes airline venture with IndiGo co-founder Rakesh Gangwal: Report
+## Banks face worst cash crunch in 21 months
+On December 16, India’s banks faced a Rs 2.5 lakh crore deficit, biggest since March 2025. Advance-tax transfers moved corporate funds into the government’s central account at the Reserve Bank, while withdrawals strained liquidity. Interbank funding costs stood 20 basis points above the 6% policy ra
+
+## 'SpiceJet to get back Dubai rights only if it operates without hiccups:’ Naidu
 
 
-## Trump’s H-1B visa paywall: Why getting a US job will get harder for Indian techies
-The minimum wage benchmark has gone from the 17th to the 34th percentile, while the highest wage level rises from the 67th to the 88th percentile. The US Department of Labor estimates that prevailing wages for H-1B visa workers could increase by 21% to 33%, depending on the job level. So if the wage
+## Kwality Wall’s to buy 64% stake in Go Zero for Rs 430 crore
+Kwality Wall’s will acquire 63.7% of Go Zero for nearly Rs 430 crore, valuing the startup at Rs 600 crore before fresh capital. Founded in 2022, the four-year-old company sells no-added-sugar, lower-calorie ice cream and will remain independently managed. Turnover reached Rs 103.3 crore in FY26, wit
 
-## After Scotch, European wines to get cheaper in India with duty cut planned from 150% to 20%
-Recently, the India-UK trade deal reduced duties on Scotch whisky from 150% to 75% to begin with, and the rate will eventually come down to 40% over years. Now, with the India-EU trade deal, European wines and spirits could become more affordable for Indian buyers. The changes are expected to bring 
+## EU wines & spirits may cost 7-10% less, desi makers wary
+Tariff cuts may lower Indian retail prices for European wine and spirits by 7–10%, though the benefits will vary: wine duties will drop from 150% to 75% before reaching 20–30%, while spirits tariffs will move toward 40%, with no relief for budget wines. Businesses anticipate sharper competition. Ind
 
-## What's the gold and silver price outlook on December 17, 2026?
-Gold and silver price prediction today: MCX Gold has remained in a consolidation phase over the past two weeks, as the lack of a clear trend and lower volatility have kept prices moving sideways. If recent lows hold, prices may rise further, maintaining the intermediate-term bullish bias. A breakdow
+## New avenues for medtech, pharma companies
+The India-EU free trade agreement could strengthen Indian pharmaceutical and medical technology exports while encouraging partnerships. Europe already accounts for over 28% of India's medical device exports and nearly 10% of its pharmaceutical exports. Lower duties on European equipment may reduce h
 
-## Explained: What makes India-EU FTA special & why is it the ‘mother of all trade deals’?
-The India-EU FTA will provide tariff concessions on 99% of Indian exports to the EU and more than 96% of EU shipments to India. What makes the India-EU trade deal significant? The India-EU free trade agreement is being described as the “mother of all trade deals” because it brings together two of th
-
-## India-EU trade deal benefits India, what gets cheaper for you - top 10 points
-India-EU trade deal: India secures preferential access to European markets across 97% of tariff lines, which represent as much as 99.5% of the total trade value. For Indian consumers, the deal could bring down the cost of imported products such as chocolates, olives, cars priced above Rs 25 lakh, wi
-
-## ‘Extinction-level event’: US Senate backs Chinese car ban until 2042 over threat to auto industry
-
+## Discounts now, price hikes later: Carmakers
+January price hikes are looming for car buyers as manufacturers respond to rising material, commodity, transport and supply-chain expenses. Tata Motors, Maruti Suzuki, Mahindra, Kia, BMW and Audi have flagged changes. The timing coincides with dealership promotions: select Toyota Hyryder offers reac
 
 ## Ashwini Vaishnaw reviews Mumbai-Ahmedabad bullet train progress; says 2027 launch target on track
 The review meeting was chaired by Vaishnaw and minister of state for railways V Somanna at Rail Bhawan.
@@ -117,28 +108,28 @@ SP chief Akhilesh Yadav said his party's doors were open to Nishad, and senior C
 ## Four FIRs filed over tribal protest violence in Chhattisgarh
 IGP Raipur Range, Amresh Mishra said 18 people were being questioned in connection with the violence and further action would be taken based on the investigation
 
-## House votes 415-5 to override Trump’s veto of Epstein Bill. Senate comes next
+## Bangladesh Prime Minister Tarique Rahman visit to India back on table, efforts on to calm waters
+
+
+## Mahua Moitra once asked me to join Congress: TMC MP Kirti Azad
+
+
+## NHRC can probe violations by private persons in some cases: Supreme Court
+
+
+## Fake UGC-NET paper on sale on Telegram, cops question minor
+
+
+## Modi meets Belgian King day after strategic ties pact
+
+
+## AICC UP in-charge being attacked because of Dalit identity: Rahul Gandhi on Jinnah ‘mistake’
+
+
+## Epstein records bill becomes law as US Congress swiftly overrides Trump’s veto
 
 
 ## The Odyssey Plan: How imagining three different futures can help you find direction in life
-
-
-## Suspected Chinese spy Alice Huang to be indicted ‘very soon’ over Nvidia row: Top Trump official
-
-
-## Third Jammu-Kashmir Vande Bharat service flagged off. Know why it was needed
-
-
-## Kirill Shevchenko apologises for 2024 cheating scandal, thanks Sindarov: ‘I do not ask anyone to forget’
-
-
-## Gangster promised Rs 2 lakh to accused for firing outside Ekta Kapoor’s office
-
-
-## ‘Total lack of evidence’: 5 accused of forgery, cheating during run-up to 2010 Commonwealth Games acquitted
-
-
-## Aishwarya Rai, Abhishek Bachchan twin at Ambani school annual day; Kareena, Suriya attend
 
 
 ## Hong Kong Repulse Bay house nets US$29.5m gain after deal over 60 times its 1978 price
@@ -189,29 +180,32 @@ The exchange marks a rare moment of successful U.S. peacemaking.
 ## France’s New Hope Is a Different Extreme Right
 The free-market David Lisnard has emerged as the most likely obstacle to Marine Le Pen.
 
+## South Korea and Europe: A Partnership at a Crossroads
+The war in Ukraine has brought Seoul and Europe closer, but sustaining their partnership will require more than shared threats.
+
+## Is Nvidia Too Big to Fail – or Even Hold Accountable?
+Can the U.S. government credibly discipline the companies (and the entrepreneurs driving them) on which its technological leadership depends?
+
+## Beyond Graduation: Laos’ Next Chapter in Southeast Asia’s Economic Transformation
+Lao PDR’s transformation from a landlocked to a land-linked economy has opened new pathways to international markets.
+
+## Carl Minzner on China’s Demographic Decline – and How Authoritarian Politics Could Make Things Worse
+“Things that the party does as it goes down this more hardline direction could worsen the demographic issues.”
+
+## The EU Activates ‘Crypto Anti-Circumvention Tool’ for Kyrgyzstan
+Kyrgyzstan is the first target of EU measures aimed at crypto operators, as sanctions affect banks in four Central Asian states.
+
+## Why Sri Lanka Finally Acted on Foreign Terrorist Fighters
+It has enacted the Prevention of Foreign Terrorist Fighters Act to avoid being included in the Financial Action Task Force’s gray list.
+
+## Unpacking Danantara’s 2025 Financial Report
+The total assets of Indonesia's state-owned investment fund were recorded at $630 billion at the end of 2025.
+
 ## India Redraws Its Energy Map Beyond Hormuz
 India widened its crude oil sourcing to 41 countries in 2026, particularly increasing purchases from Latin America and Africa.
 
-## Tajikistan Needs to Free Manuchehr Kholiqnazarov
-“My father’s story is important because the brave, silent choices he made shaped a life that goes well beyond our family and even our country.”
-
-## After China-US Summit, Beijing Speaks for Trump on Taiwan
-Washington’s silence on Taiwan has kept U.S. policy ambiguous, but it has also handed Beijing the narrative.
-
-## Why the Differences Between China and North Korea Matter
-For Kim Jong Un, the differences between North Korea and China can be helpful or harmful, depending on the context.
-
-## Could China and Israel Recapture Their Golden Era?
-A new Israeli government could see repaired ties with China, but the prospects for substantial improvement are likely to remain limited.
-
-## How Geopolitics Spurred Air India’s Rerouting Strategy
-Although the Iran-U.S. war has affected airlines globally, the closure of Pakistani airspace is a problem exclusive to Indian carriers.
-
-## Philippines’ Department of Foreign Affairs Defends ‘Calibrated Diplomacy’ in Dealing With China
-The DFA questioned the motive of those demanding a “tougher posture.”
-
-## China and the Geopolitics of Undersea War
-Insights from Elisabeth Braw.
+## Outcomes from the G20 Summit
+The Group of 20 (G20) met in Miami for its annual summit on Dec. 14 and 15. With most of the countries sending their heads of state, the event offered President Donald Trump an opportunity to show off two of his properties and promote U.S. priorities: “limiting regulatory burdens,” securing “energy 
 
 ## Military Readiness in an Age of Contractor-Managed Infrastructure
 In the span of six days in November, technology failures disrupted systems at Microsoft, JPMorgan Chase, Apple, and even the National Security Agency’s classified internal communication network. The disruptions raised fears of a coordinated cyberattack, but officials have found no evidence linking t
@@ -233,9 +227,6 @@ In October 2025, Noel Williams wrote “Two Dangerous Assumptions in U.S. Defens
 
 ## Under Prabowo, Indonesia’s Foreign Policy is Failing
 Mohammad Hatta, Indonesia’s first vice president, described his country’s foreign policy during the Cold War as “rowing between two reefs.” Successive leaders, including President Prabowo Subianto, have repeated Hatta’s guiding mantra of a “free and active” (bebas aktif) Indonesia as the country nav
-
-## The Information Front: Ukraine Looks to Europe as Elections Near
-Welcome to The Ukraine Compass, a weekly digest of Ukrainian commentary and analysis from across the political spectrum, only for War on the Rocks members. Each week, we bring you a curated selection of articles from Ukrainian media offering insight into how Ukrainians themselves debate the issues s
 
 ## The Bio-Pharma Industry and Society
 The Bio-Pharma Industry and Society Listing Summary Please join the CSIS Global Health Policy Center on March 17, from 10:00am – 11:30am, for an exploration of how private bio-pharmaceutical firms can better support the critically important societal goals of improved affordability, access, quality, 
@@ -261,29 +252,29 @@ Statesmen's Forum: The Right Honourable Theresa May, MP, Home Secretary, United 
 ## Strategic Opportunities in the Indo-Asia-Pacific with Admiral Harry B. Harris
 Strategic Opportunities in the Indo-Asia-Pacific with Admiral Harry B. Harris Listing Summary Please join us for a discussion with Admiral Harry B. Harris, Commander, U.S. Pacific Command, on the Strategic Opportunities in the Indo-Asia-Pacific. Drupal Admin Tue, 01/26/2016 - 11:20 Featured Image Im
 
-## ‘We want life’: Tunisians rally against Saied on uprising anniversary
-Protesters denounce political repression, rising living costs and deteriorating public services.
+## Trump blasts Congress for overriding his Epstein files bill
+President Donald Trump criticised Congress after lawmakers overrode his veto.
 
-## Qatar grant aims to ease Gaza’s fuel crisis
-Doha will fund 2.7 million litres of fuel for Gaza, which faces severe energy shortages impacting medical care.
+## Newsweek sues OpenAI, alleging copyright violations in training its models
+OpenAI faces escalating legal challenges as Newsweek joins a wave of publishers filing copyright lawsuits.
 
-## Why did Donald Trump veto the Epstein files transparency bill?
-Donald Trump has vetoed a bill that would have forced his administration to release more Jeffrey Epstein files.
+## US Census shows lowest migration rate in 72 years amid deportation blitz
+Analysts warn of long-term risks to US labour force and diversity amid historic dips in migration and sluggish growth.
 
-## Dozens of Kataib Hezbollah fighters leave Iraq stronghold
-Iraq’s prime minister ordered disbandment of Iran-aligned brigades as government tries to centralise control.
+## US deputy ambassador to UN departs, leaving looming leadership gap
+Bruce's removal comes as Mike Waltz set to become White House press secretary, leaving a US leadership vacuum at the UN.
 
-## Strike on UN peacekeepers: Why are Israeli troops in Syria?
-An Israeli strike that killed four Nepalese UN peacekeepers in Syria is raising questions.
+## UN envoys demand Israeli withdrawal from Syria after peacekeepers killed
+UN Security Council extends UNDOF mandate amid calls for Israeli troops to leave southern Syria.
 
-## ICC issues arrest warrants for two Venezuelan officials over alleged crimes
-Officials are accused of torture and sexual violence against former President Nicolas Maduro’s political opponents.
+## US ‘most likely’ broke war laws hiding troops in Gulf hotels: Report
+Amnesty International's report examines how US military personnel were relocated from bases to hotels across the Gulf.
 
-## Nigeria suffers nationwide blackout after grid collapses twice in 24 hours
-Ageing infrastructure and under investment are causing recurring blackouts in Nigeria's power grid, experts say.
+## India and the EU sign landmark free trade agreement
+Deal will eventually affect billions of dollars in goods.
 
-## Landslide in Peru’s Andean region kills at least 13
-Heavy rain linked to El Nino triggers deadly landslide in Peru, with four people missing and 194 displaced.
+## Congress overrides Trump’s Epstein files veto: What happens next?
+The US Senate and House have voted to override Trump's veto in a rare check on the White House's power.
 
 ## India EU FTA opens 99.5% of Indian exports to preferential access; experts flag implementation challenges
 While the trade pact promises wider access to European markets, experts say customs procedures, rules of origin and documentation requirements will determine how effectively Indian businesses can utilise the concessions.
