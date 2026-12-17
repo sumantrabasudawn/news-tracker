@@ -1,70 +1,82 @@
 # AION Intelligence
 
-## Burnham to put welfare reform at heart of his 10-year plan for Britain
-PM’s document is also expected to include policies on greater public control over privatised utilities, re-industrialisation and social housing
+## Donald Trump vetoes bill to release more Epstein files
+US president says legislation would not ‘result in additional public transparency’
 
-## UN Security Council deadlocked over choice of next secretary-general
-World body scrambles to prepare for caretaker leader amid divisions over who should succeed António Guterres
+## Europe’s monetary plumbing
+Plus, the tightening US job market
 
-## Argentina cancels 2027 primary elections in boost to Milei
-Congress suspends contest as free-market leader seeks to avoid market turmoil ahead of October’s presidential vote
+## Reliance and Repsol join forces to drill Venezuelan oil
+India’s state-owned group ONGC will be part of the venture to develop crude reserves
 
-## FirstFT: Alleged conman positioned himself as broker between US and Iran
-Also in today’s newsletter: Nvidia nears $17bn chip sale to Anthropic and US rebuffs Ukraine in fractious G20 summit
+## Accession progress for Ukraine as Zelenskyy meets EU leaders in Brussels
+Also in this newsletter: political uncertainty in Belgium
 
-## Top Fed official warns of threat to financial stability from AI boom
-Vice-chair for supervision highlights concerns over increasingly opaque financing underpinning data centre build-out
+## Miss the short sellers yet?
+This could have been the year of the bear
 
-## Alleged conman inserted himself into US-Iran talks
-Discredited FBI informant Gaurav Srivastava has used US Treasury contacts to present himself as a channel between Washington and Tehran
+## FirstFT: US and UK banks enjoy $2.2tn boost from deregulation
+Also in today’s newsletter: Burnham’s 10-year plan for Britain and Gulf diplomacy
 
-## US extends $5bn loan to geothermal group with ties to energy secretary
-Fervo has struggled on Wall Street since listing in May despite early backing from Chris Wright’s former company
+## Drahi gives up control of Optimum in $25bn debt restructuring
+French billionaire faces heavy losses as former Altice USA files for bankruptcy
 
-## Nvidia nears $17bn chip sale to Anthropic in Wall Street financing deal
-Deal would be the first part of an agreement Jensen Huang inked with Apollo Global, Blackstone, Goldman Sachs and others
+## The biggest London takeover in a decade?
+Altria and Japan Tobacco have submitted a third bid for Imperial Brands as part of a takeover dance
 
-## Anthropic data centre partner pays steep borrowing cost on $5bn debt sale
-AI lab to cover higher interest costs through extra payments over the life of TeraWulf’s bonds that carry a 10.25% coupon
+## Setback for new data centres and power plants as UK grid connections delayed
+Britain’s electricity system has been overwhelmed by growing demand from new infrastructure projects
 
-## Chinese researcher uses OpenAI’s new model to find cracks in encryption
-Scientist says he used AI to find a theoretical way to attack elliptic curve encryption that underpins modern digital systems
+## Can Nvidia remain the central bank of AI?
+Capital-intensive neoclouds fostered by Jensen Huang are hitting setbacks and testing the chipmaker’s support for the wider industry
 
-## Mexico City approves sweeping rent controls
-Tightened measures draw criticism from businesses and the rightwing opposition
+## US and UK banks enjoy $2.2tn boost from watered-down capital rules
+Deregulation drive under Donald Trump follows years of lobbying against financial crisis reforms
 
-## Google agrees to allow schools to turn off AI features in $1bn US settlement
-Deal with Federal Trade Commission comes after claims company allowed access to its Gemini AI chatbot without parental consent
+## BP just made itself a more attractive takeover target
+It may not quite have caught up with its rivals, but that’s hardly surprising given its past strategic blunders
 
-## OpenAI’s Skydive hailed as new breakthrough in consumer AI
-Early users praise voice-activated tool to control computers, but also raise questions about privacy and token requirements
+## Sensex today | Stock Market Live Updates: Sensex down 158 pts, Nifty down 70 pts in early trade
+Sensex, Nifty, Share Prices Live: Benchmark indices fell in early trade on Thursday, extending Wednesday’s losses, even as Wall Street and several Asian markets recovered.
 
-## Carlsberg India IPO: A better bet than United Breweries?
-Faster growth, healthier margins and a relative valuation discount favour long-term investors
+## India leads major markets in energy job growth, rising 7.7% in 2025: IEA
+The agency linked growth to expanding energy demand and investment, while warning that higher wages elsewhere are intensifying competition for skilled workers
 
-## Tata Sons chairman N Chandrasekaran meets Noel Tata and Shapoor Mistry
-The meeting comes against the backdrop of differences over Tata Sons’ listing and the SP Group’s proposed ₹25,000-crore stake monetisation plan
+## Amazon Pay's India CEO Vikas Bansal resigns
+The firm did ​not name a successor ⁠or specify when Bansal would step ‌down
 
-## Grasim Industries signs MoU for 50-acre land acquisition in Odisha; plans chemicals project
-The proposed investment comes alongside an infrastructure expansion by group company UltraTech Cement, which has incorporated a new wholly owned subsidiary in Kolkata
+## Krishna Buildspace to launch ₹135-cr IPO on Dec 22; price band fixed at ₹129-136
+The public issue will comprise a fresh issue of up to 90 lakh equity shares and an Offer For Sale (OFS) of up to 9 lakh shares
 
-## Carlsberg India raises ₹1,102 cr from anchor investors; ₹3,673-cr IPO opens on Dec 17
-The Danish brewer’s Indian subsidiary has secured strong institutional participation, with 98 funds subscribing to its anchor allocation ahead of the public issue
+## Bengal mine blast: Rescuers reach 1,500 metres in overnight ops, 44 remain trapped
+The toll in the incident increased to 18 on Wednesday with the retrieval of more bodies
 
-## Bullish franchises shatter IPL pay scale; Pathirana fetches record ₹28 cr
-Uncapped talent command big bucks at record-breaking IPL auction
+## Fibe parent Social Worth Technologies rises 4.9% in trading debut after IPO
+The stock opened at ₹177.95 against its ₹179 issue price before gaining in early trade, valuing the lender at ₹6,972 crore
 
-## Mother of all deals
-Bilateral trade between India and EU grew by 6.3 per cent, year-on-year to reach $87 billion in April-October 2026 on the back of an increasingly uncertain global order. Following the Free Trade Agreement (FTA), the 2nd and 4th largest economies come closer and are likely to generate greater trade a
+## Rupee slips as corporate dollar bids rise alongside oil, dollar
+Rupee at 92.18 per dollar, down slightly from its close at 92.09 in the previous session
 
-## Win-win deal
-India-EU Free Trade Agreement (FTA) signed on Wednesday is set to substantially boost bilateral trade across sectors
+## Keralam gold merchants seek Centre’s support to explore domestic gold mining potential
+Kerala industry leaders urge central push for modern exploration and policy support to unlock regional gold reserves and curb import reliance
 
-## Investors burn fingers in recent IPOs, as 40% stocks rule below issue price
-Five stocks fell over 25 per cent from issue price
+## Explained: What makes India-EU FTA special & why is it the ‘mother of all trade deals’?
+The India-EU FTA will provide tariff concessions on 99% of Indian exports to the EU and more than 96% of EU shipments to India. What makes the India-EU trade deal significant? The India-EU free trade agreement is being described as the “mother of all trade deals” because it brings together two of th
 
 ## India-EU trade deal benefits India, what gets cheaper for you - top 10 points
 India-EU trade deal: India secures preferential access to European markets across 97% of tariff lines, which represent as much as 99.5% of the total trade value. For Indian consumers, the deal could bring down the cost of imported products such as chocolates, olives, cars priced above Rs 25 lakh, wi
+
+## ‘Extinction-level event’: US Senate backs Chinese car ban until 2042 over threat to auto industry
+
+
+## Vande Bharat sleeper trains: 7th, 8th rakes rolled out for testing; 5 more by H1 2027
+Vande Bharat sleeper trains currently run on three routes: Guwahati-Howrah, Delhi-Varanasi, and Bengaluru-Mumbai. These trains have high occupancy rates despite higher fares, indicating demand for premium train travel on important and high-density routes. The Vande Bharat sleeper train version curre
+
+## Which are the top stocks to buy on December 17, 2026?
+Top stock market recommendations: Swiggy, Usha Martin, Poly Medicure - these are the top stocks to buy as recommended by Aakash K Hindocha, Vice President - Research, Nuvama Professional Clients Group/Nuvama Wealth for December 17, 2026.
+
+## Jeweller claims Rs 37.49L cash sales on demonetisation night; why ITAT gave only Rs 5L relief
+The man claimed that he had sold jewellery worth Rs 37 lakh in just 240 minutes on the day of demonetisation and subsequently approached the bank to deposit the cash proceeds. The Income Tax Assessing Officer did not accept his explanation, treated the amount as unexplained money and sought to tax i
 
 ## 'It's a hat-trick': How India sealed trade pacts with EU, Canada and US in four days
 India announced trade agreements with the European Union, Canada and the United States during Prime Minister Narendra Modi’s December tour. The EU agreement provides tariff reductions for Indian exports, services access and professional mobility, while excluding several sensitive farm products. Cana
@@ -72,68 +84,44 @@ India announced trade agreements with the European Union, Canada and the United 
 ## India-EU FTA signed: What does 'mother of all trade deals' mean for India? 25 FAQs answered
 India-EU FTA: The landmark free trade agreement was signed by Commerce Minister Piyush Goyal and EU Trade Commissioner Maros Sefcovic. How does the free trade agreement with the EU benefit India? Which sectors stand to gain and what does it mean for Indian professionals, farmers and fishermen? Below
 
-## L&T chairman emeritus AM Naik dies at 84 in Mumbai
-Larsen & Toubro chairman emeritus AM Naik died in Mumbai Wednesday, aged 84, sources reported. He had been unwell for days and died at a private hospital in central Mumbai. Naik joined L&T as an engineer in 1965 and rose to become chairman and managing director. He became executive chairman for the 
+## Cancer patient delisted during SIR getting treatment at state-run hospital, Bengal govt tells Calcutta high court
+The woman moved court seeking financial assistance of ₹6 lakh to continue chemotherapy, stating her husband, a daily wage labourer, could not afford it.
 
-## NRIs earning overseas and investing in India: Key tax rules to know
-NRI tax guide: In reality, your tax obligations in India depend entirely on how many days you spend in the country during a tax year, where your income comes from, and how you use tax treaties between India and your country of residence. Understanding these rules does not require a law degree.
+## President Murmu to attend 73rd Annual Art Festival, Kalakshetra Foundation's 90th anniversary in Chennai
+During her southern India tour, she also visited the Ramanathaswamy Temple in Rameswaram and Meenakshi Amman Temple in Madurai.
 
-## Ahead of FTA signing, EU lifts restrictions on ferrous scrap exports to India
-EU lifted restrictions on ferrous scrap exports to India after approving it under new rules. India qualified after showing sustainable waste management, while Egypt received approval for ferrous metal waste. EU law will bar non-OECD waste exports from May 2027, with exemptions for qualifying countri
+## No discussions on NCP merger after Ajit Pawar’s death, says Sunil Tatkare
+Tatkare reiterated his party’s demand that the finance and planning portfolios, which have been held by chief minister Devendra Fadnavis, be restored to the NCP.
 
-## The art of making a deal: Meet one of world’s toughest trade negotiators - and he’s from India
-Piyush Goyal took charge as commerce minister under the Modi government in 2019. In the last six years, India has managed to seal ten trade deals, with the US and EU agreements being the biggest. In fact, India now has trade agreements or understandings with all G7 countries, and barring Japan, all 
+## Azam Khan accuses BJP govt of targeting him, says he was jailed as he couldn’t be defeated
+Khan claimed that the takeover of two schools he helped establish left around 800 to 900 students without access to their classrooms.
 
-## Russian crude imports drop: Middle East share rises to 46%, Russia goes down to 32%
-India, the world's third-largest oil importer and consumer, meets more than 90% of its oil requirements through imports. Refiners have been exploring supplies from almost every available source in an effort to reduce the cost of crude purchases. However, Russia continued to be India's largest oil su
+## SC again refuses to urgently list plea for stay on release of documentary on Sukesh Chandrashekhar
+SC again refuses to urgently list plea for stay on release of documentary on Sukesh Chandrashekhar
 
-## Italian PM Meloni welcomes India-EU trade deal, says Italy will make partnership 'tangible and strategic’
-Giorgia Meloni welcomes the India-EU trade deal and pledges to strengthen Italy's strategic partnership with India.
+## Fire erupts at Kolkata building housing Bengal poll office; firefighting operation underway
+The visuals shared from the spot showed thick black smoke emanating from the affected floors.
 
-## PM Modi and 27 EU leaders pose for family photo after historic India-EU FTA signing in Brussels
-Narendra Modi on Wednesday posed for a family photograph with the heads of state or government of all 27 European EU member states in Brussels.
+## MVA constituents to hold separate meetings as Opposition bloc is on verge of split with NCP-SP
+The Maharashtra Vikas Aghadi is on the verge of a split following NCP-SP’s support for the delimitation bill
 
-## PM Modi expresses grief over Asansol mine blast, announces ₹2 lakh ex gratia for kin of deceased
-The death toll in Asansol's Chinakuri mine blast rose to 18 on Wednesday, with nearly 44 workers feared trapped underground more than 74 hours after the blast.
+## HT interview | Aerospace manufacturing, supply chains to get fresh push with India-EU FTA, says FEBI chief
+Westermeier emphasised the significance of the coming together of the 25% of the global population and economy at a time of increased geo-economic contestation.
 
-## 92% of extreme weather events recorded in India from Jan to Sep
-India has faced extreme weather events on 92% of days in the first nine months of this year – between January 1 and September 30, a new assessment by the Centre for Science and Environment (CSE) has found.
+## China’s Geely Holding explores 2 Volvo factory deals to widen global footprint
+Geely Holding Group, an automotive conglomerate controlled by Chinese billionaire Li Shufu, has taken a step forward in restructuring its global operations as it holds talks with Swedish subsidiary Volvo Cars over potential deals involving two factories in Europe and China. Volvo said in a statement
 
-## ‘Respect sanctity of UN premises’: India condemns Israel’s ‘accidental’ shelling that killed 3 Nepali peacekeepers in Syria
-While the statement did not explicitly call out Israel for the attack, the IDF had earlier confirmed the attack and expressed regret for the “accidental” hit.
+## AI drives office demand in China’s tech hubs – but only in certain districts
+China’s artificial intelligence boom is supporting office demand in some of its biggest technology hubs, but a shortage of suitable premium space in selected districts has yet to translate into a broader recovery in a market weighed down by vacant buildings and new supply. Mainland China had 620,000
 
-## IAF airlifts indigenous Zorawar light tank to Leh in C-17 aircraft
-The Indian Air Force airlifted the 25-tonne indigenous Zorawar light tank from Chandigarh to Leh using a C-17 Globemaster III aircraft.
+## Passing the baton: how one bank is bridging the wealth handover to the next generation
+Wealth is on the move in Asia. The region’s ultra-high-net-worth (UHNW) and high-net-worth (HNW) families are preparing for an unprecedented intergenerational transfer of wealth, with estimates that US$5.8 trillion will pass between these generations by 2030, according to analysis by McKinsey. But i
 
-## 0% on Indian textiles, leather: Big tariff cuts for India under trade deal with EU
-India-EU FTA offers tariff cuts on textiles, footwear and seafood, while expanding opportunities for Indian exporters and professionals.
+## Bridgewater’s flagship China fund may post first annual loss amid stock rout
+The flagship China fund under Ray Dalio’s Bridgewater Associates may post its first annual loss since inception after reporting a decline in net asset values for a third consecutive month, highlighting the challenging landscape for foreign money managers tapping demand from Chinese investors. The va
 
-## 110% to 10%: European luxury cars could become cheaper in India with lower import duties
-India levies import duties of up to 110% on completely built units (CBUs). Under the FTA, eligible European cars will eventually attract a 10% duty.
-
-## Buying or selling a used car? How new government rules promise easier process
-
-
-## New government in Israel: Easy wins, hard questions, and an image to repair
-
-
-## Samyuktha Hegde runs her first 5K ‘without stopping’: How beginners can build stamina safely
-
-
-## Modi Global South’s clearest voice at G20, says Misri; Kant flags missing consensus
-
-
-## Beyond FTA, India and EU deepen defence, tech, research ties
-
-
-## Northeast will propel India towards Viksit Bharat: Jyotiraditya Scindia
-
-
-## Rahul Gandhi: Chhattisgarh incident result of suppressing voices; BJP hits back
-
-
-## NMC to register foreign medical colleges where Indians study
-
+## Scaling a ‘crown jewel’: China pushes cruise ship serial production with Shanghai base
+With two domestically built large cruise ships completed, China is pushing ahead with serial production by constructing a multibillion-yuan manufacturing base in Shanghai, a key step in its efforts to develop a globally competitive cruise shipbuilding industry. China State Shipbuilding Corporation (
 
 ## Hang Seng Index expected to hit up to 27,000 points by end of 2027: survey
 Hong Kong investors expect the Hang Seng Index to climb to as high as 27,000 points by the end of 2027, although many are preparing to hold more cash and wait for a market correction before buying more shares, according to a survey. The survey, conducted by brokerage firm Bright Smart Securities and
@@ -143,21 +131,6 @@ Pop Mart International is set to open its first global flagship store in the US 
 
 ## China’s AI investment quadruples in 2026, overtakes finance as top sector for capital
 Investment in China’s artificial intelligence and software sector more than quadrupled in the first eight months of 2026 to US$34.6 billion, outpacing the European Union but still trailing far behind the United States, according to a new index published on Wednesday. Capital flowing into mainland Ch
-
-## Geopolitics eclipses costs as top 2027 worry for Hong Kong, Singapore businesses: survey
-Geopolitical risks remain the top concern for businesses in Hong Kong and Singapore heading into 2027, with many already feeling the impact of rising costs this year, according to a new survey. A combined 46 per cent of businesses cited geopolitical issues – including US tariffs, US-China tensions a
-
-## China’s NEV sector faces profitability squeeze despite booming exports: Goldman Sachs
-China’s new energy vehicle (NEV) industry is expected to expand its overseas sales and capture a larger share of the domestic market, but carmakers could face further declines in profits per vehicle and margins, according to a new report by Goldman Sachs. In research led by Shanghai-based analyst Ti
-
-## Investors reassess Nvidia valuation after shares tumble 50% from all-time high
-Investors are aggressively reassessing Nvidia’s valuation as a 50 per cent plunge in the artificial intelligence chipmaker’s share price wipes out about US$2.9 trillion in market value amid congressional scrutiny of CEO Jensen Huang and mounting export barriers in Asia. The stock fell 3.6 per cent t
-
-## Why China’s 10-year bond yield has fallen to a record low
-Chinese government bond yields have fallen to a record low as investors turn to safer assets amid economic concerns, while the gap with US Treasury yields remains wide. The yield on China’s 10-year government bonds closed at 1.5 per cent on Tuesday, Ministry of Finance data showed. It fell to 1.485 
-
-## Citadel Securities CEO joins calls for justice over slain Chinese chef
-Financial leaders from Wall Street to the cryptocurrency industry have rallied behind Jacky Liang Jiecai, the Chinese immigrant chef whose fatal beating on a New York City subway has galvanised Chinese-Americans to demand a safer city. The latest financial executive to speak out is Peng Zhao, CEO of
 
 ## Violence Mars Nigeria’s Upcoming Elections
 From an alleged assassination attempt to rising civilian deaths, insecurity looms over the vote.
@@ -183,6 +156,9 @@ Conditions aren’t promising, but progress is still possible.
 ## The Pipeline Threatening Bosnia
 Once intended to curb Russian influence, the Southern Interconnection is now, with Trump’s help, sowing further division in the Balkans.
 
+## Tajikistan Needs to Free Manuchehr Kholiqnazarov
+“My father’s story is important because the brave, silent choices he made shaped a life that goes well beyond our family and even our country.”
+
 ## After China-US Summit, Beijing Speaks for Trump on Taiwan
 Washington’s silence on Taiwan has kept U.S. policy ambiguous, but it has also handed Beijing the narrative.
 
@@ -203,9 +179,6 @@ Insights from Elisabeth Braw.
 
 ## Asia Is No Longer the World’s Worst Jailer of Journalists. Will That Last?
 The decline is encouraging but it should not be mistaken for an end to media repression.
-
-## The Reluctant Hawk: The Pragmatism Behind Takaichi Sanae’s Conservatism
-Takaichi is a staunch conservative – but the debate over the defense budget has revealed complexities to her policy positions.
 
 ## “Thirty Days, Not Years”: Shortening Workforce Training Pipelines
 On March 20, the Navy secretary, in a former railcar plant in Cherokee, Alabama, said the Hadrian software and operating platform that ran the factory behind him “allows a workforce to reach productivity in 30 days, not years.” In Nov. 2025, Newport News Shipbuilding told the Senate that its apprent
@@ -255,29 +228,35 @@ Statesmen's Forum: The Right Honourable Theresa May, MP, Home Secretary, United 
 ## Strategic Opportunities in the Indo-Asia-Pacific with Admiral Harry B. Harris
 Strategic Opportunities in the Indo-Asia-Pacific with Admiral Harry B. Harris Listing Summary Please join us for a discussion with Admiral Harry B. Harris, Commander, U.S. Pacific Command, on the Strategic Opportunities in the Indo-Asia-Pacific. Drupal Admin Tue, 01/26/2016 - 11:20 Featured Image Im
 
-## Israeli attack on UN troops raises questions over Syria mission
-A deadly Israeli attack on UN peacekeepers in southern Syria has raised questions about the future of their mission.
+## Tunisia is in revolt again, but this time it is different
+Sixteen years after the revolution, Tunisians face the same injustices but no longer trust their political leaders.
 
-## US Supreme Court takes up New Jersey magazine cap in major gun-rights test
-Justices of the high court have agreed to review the 10-round magazine limit after an appeals court struck it down.
+## Where does Maduro’s trial stand, and is he immune from US prosecution?
+Thursday hearing will determine whether Venezuela's Maduro and his wife are immune from US prosecution.
 
-## Outrage after Israeli strike on UN facility in Syria kills four
-An Israeli artillery strike on a UN facility in southern Syria has killed four Nepalese peacekeepers.
+## Why are the Houthis targeting Yemen’s coastguard?
+Over a decade of embargoes, blockades and naval raids have not been enough to cut the armed group's weapons supplies.
 
-## Another miserable night in Gaza
-Thunder, lightning and heavy rain has swept through Gaza, making a miserable winter’s night even worse.
+## Iraq’s al-Zaidi wins support with bid to tackle corruption and armed groups
+Sworn in this year, 41-year-old PM is viewed by many as ambitious and capable, but political divisions cast a shadow.
 
-## Iran war live: Houthi attack on Saudi power plant causes limited outage
-A Houthi attack on a power plant in southern Saudi Arabia sparks a limited outage with no casualties reported.
+## Trump vetoes Epstein Bill minutes before midnight deadline
+The bill would have allowed victims of Epstein the right to obtain full records about themselves, including FBI reports.
 
-## Philippine Senate set to vote in impeachment trial of VP Sara Duterte
-Sara Duterte is accused of amassing unexplained wealth, and a conviction could end her hopes of becoming president.
+## California police recover $200m in stolen Nvidia chips in freeway chase
+Police say they are investigating if cases of Nvidia chips going missing in California are related.
 
-## Oil tanker sunk, four crew missing after attack off Djibouti
-UK maritime agency reports 'multiple casualties' but does not say who was behind the attack in the key waterway.
+## Former marine extradited to US over China pilot training allegations
+Daniel Duggan has been held in custody in Australia for four years while fighting his extradition.
 
-## Malian armed forces rescue 18 Chinese hostages abducted from mines
-Bamako says the Chinese nationals working at mines in the country were targeted by outlaw groups.
+## What is ‘AI for All’, South Korea’s free alternative to ChatGPT?
+South Korea is offering its entire population free AI agents that can make calls, book train tickets and more.
+
+## India EU FTA opens 99.5% of Indian exports to preferential access; experts flag implementation challenges
+While the trade pact promises wider access to European markets, experts say customs procedures, rules of origin and documentation requirements will determine how effectively Indian businesses can utilise the concessions.
+
+## FM calls for consolidation of Indian accounting firms to build global rivals, pitches ‘Certified in India’ trust mark
+Nirmala Sitharaman says India's growing economic stature should be reflected in the global standing of its accounting and financial services firms; identifies AI assurance and sustainability disclosures as emerging opportunities for chartered accountants.
 
 ## Truecaller CFO Odd Bolin to step down; Andreas Frid named interim CFO
 Andreas Frid, current deputy CFO and Head of Investor Relations and Communication, will take over as interim CFO effective February 19, 2027. Bolin will remain with the company until at least the end of April 2027.
@@ -297,30 +276,24 @@ The NYSE listed professional services group is setting up a dedicated tax firm i
 ## India asserts strategic autonomy in AI as US tech firms pledge billions in investment
 India says it will protect autonomy across AI technologies while expanding work with Washington. Kwatra cited India's Pax Silica participation and investments by Google, Microsoft and Amazon. AMD's Keith Strier advocated diversified chip and computing partners, naming semiconductors, data centres, r
 
-## India Inc's financial powerhouse
-India's ability to attract capital will depend on whether businesses can build a pipeline of projects that investors can evaluate with confidence. Capital will flow sustainably only when companies can demonstrate commercial viability and returns commensurate with the risks.
+## India-EU FTA signed: Why is 'mother of all trade deals' important for India? 25 FAQs answered
+India-EU FTA: The landmark free trade agreement was signed by Commerce Minister Piyush Goyal and EU Trade Commissioner Maros Sefcovic. How does the free trade agreement with the EU benefit India? Which sectors stand to gain and what does it mean for Indian professionals, farmers and fishermen? Below
 
-## CFO churn: Godrej, Bosch, Jubilant among companies reshuffling finance leadership
-The week saw CFO resignations, succession announcements and tenure extensions across companies, reflecting a mix of leadership exits and planned transitions.
+## Govt buys back Rs 1.25 lakh cr of G-sec maturing in FY28 from RBI
+The government repurchased four bonds worth Rs 1.25 lakh crore from the Reserve Bank in a switch operation focused on securities maturing in 2027-28. The transaction was designed to extend maturities, smooth the government’s liability profile and support market development. In return, it issued secu
+
+## India concludes 3 major trade pacts with Canada, US, EU in 6 days; covers 50% of global GDP: Piyush Goyal
+In an unprecedented boost to the country's global economic footprint, India has concluded three major trade pacts with Canada, the United States, and the European Union in a span of just six days, covering 30 nations that account for half of the global GDP, Union Minister of Commerce and Industry Pi
+
+## India's once-in-a-decade government pay revision could force a rethink of its fiscal deficit plans
+Morgan Stanley expects India to pause fiscal consolidation in FY28 and retain the deficit target at 4.3% of GDP as the Eighth Pay Commission adds pressure to government spending. The brokerage estimates the salary and pension revision could cost 0.3%-0.5% of GDP, though stronger tax revenues, lower 
+
+## CCI, RBI approve Bank of America's Rs 18,268-crore investment in Jio Credit
+The company had on August 12 announced the execution of a share subscription agreement and shareholders' agreement among Jio Credit, N B Holdings Corporation and the company for the proposed investment, subject to statutory and regulatory approvals.
 
 ## RBI may hold rates until April 2027 as inflation pressures begin to ease: SBI Research
 The Reserve Bank of India (RBI) is unlikely to change interest rates until April 2027 as retail inflation is expected to ease over the coming months and price pressures have become less widespread, according to a report by SBI Research.
 
 ## RBI allows banks to settle FCNR(B) claims before one-year lock-in in case of depositor's death
 The Reserve Bank of India has clarified that banks can settle claims on FCNR(B) deposits if the depositor dies before completing the one-year lock-in period under its swap facility, while retaining the corresponding swap transaction with the central bank.
-
-## Trade pacts, FPI rebound and retail maturity to anchor Indian equities in 2027: Kotak Neo's Shrikant Chouhan
-India's recently concluded bilateral trade agreements-led by the interim Bilateral Trade Agreement (BTA) with the United States alongside pacts with Canada and the European Union-will bolster macroeconomic stability and unlock medium-to-long-term growth for domestic manufacturing and MSMEs, accordin
-
-## India-US trade deal improves export competitiveness; GDP growth seen at 7.4% in FY27: CareEdge's Rajani Sinha
-The interim India-US trade deal sets a 17 per cent tariff, lower than earlier proposals and rates faced by several Asian competitors. CareEdge economist Raj Sinha says greater certainty may help exporters, but productivity gains remain vital. Canada’s pact removes tariffs on nearly 98 per cent of li
-
-## India, EU to sign landmark trade deal on Wednesday; poised to reshape ties
-India and the European Union are preparing to sign a trade agreement in Brussels that would widen market access and lower tariffs on most exports. Indian sectors such as textiles, footwear, leather, marine products, and handicrafts could benefit, while European firms may gain in wine, automobiles, c
-
-## RBI proposes stricter ownership and control rules for shadow lenders: What does it mean for India's big business groups?
-India's central bank has proposed rules requiring trusts that control shadow lenders to seek approval before trustee or beneficiary changes. The rules also require reports on beneficial ownership and allow RBI reviews of people with major stakes in lenders. Tata Trusts, which hold 66% of Tata Sons, 
-
-## India rate swaps signal traders see end to RBI’s hiking cycle
-Indian traders expect that the RBI’s rate hike this month may signal a pause in tightening. Swaps spreads inverted at some maturities, as traders anticipate borrowing costs falling when inflation eases. RBI raised rates by half a percentage point, its biggest increase in over four years. Monday’s da
 
