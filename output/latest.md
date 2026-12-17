@@ -1,37 +1,46 @@
 # AION Intelligence
 
-## Donald Trump’s tawdry G20 summit
-The UK inherits the task of revitalising the weakened global forum
+## Burnham to put welfare reform at heart of his 10-year plan for Britain
+PM’s document is also expected to include policies on greater public control over privatised utilities, re-industrialisation and social housing
 
-## No bonuses this year for British grid operator bosses after damning report
-Interim CEO also confirms suggestions that Deloitte is investigating inappropriate behaviour by senior manager over procurement
+## UN Security Council deadlocked over choice of next secretary-general
+World body scrambles to prepare for caretaker leader amid divisions over who should succeed António Guterres
 
-## Imperial Brands receives new £28.5bn takeover offer
-Altria and Japan Tobacco submit third bid for London-listed group
+## Argentina cancels 2027 primary elections in boost to Milei
+Congress suspends contest as free-market leader seeks to avoid market turmoil ahead of October’s presidential vote
 
-## Nvidia executive takes on duties of employee Huang had affair with
-Chip group temporarily shifts responsibilities of Kimberly Powell, with whom the CEO had an affair and who is now on leave
-
-## Pound sinks after inflation data casts doubt on extent of rate rises
-Figure of 3.6% for November comes ahead of Bank of England decision this week
-
-## In Italy, football fans are cheering for Mussolini
-The country’s public ambivalence towards its fascist past has allowed Il Duce’s descendants to flourish in the public eye
-
-## Iran steps up attacks on tankers around Strait of Hormuz to squeeze oil trade
-Ships suffer one of the heaviest weeks of attacks since US and Israel launched the latest war
+## FirstFT: Alleged conman positioned himself as broker between US and Iran
+Also in today’s newsletter: Nvidia nears $17bn chip sale to Anthropic and US rebuffs Ukraine in fractious G20 summit
 
 ## Top Fed official warns of threat to financial stability from AI boom
-Michelle Bowman, vice-chair for supervision, warns equities could tumble if returns on tech investments fall short
+Vice-chair for supervision highlights concerns over increasingly opaque financing underpinning data centre build-out
 
-## How Burnham’s £150 levy could leave the BBC richer but more divisive
-The ‘national media licence’ is likely to increase the broadcaster’s overall income by hundreds of millions of pounds and secure its financial future
+## Alleged conman inserted himself into US-Iran talks
+Discredited FBI informant Gaurav Srivastava has used US Treasury contacts to present himself as a channel between Washington and Tehran
 
-## AI filmmaking risks turning us into passive consumers of culture
-The technology is already streamlining everything from set-building to logistics — how long before we lose control of the creative process altogether?
+## US extends $5bn loan to geothermal group with ties to energy secretary
+Fervo has struggled on Wall Street since listing in May despite early backing from Chris Wright’s former company
 
-## Nvidia stock halves from October’s record high
-Chip designer loses about $2.9tn of market value amid rising concern about AI hardware trade and US-China competition
+## Nvidia nears $17bn chip sale to Anthropic in Wall Street financing deal
+Deal would be the first part of an agreement Jensen Huang inked with Apollo Global, Blackstone, Goldman Sachs and others
+
+## Anthropic data centre partner pays steep borrowing cost on $5bn debt sale
+AI lab to cover higher interest costs through extra payments over the life of TeraWulf’s bonds that carry a 10.25% coupon
+
+## Chinese researcher uses OpenAI’s new model to find cracks in encryption
+Scientist says he used AI to find a theoretical way to attack elliptic curve encryption that underpins modern digital systems
+
+## Mexico City approves sweeping rent controls
+Tightened measures draw criticism from businesses and the rightwing opposition
+
+## Google agrees to allow schools to turn off AI features in $1bn US settlement
+Deal with Federal Trade Commission comes after claims company allowed access to its Gemini AI chatbot without parental consent
+
+## OpenAI’s Skydive hailed as new breakthrough in consumer AI
+Early users praise voice-activated tool to control computers, but also raise questions about privacy and token requirements
+
+## Carlsberg India IPO: A better bet than United Breweries?
+Faster growth, healthier margins and a relative valuation discount favour long-term investors
 
 ## Tata Sons chairman N Chandrasekaran meets Noel Tata and Shapoor Mistry
 The meeting comes against the backdrop of differences over Tata Sons’ listing and the SP Group’s proposed ₹25,000-crore stake monetisation plan
@@ -53,9 +62,6 @@ India-EU Free Trade Agreement (FTA) signed on Wednesday is set to substantially 
 
 ## Investors burn fingers in recent IPOs, as 40% stocks rule below issue price
 Five stocks fell over 25 per cent from issue price
-
-## AM Naik, the engineer who transformed L&T into a global powerhouse, dies at 84
-His life is an inspiring journey of determination, excellence and commitment to nation-building: PM Modi
 
 ## India-EU trade deal benefits India, what gets cheaper for you - top 10 points
 India-EU trade deal: India secures preferential access to European markets across 97% of tariff lines, which represent as much as 99.5% of the total trade value. For Indian consumers, the deal could bring down the cost of imported products such as chocolates, olives, cars priced above Rs 25 lakh, wi
@@ -81,6 +87,21 @@ Piyush Goyal took charge as commerce minister under the Modi government in 2019.
 ## Russian crude imports drop: Middle East share rises to 46%, Russia goes down to 32%
 India, the world's third-largest oil importer and consumer, meets more than 90% of its oil requirements through imports. Refiners have been exploring supplies from almost every available source in an effort to reduce the cost of crude purchases. However, Russia continued to be India's largest oil su
 
+## Italian PM Meloni welcomes India-EU trade deal, says Italy will make partnership 'tangible and strategic’
+Giorgia Meloni welcomes the India-EU trade deal and pledges to strengthen Italy's strategic partnership with India.
+
+## PM Modi and 27 EU leaders pose for family photo after historic India-EU FTA signing in Brussels
+Narendra Modi on Wednesday posed for a family photograph with the heads of state or government of all 27 European EU member states in Brussels.
+
+## PM Modi expresses grief over Asansol mine blast, announces ₹2 lakh ex gratia for kin of deceased
+The death toll in Asansol's Chinakuri mine blast rose to 18 on Wednesday, with nearly 44 workers feared trapped underground more than 74 hours after the blast.
+
+## 92% of extreme weather events recorded in India from Jan to Sep
+India has faced extreme weather events on 92% of days in the first nine months of this year – between January 1 and September 30, a new assessment by the Centre for Science and Environment (CSE) has found.
+
+## ‘Respect sanctity of UN premises’: India condemns Israel’s ‘accidental’ shelling that killed 3 Nepali peacekeepers in Syria
+While the statement did not explicitly call out Israel for the attack, the IDF had earlier confirmed the attack and expressed regret for the “accidental” hit.
+
 ## IAF airlifts indigenous Zorawar light tank to Leh in C-17 aircraft
 The Indian Air Force airlifted the 25-tonne indigenous Zorawar light tank from Chandigarh to Leh using a C-17 Globemaster III aircraft.
 
@@ -90,20 +111,35 @@ India-EU FTA offers tariff cuts on textiles, footwear and seafood, while expandi
 ## 110% to 10%: European luxury cars could become cheaper in India with lower import duties
 India levies import duties of up to 110% on completely built units (CBUs). Under the FTA, eligible European cars will eventually attract a 10% duty.
 
-## Zero-duty exports to protected farmers: Key questions on India-EU deal answered
-India-EU free trade agreement follows nearly 20 years of negotiations that concluded at the 16th India-EU Summit in New Delhi on January 27.
+## Buying or selling a used car? How new government rules promise easier process
 
-## 'Powerful statement': Industry leaders hail India-EU FTA; BMW, Mercedes-Benz expected to benefit
-'Powerful statement': Industry leaders hail India-EU FTA; BMW, Mercedes-Benz expected to benefit
 
-## India-EU trade deal: What it means for Indian businesses, farmers and workers
-One of the biggest gains for India is preferential access to European market. Under the agreement, 97% of Indian goods will receive preferential market access.
+## New government in Israel: Easy wins, hard questions, and an image to repair
 
-## European wines set to get cheaper in India under India-EU trade deal
-The India-EU FTA was signed on Wednesday in the presence of Prime Minister Narendra Modi in Brussels. The agreement is expected to be operationalised in 2027.
 
-## Preferential market access, boost for Indian students: Key takeaways from India-EU trade deal
-The deal will give Indian engineering goods better access to European markets and help small and medium-sized businesses become part of global supply chains.
+## Samyuktha Hegde runs her first 5K ‘without stopping’: How beginners can build stamina safely
+
+
+## Modi Global South’s clearest voice at G20, says Misri; Kant flags missing consensus
+
+
+## Beyond FTA, India and EU deepen defence, tech, research ties
+
+
+## Northeast will propel India towards Viksit Bharat: Jyotiraditya Scindia
+
+
+## Rahul Gandhi: Chhattisgarh incident result of suppressing voices; BJP hits back
+
+
+## NMC to register foreign medical colleges where Indians study
+
+
+## Hang Seng Index expected to hit up to 27,000 points by end of 2027: survey
+Hong Kong investors expect the Hang Seng Index to climb to as high as 27,000 points by the end of 2027, although many are preparing to hold more cash and wait for a market correction before buying more shares, according to a survey. The survey, conducted by brokerage firm Bright Smart Securities and
+
+## Pop Mart to open Fifth Avenue flagship, betting big on US expansion amid cooling demand
+Pop Mart International is set to open its first global flagship store in the US on New York’s Fifth Avenue, at a time when the hype surrounding its Labubu dolls is fading and sales have fallen in recent months. The Chinese collectible toy brand already runs more than 100 US stores, and its new two-s
 
 ## China’s AI investment quadruples in 2026, overtakes finance as top sector for capital
 Investment in China’s artificial intelligence and software sector more than quadrupled in the first eight months of 2026 to US$34.6 billion, outpacing the European Union but still trailing far behind the United States, according to a new index published on Wednesday. Capital flowing into mainland Ch
@@ -123,11 +159,14 @@ Chinese government bond yields have fallen to a record low as investors turn to 
 ## Citadel Securities CEO joins calls for justice over slain Chinese chef
 Financial leaders from Wall Street to the cryptocurrency industry have rallied behind Jacky Liang Jiecai, the Chinese immigrant chef whose fatal beating on a New York City subway has galvanised Chinese-Americans to demand a safer city. The latest financial executive to speak out is Peng Zhao, CEO of
 
-## Big Short’s Michael Burry: China tech firms valued lower than even Depression-era stocks
-US hedge fund manager Michael Burry reaffirmed his long position on Hong Kong-listed Chinese technology stocks, saying that the companies are trading at valuations so low they have no precedent, not even during the Great Depression in the US. Burry, who rose to stardom for his successful bet against
+## Violence Mars Nigeria’s Upcoming Elections
+From an alleged assassination attempt to rising civilian deaths, insecurity looms over the vote.
 
-## Companies rethink cross-border growth strategies amid heightened volatility and uncertainty
-For go-ahead companies in every industry, one lesson reinforced repeatedly over the last few years has been the need to adapt rapidly in the face of changing circumstances. Supply chain issues have often been the underlying reason, as trade tensions and international flashpoints have made it necessa
+## Trump and Modi Announce ‘Interim’ Trade Deal
+The agreement signed on the sidelines of the G-20 summit may not be final, but it is an accomplishment.
+
+## Russia and Ukraine Conduct Their Biggest Prisoner Swap to Date
+The exchange marks a rare moment of successful U.S. peacemaking.
 
 ## France’s New Hope Is a Different Extreme Right
 The free-market David Lisnard has emerged as the most likely obstacle to Marine Le Pen.
@@ -144,38 +183,29 @@ Conditions aren’t promising, but progress is still possible.
 ## The Pipeline Threatening Bosnia
 Once intended to curb Russian influence, the Southern Interconnection is now, with Trump’s help, sowing further division in the Balkans.
 
-## Where Does Myanmar Stand With ASEAN?
-Singapore, the bloc’s 2027 chair, remains a holdout on deeper engagement with the military regime.
+## After China-US Summit, Beijing Speaks for Trump on Taiwan
+Washington’s silence on Taiwan has kept U.S. policy ambiguous, but it has also handed Beijing the narrative.
 
-## Trump Wants a Stronger Government in Baghdad to Counter Iran—But It Could Backfire
-Stability in Iraq has rested on a federalist system that diffuses power.
+## Why the Differences Between China and North Korea Matter
+For Kim Jong Un, the differences between North Korea and China can be helpful or harmful, depending on the context.
 
-## Empty Chairs Foster Divisions at G-20
-Trump defends inviting Putin to the summit while snubbing Zelensky and Ramaphosa.
+## Could China and Israel Recapture Their Golden Era?
+A new Israeli government could see repaired ties with China, but the prospects for substantial improvement are likely to remain limited.
 
-## Mindat Strikes Back Against the Myanmar Military
-The township in Chin State has been hit hard by the military. The people have suffered, but it has steeled the resolve of the resistance.
+## How Geopolitics Spurred Air India’s Rerouting Strategy
+Although the Iran-U.S. war has affected airlines globally, the closure of Pakistani airspace is a problem exclusive to Indian carriers.
 
-## Kazakh and Uzbek Leaders Get to Business and Shake Many Hands at Miami G20
-While business was a major focus for both Central Asian presidents, face-time with world leaders was equally critical.
+## Philippines’ Department of Foreign Affairs Defends ‘Calibrated Diplomacy’ in Dealing With China
+The DFA questioned the motive of those demanding a “tougher posture.”
 
-## What Russia’s Classified Information Pact With North Korea Reveals
-A little-noticed agreement provides a legal foundation for intelligence cooperation that could outlast the war in Ukraine.
+## China and the Geopolitics of Undersea War
+Insights from Elisabeth Braw.
 
-## In a Taiwan War, Would China Strike First in Space?
-China may increasingly value its counterspace arsenal as a deterrent and develop an approach resembling its nuclear policy of no first use.
+## Asia Is No Longer the World’s Worst Jailer of Journalists. Will That Last?
+The decline is encouraging but it should not be mistaken for an end to media repression.
 
-## South Korea Wants to Be a Global Soft Power. Politics Is Now Threatening Those Plans.
-Several controversial comments have raised questions about racism and stereotypes in the government and ruling party.
-
-## Why Pakistan Didn’t Make It to the G20 Guest List
-Islamabad is viewing Washington's decision not to invite it as an accommodation of Indian concerns rather than the outcome of a pure economic judgment.
-
-## The KMT’s Next Test: The Legislative By-Elections
-The KMT could finally score an outright legislative majority, but intensifying internal rivalries are undermining its efforts before the campaigns even begin.
-
-## India’s Pivot to Europe: A New Economic Grand Strategy
-India's pivot to Europe is not simply a geopolitical adjustment necessitated by Trump, but an opportunity to reorient Indian grand strategy towards economic prosperity.
+## The Reluctant Hawk: The Pragmatism Behind Takaichi Sanae’s Conservatism
+Takaichi is a staunch conservative – but the debate over the defense budget has revealed complexities to her policy positions.
 
 ## “Thirty Days, Not Years”: Shortening Workforce Training Pipelines
 On March 20, the Navy secretary, in a former railcar plant in Cherokee, Alabama, said the Hadrian software and operating platform that ran the factory behind him “allows a workforce to reach productivity in 30 days, not years.” In Nov. 2025, Newport News Shipbuilding told the Senate that its apprent
@@ -225,29 +255,29 @@ Statesmen's Forum: The Right Honourable Theresa May, MP, Home Secretary, United 
 ## Strategic Opportunities in the Indo-Asia-Pacific with Admiral Harry B. Harris
 Strategic Opportunities in the Indo-Asia-Pacific with Admiral Harry B. Harris Listing Summary Please join us for a discussion with Admiral Harry B. Harris, Commander, U.S. Pacific Command, on the Strategic Opportunities in the Indo-Asia-Pacific. Drupal Admin Tue, 01/26/2016 - 11:20 Featured Image Im
 
-## Palestinian conjoined twins die in Gaza amid shortage of medical supplies
-Doctors at al-Shifa hospital had made a plea for the immediate transfer of the twins to a facility outside Gaza.
+## Israeli attack on UN troops raises questions over Syria mission
+A deadly Israeli attack on UN peacekeepers in southern Syria has raised questions about the future of their mission.
 
-## Live: Israeli shelling of UN position in Syria kills, wounds peacekeepers
-Israeli army says fire on peacekeepers in Syria was 'inadvertent', UN confirms deaths and injuries, says investigating.
+## US Supreme Court takes up New Jersey magazine cap in major gun-rights test
+Justices of the high court have agreed to review the 10-round magazine limit after an appeals court struck it down.
 
-## Jerusalem Daily: Israel strikes near Gaza girls’ school
-An Israeli strike hit a charity kitchen right outside a girls’ school in Gaza
+## Outrage after Israeli strike on UN facility in Syria kills four
+An Israeli artillery strike on a UN facility in southern Syria has killed four Nepalese peacekeepers.
 
-## International coalition appeals to church leaders to act on Palestine
-The alliance, which includes more than 2,600 Catholic priests, has called for support for arms embargo on Israel.
+## Another miserable night in Gaza
+Thunder, lightning and heavy rain has swept through Gaza, making a miserable winter’s night even worse.
 
-## Israeli forces raid school, detain students in occupied West Bank
-Several students and teachers were detained by Israeli forces following a raid on al-Mughayyir secondary school.
+## Iran war live: Houthi attack on Saudi power plant causes limited outage
+A Houthi attack on a power plant in southern Saudi Arabia sparks a limited outage with no casualties reported.
 
-## US states seek moratorium on AI development without safeguards
-In lawsuit naming top AI companies, four states ask judge to halt AI development until regulations are put in place.
+## Philippine Senate set to vote in impeachment trial of VP Sara Duterte
+Sara Duterte is accused of amassing unexplained wealth, and a conviction could end her hopes of becoming president.
 
-## Beyond politics: Viral moments from this year’s G20 summit
-G20 summits are never short of viral moments as world leaders meet, greet, and interact. This year was no exception.
+## Oil tanker sunk, four crew missing after attack off Djibouti
+UK maritime agency reports 'multiple casualties' but does not say who was behind the attack in the key waterway.
 
-## Israeli military ‘inadvertently’ fires on UN facility in southern Syria
-The ⁠Israeli ⁠military says its forces fired an artillery ⁠shell that “inadvertently” struck a UN facility in Syria.
+## Malian armed forces rescue 18 Chinese hostages abducted from mines
+Bamako says the Chinese nationals working at mines in the country were targeted by outlaw groups.
 
 ## Truecaller CFO Odd Bolin to step down; Andreas Frid named interim CFO
 Andreas Frid, current deputy CFO and Head of Investor Relations and Communication, will take over as interim CFO effective February 19, 2027. Bolin will remain with the company until at least the end of April 2027.
