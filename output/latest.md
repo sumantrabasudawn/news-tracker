@@ -1,64 +1,76 @@
 # AION Intelligence
 
-## Donald Trump vetoes bill to release more Epstein files
-US president says legislation would not ‘result in additional public transparency’
+## ECB raises interest rates a quarter point to 2.75%
+Central bank revises up inflation forecasts despite sharp fall in energy prices
 
-## Europe’s monetary plumbing
-Plus, the tightening US job market
+## Lutnick to be grilled by US lawmakers about Nvidia chip scandal
+Trump administration official to be questioned by Senate banking committee over how sophisticated AI chips fell into hands of Chinese companies
 
-## Reliance and Repsol join forces to drill Venezuelan oil
-India’s state-owned group ONGC will be part of the venture to develop crude reserves
+## The ECB raises rates again and forecasts higher inflation next year
+The expected move puts the central bank into slightly restrictive territory
 
-## Accession progress for Ukraine as Zelenskyy meets EU leaders in Brussels
-Also in this newsletter: political uncertainty in Belgium
+## Global inflation and interest rates tracker
+Explore the latest data on consumer price inflation (CPI) and central bank policy rates across major economies
 
-## Miss the short sellers yet?
-This could have been the year of the bear
+## Bank of England holds rates steady at 4%
+Monetary Policy Committee votes five to four to keep borrowing costs unchanged following a recent drop in oil prices
 
-## FirstFT: US and UK banks enjoy $2.2tn boost from deregulation
-Also in today’s newsletter: Burnham’s 10-year plan for Britain and Gulf diplomacy
+## RBC aims to elbow in to Wall Street’s lucrative hedge fund servicing business
+Canadian bank is launching a US prime brokerage and has poached senior bankers from rivals
 
-## Drahi gives up control of Optimum in $25bn debt restructuring
-French billionaire faces heavy losses as former Altice USA files for bankruptcy
+## EU prosecutors raid headquarters of Spain’s far-right Vox in fraud probe
+EPPO searches anti-immigrant party’s offices on day of key coalition talks
 
-## The biggest London takeover in a decade?
-Altria and Japan Tobacco have submitted a third bid for Imperial Brands as part of a takeover dance
+## Wall Street builds an assembly line for injury lawsuits
+Legal firms have no public-market listings to provide new capital, but AI start-up Atticor has found an intriguing workaround
 
-## Setback for new data centres and power plants as UK grid connections delayed
-Britain’s electricity system has been overwhelmed by growing demand from new infrastructure projects
+## Moderna shares jump on promising bladder cancer results
+Preliminary findings from mid-stage study boost prospects for personalised oncology vaccine beyond melanoma
 
-## Can Nvidia remain the central bank of AI?
-Capital-intensive neoclouds fostered by Jensen Huang are hitting setbacks and testing the chipmaker’s support for the wider industry
+## Auditor BDO admits error in its own accounts
+Mistake revealed as firm contends with scrutiny over poor quality work and investigation into Manchester City audit
 
-## US and UK banks enjoy $2.2tn boost from watered-down capital rules
-Deregulation drive under Donald Trump follows years of lobbying against financial crisis reforms
+## Ikea to open up to 300 smaller stores across Europe
+Furniture retailer’s expansion plans are its latest move to diversify away from large out-of-town warehouses
 
-## BP just made itself a more attractive takeover target
-It may not quite have caught up with its rivals, but that’s hardly surprising given its past strategic blunders
+## Is the market too bearish on oil?
+Brent crude prices have fallen to a four-month low, but traders may be underestimating the potential for another supply shock
 
-## Sensex today | Stock Market Live Updates: Sensex down 158 pts, Nifty down 70 pts in early trade
-Sensex, Nifty, Share Prices Live: Benchmark indices fell in early trade on Thursday, extending Wednesday’s losses, even as Wall Street and several Asian markets recovered.
+## ‘It was an apocalypse’: how a Serbian arms factory exploded
+Deadly blast followed decades of warnings over dangerous conditions at one of Europe’s largest explosives plants
 
-## India leads major markets in energy job growth, rising 7.7% in 2025: IEA
-The agency linked growth to expanding energy demand and investment, while warning that higher wages elsewhere are intensifying competition for skilled workers
+## EU fines TikTok almost €2bn for being too addictive
+Brussels levies highest digital penalty yet and orders changes to app’s infinite scroll and autoplay functions
 
-## Amazon Pay's India CEO Vikas Bansal resigns
-The firm did ​not name a successor ⁠or specify when Bansal would step ‌down
+## Indians among world’s shortest sleepers in Oura study
+Beyond sleep, the findings also reveal some distinct patterns when it comes to physiological stress, eating habits and exercise among Oura members in India
 
-## Krishna Buildspace to launch ₹135-cr IPO on Dec 22; price band fixed at ₹129-136
-The public issue will comprise a fresh issue of up to 90 lakh equity shares and an Offer For Sale (OFS) of up to 9 lakh shares
+## BSE, NSE set SOP to suspend trading in companies with fundamental governance lapses
+The framework covers companies with unverifiable registered offices, ownership disclosures and business operations, among other concerns
 
-## Bengal mine blast: Rescuers reach 1,500 metres in overnight ops, 44 remain trapped
-The toll in the incident increased to 18 on Wednesday with the retrieval of more bodies
+## Coal demand to set new record on war-driven gas rally: IEA
+Coal consumption is expected to reach 8.9 billion tonnes in 2026, up about 0.7% from last year’s all-time high
 
-## Fibe parent Social Worth Technologies rises 4.9% in trading debut after IPO
-The stock opened at ₹177.95 against its ₹179 issue price before gaining in early trade, valuing the lender at ₹6,972 crore
+## ISMA flags issue over 90% of sugar-based ethanol capacity being idle, seeks formula for sugar MSP
+Association flags mismatch with rising FRP as production costs cross ₹51 per kg; pleads support for idle ethanol capacity
 
-## Rupee slips as corporate dollar bids rise alongside oil, dollar
-Rupee at 92.18 per dollar, down slightly from its close at 92.09 in the previous session
+## Tata Motors PV raises prices of its vehicles by up to ₹35,000
 
-## Keralam gold merchants seek Centre’s support to explore domestic gold mining potential
-Kerala industry leaders urge central push for modern exploration and policy support to unlock regional gold reserves and curb import reliance
+
+## Center ready to partner with AP on commercial hydrogen buses: Pralhad Joshi
+Six green hydrogen projects involving investments of about ₹1.23 lakh crore are at various stages of implementation in the State
+
+## ReNew to invest ₹13,000 cr in Gujarat to develop 2GW renewable energy projects
+Implementation is expected to begin in phases starting in FY29
+
+## Hindalco Industries, Rio Tinto sign pact to expand aluminium smelting capacity in MP plant
+Under the proposal, Rio Tinto will hold a minority stake in the JV and license its smelting technology
+
+## After Scotch, European wines to get cheaper in India with duty cut planned from 150% to 20%
+Recently, the India-UK trade deal reduced duties on Scotch whisky from 150% to 75% to begin with, and the rate will eventually come down to 40% over years. Now, with the India-EU trade deal, European wines and spirits could become more affordable for Indian buyers. The changes are expected to bring 
+
+## What's the gold and silver price outlook on December 17, 2026?
+Gold and silver price prediction today: MCX Gold has remained in a consolidation phase over the past two weeks, as the lack of a clear trend and lower volatility have kept prices moving sideways. If recent lows hold, prices may rise further, maintaining the intermediate-term bullish bias. A breakdow
 
 ## Explained: What makes India-EU FTA special & why is it the ‘mother of all trade deals’?
 The India-EU FTA will provide tariff concessions on 99% of Indian exports to the EU and more than 96% of EU shipments to India. What makes the India-EU trade deal significant? The India-EU free trade agreement is being described as the “mother of all trade deals” because it brings together two of th
@@ -78,35 +90,38 @@ Top stock market recommendations: Swiggy, Usha Martin, Poly Medicure - these are
 ## Jeweller claims Rs 37.49L cash sales on demonetisation night; why ITAT gave only Rs 5L relief
 The man claimed that he had sold jewellery worth Rs 37 lakh in just 240 minutes on the day of demonetisation and subsequently approached the bank to deposit the cash proceeds. The Income Tax Assessing Officer did not accept his explanation, treated the amount as unexplained money and sought to tax i
 
-## 'It's a hat-trick': How India sealed trade pacts with EU, Canada and US in four days
-India announced trade agreements with the European Union, Canada and the United States during Prime Minister Narendra Modi’s December tour. The EU agreement provides tariff reductions for Indian exports, services access and professional mobility, while excluding several sensitive farm products. Cana
+## Efforts underway to ensure India-EU FTA comes into effect early 2027: EU trade commissioner
+Maroš Šefčovič said the process for implementing the FTA would begin on Thursday by sending documentation to the European Parliament for the deal’s ratification
 
-## India-EU FTA signed: What does 'mother of all trade deals' mean for India? 25 FAQs answered
-India-EU FTA: The landmark free trade agreement was signed by Commerce Minister Piyush Goyal and EU Trade Commissioner Maros Sefcovic. How does the free trade agreement with the EU benefit India? Which sectors stand to gain and what does it mean for Indian professionals, farmers and fishermen? Below
+## Maharashtra Council: Zero FIRs for cyber frauds above ₹5 lakh
+Maharashtra minister Yogesh Kadam said if a fraud is detected three to 6 days after it takes place, taking action becomes difficult
 
-## Cancer patient delisted during SIR getting treatment at state-run hospital, Bengal govt tells Calcutta high court
-The woman moved court seeking financial assistance of ₹6 lakh to continue chemotherapy, stating her husband, a daily wage labourer, could not afford it.
+## ‘India sees our approach to peace is consistent, reasonable’: Zelensky on meeting PM Modi
+Zelensky said that the two leaders had discussed India and Ukraine's security partnership and economic issues during their talks.
 
-## President Murmu to attend 73rd Annual Art Festival, Kalakshetra Foundation's 90th anniversary in Chennai
-During her southern India tour, she also visited the Ramanathaswamy Temple in Rameswaram and Meenakshi Amman Temple in Madurai.
+## 2.1km in 90 hours: Toxic gases, high temp, debris in dark mine slowing down rescue ops
+ECL officials said that rescue operations started around 9:30pm on Sunday when the first team entered the mine. Till 3pm on Thursday rescue teams could reach only till the 57th pillar
 
-## No discussions on NCP merger after Ajit Pawar’s death, says Sunil Tatkare
-Tatkare reiterated his party’s demand that the finance and planning portfolios, which have been held by chief minister Devendra Fadnavis, be restored to the NCP.
+## Soren questions NCW chief’s silence over tribal women being ‘forced to do sit-ups’ in MP
+Soren also raised concerns over the Chinakuri coal mine explosion in West Bengal, saying several workers from Jharkhand were among those trapped.
 
-## Azam Khan accuses BJP govt of targeting him, says he was jailed as he couldn’t be defeated
-Khan claimed that the takeover of two schools he helped establish left around 800 to 900 students without access to their classrooms.
+## Six-month-old girl dies after fire breaks out at house in Noida
+During investigation, police learnt that a six-month-old girl, who was sleeping in the room when the fire broke out, had sustained burn injuries and was rushed to a hospital where she succumbed
 
-## SC again refuses to urgently list plea for stay on release of documentary on Sukesh Chandrashekhar
-SC again refuses to urgently list plea for stay on release of documentary on Sukesh Chandrashekhar
+## BJP silent on Advani’s Jinnah praise, but targets Congress leader despite apology: Rahul
+Rahul's remarks came days after UP Congress in-charge Rajendra Pal Gautam sparked a row with his mention of Pakistan founder Jinnah alongside Mahatma Gandhi.
 
-## Fire erupts at Kolkata building housing Bengal poll office; firefighting operation underway
-The visuals shared from the spot showed thick black smoke emanating from the affected floors.
+## ‘I want an answer from Mahua Moitra’: Kirti Azad hits back over ‘traitor’ tag
+Kirti Azad referred to the controversy over Mahua Moitra allegedly sharing her Parliament login credentials with a businessman.
 
-## MVA constituents to hold separate meetings as Opposition bloc is on verge of split with NCP-SP
-The Maharashtra Vikas Aghadi is on the verge of a split following NCP-SP’s support for the delimitation bill
+## Hong Kong Repulse Bay house nets US$29.5m gain after deal over 60 times its 1978 price
+A luxury home in Repulse Bay, one of Hong Kong’s wealthiest districts, has sold for 63.5 times its purchase price nearly five decades ago, handing its long-time owners a gain of HK$231.3 million (US$29.5 million). The property at Stella Maris on South Bay Road was sold by Goldcom Investment, which h
 
-## HT interview | Aerospace manufacturing, supply chains to get fresh push with India-EU FTA, says FEBI chief
-Westermeier emphasised the significance of the coming together of the 25% of the global population and economy at a time of increased geo-economic contestation.
+## Hong Kong pension regulator plans wide-ranging MPF fee cuts after US$13b loss
+Hong Kong’s pension regulator will seek to cut a wide range of Mandatory Provident Fund (MPF) fees in coming years to ease the pain of its nearly 5 million members, whose retirement funds suffered HK$103 billion (US$13 billion) in losses over the past three months. Mandatory Provident Fund Schemes A
+
+## Hong Kong needs further listing reforms to attract heavyweight foreign IPOs, Deloitte says
+Hong Kong needs to continue rolling out listing reforms to attract more initial public offerings (IPOs), particularly from heavyweight foreign companies, as overseas applicants to date have been dominated by small- and mid-cap firms, according to Deloitte China. The accounting and consulting firm fo
 
 ## China’s Geely Holding explores 2 Volvo factory deals to widen global footprint
 Geely Holding Group, an automotive conglomerate controlled by Chinese billionaire Li Shufu, has taken a step forward in restructuring its global operations as it holds talks with Swedish subsidiary Volvo Cars over potential deals involving two factories in Europe and China. Volvo said in a statement
@@ -122,15 +137,6 @@ The flagship China fund under Ray Dalio’s Bridgewater Associates may post its 
 
 ## Scaling a ‘crown jewel’: China pushes cruise ship serial production with Shanghai base
 With two domestically built large cruise ships completed, China is pushing ahead with serial production by constructing a multibillion-yuan manufacturing base in Shanghai, a key step in its efforts to develop a globally competitive cruise shipbuilding industry. China State Shipbuilding Corporation (
-
-## Hang Seng Index expected to hit up to 27,000 points by end of 2027: survey
-Hong Kong investors expect the Hang Seng Index to climb to as high as 27,000 points by the end of 2027, although many are preparing to hold more cash and wait for a market correction before buying more shares, according to a survey. The survey, conducted by brokerage firm Bright Smart Securities and
-
-## Pop Mart to open Fifth Avenue flagship, betting big on US expansion amid cooling demand
-Pop Mart International is set to open its first global flagship store in the US on New York’s Fifth Avenue, at a time when the hype surrounding its Labubu dolls is fading and sales have fallen in recent months. The Chinese collectible toy brand already runs more than 100 US stores, and its new two-s
-
-## China’s AI investment quadruples in 2026, overtakes finance as top sector for capital
-Investment in China’s artificial intelligence and software sector more than quadrupled in the first eight months of 2026 to US$34.6 billion, outpacing the European Union but still trailing far behind the United States, according to a new index published on Wednesday. Capital flowing into mainland Ch
 
 ## Violence Mars Nigeria’s Upcoming Elections
 From an alleged assassination attempt to rising civilian deaths, insecurity looms over the vote.
@@ -156,6 +162,9 @@ Conditions aren’t promising, but progress is still possible.
 ## The Pipeline Threatening Bosnia
 Once intended to curb Russian influence, the Southern Interconnection is now, with Trump’s help, sowing further division in the Balkans.
 
+## India Redraws Its Energy Map Beyond Hormuz
+India widened its crude oil sourcing to 41 countries in 2026, particularly increasing purchases from Latin America and Africa.
+
 ## Tajikistan Needs to Free Manuchehr Kholiqnazarov
 “My father’s story is important because the brave, silent choices he made shaped a life that goes well beyond our family and even our country.”
 
@@ -177,8 +186,11 @@ The DFA questioned the motive of those demanding a “tougher posture.”
 ## China and the Geopolitics of Undersea War
 Insights from Elisabeth Braw.
 
-## Asia Is No Longer the World’s Worst Jailer of Journalists. Will That Last?
-The decline is encouraging but it should not be mistaken for an end to media repression.
+## Military Readiness in an Age of Contractor-Managed Infrastructure
+In the span of six days in November, technology failures disrupted systems at Microsoft, JPMorgan Chase, Apple, and even the National Security Agency’s classified internal communication network. The disruptions raised fears of a coordinated cyberattack, but officials have found no evidence linking t
+
+## Europe’s Glue: NATO 3.0 and the Risk of Fragmentation
+Uncertainty about the second Trump administration’s commitment to European security has triggered an intense debate about how a Europeanized NATO should fight with limited or no American support. If Europeans can retain access to or adequately replace critical U.S. enablers — command and control, in
 
 ## “Thirty Days, Not Years”: Shortening Workforce Training Pipelines
 On March 20, the Navy secretary, in a former railcar plant in Cherokee, Alabama, said the Hadrian software and operating platform that ran the factory behind him “allows a workforce to reach productivity in 30 days, not years.” In Nov. 2025, Newport News Shipbuilding told the Senate that its apprent
@@ -197,12 +209,6 @@ Mohammad Hatta, Indonesia’s first vice president, described his country’s fo
 
 ## The Information Front: Ukraine Looks to Europe as Elections Near
 Welcome to The Ukraine Compass, a weekly digest of Ukrainian commentary and analysis from across the political spectrum, only for War on the Rocks members. Each week, we bring you a curated selection of articles from Ukrainian media offering insight into how Ukrainians themselves debate the issues s
-
-## A Perfect Storm of Risk: The Rise of the Neo-Primes and the Retreat of Independent Testing
-Two phenomena are colliding in the defense technology market: a massive infusion of venture capital and cuts to the Pentagon’s independent test and evaluation enterprise. Taken together, they portend a perfect storm of risk, in which the best-capitalized early-movers — not necessarily the best compa
-
-## AI’s Biggest Impact on Cyberwarfare Could Go Unnoticed
-In recent months, the cyber risks posed by frontier artificial intelligence models have become impossible to ignore. Just two years ago, the world’s most powerful AI models were inferior to a high-school-level hacker on cybersecurity tasks. Today, top models are finding critical vulnerabilities that
 
 ## The Bio-Pharma Industry and Society
 The Bio-Pharma Industry and Society Listing Summary Please join the CSIS Global Health Policy Center on March 17, from 10:00am – 11:30am, for an exploration of how private bio-pharmaceutical firms can better support the critically important societal goals of improved affordability, access, quality, 
@@ -228,29 +234,29 @@ Statesmen's Forum: The Right Honourable Theresa May, MP, Home Secretary, United 
 ## Strategic Opportunities in the Indo-Asia-Pacific with Admiral Harry B. Harris
 Strategic Opportunities in the Indo-Asia-Pacific with Admiral Harry B. Harris Listing Summary Please join us for a discussion with Admiral Harry B. Harris, Commander, U.S. Pacific Command, on the Strategic Opportunities in the Indo-Asia-Pacific. Drupal Admin Tue, 01/26/2016 - 11:20 Featured Image Im
 
-## Tunisia is in revolt again, but this time it is different
-Sixteen years after the revolution, Tunisians face the same injustices but no longer trust their political leaders.
+## EU announces record $2bn fine against TikTok for ‘addictive design’
+European Union says the 'landmark decision' sends a 'very, very strong signal to all online platforms'.
 
-## Where does Maduro’s trial stand, and is he immune from US prosecution?
-Thursday hearing will determine whether Venezuela's Maduro and his wife are immune from US prosecution.
+## Indigenous leader Chief Raoni laid to rest in the Amazon forest
+Brazilian Indigenous leader Chief Raoni has been laid to rest in his ancestral village in the Amazon rainforest.
 
-## Why are the Houthis targeting Yemen’s coastguard?
-Over a decade of embargoes, blockades and naval raids have not been enough to cut the armed group's weapons supplies.
+## A Model Predator
+Fault Lines investigates Jeffrey Epstein's links to the modelling industry and its role in his trafficking network.
 
-## Iraq’s al-Zaidi wins support with bid to tackle corruption and armed groups
-Sworn in this year, 41-year-old PM is viewed by many as ambitious and capable, but political divisions cast a shadow.
+## CAS throws out Morocco’s appeal over Senegal AFCON title decision
+Morocco fails in bid to challenge CAS arbitrator's impartiality in dispute over Senegal's reinstated 2025 AFCON title.
 
-## Trump vetoes Epstein Bill minutes before midnight deadline
-The bill would have allowed victims of Epstein the right to obtain full records about themselves, including FBI reports.
+## Russian strikes kill 8 in Ukraine as EU responds with new sanctions
+Russian forces target Kharkiv and Zaporizhia regions, killing one child and injuring two others, authorities say.
 
-## California police recover $200m in stolen Nvidia chips in freeway chase
-Police say they are investigating if cases of Nvidia chips going missing in California are related.
+## ‘Streets on fire’: Political violence grips Israel for another night
+Critics claim Israel's history of racial policies fuels the ongoing protests and tensions within its society.
 
-## Former marine extradited to US over China pilot training allegations
-Daniel Duggan has been held in custody in Australia for four years while fighting his extradition.
+## Why have Belgian police raided property linked to DRC President Tshisekedi?
+A group of NGOs has filed a complaint in Brussels over alleged misappropriation ‌of ⁠mining revenues and resources.
 
-## What is ‘AI for All’, South Korea’s free alternative to ChatGPT?
-South Korea is offering its entire population free AI agents that can make calls, book train tickets and more.
+## My Brother, the Stasi and I: A Family’s Story of Betrayal and Surveillance
+A Cold War survivor confronts former East German Stasi officers to uncover why his brother became an informant.
 
 ## India EU FTA opens 99.5% of Indian exports to preferential access; experts flag implementation challenges
 While the trade pact promises wider access to European markets, experts say customs procedures, rules of origin and documentation requirements will determine how effectively Indian businesses can utilise the concessions.
