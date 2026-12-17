@@ -1,70 +1,82 @@
 # AION Intelligence
 
+## Nasdaq soars as traders pivot back into AI stocks in late-year rally
+Nvidia leads way higher after weeks of volatile trading on Wall Street
+
+## Peers lash out at Burnham’s plans to abolish House of Lords
+King Charles publicly signals concerns about proposal for new ‘senate of the nations and regions’ in PM’s 10-year plan
+
+## Burnham’s ambitions for UK state face test of fiscal reality
+Blueprint promises ‘public control’ in a range of areas but economists point to squeezed public finances
+
+## Lutnick blames Bessent and other Trump officials over Nvidia scandal
+US attorney-general casts doubt on commerce secretary’s claim that the suspected spy Alice Huang will soon be indicted
+
+## Why Trump’s Board of Peace will fail in Gaza
+Until Israel is held accountable, reconstruction efforts in the strip cannot succeed
+
+## Don’t expect the Lords to go quietly
+Burnham’s plan for a new UK ‘senate of the nations and regions’ will prove easier said than done
+
+## Democrats probe Trump DoJ’s ‘failure’ to investigate Jensen Huang case
+Jamie Raskin, who is set to lead the House judiciary committee, demands interviews with FBI and justice department officials
+
 ## ECB raises interest rates a quarter point to 2.75%
 Central bank revises up inflation forecasts despite sharp fall in energy prices
-
-## Lutnick to be grilled by US lawmakers about Nvidia chip scandal
-Trump administration official to be questioned by Senate banking committee over how sophisticated AI chips fell into hands of Chinese companies
-
-## The ECB raises rates again and forecasts higher inflation next year
-The expected move puts the central bank into slightly restrictive territory
-
-## Global inflation and interest rates tracker
-Explore the latest data on consumer price inflation (CPI) and central bank policy rates across major economies
-
-## Bank of England holds rates steady at 4%
-Monetary Policy Committee votes five to four to keep borrowing costs unchanged following a recent drop in oil prices
-
-## RBC aims to elbow in to Wall Street’s lucrative hedge fund servicing business
-Canadian bank is launching a US prime brokerage and has poached senior bankers from rivals
-
-## EU prosecutors raid headquarters of Spain’s far-right Vox in fraud probe
-EPPO searches anti-immigrant party’s offices on day of key coalition talks
-
-## Wall Street builds an assembly line for injury lawsuits
-Legal firms have no public-market listings to provide new capital, but AI start-up Atticor has found an intriguing workaround
 
 ## Moderna shares jump on promising bladder cancer results
 Preliminary findings from mid-stage study boost prospects for personalised oncology vaccine beyond melanoma
 
-## Auditor BDO admits error in its own accounts
-Mistake revealed as firm contends with scrutiny over poor quality work and investigation into Manchester City audit
+## AI’s next frontier is the factory floor
+Intelligent robots could boost manufacturing, alleviate labour shortages and strengthen economic security
 
-## Ikea to open up to 300 smaller stores across Europe
-Furniture retailer’s expansion plans are its latest move to diversify away from large out-of-town warehouses
+## UK rail fare reform risks ‘serious overcrowding’ on trains, warn experts
+Capping the cost of long-distance journeys could diminish financial incentive for commuters to travel off-peak
 
-## Is the market too bearish on oil?
-Brent crude prices have fallen to a four-month low, but traders may be underestimating the potential for another supply shock
+## US passes bill to ban Chinese cars
+Legislation prevents ‘extinction’ of American carmaking industry, say lawmakers
 
-## ‘It was an apocalypse’: how a Serbian arms factory exploded
-Deadly blast followed decades of warnings over dangerous conditions at one of Europe’s largest explosives plants
+## Accenture revenues boosted by surge in cyber attacks
+Consulting group says cyber defence is one of its fastest-growing units
 
-## EU fines TikTok almost €2bn for being too addictive
-Brussels levies highest digital penalty yet and orders changes to app’s infinite scroll and autoplay functions
+## The secrets to entrepreneurial success
+Experience can matter more than wealth
 
-## Indians among world’s shortest sleepers in Oura study
-Beyond sleep, the findings also reveal some distinct patterns when it comes to physiological stress, eating habits and exercise among Oura members in India
+## AI’s new model: Breaking windows and then getting paid to fix them
+The cost of defending against proliferating cyber threats will eat into the tech’s much trumpeted economic gains
 
-## BSE, NSE set SOP to suspend trading in companies with fundamental governance lapses
-The framework covers companies with unverifiable registered offices, ownership disclosures and business operations, among other concerns
+## Hatsun Agro promoter group member and Chairman's wife Lalitha C dies
+The Chennai-based dairy company informed stock exchanges of her death, noting her association with the promoter group and her shareholding
 
-## Coal demand to set new record on war-driven gas rally: IEA
-Coal consumption is expected to reach 8.9 billion tonnes in 2026, up about 0.7% from last year’s all-time high
+## Anthropic offers $100 million to test AI-generated biological research discoveries
+The programme combines AI-driven biological research with funding, computational tools and access to protein and DNA databases for scientific investigation
 
-## ISMA flags issue over 90% of sugar-based ethanol capacity being idle, seeks formula for sugar MSP
-Association flags mismatch with rising FRP as production costs cross ₹51 per kg; pleads support for idle ethanol capacity
+## US sees first net population outflow in 72 years as immigration crackdown takes toll
+The figures highlight a dramatic reversal in migration patterns, alongside the widest spread of state-level population declines in more than eight decades
 
-## Tata Motors PV raises prices of its vehicles by up to ₹35,000
+## Anthropic launches Claude dictation tool, adds live translation and expands language support
+The latest additions allow users to dictate, edit and translate conversations, while enabling Claude to perform tasks through voice commands
+
+## Aditya Birla Group-led consortium completes RCB acquisition; Aryaman Birla named chairman
+The deal covers RCB’s men’s and women’s teams, with the new owners outlining ambitions to build a globally respected Indian sports franchise
+
+## India-EU FTA: Pharma gets IPR safeguards, medtech eyes export and technology gains
+Real gains hinge on regulatory alignment and tech collaboration, say industry executives
+
+## Fading hopes
+Storage in the country’s 178 major reservoirs dropped to 55% of capacity this week
+
+## Rupee may hit ₹100 by December 2027 on shrinking core BoP: Axis Bank
+Further, a higher expected depreciation in the NDF market is expected to push the rupee lower than the fair value and hit ₹98.5 a dollar in June 2027 and ₹100 by the end of 2027
+
+## Tata Sons IPO: A battle beyond listing, raises questions over who controls Tata empire
+Tata Sons’ proposed IPO has set Tata Trusts chairman Noel Tata against company chairman N Chandrasekaran. The Trusts own 66% of the holding company, compared with the Shapoorji Pallonji Group’s 18.4%. A November 30 board vote backed pursuing a listing, but the Trusts are challenging the casting vote
+
+## Adani eyes airline venture with IndiGo co-founder Rakesh Gangwal: Report
 
 
-## Center ready to partner with AP on commercial hydrogen buses: Pralhad Joshi
-Six green hydrogen projects involving investments of about ₹1.23 lakh crore are at various stages of implementation in the State
-
-## ReNew to invest ₹13,000 cr in Gujarat to develop 2GW renewable energy projects
-Implementation is expected to begin in phases starting in FY29
-
-## Hindalco Industries, Rio Tinto sign pact to expand aluminium smelting capacity in MP plant
-Under the proposal, Rio Tinto will hold a minority stake in the JV and license its smelting technology
+## Trump’s H-1B visa paywall: Why getting a US job will get harder for Indian techies
+The minimum wage benchmark has gone from the 17th to the 34th percentile, while the highest wage level rises from the 67th to the 88th percentile. The US Department of Labor estimates that prevailing wages for H-1B visa workers could increase by 21% to 33%, depending on the job level. So if the wage
 
 ## After Scotch, European wines to get cheaper in India with duty cut planned from 150% to 20%
 Recently, the India-UK trade deal reduced duties on Scotch whisky from 150% to 75% to begin with, and the rate will eventually come down to 40% over years. Now, with the India-EU trade deal, European wines and spirits could become more affordable for Indian buyers. The changes are expected to bring 
@@ -81,38 +93,53 @@ India-EU trade deal: India secures preferential access to European markets acros
 ## ‘Extinction-level event’: US Senate backs Chinese car ban until 2042 over threat to auto industry
 
 
-## Vande Bharat sleeper trains: 7th, 8th rakes rolled out for testing; 5 more by H1 2027
-Vande Bharat sleeper trains currently run on three routes: Guwahati-Howrah, Delhi-Varanasi, and Bengaluru-Mumbai. These trains have high occupancy rates despite higher fares, indicating demand for premium train travel on important and high-density routes. The Vande Bharat sleeper train version curre
+## Ashwini Vaishnaw reviews Mumbai-Ahmedabad bullet train progress; says 2027 launch target on track
+The review meeting was chaired by Vaishnaw and minister of state for railways V Somanna at Rail Bhawan.
 
-## Which are the top stocks to buy on December 17, 2026?
-Top stock market recommendations: Swiggy, Usha Martin, Poly Medicure - these are the top stocks to buy as recommended by Aakash K Hindocha, Vice President - Research, Nuvama Professional Clients Group/Nuvama Wealth for December 17, 2026.
+## Harvard, Oxford, other global universities to set up offshore campuses in Hyderabad: CM Reddy
+He listed ₹25,000 crore to strengthen government schools, ITIs turned into Advanced Training Centres, and Young India skills and sports universities.
 
-## Jeweller claims Rs 37.49L cash sales on demonetisation night; why ITAT gave only Rs 5L relief
-The man claimed that he had sold jewellery worth Rs 37 lakh in just 240 minutes on the day of demonetisation and subsequently approached the bank to deposit the cash proceeds. The Income Tax Assessing Officer did not accept his explanation, treated the amount as unexplained money and sought to tax i
+## Asansol mine blast: Toll mounts to 36; ‘little’ chance of trapped workers’ survival
+The rescue teams had reached halfway through the mine by Thursday afternoon, with experts warning of possible secondary explosions in the mine.
 
-## Efforts underway to ensure India-EU FTA comes into effect early 2027: EU trade commissioner
-Maroš Šefčovič said the process for implementing the FTA would begin on Thursday by sending documentation to the European Parliament for the deal’s ratification
+## Delhi: Man accused of killing 2 nieces used phone for 6 hours sitting beside bodies
+Police sources say the man accused of killing his two minor nieces in Narela sat beside the bodies for hours using his phone before leaving at 4.48 am.
 
-## Maharashtra Council: Zero FIRs for cyber frauds above ₹5 lakh
-Maharashtra minister Yogesh Kadam said if a fraud is detected three to 6 days after it takes place, taking action becomes difficult
+## Can’t bury Savitribai Phule's legacy: HC pulls up BMC for offering 'sweeper' post to BPharm graduate
+The Bombay High Court set aside the BMC's 3 December decision to offer a sweeper post on compassionate grounds to a woman with a BPharm degree.
 
-## ‘India sees our approach to peace is consistent, reasonable’: Zelensky on meeting PM Modi
-Zelensky said that the two leaders had discussed India and Ukraine's security partnership and economic issues during their talks.
+## A bow and a salute: PM Modi, Meloni exchange greetings in Belgium | Watch
+Prime Minister Narendra Modi and Italian Prime Minister Giorgia Meloni exchanged a salute and a bow in Brussels during the India-EU Free Trade Agreement signing
 
-## 2.1km in 90 hours: Toxic gases, high temp, debris in dark mine slowing down rescue ops
-ECL officials said that rescue operations started around 9:30pm on Sunday when the first team entered the mine. Till 3pm on Thursday rescue teams could reach only till the 57th pillar
+## Sanjay Nishad’s quota protest, Akhilesh Yadav’s ‘open doors’ offer: High drama in UP
+SP chief Akhilesh Yadav said his party's doors were open to Nishad, and senior Congress leader Salman Khurshid also invited the minister to join the Opposition.
 
-## Soren questions NCW chief’s silence over tribal women being ‘forced to do sit-ups’ in MP
-Soren also raised concerns over the Chinakuri coal mine explosion in West Bengal, saying several workers from Jharkhand were among those trapped.
+## Four FIRs filed over tribal protest violence in Chhattisgarh
+IGP Raipur Range, Amresh Mishra said 18 people were being questioned in connection with the violence and further action would be taken based on the investigation
 
-## Six-month-old girl dies after fire breaks out at house in Noida
-During investigation, police learnt that a six-month-old girl, who was sleeping in the room when the fire broke out, had sustained burn injuries and was rushed to a hospital where she succumbed
+## House votes 415-5 to override Trump’s veto of Epstein Bill. Senate comes next
 
-## BJP silent on Advani’s Jinnah praise, but targets Congress leader despite apology: Rahul
-Rahul's remarks came days after UP Congress in-charge Rajendra Pal Gautam sparked a row with his mention of Pakistan founder Jinnah alongside Mahatma Gandhi.
 
-## ‘I want an answer from Mahua Moitra’: Kirti Azad hits back over ‘traitor’ tag
-Kirti Azad referred to the controversy over Mahua Moitra allegedly sharing her Parliament login credentials with a businessman.
+## The Odyssey Plan: How imagining three different futures can help you find direction in life
+
+
+## Suspected Chinese spy Alice Huang to be indicted ‘very soon’ over Nvidia row: Top Trump official
+
+
+## Third Jammu-Kashmir Vande Bharat service flagged off. Know why it was needed
+
+
+## Kirill Shevchenko apologises for 2024 cheating scandal, thanks Sindarov: ‘I do not ask anyone to forget’
+
+
+## Gangster promised Rs 2 lakh to accused for firing outside Ekta Kapoor’s office
+
+
+## ‘Total lack of evidence’: 5 accused of forgery, cheating during run-up to 2010 Commonwealth Games acquitted
+
+
+## Aishwarya Rai, Abhishek Bachchan twin at Ambani school annual day; Kareena, Suriya attend
+
 
 ## Hong Kong Repulse Bay house nets US$29.5m gain after deal over 60 times its 1978 price
 A luxury home in Repulse Bay, one of Hong Kong’s wealthiest districts, has sold for 63.5 times its purchase price nearly five decades ago, handing its long-time owners a gain of HK$231.3 million (US$29.5 million). The property at Stella Maris on South Bay Road was sold by Goldcom Investment, which h
@@ -138,6 +165,18 @@ The flagship China fund under Ray Dalio’s Bridgewater Associates may post its 
 ## Scaling a ‘crown jewel’: China pushes cruise ship serial production with Shanghai base
 With two domestically built large cruise ships completed, China is pushing ahead with serial production by constructing a multibillion-yuan manufacturing base in Shanghai, a key step in its efforts to develop a globally competitive cruise shipbuilding industry. China State Shipbuilding Corporation (
 
+## The U.N. Could Soon Be Leaderless
+A former U.N. General Assembly president breaks down the risks of the deadlock.
+
+## Does Israel’s Gadi Eisenkot Really Represent Change?
+The new prime minister’s policies could depend on public pressure.
+
+## Congressional Leaders Should Make the Moral Case Against the Iran War
+The debate over U.S. foreign policy is about more than affordability.
+
+## Ukraine’s Resilience Has Its Limits
+What 10 days reporting from front-line Ukraine taught me about where the war is going.
+
 ## Violence Mars Nigeria’s Upcoming Elections
 From an alleged assassination attempt to rising civilian deaths, insecurity looms over the vote.
 
@@ -149,18 +188,6 @@ The exchange marks a rare moment of successful U.S. peacemaking.
 
 ## France’s New Hope Is a Different Extreme Right
 The free-market David Lisnard has emerged as the most likely obstacle to Marine Le Pen.
-
-## Trump, Xi Prepare for High-Stakes Trade Talks
-Pressure to toughen U.S. export controls could hurt efforts to extend their tariff truce.
-
-## Xi Brings His Game Face to G-20 Summit
-The Chinese leader’s fourth meeting with Trump this year could send a signal back in Beijing.
-
-## The Tough Prospects for World Peace in 2027
-Conditions aren’t promising, but progress is still possible.
-
-## The Pipeline Threatening Bosnia
-Once intended to curb Russian influence, the Southern Interconnection is now, with Trump’s help, sowing further division in the Balkans.
 
 ## India Redraws Its Energy Map Beyond Hormuz
 India widened its crude oil sourcing to 41 countries in 2026, particularly increasing purchases from Latin America and Africa.
@@ -234,29 +261,29 @@ Statesmen's Forum: The Right Honourable Theresa May, MP, Home Secretary, United 
 ## Strategic Opportunities in the Indo-Asia-Pacific with Admiral Harry B. Harris
 Strategic Opportunities in the Indo-Asia-Pacific with Admiral Harry B. Harris Listing Summary Please join us for a discussion with Admiral Harry B. Harris, Commander, U.S. Pacific Command, on the Strategic Opportunities in the Indo-Asia-Pacific. Drupal Admin Tue, 01/26/2016 - 11:20 Featured Image Im
 
-## EU announces record $2bn fine against TikTok for ‘addictive design’
-European Union says the 'landmark decision' sends a 'very, very strong signal to all online platforms'.
+## ‘We want life’: Tunisians rally against Saied on uprising anniversary
+Protesters denounce political repression, rising living costs and deteriorating public services.
 
-## Indigenous leader Chief Raoni laid to rest in the Amazon forest
-Brazilian Indigenous leader Chief Raoni has been laid to rest in his ancestral village in the Amazon rainforest.
+## Qatar grant aims to ease Gaza’s fuel crisis
+Doha will fund 2.7 million litres of fuel for Gaza, which faces severe energy shortages impacting medical care.
 
-## A Model Predator
-Fault Lines investigates Jeffrey Epstein's links to the modelling industry and its role in his trafficking network.
+## Why did Donald Trump veto the Epstein files transparency bill?
+Donald Trump has vetoed a bill that would have forced his administration to release more Jeffrey Epstein files.
 
-## CAS throws out Morocco’s appeal over Senegal AFCON title decision
-Morocco fails in bid to challenge CAS arbitrator's impartiality in dispute over Senegal's reinstated 2025 AFCON title.
+## Dozens of Kataib Hezbollah fighters leave Iraq stronghold
+Iraq’s prime minister ordered disbandment of Iran-aligned brigades as government tries to centralise control.
 
-## Russian strikes kill 8 in Ukraine as EU responds with new sanctions
-Russian forces target Kharkiv and Zaporizhia regions, killing one child and injuring two others, authorities say.
+## Strike on UN peacekeepers: Why are Israeli troops in Syria?
+An Israeli strike that killed four Nepalese UN peacekeepers in Syria is raising questions.
 
-## ‘Streets on fire’: Political violence grips Israel for another night
-Critics claim Israel's history of racial policies fuels the ongoing protests and tensions within its society.
+## ICC issues arrest warrants for two Venezuelan officials over alleged crimes
+Officials are accused of torture and sexual violence against former President Nicolas Maduro’s political opponents.
 
-## Why have Belgian police raided property linked to DRC President Tshisekedi?
-A group of NGOs has filed a complaint in Brussels over alleged misappropriation ‌of ⁠mining revenues and resources.
+## Nigeria suffers nationwide blackout after grid collapses twice in 24 hours
+Ageing infrastructure and under investment are causing recurring blackouts in Nigeria's power grid, experts say.
 
-## My Brother, the Stasi and I: A Family’s Story of Betrayal and Surveillance
-A Cold War survivor confronts former East German Stasi officers to uncover why his brother became an informant.
+## Landslide in Peru’s Andean region kills at least 13
+Heavy rain linked to El Nino triggers deadly landslide in Peru, with four people missing and 194 displaced.
 
 ## India EU FTA opens 99.5% of Indian exports to preferential access; experts flag implementation challenges
 While the trade pact promises wider access to European markets, experts say customs procedures, rules of origin and documentation requirements will determine how effectively Indian businesses can utilise the concessions.
