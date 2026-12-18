@@ -1,70 +1,79 @@
 # AION Intelligence
 
-## The twin trials dragging down a political dynasty
-Philippine vice-president Sara Duterte has been barred from office while her father faces charges of crimes against humanity
+## Germany is emerging from a multiyear slump, says Bundesbank
+Europe’s largest economy set to grow by 1% for four years in a row, according to new forecast
 
-## Italy’s stance on climate reforms may risk EU budget talks, Sweden warns
-Also in this newsletter: Europe’s steel industry wants Brussels to ‘show backbone’
+## Power 105.1 gets Yassified
+Billionaire Breakfast Club
 
-## FirstFT: Trump’s allies turn on each other
-Also in today’s newsletter: Burnham’s House of Lords plan and tech rally
+## US tech stocks edge lower after one-day surge
+Markets extend uncertain run as investors grapple with outlook for AI
 
-## Are you buying BP?
-‘I don’t like the supermajor label,’ BP boss Meg O’Neill says in her first sit-down interview since taking charge
+## 2026 was the most dangerous year for global shipping in decades
+More than 500 ships struck amid conflicts from the Gulf to the Black Sea
 
-## Andy Burnham joins the ‘shoot-for-the-stars’ club
-The challenge, for companies and governments alike, is to tread the thin line between bullishness and credibility
+## JD Vance calls time on the ‘era of globalism’
+But the US vice-president left some important questions unanswered in his speech ahead of the G20
 
-## France set to adopt budget after Lecornu proposes more generous pensions
-Premier’s minority government expected to survive a confidence vote in the National Assembly
+## What’s in Burnham’s 10-year plan?
+Is it really curtains for the House of Lords?
 
-## The fragmenting world order
-Global institutions are coming apart in the G2 age
+## UK government drops clean energy target
+Pledge for 95% of electricity in Britain to come from low-carbon sources by 2030 was introduced by Ed Miliband
 
-## Why the world should hope for a ‘Goldilocks’ AI scare
-There is an ideological contest over the technology that threatens to hobble international co-operation
+## German states to explore legal grounds for banning AfD
+Bundesrat seeks to determine whether bid to ban far-right party would stand a chance of succeeding under Germany’s 1949 constitution
 
-## Burnham’s £20bn carbon capture U-turn triggers regional funding row
-It’s the third major reversal of UK government support for the technology in 15 years
+## FT People of the Year: Dario and Daniela Amodei
+Following the biggest IPO in history, Anthropic’s co-founder siblings are defining the trajectory of AI
 
-## Trump-linked firm sets up vehicle to invest in Bezos AI venture
-Dominari-backed entity acquires $14mn interest in start-up working with US government on industrial and defence technology
+## Wealth managers fail to beat ‘simple portfolio’ despite high fees
+Private client investors would have fared better by putting their money into a basket of 70 per cent global equities and 30 per cent cash, research finds
 
-## ‘When something goes wrong, who gets a call?’: Meg O’Neill vows to shake up BP
-Overly complex management structures and bad investments have held back UK oil major, says group chief
+## Kering boss de Meo turns on Gucci staff in blistering town hall
+De Meo blamed Gucci’s woes on its ‘depressed’ employees failing to take a constructive approach to its turnaround
 
-## Poundland’s fortunes are finally looking up
-The UK discount retailer steps back from the brink thanks to new owners and a return to its super-cheap deals
+## Publishing boss Joanna Prior: books are ‘ridiculously resilient’
+The Pan Macmillan chief executive on how the industry can cope in the age of AI, the fallout from celebrity scandals — and her pick of the year’s bestsellers
 
-## UK paid Spanish group £200mn sweetener to rescue Titanic shipbuilder
-Revelation over Harland & Wolff deal will pose questions for ministers who approved changes to Royal Navy contract at end of 2024
+## What the G20 actually had to say about climate and clean energy
+World leaders staged a renewable power bragging contest at this week’s summit
 
-## US cyber insurance claims hit record after surge in AI-powered attacks
-Insurers are struggling to cope with a deluge of claims from US companies as cybercriminals run riot
+## Can mavericks rescue the high street with housing?
+Across the UK, entrepreneurs on a mission to save their thoroughfares are converting forlorn, boarded-up buildings into homes — aiming to restore not just town centres, but community pride
 
-## Sensex today | Stock Market Live Updates: Sensex, Nifty recover early losses; BSE up 7.69%
-Sensex, Nifty, Share Prices Live: The Sensex and Nifty were trading higher at 12.45 pm on Friday, after both fell in early trade. Banking and pharmaceutical stocks led the recovery.
+## EU targets Hollywood in crackdown on British loophole
+Brussels is considering forcing streaming companies to show more European content
 
-## Ladakh start-up policy proposes funding, procurement push to boost Himalayan cold desert businesses
-Govt proposes exemptions from turnover requirements, prior experience criteria and earnest money deposit or bid security for eligible DPIIT-recognised Ladakh-based start-ups
+## Airport slot rules may be relaxed for new airlines
+New airlines may be given up to 5% of take-off and landing slots at airports, a government document shows
 
-## Carlsberg IPO Day 2 Live Updates: IPO sees full subscription
-Carlsberg IPO Day 2 live updates: Check GMP, issue details & subscription status
+## Govt halts applications for PM Surya Ghar
+As total active applications have reached 1 crore target of the scheme, the Ministry has stopped taking new applications.
 
-## Venu Srinivasan undertakes not to disturb disputed assets; Madras HC posts family partition suit hearing to January 7
-The Madras High Court noted Venu Srinivasan’s undertaking that assets in his daughter’s partition suit won’t be disturbed, and any interim transfers will be considered by the court in its decision
+## Canada has agreed to invest $250 billion in India over 15 years: Piyush Goyal
 
-## Sensex, Nifty recover early losses; BSE up 7.69%
-The Sensex was at 83,753.23, up 166.68 points or 0.20% from its previous close of 83,586.55; Nifty was at 25,743.55, up 83.30 points or 0.32% from 25,660.25
 
-## Netflix secures FIFA World Cup 2030 and 2034 rights in nearly $4 billion deal
-All 104 matches across the two editions will be available in English and Spanish to subscribers across every Netflix subscription tier in the United States and Puerto Rico
+## Govt plans to raise foreign investment cap in SBI, 11 PSBs to 49%; mandate woman directors
+The draft bill aims to boost global capital access, board efficiency and gender inclusivity across the public banking sector.
 
-## Madras HC issues notices to TN Govt, Centre on TRB Rajaa’s plea challenging the Parandur airport plan
-The petition questions the project’s abandonment without a formal Government Order and seeks its continuation, subject to necessary modifications
+## India launches first international commercial flight powered by SAF
+The initiative marks an important transition from demonstration flights to the commercial deployment of domestically produced SAF in international aviation
 
-## BSE brings options trading fees in line with bigger rival NSE
-BSE will charge 3,550 rupees per 10 million rupees of premium turnover on Sensex and Bankex options across all expiries, compared with 3,250 rupees currently
+## IRDAI slaps ₹1 crore fine on India First Life Insurance
+The penalty was imposed for deviating from conditions of approved File & Use procedures
+
+## India, UK working to put Scotch duty dispute to rest
+Since the FTA cannot be amended, a corrigendum correcting the tariff classification issue is being considered to address the matter, say sources
+
+## Power Minister inaugurates India’s largest single-site govt-owned data centre
+The data centre, located in Manesar (Gurgaon) is also amongst the largest data centres whether private or government owned in this region, Power Ministry said
+
+## Net direct tax collections rise 12.16% to Rs 19.07 lakh crore in FY27 so far
+
+
+## 'India can become a reliable global supplier of sustainable aviation fuel': Hardeep Puri
+
 
 ## Rupee rebounds to 92.15 against dollar on trade optimism, foreign inflows
 The rupee gained 12 paise to 92.15 against the US dollar in early Friday trading, recouping Thursday’s losses as traders anticipated stronger trade flows and renewed foreign-fund inflows. Its advance was capped by dollar strength, even as Brent crude slipped to $89.53 a barrel. An adviser expected r
@@ -84,59 +93,44 @@ On December 16, India’s banks faced a Rs 2.5 lakh crore deficit, biggest since
 ## 'SpiceJet to get back Dubai rights only if it operates without hiccups:’ Naidu
 
 
-## Kwality Wall’s to buy 64% stake in Go Zero for Rs 430 crore
-Kwality Wall’s will acquire 63.7% of Go Zero for nearly Rs 430 crore, valuing the startup at Rs 600 crore before fresh capital. Founded in 2022, the four-year-old company sells no-added-sugar, lower-calorie ice cream and will remain independently managed. Turnover reached Rs 103.3 crore in FY26, wit
+## ‘India’s comparative advantage would remain intact’: Piyush Goyal on 17% US tariff in trade deal
+In November, the office of the US Trade Representative's office proposed a 25% tariff on Indian goods, which it said would fall to 17% with a trade deal.
 
-## EU wines & spirits may cost 7-10% less, desi makers wary
-Tariff cuts may lower Indian retail prices for European wine and spirits by 7–10%, though the benefits will vary: wine duties will drop from 150% to 75% before reaching 20–30%, while spirits tariffs will move toward 40%, with no relief for budget wines. Businesses anticipate sharper competition. Ind
+## Supreme Court allows state cricket body members to continue beyond tenure under Lodha reforms
+The Supreme Court allowed state cricket association members whose tenures are ending under Lodha reforms to continue until it decides on the new sports law
 
-## NCP(SP) demands unconditional apology from Rahul Gandhi over remarks against Sharad Pawar
-NCP(SP) demands unconditional apology from Rahul Gandhi over remarks against Sharad Pawar
+## Congress to raise Chhattisgarh tribal unrest, electoral process and inflation in Winter Session
+Lok Sabha deputy leader Gaurav Gogoi said Congress would raise tribal anger after the Chhattisgarh violence, alleged electoral irregularities and rising food prices.
 
-## ‘Need to listen to others in a democracy’: Akhilesh Yadav amid Rahul Gandhi's ‘traitor' jibes at allies
-“In a democracy, we need to make friends. In a democracy, we need to listen to others,” he said.
+## 21 arrested over vandalism at Chhattisgarh Assembly during tribal protest, sent to judicial custody
+Police said the accused were identified through CCTV footage and technical evidence. They allegedly assaulted security personnel and damaged Assembly property.
 
-## Six days in jail despite SC bail, Bihar judge to pay ₹1 lakh, undergo training
-The bench also directed that the matter be placed before the chief justice of the Patna High Court for consideration of further action against the officer
+## PM Modi congratulates Israel’s Eisenkot on election win, vows to deepen ties
+PM Modi congratulated Eisenkot on his election as the PM of Israel and wished him success in his new responsibilities, according to the PMO.
 
-## World Hindu Congress begins in Mumbai, RSS chief Mohan Bhagwat, Amit Shah among top attendees
-Maharashtra CM Devendra Fadnavis, Assam CM Himanta Biswa Sarma, Madhya Pradesh CM Mohan Yadav and Bihar C Samrat Choudhary will also attend the event in Mumbai
+## Home minister Amit Shah meets Sharad Pawar at NCP(SP) chief's Mumbai residence
+Shah's visit to Pawar's residence comes amid speculation the NCP (SP) could join the Bharatiya Janata Party-led National Democratic Alliance coalition soon.
 
-## Tamil Nadu MLA Tharahai Cuthbert's new SUV involved in road accident day after keys handed over by CM Vijay
-The accident reportedly took place near Kedilam flyover close to Ulundurpet while the MLA was travelling from Chennai to her hometown.
+## Omar Abdullah alleges BJP plot to destabilise J&K govt, gets 'will take us 5 mins' retort
+Abdullah on Thursday said that any attempt by the BJP to destabilise his government would fail.
 
-## Bilkis Bano case: SC dismisses convict Chandana's review petition against conviction
-Bilkis Bano case: SC dismisses convict Chandana's review petition against conviction
+## ‘Entitled to passport with only mother’s name’: Saurav Das tells HC amid look out circular; court seeks police response
+Das said this in a rejoinder filed in response to the Regional Passport Office, Chennai, which had flagged inconsistencies in the CJP member's family records.
 
-## Additional solicitor general KM Nataraj recommended for Supreme Court, in line to become CJI in 2033
-Nataraj would also enter the succession line for Chief Justice of India, with a possible tenure beginning in November 2033.
+## Hong Kong luxury home rents rise 9% in third quarter, the second-fastest globally
+Hong Kong’s luxury home rents rose 9 per cent in the third quarter from a year earlier, the second-fastest increase among 15 major global cities, as an influx of professionals and a shortage of larger homes supported demand. Sydney led the ranking, with rents up 10.1 per cent annually, while Hong Ko
 
-## Four arrested over tribal leader Mahipal Singh Maravi's murder in Madhya Pradesh's Panna
-Tensions escalated on Thursday after his close associate, Nandi Adivasi (50), died during an agitation outside Saleha police station.
+## AIIB plans record US$15 billion borrowing in 2027 as demand for loans grows
+The Asian Infrastructure Investment Bank (AIIB) plans to raise about US$15 billion in 2027, up from a record US$11 billion this year, as demand for its loans grows. The increase comes as the Beijing-based multilateral lender expands its crisis-response lending and multicurrency issuance against a ba
 
-## Foul play: The best crime novels of 2026
+## BYD takes Jaguar Land Rover to British court, seeks to defend right to sell Ti7 SUV
+BYD has taken Jaguar Land Rover (JLR) to a British court over an intellectual property dispute that led to a sales ban on the Chinese carmaker’s premium new energy vehicle in Europe. The Shenzhen-based carmaker filed a case in the Patents Court, part of the United Kingdom’s High Court, as it sought 
 
+## Back to bidding: major Hong Kong developers eye Sha Tin plot as home market steadies
+Major Hong Kong developers CK Asset Holdings and Sun Hung Kai Properties have submitted bids for a residential site in Shek Mun, Sha Tin, amid improving sentiment in the housing market that analysts say encourages builders to compete for land in established districts. CK Asset, Sun Hung Kai Properti
 
-## 25 arrested for protest against Eisenkot’s government in Israel amid anti-Arab clashes
-
-
-## Kerala High Court allows 22-year-old blind student to use desktop for CS exam
-
-
-## US chipmaker Qualcomm announces global job cuts: Report
-
-
-## RSS chief says ‘Hindus don’t need to be apologetic’; Assam CM says Hindu percentage has fallen since 1947
-
-
-## Seema Pahwa says feminism reduced to ‘smoking, drinking’ today: ‘Can you manage without men?’
-
-
-## Mehul Choksi declared fugitive economic offender in Rs 13,000 crore PNB fraud case
-
-
-## NCP (SP) flashes Sharad Pawar’s ‘past sacrifices’ card as Congress moves to snap ties
-
+## From bullish bets to brutal losses: 5 figures that caught investors’ eyes
+From expectations of a Hang Seng Index rally to record-low Chinese government bond yields and a sharp sell-off in Nvidia shares, financial markets delivered mixed signals as the year headed towards a close. Here are five figures that caught investors’ attention this week. Hang Seng Index’s upper tar
 
 ## Hong Kong banking body, clearing agency briefly suspend websites amid cybersecurity worries
 Hong Kong’s interbank clearing agency and the banking industry body on Friday temporarily suspended their public websites to upgrade cybersecurity, according to separate statements from the two organisations. “The Hong Kong Association of Banks (HKAB) has detected unusual activity on its website. Th
@@ -147,20 +141,11 @@ Shanghai’s new party chief has visited semiconductor foundry Hua Hong less tha
 ## Hong Kong fund assets fall 2.3% despite US$4.7 billion in net inflows
 Hong Kong saw more locally domiciled funds and capital inflows in the third quarter, but combined assets under management (AUM) fell as rising bond yields and mixed equity market performance weighed on valuations, according to Securities and Futures Commission (SFC) data. The number of Hong Kong-dom
 
-## Nomura out to capitalise on Hong Kong IPO rebound by hiring PNB Paribas’ Parekh: sources
-Nomura Holdings has hired a senior investment banker to lead its equity capital markets (ECM) business in Asia, as Japan’s largest brokerage moves to rebuild its Hong Kong team to capture a rebound in initial public offerings, sources said. Mrinal Parekh, formerly a managing director and head of Asi
+## Brazil Resists Trump at the G-20
+The country was the only member that refused to sign the summit declaration.
 
-## Chinese chipmaker Rayson soars 52% in Hong Kong debut after raising US$129 million
-Chinese independent embedded memory maker Rayson Hi-Tech surged as much as 52 per cent in its Hong Kong debut on Friday after raising HK$1.01 billion (US$129 million) in its initial public offering. The shares opened at HK$279.80, 28 per cent above their offer price of HK$218, before climbing as hig
-
-## China, Poland central banks lead gold purchases as some nations offload reserves
-Emerging markets have remained net buyers of gold this year, with China the second-largest purchaser after Poland, providing support for the precious metal amid US monetary policy tightening. China added a cumulative 103 tonnes (3.63 million ounces) of gold between January and September, lifting its
-
-## C919 jet supplier Zhejiang Xizi paves way for IPO amid China aviation boom
-Zhejiang Xizi Aviation Industry, a supplier for China’s single-aisle C919 passenger jet, has completed the preparatory work for an initial public offering, as Beijing strives to stabilise the stock market to support the nation’s strategic industries. The company has now concluded the tutoring by its
-
-## Bessent renews push to cut US pharmaceutical reliance on China despite industry pushback
-Localising the United States’ pharmaceutical supply chain will be a challenge despite renewed calls to bring production home from US Treasury Secretary Scott Bessent, according to analysts, as Washington faces industry backlash over a proposal to deepen scrutiny of cross-border drug deals. Global dr
+## All Ukraine Wants for Christmas Is Weapons
+But Kyiv is still waiting on U.S. decisions on multiple requests, according to Ukraine’s representative in Washington.
 
 ## China Is Writing the AI Rulebook
 Pax Silica’s lack of attention to governance is short-sighted.
@@ -180,11 +165,11 @@ The new prime minister’s policies could depend on public pressure.
 ## Congressional Leaders Should Make the Moral Case Against the Iran War
 The debate over U.S. foreign policy is about more than affordability.
 
-## Ukraine’s Resilience Has Its Limits
-What 10 days reporting from front-line Ukraine taught me about where the war is going.
+## How China Could Take Control of the Memory Industry
+It would amount to a total rewrite of Asia-Pacific economies, which are increasingly reliant on those same chips.
 
-## Violence Mars Nigeria’s Upcoming Elections
-From an alleged assassination attempt to rising civilian deaths, insecurity looms over the vote.
+## When Chinese Workers Receive Liquor as Pay
+Wage arrears are a significant problem in China. Some workers are receiving back pay in goods, not cash.
 
 ## Sara Duterte Impeached, Barred From Running in the Philippines’ 2028 Election
 The verdict eliminates the early top contender for the 2028 presidential race.
@@ -204,11 +189,8 @@ Lao PDR’s transformation from a landlocked to a land-linked economy has opened
 ## Carl Minzner on China’s Demographic Decline – and How Authoritarian Politics Could Make Things Worse
 “Things that the party does as it goes down this more hardline direction could worsen the demographic issues.”
 
-## The EU Activates ‘Crypto Anti-Circumvention Tool’ for Kyrgyzstan
-Kyrgyzstan is the first target of EU measures aimed at crypto operators, as sanctions affect banks in four Central Asian states.
-
-## Why Sri Lanka Finally Acted on Foreign Terrorist Fighters
-It has enacted the Prevention of Foreign Terrorist Fighters Act to avoid being included in the Financial Action Task Force’s gray list.
+## North Korea’s Emerging Drone-Enabled Way of War
+What lessons has North Korea learned from the Russo-Ukrainian War, and how will these lessons drive North Korea’s military innovation? Since North Korea strengthened its military cooperation with Russia and dispatched its four special operations brigades to Russia two years ago, North Korea has been
 
 ## Outcomes from the G20 Summit
 The Group of 20 (G20) met in Miami for its annual summit on Dec. 14 and 15. With most of the countries sending their heads of state, the event offered President Donald Trump an opportunity to show off two of his properties and promote U.S. priorities: “limiting regulatory burdens,” securing “energy 
@@ -230,9 +212,6 @@ Realism is one of the richest intellectual traditions in international affairs, 
 
 ## Stretched Thin: Iran, Readiness, and the First Island Chain
 In October 2025, Noel Williams wrote “Two Dangerous Assumptions in U.S. Defense Planning and How to Fix Them,” where he argued that U.S. military planners have not tested whether they could actually move, sustain, and reinforce large forces in the first island chain during a war with China.Image: Cp
-
-## Under Prabowo, Indonesia’s Foreign Policy is Failing
-Mohammad Hatta, Indonesia’s first vice president, described his country’s foreign policy during the Cold War as “rowing between two reefs.” Successive leaders, including President Prabowo Subianto, have repeated Hatta’s guiding mantra of a “free and active” (bebas aktif) Indonesia as the country nav
 
 ## The Bio-Pharma Industry and Society
 The Bio-Pharma Industry and Society Listing Summary Please join the CSIS Global Health Policy Center on March 17, from 10:00am – 11:30am, for an exploration of how private bio-pharmaceutical firms can better support the critically important societal goals of improved affordability, access, quality, 
@@ -258,29 +237,29 @@ Statesmen's Forum: The Right Honourable Theresa May, MP, Home Secretary, United 
 ## Strategic Opportunities in the Indo-Asia-Pacific with Admiral Harry B. Harris
 Strategic Opportunities in the Indo-Asia-Pacific with Admiral Harry B. Harris Listing Summary Please join us for a discussion with Admiral Harry B. Harris, Commander, U.S. Pacific Command, on the Strategic Opportunities in the Indo-Asia-Pacific. Drupal Admin Tue, 01/26/2016 - 11:20 Featured Image Im
 
-## Death toll from India coal mine explosion rises to 42
-Carbon monoxide levels in parts of the mine have exceeded 40 times the permissible limit.
+## Garbage piles up in Beirut amid Hezbollah protests
+Political tensions between Hezbollah and the Lebanese government have triggered a garbage crisis in Beirut.
 
-## Former Kosovo PM released after supporters violently confront police
-Former Kosovo prime minister Ramush Haradinaj has been released after he slapped a ruling party lawmaker in the face.
+## IPL vs PSL: The battle for cricket’s biggest stars
+The Pakistan Super League is attracting major international cricket stars with lucrative deals.
 
-## Everton crush Fleetwood Town’s League Cup dream to reach semifinals
-Everton will face Man City in the last four as they seek to end a trophy drought stretching back more than 30 years.
+## Baby’s death in Gaza highlights Israel’s restrictions on essential supplies
+One-month-old Rajaa Abu Hatab is the third Palestinian child to die from extreme cold in Gaza this winter.
 
-## FIFA confirms Netflix wins US broadcasting rights for 2030, 2034 World Cups
-Netflix wins US rights for the next two editions of the men's World Cup after a bidding war with broadcaster Fox.
+## Israel strike on peacekeepers in Syria: What the investigation shows so far
+Syria has pushed back on claims that the strike was a 'mistake', pointing to hundreds of recent Israeli incursions.
 
-## JD Vance is wrong about the NHS
-The UK’s struggling healthcare system still has much to teach the US.
+## Why Iran is demanding compensation from five Arab countries over Iran war
+Tehran has also warned it will act against any country supporting the US naval blockade of its ports.
 
-## Beyond the journey: Why migrants matter for MENA’s development
-On International Migrants Day, we must recognise migrants’ contributions to development.
+## Israeli forces fire stun grenades at Al Jazeera crew
+Israeli forces fire stun grenades at Al Jazeera crew
 
-## Can AI Break the Locks Protecting Your Data?
-AI labs say they've found weaknesses in some of the cryptography that protects the internet.
+## Pochettino seeks ‘whole package’ in January to save Man Utd from relegation
+United face the realistic prospect of slipping to the bottom of the league when they travel to Arsenal on Sunday.
 
-## How much can a stadium change in 50 years?
-Khalifa International Stadium, Qatar’s first international sports venue, began with 20,000-seats in the 70s.
+## Putin defends war. Days later, Ukraine hits his prized Crimea bridge
+Meanwhile, Russian troops appear to be failing to gain territory and losing forward positions.
 
 ## India Inc in 2026: Changes that matter to the CFOs
 India’s economy expanded in 2026, even as compliance costs and regulatory shifts weighed on CFO priorities. Tax rules, GST amendments and MAT changes pushed companies to refresh systems, processes and reporting. Finance leaders also assessed AI, business risks, uncertain demand, borrowing costs and 
@@ -290,6 +269,9 @@ While the trade pact promises wider access to European markets, experts say cust
 
 ## FM calls for consolidation of Indian accounting firms to build global rivals, pitches ‘Certified in India’ trust mark
 Nirmala Sitharaman says India's growing economic stature should be reflected in the global standing of its accounting and financial services firms; identifies AI assurance and sustainability disclosures as emerging opportunities for chartered accountants.
+
+## 74% of Indian tax leaders prioritise GenAI and technology, but readiness remains a challenge: Report
+According to the recent EY report, insufficient AI-ready data, lack of skilled talent and concerns around accuracy, security and privacy remain key barriers to scaling AI adoption.
 
 ## Truecaller CFO Odd Bolin to step down; Andreas Frid named interim CFO
 Andreas Frid, current deputy CFO and Head of Investor Relations and Communication, will take over as interim CFO effective February 19, 2027. Bolin will remain with the company until at least the end of April 2027.
@@ -303,8 +285,8 @@ Court rules that missing timelines under customs manuals and circulars does not 
 ## India Canada CEPA to eliminate tariffs on 97.77% of Canadian tariff lines; experts see MSME, services gains
 Canada to offer preferential access covering 99.64% of trade value, opening opportunities for Indian exporters across textiles, gems and jewellery, leather and footwear; experts say pact could help diversify North American market presence amid US tariff uncertainties.
 
-## Exclusive: Andersen Group appoints tax veteran Sandeepp Jhunjhunwala to lead new India practice
-The NYSE listed professional services group is setting up a dedicated tax firm in Bangalore, with Jhunjhunwala tasked with building the practice and serving domestic and multinational clients.
+## RBI Board approves review of KYC norms, unclaimed deposits and customer service rules
+The Reserve Bank of India's (RBI) Central Board on Friday approved the selection of Know Your Customer (KYC) and Anti-Money Laundering (AML) norms, unclaimed deposits and customer service regulations for an independent external review.
 
 ## India-EU FTA signed: Why is 'mother of all trade deals' important for India? 25 FAQs answered
 India-EU FTA: The landmark free trade agreement was signed by Commerce Minister Piyush Goyal and EU Trade Commissioner Maros Sefcovic. How does the free trade agreement with the EU benefit India? Which sectors stand to gain and what does it mean for Indian professionals, farmers and fishermen? Below
@@ -323,7 +305,4 @@ The company had on August 12 announced the execution of a share subscription agr
 
 ## RBI may hold rates until April 2027 as inflation pressures begin to ease: SBI Research
 The Reserve Bank of India (RBI) is unlikely to change interest rates until April 2027 as retail inflation is expected to ease over the coming months and price pressures have become less widespread, according to a report by SBI Research.
-
-## RBI allows banks to settle FCNR(B) claims before one-year lock-in in case of depositor's death
-The Reserve Bank of India has clarified that banks can settle claims on FCNR(B) deposits if the depositor dies before completing the one-year lock-in period under its swap facility, while retaining the corresponding swap transaction with the central bank.
 
