@@ -1,49 +1,37 @@
 # AION Intelligence
 
-## Ukraine’s ambassador to UK resigns from high-profile post
-Surprising move renews focus on relationship between President Volodymyr Zelenskyy and former wartime commander
+## Luigi Mangione sentenced to 35 years over killing of UnitedHealthcare chief
+Murder of Brian Thompson has become a flashpoint for public anger over the US healthcare system
 
-## Robinhood users trading with Grok AI can opt out of human controls
-Retail-focused brokerages are competing to make AI available to traders
+## US soldier who bet on Maduro capture convicted in Polymarket trading case
+Special forces operative made more than $400,000 from prediction market trades on Venezuela raid
 
-## Burnham defends plan to scrap House of Lords
-UK prime minister also faces growing criticism from within Labour Party over the proposal
-
-## Burnham’s backward-looking plan for Britain
-Prime minister offers big-state nostalgia when the UK urgently needs growth
-
-## It is back to basics for investors
-2026 shows debt matters, sober corporate governance matters, voters matter and exuberance has its limits
-
-## US stocks extend gains after one-day surge
-Wall Street reverses early losses to add to Thursday’s big rally
-
-## Santa pause
-The final rate meetings of 2026 are over and delivered a Christmas gift for UK borrowers
+## Cambridge university chancellor investigated over sexual misconduct allegations
+Lord Chris Smith has been under investigation about an incident at Pembroke College in 2018
 
 ## Perella Weinberg shares plunge as rainmakers set to depart for rival
 Wall Street boutique struggles to retain talent after collapse of merger talks with Piper Sandler this year
 
-## Germany’s MTU considers counter-offer for UK aerospace group Melrose
-Group approaches FTSE 100 company as it threatens to gatecrash £8.8bn takeover by Bain and Advent
+## France adopts pre-election budget, warding off market backlash
+Prime minister’s minority government survives confidence votes in the National Assembly after agreeing to more generous state pensions
 
-## Lenders’ festive truce spares Optimum a bankruptcy brawl
-Collective action gives everyone some downside protection
+## US stocks extend gains after one-day surge
+Wall Street reverses early losses to add to Thursday’s big rally
 
-## 2026 was the most dangerous year for global shipping in decades
-More than 500 ships struck amid conflicts from the Gulf to the Black Sea
+## How the cyber hackers stole Australian Christmas
+Farmers dump produce and shoppers face gaps on shelves as supermarket Woolworths grapples with IT chaos
 
-## Freshfields partners quit after leaked comments about Middle East
-Partners in Abu Dhabi to leave after missing out on work following senior colleague’s unflattering remarks about region
+## Kevin Warsh’s battle against inflation spells ‘tough love’ for Wall Street
+Fed chair has demonstrated he is prepared to fight inflation even if it rankles Wall Street and Donald Trump
 
-## FT People of the Year: Dario and Daniela Amodei
-Following the biggest IPO in history, Anthropic’s co-founder siblings are defining the trajectory of AI
+## Citi duped by staff to take on client owned by sanctioned bank, US alleges
+Czech steelmaker secretly owned by Russian state-run bank VEB approved as a borrower despite compliance warnings
 
-## Wealth managers fail to beat ‘simple portfolio’ despite high fees
-Private client investors would have fared better by putting their money into a basket of 70 per cent global equities and 30 per cent cash, research finds
+## Robinhood users trading with Grok AI can opt out of human controls
+Retail-focused brokerages are competing to make AI available to traders
 
-## Kering boss de Meo turns on Gucci staff in blistering town hall
-De Meo blamed Gucci’s woes on its ‘depressed’ employees failing to take a constructive approach to its turnaround
+## South East Water put up for sale after fundraising fails
+Troubled utility has been hit by a series of costly supply failures in recent years
 
 ## Crop insurance pilot launched in 4 states, claims to be paid on losses of each policy holder-farmer
 Scheme rolled out in 10 districts of Uttar Pradesh, Madhya Pradesh, Maharashtra and Rajasthan
@@ -69,29 +57,32 @@ The draft bill aims to boost global capital access, board efficiency and gender 
 ## Malhotra calls for ‘firm and forceful response’ as inflation broadens
 The RBI Governor said consumer price inflation has risen faster than anticipated and is expected to hover around 6 per cent for a prolonged period
 
-## What India sold, what India bought: Decoding country's global trade in 2026
+## India gets $250 billion FDI commitment from Canada: Piyush Goyal
+India secured a Canadian pledge to invest $250 billion over 15 years under a proposed free trade agreement. The pact could cover services, minerals and technology, while protecting sensitive farm and dairy products. Infrastructure, nuclear power, clean energy and manufacturing are possible investmen
 
+## Future rate action to be data driven: MPC
+The December meeting showed agreement on raising rates, but not on how far to tighten. Five of six members backed a 50-basis-point increase; Nagesh Kumar preferred 25 basis points. Five favored calibrated tightening, while Ram Singh wanted a neutral stance. Citing inflation above the six per cent li
 
-## Net direct tax collections rise 12.16% to Rs 19.07 lakh crore in FY27 so far
+## PSB foreign investment ceiling may rise to 49%
+As India looks toward its 2047 developed-economy goal, the government is considering a higher foreign ownership ceiling in public banks—up to 49%, from 20%. The proposed bill aims to bring in international investment while retaining government control. It is listed for Parliament’s winter session, s
 
+## Not just mutual funds: Regulator widens risk disclaimer
+Starting April 8, 2027, SEBI will extend its common advertising code’s market-risk warnings from mutual funds to securities. Announced Friday, the rules will cover brokers, depository participants, advisers, analysts, bond platforms, portfolio managers and mutual funds, requiring suitable disclaimer
 
-## 'India can become a reliable global supplier of sustainable aviation fuel': Hardeep Puri
+## Govt to call Meta over WA bar on rival AI assistants
+India’s minister says the government will call Meta over its limits on competing AI assistants on WhatsApp. The dispute has sharpened since Meta introduced Muse, an agent on the app for shopping, bookings and refunds that works with Zomato, Swiggy and MakeMyTrip and includes UPI payments. Rivals suc
 
+## Mercedes to cut prices of select imported cars
+Mercedes-Benz India will cut prices on imported cars, citing the stronger rupee and expected benefits from an India-EU agreement. Locally made models will rise by up to 2.5% from January as input and logistics costs increase. Santosh Iyer said lower component duties would offset expenses, not bring 
 
-## Rupee rebounds to 92.15 against dollar on trade optimism, foreign inflows
-The rupee gained 12 paise to 92.15 against the US dollar in early Friday trading, recouping Thursday’s losses as traders anticipated stronger trade flows and renewed foreign-fund inflows. Its advance was capped by dollar strength, even as Brent crude slipped to $89.53 a barrel. An adviser expected r
+## Venu, Sudarshan agree not to transfer TVS & Sons shares
+Venu Srinivasan and Sudarshan Venu undertook not to disturb 118,944 TVS and Sons shares pending court review of Lakshmi Venu’s partition suit. She seeks an injunction barring their transfer, arguing they are joint-family assets. The judge stressed that the undertaking does not concede her claim to o
 
-## Wife deposits Rs 15 lakh alimony after demonetisation, gets tax notice; what ITAT ruled
-In October 2016, a woman divorced her husband and received Rs 15 lakh in cash as part of the divorce settlement. She did not pay income tax on the amount and waited a few months before deciding to deposit the money in her bank account. By the time she went to deposit the cash, the government had alr
+## Government eyes listing of 3 PSUs, rules out fresh OFS
+The government expects to list IIFCL, NLC India Renewables and SECL by March, while launching another Raajmarg InvIT tranche. No fresh sale offers are planned this fiscal; an oil-and-gas merger remains under discussion. SECL’s IPO will sell Coal India shares, and NLC Renewables plans a fresh issue a
 
-## RIL, ONGC Videsh join hands for oil project in Venezuela
-After sanctions and operational challenges slowed development, Reliance has joined OVL and Repsol to advance Venezuela’s Carabobo block, targeting output of 210,000 barrels daily. OVL retains a one-third interest through Ovio PCB BV, while the other two partners hold equal shares. The companies will
-
-## Only 30% exports to face 17% additional US tariff: Comm secretary Rajesh Agrawal
-Commerce secretary Rajesh Agrawal said the US deal would impose tariffs on about 30% of exports. More than half of exports would face no additional duties, while Section 232 tariffs would apply to others. Agrawal said the agreement gave businesses predictability and supported diversified sourcing to
-
-## Banks face worst cash crunch in 21 months
-On December 16, India’s banks faced a Rs 2.5 lakh crore deficit, biggest since March 2025. Advance-tax transfers moved corporate funds into the government’s central account at the Reserve Bank, while withdrawals strained liquidity. Interbank funding costs stood 20 basis points above the 6% policy ra
+## 36-hour India-Mauritius joint operation on the Indian Ocean ends with ₹1,050 crore drug bust
+A joint operation by the Indian Navy and Mauritius National Coast Guard intercepted a vessel carrying 360 kg of suspected crystal meth.
 
 ## Nagaland expects Centre''s response on RIIN by mid-January: Minister Kenye
 Nagaland expects Centre''s response on RIIN by mid-January: Minister Kenye
@@ -114,8 +105,29 @@ Goa police arrested Sandip Chauhan in Gwalior over the December 3 shooting outsi
 ## Delhi traffic police issues advisory for December 19, 20 as BJP national executive meet set to be held at GGSIPU
 Traffic movement will be regulated, restricted, or diverted depending on the prevailing situation to ensure smooth vehicular movement =.
 
-## Canada to invest $250 billion in India over 15 years under trade pact, says Piyush Goyal
-Commerce minister Piyush Goyal said the investment commitment is part of the India-Canada trade agreement, with funds expected to flow into infrastructure and manufacturing.
+## Luigi Mangione sentenced to more than 35 years in prison for killing UnitedHealthcare CEO
+
+
+## Asansol mine blast: Ventilation fan glitch, fear of toxic gas stall rescue ops for 12 crucial hours
+
+
+## Equity regulations: Supreme Court agrees to hear plea questioning UGC panel’s terms of reference
+
+
+## Centre betraying trust of J&K people time and again: Farooq Abdullah after L-G nominations
+
+
+## Goa’s hidden history: 7 places that take you beyond its beaches and colonial heritage
+
+
+## Shah Rukh Khan praises Sachin-Jigar duo’s music in King, picks his favourite song
+
+
+## Cops foil ‘Special 26’ operation, rescue 2 brothers kidnapped for Rs 2.5 crores ransom; 4 held
+
+
+## ‘Shai Hope was a steal’: SRH surprised to land Shimron Hetmyer at base price, says Varun Aaron
+
 
 ## Hong Kong luxury home rents rise 9% in third quarter, the second-fastest globally
 Hong Kong’s luxury home rents rose 9 per cent in the third quarter from a year earlier, the second-fastest increase among 15 major global cities, as an influx of professionals and a shortage of larger homes supported demand. Sydney led the ranking, with rents up 10.1 per cent annually, while Hong Ko
@@ -141,6 +153,21 @@ Shanghai’s new party chief has visited semiconductor foundry Hua Hong less tha
 ## Hong Kong fund assets fall 2.3% despite US$4.7 billion in net inflows
 Hong Kong saw more locally domiciled funds and capital inflows in the third quarter, but combined assets under management (AUM) fell as rising bond yields and mixed equity market performance weighed on valuations, according to Securities and Futures Commission (SFC) data. The number of Hong Kong-dom
 
+## Is Japan Still a Pacifist Nation?
+Tokyo approves a national security and defense strategy that aims to prepare the country for prolonged regional war.
+
+## The Harrowing Story of a Young Man and His Father in Egypt’s Penitentiary System
+Abdelrahman ElGendy wrote a prison memoir and received a National Book Award.
+
+## What Happens If the U.N. Doesn’t Pick a Secretary-General?
+When the clock strikes midnight on Dec. 31, the institution could enter uncharted territory.
+
+## What in the World?
+Test yourself on the week of Dec. 12: Israel launches a commission of inquiry, world leaders attend the G-20 summit, and Taiwan signs an agreement with Japan.
+
+## How Sonia Gandhi Chose India
+In her new memoir, the Italian-born Congress party leader interrogates the politics of belonging.
+
 ## What Is the Future of GOP Foreign Policy?
 The next Republican president will decide.
 
@@ -149,21 +176,6 @@ The country was the only member that refused to sign the summit declaration.
 
 ## All Ukraine Wants for Christmas Is Weapons
 But Kyiv is still waiting on U.S. decisions on multiple requests, according to Ukraine’s representative in Washington.
-
-## China Is Writing the AI Rulebook
-Pax Silica’s lack of attention to governance is short-sighted.
-
-## Will Trump Take Military Action in Cuba?
-“Something will probably happen with Cuba over the not too distant future,” Trump recently said.
-
-## Lutnick’s Blame Game
-The U.S. commerce secretary defends his agency’s decision to delay blacklisting Megaspeed.
-
-## The U.N. Could Soon Be Leaderless
-A former U.N. General Assembly president breaks down the risks of the deadlock.
-
-## Does Israel’s Gadi Eisenkot Really Represent Change?
-The new prime minister’s policies could depend on public pressure.
 
 ## Missile Defense Lessons From the Iran War for the Pacific Theater
 The early warning and missile defense networks of the U.S. and its allies are vulnerable to concerted mass missile attack in the Pacific.
@@ -189,6 +201,9 @@ Instead of displacing the humanities, China’s AI embrace is giving rise to new
 ## China, Iran, Pakistan, and Russia Talk Afghanistan Without Afghanistan
 The Taliban reportedly decided not to participate.
 
+## 2026 Closes with Summits, Ceasefires, and Risks
+Welcome to The Adversarial. Every other week, we’ll provide you with expert analysis on America’s greatest challengers: China, Russia, Iran, North Korea, and jihadists. Read more below.***IranIran and the United States continue to trade low-level attacks in and around the Strait of Hormuz, including
+
 ## North Korea’s Emerging Drone-Enabled Way of War
 What lessons has North Korea learned from the Russo-Ukrainian War, and how will these lessons drive North Korea’s military innovation? Since North Korea strengthened its military cooperation with Russia and dispatched its four special operations brigades to Russia two years ago, North Korea has been
 
@@ -209,9 +224,6 @@ A casual observer may be taken aback by the geopolitical contradictions at play 
 
 ## Realists at Odds: The Greatest Family Feud in International Affairs
 Realism is one of the richest intellectual traditions in international affairs, but its meaning has become increasingly contested. What does it mean to be a realist today? And what, if anything, does realism actually prescribe for American foreign policy? Rebecca Lissner (CFR), Jennifer Kavanaugh (D
-
-## Stretched Thin: Iran, Readiness, and the First Island Chain
-In October 2025, Noel Williams wrote “Two Dangerous Assumptions in U.S. Defense Planning and How to Fix Them,” where he argued that U.S. military planners have not tested whether they could actually move, sustain, and reinforce large forces in the first island chain during a war with China.Image: Cp
 
 ## The Bio-Pharma Industry and Society
 The Bio-Pharma Industry and Society Listing Summary Please join the CSIS Global Health Policy Center on March 17, from 10:00am – 11:30am, for an exploration of how private bio-pharmaceutical firms can better support the critically important societal goals of improved affordability, access, quality, 
@@ -237,29 +249,29 @@ Statesmen's Forum: The Right Honourable Theresa May, MP, Home Secretary, United 
 ## Strategic Opportunities in the Indo-Asia-Pacific with Admiral Harry B. Harris
 Strategic Opportunities in the Indo-Asia-Pacific with Admiral Harry B. Harris Listing Summary Please join us for a discussion with Admiral Harry B. Harris, Commander, U.S. Pacific Command, on the Strategic Opportunities in the Indo-Asia-Pacific. Drupal Admin Tue, 01/26/2016 - 11:20 Featured Image Im
 
-## Mauritius agrees ‘roadmap’ with UK over Chagos islands: PM
-US opposition stalled a deal for UK to return the islands to Mauritius and lease back military base.
+## Cuba’s GDP collapses, US imposes new sanctions: What we know
+The US announced new sanctions targeting financial services, manufacturing and energy sectors in Cuba.
 
-## Protesters rally outside Israeli Embassy in Kathmandu
-Protesters gathered outside Israel’s embassy in Kathmandu after an Israeli artillery strike killed four Nepalese troops.
+## How UNESCO’s intangible heritage list became a political flashpoint
+UNESCO set out to help communities pass down their traditions, but heritage listings routinely cause disputes.
 
-## Q&A: US envoy Tom Barrack discusses Iraq’s disarmament plan with Al Jazeera
-Special envoy to Iraq and Syria says US seeks to 'encourage, assist and usher, not to control' Iraqi government.
+## US government to extend Trump tariff refunds to small importers
+Small importers previously excluded from the government's electronic tariff refund system will now be given access.
 
-## Israeli military to remain in Gaza ‘a very long time’: Eisenkot
-New government to keep troops in the war-torn enclave until objectives, including destruction of Hamas, have been met.
+## China launches new remote sensing satellite
+China launched a new remote sensing satellite which will be used primarily for land surveying and crop yield estimation.
 
-## US farm bill passes Senate, heads to Trump for signature
-Farm bill passage ends years of gridlock, securing agricultural safety nets and new opportunities for US farmers.
+## Luigi Mangione sentenced to more than 35 years after health exec killing
+The case has fuelled a broader debate over public anger towards the US healthcare industry.
 
-## Jerusalem Daily: Gaza baby dies from extreme cold
-A 33-day-old Palestinian baby dies from extreme cold in Gaza.
+## UN approves UNIFIL withdrawal from Lebanon after nearly 50 years
+The UN Security Council has approved a resolution setting out the withdrawal of UNIFIL peacekeepers from Lebanon.
 
-## Belgian forgery investigators seize thousands of artworks
-Investigation focuses on counterfeits of works by Pablo Picasso, Claude Monet and Salvador Dali, among others.
+## ‘We are one’: Hundreds gather in NYC to mourn Chinese immigrant Jacky Liang
+Liang’s family and New York officials, including Mamdani, honoured the chef who died after a subway attack in November.
 
-## Shootout in Glenville: Uncovered
-USA: Cleveland students probe a deadly 1968 shootout, uncover racism and injustice, and become activists for truth.
+## US adds 47 entities to trade blacklist, including Megaspeed subsidiary
+Megaspeed Indonesia flagged for aiding 'users of concern', triggering restrictions on access to advanced US technology.
 
 ## India Inc in 2026: Changes that matter to the CFOs
 India’s economy expanded in 2026, even as compliance costs and regulatory shifts weighed on CFO priorities. Tax rules, GST amendments and MAT changes pushed companies to refresh systems, processes and reporting. Finance leaders also assessed AI, business risks, uncertain demand, borrowing costs and 
