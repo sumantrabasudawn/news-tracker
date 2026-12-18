@@ -1,28 +1,40 @@
 # AION Intelligence
 
-## Germany is emerging from a multiyear slump, says Bundesbank
-Europe’s largest economy set to grow by 1% for four years in a row, according to new forecast
+## Ukraine’s ambassador to UK resigns from high-profile post
+Surprising move renews focus on relationship between President Volodymyr Zelenskyy and former wartime commander
 
-## Power 105.1 gets Yassified
-Billionaire Breakfast Club
+## Robinhood users trading with Grok AI can opt out of human controls
+Retail-focused brokerages are competing to make AI available to traders
 
-## US tech stocks edge lower after one-day surge
-Markets extend uncertain run as investors grapple with outlook for AI
+## Burnham defends plan to scrap House of Lords
+UK prime minister also faces growing criticism from within Labour Party over the proposal
+
+## Burnham’s backward-looking plan for Britain
+Prime minister offers big-state nostalgia when the UK urgently needs growth
+
+## It is back to basics for investors
+2026 shows debt matters, sober corporate governance matters, voters matter and exuberance has its limits
+
+## US stocks extend gains after one-day surge
+Wall Street reverses early losses to add to Thursday’s big rally
+
+## Santa pause
+The final rate meetings of 2026 are over and delivered a Christmas gift for UK borrowers
+
+## Perella Weinberg shares plunge as rainmakers set to depart for rival
+Wall Street boutique struggles to retain talent after collapse of merger talks with Piper Sandler this year
+
+## Germany’s MTU considers counter-offer for UK aerospace group Melrose
+Group approaches FTSE 100 company as it threatens to gatecrash £8.8bn takeover by Bain and Advent
+
+## Lenders’ festive truce spares Optimum a bankruptcy brawl
+Collective action gives everyone some downside protection
 
 ## 2026 was the most dangerous year for global shipping in decades
 More than 500 ships struck amid conflicts from the Gulf to the Black Sea
 
-## JD Vance calls time on the ‘era of globalism’
-But the US vice-president left some important questions unanswered in his speech ahead of the G20
-
-## What’s in Burnham’s 10-year plan?
-Is it really curtains for the House of Lords?
-
-## UK government drops clean energy target
-Pledge for 95% of electricity in Britain to come from low-carbon sources by 2030 was introduced by Ed Miliband
-
-## German states to explore legal grounds for banning AfD
-Bundesrat seeks to determine whether bid to ban far-right party would stand a chance of succeeding under Germany’s 1949 constitution
+## Freshfields partners quit after leaked comments about Middle East
+Partners in Abu Dhabi to leave after missing out on work following senior colleague’s unflattering remarks about region
 
 ## FT People of the Year: Dario and Daniela Amodei
 Following the biggest IPO in history, Anthropic’s co-founder siblings are defining the trajectory of AI
@@ -33,41 +45,32 @@ Private client investors would have fared better by putting their money into a b
 ## Kering boss de Meo turns on Gucci staff in blistering town hall
 De Meo blamed Gucci’s woes on its ‘depressed’ employees failing to take a constructive approach to its turnaround
 
-## Publishing boss Joanna Prior: books are ‘ridiculously resilient’
-The Pan Macmillan chief executive on how the industry can cope in the age of AI, the fallout from celebrity scandals — and her pick of the year’s bestsellers
+## Crop insurance pilot launched in 4 states, claims to be paid on losses of each policy holder-farmer
+Scheme rolled out in 10 districts of Uttar Pradesh, Madhya Pradesh, Maharashtra and Rajasthan
 
-## What the G20 actually had to say about climate and clean energy
-World leaders staged a renewable power bragging contest at this week’s summit
+## NCPCR proposes switching off AI chatbots and companions services for children aged 13–15
+The proposed measures aim to curb excessive screen time, protect personal data, and strengthen child-safety oversight across digital platforms
 
-## Can mavericks rescue the high street with housing?
-Across the UK, entrepreneurs on a mission to save their thoroughfares are converting forlorn, boarded-up buildings into homes — aiming to restore not just town centres, but community pride
+## Letters to the Editor dated December 18, 2026
 
-## EU targets Hollywood in crackdown on British loophole
-Brussels is considering forcing streaming companies to show more European content
 
-## Airport slot rules may be relaxed for new airlines
-New airlines may be given up to 5% of take-off and landing slots at airports, a government document shows
+## Canada commits $250 billion investment in India over 15 years under CEPA: Goyal
+Investment commitment modelled on EFTA pact; UPI linkage finalised, focus on critical minerals, mining and potash supplies
 
-## Govt halts applications for PM Surya Ghar
-As total active applications have reached 1 crore target of the scheme, the Ministry has stopped taking new applications.
+## Govt plans an overhaul of airport allocations to facilitate new airlines
+The changes, which come as Adani Group mulls its own airline entry, will be opened to industry consultation before any final rule is enacted
 
-## Canada has agreed to invest $250 billion in India over 15 years: Piyush Goyal
-
+## India to offer calibrated tariff cuts on farm goods already imported: Goyal
+Some farm groups express concern over import of subsidised farm products; tariff preference to US on industrial goods will boost manufacturing, says Minister
 
 ## Govt plans to raise foreign investment cap in SBI, 11 PSBs to 49%; mandate woman directors
-The draft bill aims to boost global capital access, board efficiency and gender inclusivity across the public banking sector.
+The draft bill aims to boost global capital access, board efficiency and gender inclusivity across the public banking sector
 
-## India launches first international commercial flight powered by SAF
-The initiative marks an important transition from demonstration flights to the commercial deployment of domestically produced SAF in international aviation
+## Malhotra calls for ‘firm and forceful response’ as inflation broadens
+The RBI Governor said consumer price inflation has risen faster than anticipated and is expected to hover around 6 per cent for a prolonged period
 
-## IRDAI slaps ₹1 crore fine on India First Life Insurance
-The penalty was imposed for deviating from conditions of approved File & Use procedures
+## What India sold, what India bought: Decoding country's global trade in 2026
 
-## India, UK working to put Scotch duty dispute to rest
-Since the FTA cannot be amended, a corrigendum correcting the tariff classification issue is being considered to address the matter, say sources
-
-## Power Minister inaugurates India’s largest single-site govt-owned data centre
-The data centre, located in Manesar (Gurgaon) is also amongst the largest data centres whether private or government owned in this region, Power Ministry said
 
 ## Net direct tax collections rise 12.16% to Rs 19.07 lakh crore in FY27 so far
 
@@ -90,32 +93,29 @@ Commerce secretary Rajesh Agrawal said the US deal would impose tariffs on about
 ## Banks face worst cash crunch in 21 months
 On December 16, India’s banks faced a Rs 2.5 lakh crore deficit, biggest since March 2025. Advance-tax transfers moved corporate funds into the government’s central account at the Reserve Bank, while withdrawals strained liquidity. Interbank funding costs stood 20 basis points above the 6% policy ra
 
-## 'SpiceJet to get back Dubai rights only if it operates without hiccups:’ Naidu
+## Nagaland expects Centre''s response on RIIN by mid-January: Minister Kenye
+Nagaland expects Centre''s response on RIIN by mid-January: Minister Kenye
 
+## Classroom floor caves in mid-lesson at Madhya Pradesh govt school: ‘Felt like an earthquake’ | Video
+The incident took place at the government middle school in Jagmalpur village under Ashta block of Madhya Pradesh's Sehore district on Thursday afternoon.
 
-## ‘India’s comparative advantage would remain intact’: Piyush Goyal on 17% US tariff in trade deal
-In November, the office of the US Trade Representative's office proposed a 25% tariff on Indian goods, which it said would fall to 17% with a trade deal.
+## 19 still trapped as Bengal coal mine rescue ops resume after hours-long halt
+Rescue work was halted following damage to the ventilation system, which had to be repaired. Six more bodies were recovered by teams on Friday.
 
-## Supreme Court allows state cricket body members to continue beyond tenure under Lodha reforms
-The Supreme Court allowed state cricket association members whose tenures are ending under Lodha reforms to continue until it decides on the new sports law
+## UP polls likely in 3-4 phases; CEC-led team may visit state after Jan 7 Council election
+Uttar Pradesh chief electoral officer (CEO) Navdeep Rinwa gave this indication to a television news channel on Friday.
 
-## Congress to raise Chhattisgarh tribal unrest, electoral process and inflation in Winter Session
-Lok Sabha deputy leader Gaurav Gogoi said Congress would raise tribal anger after the Chhattisgarh violence, alleged electoral irregularities and rising food prices.
+## Rare ‘Markhor’ goat rescued near LoC in J&K’s Baramulla, to be released in Dachigam Wildlife Sanctuary
+Listed under Schedule I of the Wildlife (Protection) Act, 1972, the wild goat found in Uri's Balkote area will be released in Dachigam Wildlife Sanctuary.
 
-## 21 arrested over vandalism at Chhattisgarh Assembly during tribal protest, sent to judicial custody
-Police said the accused were identified through CCTV footage and technical evidence. They allegedly assaulted security personnel and damaged Assembly property.
+## Goa casino firing: 36-year-old man with alleged Bishnoi gang links arrested in Madhya Pradesh
+Goa police arrested Sandip Chauhan in Gwalior over the December 3 shooting outside a Calangute casino, following an alleged ₹10-crore extortion demand.
 
-## PM Modi congratulates Israel’s Eisenkot on election win, vows to deepen ties
-PM Modi congratulated Eisenkot on his election as the PM of Israel and wished him success in his new responsibilities, according to the PMO.
+## Delhi traffic police issues advisory for December 19, 20 as BJP national executive meet set to be held at GGSIPU
+Traffic movement will be regulated, restricted, or diverted depending on the prevailing situation to ensure smooth vehicular movement =.
 
-## Home minister Amit Shah meets Sharad Pawar at NCP(SP) chief's Mumbai residence
-Shah's visit to Pawar's residence comes amid speculation the NCP (SP) could join the Bharatiya Janata Party-led National Democratic Alliance coalition soon.
-
-## Omar Abdullah alleges BJP plot to destabilise J&K govt, gets 'will take us 5 mins' retort
-Abdullah on Thursday said that any attempt by the BJP to destabilise his government would fail.
-
-## ‘Entitled to passport with only mother’s name’: Saurav Das tells HC amid look out circular; court seeks police response
-Das said this in a rejoinder filed in response to the Regional Passport Office, Chennai, which had flagged inconsistencies in the CJP member's family records.
+## Canada to invest $250 billion in India over 15 years under trade pact, says Piyush Goyal
+Commerce minister Piyush Goyal said the investment commitment is part of the India-Canada trade agreement, with funds expected to flow into infrastructure and manufacturing.
 
 ## Hong Kong luxury home rents rise 9% in third quarter, the second-fastest globally
 Hong Kong’s luxury home rents rose 9 per cent in the third quarter from a year earlier, the second-fastest increase among 15 major global cities, as an influx of professionals and a shortage of larger homes supported demand. Sydney led the ranking, with rents up 10.1 per cent annually, while Hong Ko
@@ -141,6 +141,9 @@ Shanghai’s new party chief has visited semiconductor foundry Hua Hong less tha
 ## Hong Kong fund assets fall 2.3% despite US$4.7 billion in net inflows
 Hong Kong saw more locally domiciled funds and capital inflows in the third quarter, but combined assets under management (AUM) fell as rising bond yields and mixed equity market performance weighed on valuations, according to Securities and Futures Commission (SFC) data. The number of Hong Kong-dom
 
+## What Is the Future of GOP Foreign Policy?
+The next Republican president will decide.
+
 ## Brazil Resists Trump at the G-20
 The country was the only member that refused to sign the summit declaration.
 
@@ -162,32 +165,29 @@ A former U.N. General Assembly president breaks down the risks of the deadlock.
 ## Does Israel’s Gadi Eisenkot Really Represent Change?
 The new prime minister’s policies could depend on public pressure.
 
-## Congressional Leaders Should Make the Moral Case Against the Iran War
-The debate over U.S. foreign policy is about more than affordability.
+## Missile Defense Lessons From the Iran War for the Pacific Theater
+The early warning and missile defense networks of the U.S. and its allies are vulnerable to concerted mass missile attack in the Pacific.
 
-## How China Could Take Control of the Memory Industry
-It would amount to a total rewrite of Asia-Pacific economies, which are increasingly reliant on those same chips.
+## What a China-US Strategic Stalemate Means for the World
+China-U.S. competition is entering a new phase in which neither side can unilaterally determine the course of their rivalry.
 
-## When Chinese Workers Receive Liquor as Pay
-Wage arrears are a significant problem in China. Some workers are receiving back pay in goods, not cash.
+## The Asia Geopolitics of 2026
+From a war in the Middle East to the many Trump-Xi meetings, what were the geopolitical highlights of 2026?
 
-## Sara Duterte Impeached, Barred From Running in the Philippines’ 2028 Election
-The verdict eliminates the early top contender for the 2028 presidential race.
+## Why China Banned the ‘1644 View of History’
+What is nominally a historical debate has major implications for China’s ethnic and “national humiliation” narratives.
 
-## Central Asia’s Data Center Water Problem Is a Design Choice
-Most of the region’s AI data centers are still being designed. That makes now the time to decide, and disclose, how they will be cooled.
+## What Does Prabowo’s G20 Attendance Reveal About His Position Between the Great Powers?
+In principle, the Prabowo administration seeks to accommodate both the U.S. and China.
 
-## South Korea and Europe: A Partnership at a Crossroads
-The war in Ukraine has brought Seoul and Europe closer, but sustaining their partnership will require more than shared threats.
+## North Korea’s Looming Undersea Threat
+North Korea will soon finish its first nuclear-armed SSBN.
 
-## Is Nvidia Too Big to Fail – or Even Hold Accountable?
-Can the U.S. government credibly discipline the companies (and the entrepreneurs driving them) on which its technological leadership depends?
+## China Isn’t Killing the Humanities
+Instead of displacing the humanities, China’s AI embrace is giving rise to new thinking as to how they are taught.
 
-## Beyond Graduation: Laos’ Next Chapter in Southeast Asia’s Economic Transformation
-Lao PDR’s transformation from a landlocked to a land-linked economy has opened new pathways to international markets.
-
-## Carl Minzner on China’s Demographic Decline – and How Authoritarian Politics Could Make Things Worse
-“Things that the party does as it goes down this more hardline direction could worsen the demographic issues.”
+## China, Iran, Pakistan, and Russia Talk Afghanistan Without Afghanistan
+The Taliban reportedly decided not to participate.
 
 ## North Korea’s Emerging Drone-Enabled Way of War
 What lessons has North Korea learned from the Russo-Ukrainian War, and how will these lessons drive North Korea’s military innovation? Since North Korea strengthened its military cooperation with Russia and dispatched its four special operations brigades to Russia two years ago, North Korea has been
@@ -237,29 +237,29 @@ Statesmen's Forum: The Right Honourable Theresa May, MP, Home Secretary, United 
 ## Strategic Opportunities in the Indo-Asia-Pacific with Admiral Harry B. Harris
 Strategic Opportunities in the Indo-Asia-Pacific with Admiral Harry B. Harris Listing Summary Please join us for a discussion with Admiral Harry B. Harris, Commander, U.S. Pacific Command, on the Strategic Opportunities in the Indo-Asia-Pacific. Drupal Admin Tue, 01/26/2016 - 11:20 Featured Image Im
 
-## Garbage piles up in Beirut amid Hezbollah protests
-Political tensions between Hezbollah and the Lebanese government have triggered a garbage crisis in Beirut.
+## Mauritius agrees ‘roadmap’ with UK over Chagos islands: PM
+US opposition stalled a deal for UK to return the islands to Mauritius and lease back military base.
 
-## IPL vs PSL: The battle for cricket’s biggest stars
-The Pakistan Super League is attracting major international cricket stars with lucrative deals.
+## Protesters rally outside Israeli Embassy in Kathmandu
+Protesters gathered outside Israel’s embassy in Kathmandu after an Israeli artillery strike killed four Nepalese troops.
 
-## Baby’s death in Gaza highlights Israel’s restrictions on essential supplies
-One-month-old Rajaa Abu Hatab is the third Palestinian child to die from extreme cold in Gaza this winter.
+## Q&A: US envoy Tom Barrack discusses Iraq’s disarmament plan with Al Jazeera
+Special envoy to Iraq and Syria says US seeks to 'encourage, assist and usher, not to control' Iraqi government.
 
-## Israel strike on peacekeepers in Syria: What the investigation shows so far
-Syria has pushed back on claims that the strike was a 'mistake', pointing to hundreds of recent Israeli incursions.
+## Israeli military to remain in Gaza ‘a very long time’: Eisenkot
+New government to keep troops in the war-torn enclave until objectives, including destruction of Hamas, have been met.
 
-## Why Iran is demanding compensation from five Arab countries over Iran war
-Tehran has also warned it will act against any country supporting the US naval blockade of its ports.
+## US farm bill passes Senate, heads to Trump for signature
+Farm bill passage ends years of gridlock, securing agricultural safety nets and new opportunities for US farmers.
 
-## Israeli forces fire stun grenades at Al Jazeera crew
-Israeli forces fire stun grenades at Al Jazeera crew
+## Jerusalem Daily: Gaza baby dies from extreme cold
+A 33-day-old Palestinian baby dies from extreme cold in Gaza.
 
-## Pochettino seeks ‘whole package’ in January to save Man Utd from relegation
-United face the realistic prospect of slipping to the bottom of the league when they travel to Arsenal on Sunday.
+## Belgian forgery investigators seize thousands of artworks
+Investigation focuses on counterfeits of works by Pablo Picasso, Claude Monet and Salvador Dali, among others.
 
-## Putin defends war. Days later, Ukraine hits his prized Crimea bridge
-Meanwhile, Russian troops appear to be failing to gain territory and losing forward positions.
+## Shootout in Glenville: Uncovered
+USA: Cleveland students probe a deadly 1968 shootout, uncover racism and injustice, and become activists for truth.
 
 ## India Inc in 2026: Changes that matter to the CFOs
 India’s economy expanded in 2026, even as compliance costs and regulatory shifts weighed on CFO priorities. Tax rules, GST amendments and MAT changes pushed companies to refresh systems, processes and reporting. Finance leaders also assessed AI, business risks, uncertain demand, borrowing costs and 
