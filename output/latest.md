@@ -24,6 +24,9 @@ King Charles signals concern about proposal for new ‘senate of the nations and
 ## Congress overrides Trump’s Epstein bill veto
 Republican-controlled House and Senate overwhelmingly back legislation to force the release of more files
 
+## Novo Nordisk obesity jab wins US approval as it battles to catch Eli Lilly
+Danish drugmaker’s latest treatment delivered less weight loss than that of its rival in a head-to-head trial
+
 ## Moderna shares jump on promising bladder cancer results
 Preliminary findings from mid-stage study boost prospects for personalised oncology vaccine beyond melanoma
 
@@ -33,8 +36,20 @@ Intelligent robots could boost manufacturing, alleviate labour shortages and str
 ## UK rail fare reform risks ‘serious overcrowding’ on trains, warn experts
 Capping the cost of long-distance journeys could diminish financial incentive for commuters to travel off-peak
 
-## US passes bill to ban Chinese cars
-Legislation prevents ‘extinction’ of American carmaking industry, say lawmakers
+## Sensex today | Stock Market Live Updates: Stock to buy today: Fractal Analytics (₹840.25)
+Sensex, Nifty, Share Prices Live: Find here all the live updates related to Sensex, Nifty, BSE, NSE, share prices and Indian stock markets for 18th December 2026.
+
+## Stocks to Watch: BSE, E2E networks, ICICI Bank, Shalimar Paints, KEC International
+Buzzing stocks: BSE, E2E networks, ICICI Bank, Shalimar Paints, KEC International, Brigade, Paytm, Latent View
+
+## EU leaders join PM Modi in Brussels after historic India-EU trade deal
+The gathering brought together key European political figures, highlighting the diplomatic engagement following a major trade agreement between the two sides
+
+## Epstein files bill becomes law as US Congress overrides Trump’s veto
+In a rare bipartisan show of defiance, lawmakers moved swiftly to challenge the President’s decision and demand greater government accountability
+
+## What is still missing from the Epstein files? New law could unlock more records
+Despite a massive document release, unanswered questions over withheld evidence, missing attachments and extensive redactions continue to cloud the investigation
 
 ## Anjali Labtech secures Rs 330 cr from anchor investors; Rs 1,100-cr IPO opens on Dec 18
 The Surat-based manufacturer plans to expand production capacity, develop a corporate facility and repay debt using proceeds from the public issue
@@ -44,21 +59,6 @@ The Chennai-based dairy company informed stock exchanges of her death, noting he
 
 ## Anthropic offers $100 million to test AI-generated biological research discoveries
 The programme combines AI-driven biological research with funding, computational tools and access to protein and DNA databases for scientific investigation
-
-## US sees first net population outflow in 72 years as immigration crackdown takes toll
-The figures highlight a dramatic reversal in migration patterns, alongside the widest spread of state-level population declines in more than eight decades
-
-## Anthropic launches Claude dictation tool, adds live translation and expands language support
-The latest additions allow users to dictate, edit and translate conversations, while enabling Claude to perform tasks through voice commands
-
-## Aditya Birla Group-led consortium completes RCB acquisition; Aryaman Birla named chairman
-The deal covers RCB’s men’s and women’s teams, with the new owners outlining ambitions to build a globally respected Indian sports franchise
-
-## India-EU FTA: Pharma gets IPR safeguards, medtech eyes export and technology gains
-Real gains hinge on regulatory alignment and tech collaboration, say industry executives
-
-## Fading hopes
-Storage in the country’s 178 major reservoirs dropped to 55% of capacity this week
 
 ## RIL, ONGC Videsh join hands for oil project in Venezuela
 After sanctions and operational challenges slowed development, Reliance has joined OVL and Repsol to advance Venezuela’s Carabobo block, targeting output of 210,000 barrels daily. OVL retains a one-third interest through Ovio PCB BV, while the other two partners hold equal shares. The companies will
@@ -84,53 +84,38 @@ The India-EU free trade agreement could strengthen Indian pharmaceutical and med
 ## Discounts now, price hikes later: Carmakers
 January price hikes are looming for car buyers as manufacturers respond to rising material, commodity, transport and supply-chain expenses. Tata Motors, Maruti Suzuki, Mahindra, Kia, BMW and Audi have flagged changes. The timing coincides with dealership promotions: select Toyota Hyryder offers reac
 
+## Bengal mine rescue teams battle threat of second blast: ‘One wrong step and it would be another disaster’
+By Thursday evening, 36 bodies had been recovered and at least 25 workers were feared trapped.
+
+## GST tweaks, anti-doping act among 6 bills listed for Parliament winter session
+The proposed GST changes include raising the prosecution threshold from ₹1 crore to ₹5 crore and reducing the maximum general penalty to ₹10,000.
+
+## Major fire at West Bengal poll chief office building, TMC cries foul
+Trinamool Congress chief Mamata Banerjee alleged that the blaze was a “deliberate attempt” to destroy records linked to the assembly elections and SIR exercise.
+
+## Parents of BMC’s IB school write to education minister over shortage of teachers
+An education officer from the BMC said the recruitment process for teachers was underway and that schools will get teachers by February
+
+## Accused of fraud, Indian-origin man used US Treasury contacts to broker US-Iran peace talks
+Gaurav Srivastava claimed to have access to senior Treasury officials as well as top Iranian leaders like the country’s parliamentary speaker.
+
 ## Ashwini Vaishnaw reviews Mumbai-Ahmedabad bullet train progress; says 2027 launch target on track
 The review meeting was chaired by Vaishnaw and minister of state for railways V Somanna at Rail Bhawan.
 
 ## Harvard, Oxford, other global universities to set up offshore campuses in Hyderabad: CM Reddy
 He listed ₹25,000 crore to strengthen government schools, ITIs turned into Advanced Training Centres, and Young India skills and sports universities.
 
-## Asansol mine blast: Toll mounts to 36; ‘little’ chance of trapped workers’ survival
+## Experts warn of ‘secondary explosion’ risk; at least 28 still trapped at Asansol mine
 The rescue teams had reached halfway through the mine by Thursday afternoon, with experts warning of possible secondary explosions in the mine.
 
-## Delhi: Man accused of killing 2 nieces used phone for 6 hours sitting beside bodies
-Police sources say the man accused of killing his two minor nieces in Narela sat beside the bodies for hours using his phone before leaving at 4.48 am.
+## China, Poland central banks lead purchases of gold even as some nations offload reserves
+Emerging markets have remained net buyers of gold this year, with China the second-largest purchaser after Poland, providing support for the precious metal amid US monetary policy tightening. China added a cumulative 103 tonnes of gold between January and September, lifting its official gold reserve
 
-## Can’t bury Savitribai Phule's legacy: HC pulls up BMC for offering 'sweeper' post to BPharm graduate
-The Bombay High Court set aside the BMC's 3 December decision to offer a sweeper post on compassionate grounds to a woman with a BPharm degree.
+## C919 jet supplier Zhejiang Xizi paves way for IPO amid China aviation boom
+Zhejiang Xizi Aviation Industry, a supplier for China’s single-aisle C919 passenger jet, has completed the preparatory work for an initial public offering, as Beijing strives to stabilise the stock market to support the nation’s strategic industries. The company has now concluded the tutoring by its
 
-## A bow and a salute: PM Modi, Meloni exchange greetings in Belgium | Watch
-Prime Minister Narendra Modi and Italian Prime Minister Giorgia Meloni exchanged a salute and a bow in Brussels during the India-EU Free Trade Agreement signing
-
-## Sanjay Nishad’s quota protest, Akhilesh Yadav’s ‘open doors’ offer: High drama in UP
-SP chief Akhilesh Yadav said his party's doors were open to Nishad, and senior Congress leader Salman Khurshid also invited the minister to join the Opposition.
-
-## Four FIRs filed over tribal protest violence in Chhattisgarh
-IGP Raipur Range, Amresh Mishra said 18 people were being questioned in connection with the violence and further action would be taken based on the investigation
-
-## Bangladesh Prime Minister Tarique Rahman visit to India back on table, efforts on to calm waters
-
-
-## Mahua Moitra once asked me to join Congress: TMC MP Kirti Azad
-
-
-## NHRC can probe violations by private persons in some cases: Supreme Court
-
-
-## Fake UGC-NET paper on sale on Telegram, cops question minor
-
-
-## Modi meets Belgian King day after strategic ties pact
-
-
-## AICC UP in-charge being attacked because of Dalit identity: Rahul Gandhi on Jinnah ‘mistake’
-
-
-## Epstein records bill becomes law as US Congress swiftly overrides Trump’s veto
-
-
-## The Odyssey Plan: How imagining three different futures can help you find direction in life
-
+## Bessent renews push to cut US pharmaceutical reliance on China despite industry pushback
+Localising the United States’ pharmaceutical supply chain will be a challenge despite renewed calls to bring production home from US Treasury Secretary Scott Bessent, according to analysts, as Washington faces industry backlash over a proposal to deepen scrutiny of cross-border drug deals. Global dr
 
 ## Hong Kong Repulse Bay house nets US$29.5m gain after deal over 60 times its 1978 price
 A luxury home in Repulse Bay, one of Hong Kong’s wealthiest districts, has sold for 63.5 times its purchase price nearly five decades ago, handing its long-time owners a gain of HK$231.3 million (US$29.5 million). The property at Stella Maris on South Bay Road was sold by Goldcom Investment, which h
@@ -147,14 +132,11 @@ Geely Holding Group, an automotive conglomerate controlled by Chinese billionair
 ## AI drives office demand in China’s tech hubs – but only in certain districts
 China’s artificial intelligence boom is supporting office demand in some of its biggest technology hubs, but a shortage of suitable premium space in selected districts has yet to translate into a broader recovery in a market weighed down by vacant buildings and new supply. Mainland China had 620,000
 
-## Passing the baton: how one bank is bridging the wealth handover to the next generation
-Wealth is on the move in Asia. The region’s ultra-high-net-worth (UHNW) and high-net-worth (HNW) families are preparing for an unprecedented intergenerational transfer of wealth, with estimates that US$5.8 trillion will pass between these generations by 2030, according to analysis by McKinsey. But i
+## Will Trump Take Military Action in Cuba?
+“Something will probably happen with Cuba over the not too distant future,” Trump recently said.
 
-## Bridgewater’s flagship China fund may post first annual loss amid stock rout
-The flagship China fund under Ray Dalio’s Bridgewater Associates may post its first annual loss since inception after reporting a decline in net asset values for a third consecutive month, highlighting the challenging landscape for foreign money managers tapping demand from Chinese investors. The va
-
-## Scaling a ‘crown jewel’: China pushes cruise ship serial production with Shanghai base
-With two domestically built large cruise ships completed, China is pushing ahead with serial production by constructing a multibillion-yuan manufacturing base in Shanghai, a key step in its efforts to develop a globally competitive cruise shipbuilding industry. China State Shipbuilding Corporation (
+## Lutnick’s Blame Game
+The U.S. commerce secretary defends his agency’s decision to delay blacklisting Megaspeed.
 
 ## The U.N. Could Soon Be Leaderless
 A former U.N. General Assembly president breaks down the risks of the deadlock.
@@ -173,12 +155,6 @@ From an alleged assassination attempt to rising civilian deaths, insecurity loom
 
 ## Trump and Modi Announce ‘Interim’ Trade Deal
 The agreement signed on the sidelines of the G-20 summit may not be final, but it is an accomplishment.
-
-## Russia and Ukraine Conduct Their Biggest Prisoner Swap to Date
-The exchange marks a rare moment of successful U.S. peacemaking.
-
-## France’s New Hope Is a Different Extreme Right
-The free-market David Lisnard has emerged as the most likely obstacle to Marine Le Pen.
 
 ## South Korea and Europe: A Partnership at a Crossroads
 The war in Ukraine has brought Seoul and Europe closer, but sustaining their partnership will require more than shared threats.
@@ -252,29 +228,29 @@ Statesmen's Forum: The Right Honourable Theresa May, MP, Home Secretary, United 
 ## Strategic Opportunities in the Indo-Asia-Pacific with Admiral Harry B. Harris
 Strategic Opportunities in the Indo-Asia-Pacific with Admiral Harry B. Harris Listing Summary Please join us for a discussion with Admiral Harry B. Harris, Commander, U.S. Pacific Command, on the Strategic Opportunities in the Indo-Asia-Pacific. Drupal Admin Tue, 01/26/2016 - 11:20 Featured Image Im
 
-## Trump blasts Congress for overriding his Epstein files bill
-President Donald Trump criticised Congress after lawmakers overrode his veto.
+## Canada suggests Iran link to Toronto shootings, offers few details
+Spy chief says attacks bear ‘hallmarks of Iranian tradecraft’ but stops short of directly blaming Tehran.
 
-## Newsweek sues OpenAI, alleging copyright violations in training its models
-OpenAI faces escalating legal challenges as Newsweek joins a wave of publishers filing copyright lawsuits.
+## Venezuela’s Maduro seeks dismissal of US charges, citing sovereign immunity
+The judge has yet to rule on immunity claims by Maduro and his wife, who face drug trafficking and torture charges.
 
-## US Census shows lowest migration rate in 72 years amid deportation blitz
-Analysts warn of long-term risks to US labour force and diversity amid historic dips in migration and sluggish growth.
+## Republicans defy Trump and override veto to release Epstein files
+Republican lawmakers have joined Democrats to override Trump's veto of a law forcing the release of more Epstein files.
 
-## US deputy ambassador to UN departs, leaving looming leadership gap
-Bruce's removal comes as Mike Waltz set to become White House press secretary, leaving a US leadership vacuum at the UN.
+## Panel refers Andy Ogles to US Justice Department over ‘inflated’ funds
+The US House Ethics Committee has accused the outgoing Republican lawmaker of violating campaign finance law.
 
-## UN envoys demand Israeli withdrawal from Syria after peacekeepers killed
-UN Security Council extends UNDOF mandate amid calls for Israeli troops to leave southern Syria.
+## Egypt signs agreement with Board of Peace, Gaza body for police training
+Nearly 400 Palestinians are expected to participate in a training programme in Egypt, The New York Times reports.
 
-## US ‘most likely’ broke war laws hiding troops in Gulf hotels: Report
-Amnesty International's report examines how US military personnel were relocated from bases to hotels across the Gulf.
+## Iran war live: Eight oil tankers hit in Hormuz in record single-day toll
+Iran strikes at least eight oil tankers in 24 hours, marking a record daily tally since the US-Israel war began.
 
-## India and the EU sign landmark free trade agreement
-Deal will eventually affect billions of dollars in goods.
+## New climate fund approves first tranche of $84m for five countries
+Funds for Armenia, Somalia, Jamaica, Ivory Coast and Vanuatu meet less than 3 percent of demand, campaigners say.
 
-## Congress overrides Trump’s Epstein files veto: What happens next?
-The US Senate and House have voted to override Trump's veto in a rare check on the White House's power.
+## Canada’s Prime Minister Mark Carney urges preparedness for AI cyberattacks
+In an onstage interview, the Canadian leader warned it was possible to see 'urban centres and others being shut off'.
 
 ## India EU FTA opens 99.5% of Indian exports to preferential access; experts flag implementation challenges
 While the trade pact promises wider access to European markets, experts say customs procedures, rules of origin and documentation requirements will determine how effectively Indian businesses can utilise the concessions.
