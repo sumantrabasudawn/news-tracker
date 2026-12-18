@@ -1,64 +1,76 @@
 # AION Intelligence
 
-## Cash App owner Block pays nearly $1bn to settle US money laundering probe
-Company admits criminal conduct over failures to prevent transactions financing offences including child exploitation
+## The twin trials dragging down a political dynasty
+Philippine vice-president Sara Duterte has been barred from office while her father faces charges of crimes against humanity
 
-## FirstFT: Nasdaq soars as AI optimism returns
-Also in today’s newsletter: Philippines’ Sara Duterte removed from vice-presidency and Congress overrides Trump veto over Epstein bill
+## Italy’s stance on climate reforms may risk EU budget talks, Sweden warns
+Also in this newsletter: Europe’s steel industry wants Brussels to ‘show backbone’
 
-## New York passes bill targeting Amazon delivery model
-Legislation backed by mayor Zohran Mamdani will make it mandatory for delivery operators to be licensed
+## FirstFT: Trump’s allies turn on each other
+Also in today’s newsletter: Burnham’s House of Lords plan and tech rally
 
-## Nasdaq soars as traders pivot back into AI stocks in late-year rally
-Nvidia leads way higher after weeks of volatile trading on Wall Street
+## Are you buying BP?
+‘I don’t like the supermajor label,’ BP boss Meg O’Neill says in her first sit-down interview since taking charge
 
-## Lutnick blames Bessent and other Trump officials over Nvidia scandal
-US attorney-general casts doubt on commerce secretary’s claim that the suspected spy Alice Huang will soon be indicted
+## Andy Burnham joins the ‘shoot-for-the-stars’ club
+The challenge, for companies and governments alike, is to tread the thin line between bullishness and credibility
 
-## Two top Perella Weinberg rainmakers set to depart for rival Evercore
-Wall Street boutique is struggling to retain talent after the collapse of merger talks with Piper Sandler earlier this year
+## France set to adopt budget after Lecornu proposes more generous pensions
+Premier’s minority government expected to survive a confidence vote in the National Assembly
 
-## Peers lash out at Burnham’s plans to abolish House of Lords
-King Charles signals concern about proposal for new ‘senate of the nations and regions’ in PM’s 10-year plan
+## The fragmenting world order
+Global institutions are coming apart in the G2 age
 
-## Congress overrides Trump’s Epstein bill veto
-Republican-controlled House and Senate overwhelmingly back legislation to force the release of more files
+## Why the world should hope for a ‘Goldilocks’ AI scare
+There is an ideological contest over the technology that threatens to hobble international co-operation
 
-## Novo Nordisk obesity jab wins US approval as it battles to catch Eli Lilly
-Danish drugmaker’s latest treatment delivered less weight loss than that of its rival in a head-to-head trial
+## Burnham’s £20bn carbon capture U-turn triggers regional funding row
+It’s the third major reversal of UK government support for the technology in 15 years
 
-## Moderna shares jump on promising bladder cancer results
-Preliminary findings from mid-stage study boost prospects for personalised oncology vaccine beyond melanoma
+## Trump-linked firm sets up vehicle to invest in Bezos AI venture
+Dominari-backed entity acquires $14mn interest in start-up working with US government on industrial and defence technology
 
-## AI’s next frontier is the factory floor
-Intelligent robots could boost manufacturing, alleviate labour shortages and strengthen economic security
+## ‘When something goes wrong, who gets a call?’: Meg O’Neill vows to shake up BP
+Overly complex management structures and bad investments have held back UK oil major, says group chief
 
-## UK rail fare reform risks ‘serious overcrowding’ on trains, warn experts
-Capping the cost of long-distance journeys could diminish financial incentive for commuters to travel off-peak
+## Poundland’s fortunes are finally looking up
+The UK discount retailer steps back from the brink thanks to new owners and a return to its super-cheap deals
 
-## Sensex today | Stock Market Live Updates: Stock to buy today: Fractal Analytics (₹840.25)
-Sensex, Nifty, Share Prices Live: Find here all the live updates related to Sensex, Nifty, BSE, NSE, share prices and Indian stock markets for 18th December 2026.
+## UK paid Spanish group £200mn sweetener to rescue Titanic shipbuilder
+Revelation over Harland & Wolff deal will pose questions for ministers who approved changes to Royal Navy contract at end of 2024
 
-## Stocks to Watch: BSE, E2E networks, ICICI Bank, Shalimar Paints, KEC International
-Buzzing stocks: BSE, E2E networks, ICICI Bank, Shalimar Paints, KEC International, Brigade, Paytm, Latent View
+## US cyber insurance claims hit record after surge in AI-powered attacks
+Insurers are struggling to cope with a deluge of claims from US companies as cybercriminals run riot
 
-## EU leaders join PM Modi in Brussels after historic India-EU trade deal
-The gathering brought together key European political figures, highlighting the diplomatic engagement following a major trade agreement between the two sides
+## Sensex today | Stock Market Live Updates: Sensex, Nifty recover early losses; BSE up 7.69%
+Sensex, Nifty, Share Prices Live: The Sensex and Nifty were trading higher at 12.45 pm on Friday, after both fell in early trade. Banking and pharmaceutical stocks led the recovery.
 
-## Epstein files bill becomes law as US Congress overrides Trump’s veto
-In a rare bipartisan show of defiance, lawmakers moved swiftly to challenge the President’s decision and demand greater government accountability
+## Ladakh start-up policy proposes funding, procurement push to boost Himalayan cold desert businesses
+Govt proposes exemptions from turnover requirements, prior experience criteria and earnest money deposit or bid security for eligible DPIIT-recognised Ladakh-based start-ups
 
-## What is still missing from the Epstein files? New law could unlock more records
-Despite a massive document release, unanswered questions over withheld evidence, missing attachments and extensive redactions continue to cloud the investigation
+## Carlsberg IPO Day 2 Live Updates: IPO sees full subscription
+Carlsberg IPO Day 2 live updates: Check GMP, issue details & subscription status
 
-## Anjali Labtech secures Rs 330 cr from anchor investors; Rs 1,100-cr IPO opens on Dec 18
-The Surat-based manufacturer plans to expand production capacity, develop a corporate facility and repay debt using proceeds from the public issue
+## Venu Srinivasan undertakes not to disturb disputed assets; Madras HC posts family partition suit hearing to January 7
+The Madras High Court noted Venu Srinivasan’s undertaking that assets in his daughter’s partition suit won’t be disturbed, and any interim transfers will be considered by the court in its decision
 
-## Hatsun Agro promoter group member and Chairman's wife Lalitha C dies
-The Chennai-based dairy company informed stock exchanges of her death, noting her association with the promoter group and her shareholding
+## Sensex, Nifty recover early losses; BSE up 7.69%
+The Sensex was at 83,753.23, up 166.68 points or 0.20% from its previous close of 83,586.55; Nifty was at 25,743.55, up 83.30 points or 0.32% from 25,660.25
 
-## Anthropic offers $100 million to test AI-generated biological research discoveries
-The programme combines AI-driven biological research with funding, computational tools and access to protein and DNA databases for scientific investigation
+## Netflix secures FIFA World Cup 2030 and 2034 rights in nearly $4 billion deal
+All 104 matches across the two editions will be available in English and Spanish to subscribers across every Netflix subscription tier in the United States and Puerto Rico
+
+## Madras HC issues notices to TN Govt, Centre on TRB Rajaa’s plea challenging the Parandur airport plan
+The petition questions the project’s abandonment without a formal Government Order and seeks its continuation, subject to necessary modifications
+
+## BSE brings options trading fees in line with bigger rival NSE
+BSE will charge 3,550 rupees per 10 million rupees of premium turnover on Sensex and Bankex options across all expiries, compared with 3,250 rupees currently
+
+## Rupee rebounds to 92.15 against dollar on trade optimism, foreign inflows
+The rupee gained 12 paise to 92.15 against the US dollar in early Friday trading, recouping Thursday’s losses as traders anticipated stronger trade flows and renewed foreign-fund inflows. Its advance was capped by dollar strength, even as Brent crude slipped to $89.53 a barrel. An adviser expected r
+
+## Wife deposits Rs 15 lakh alimony after demonetisation, gets tax notice; what ITAT ruled
+In October 2016, a woman divorced her husband and received Rs 15 lakh in cash as part of the divorce settlement. She did not pay income tax on the amount and waited a few months before deciding to deposit the money in her bank account. By the time she went to deposit the cash, the government had alr
 
 ## RIL, ONGC Videsh join hands for oil project in Venezuela
 After sanctions and operational challenges slowed development, Reliance has joined OVL and Repsol to advance Venezuela’s Carabobo block, targeting output of 210,000 barrels daily. OVL retains a one-third interest through Ovio PCB BV, while the other two partners hold equal shares. The companies will
@@ -78,38 +90,71 @@ Kwality Wall’s will acquire 63.7% of Go Zero for nearly Rs 430 crore, valuing 
 ## EU wines & spirits may cost 7-10% less, desi makers wary
 Tariff cuts may lower Indian retail prices for European wine and spirits by 7–10%, though the benefits will vary: wine duties will drop from 150% to 75% before reaching 20–30%, while spirits tariffs will move toward 40%, with no relief for budget wines. Businesses anticipate sharper competition. Ind
 
-## New avenues for medtech, pharma companies
-The India-EU free trade agreement could strengthen Indian pharmaceutical and medical technology exports while encouraging partnerships. Europe already accounts for over 28% of India's medical device exports and nearly 10% of its pharmaceutical exports. Lower duties on European equipment may reduce h
+## NCP(SP) demands unconditional apology from Rahul Gandhi over remarks against Sharad Pawar
+NCP(SP) demands unconditional apology from Rahul Gandhi over remarks against Sharad Pawar
 
-## Discounts now, price hikes later: Carmakers
-January price hikes are looming for car buyers as manufacturers respond to rising material, commodity, transport and supply-chain expenses. Tata Motors, Maruti Suzuki, Mahindra, Kia, BMW and Audi have flagged changes. The timing coincides with dealership promotions: select Toyota Hyryder offers reac
+## ‘Need to listen to others in a democracy’: Akhilesh Yadav amid Rahul Gandhi's ‘traitor' jibes at allies
+“In a democracy, we need to make friends. In a democracy, we need to listen to others,” he said.
 
-## Bengal mine rescue teams battle threat of second blast: ‘One wrong step and it would be another disaster’
-By Thursday evening, 36 bodies had been recovered and at least 25 workers were feared trapped.
+## Six days in jail despite SC bail, Bihar judge to pay ₹1 lakh, undergo training
+The bench also directed that the matter be placed before the chief justice of the Patna High Court for consideration of further action against the officer
 
-## GST tweaks, anti-doping act among 6 bills listed for Parliament winter session
-The proposed GST changes include raising the prosecution threshold from ₹1 crore to ₹5 crore and reducing the maximum general penalty to ₹10,000.
+## World Hindu Congress begins in Mumbai, RSS chief Mohan Bhagwat, Amit Shah among top attendees
+Maharashtra CM Devendra Fadnavis, Assam CM Himanta Biswa Sarma, Madhya Pradesh CM Mohan Yadav and Bihar C Samrat Choudhary will also attend the event in Mumbai
 
-## Major fire at West Bengal poll chief office building, TMC cries foul
-Trinamool Congress chief Mamata Banerjee alleged that the blaze was a “deliberate attempt” to destroy records linked to the assembly elections and SIR exercise.
+## Tamil Nadu MLA Tharahai Cuthbert's new SUV involved in road accident day after keys handed over by CM Vijay
+The accident reportedly took place near Kedilam flyover close to Ulundurpet while the MLA was travelling from Chennai to her hometown.
 
-## Parents of BMC’s IB school write to education minister over shortage of teachers
-An education officer from the BMC said the recruitment process for teachers was underway and that schools will get teachers by February
+## Bilkis Bano case: SC dismisses convict Chandana's review petition against conviction
+Bilkis Bano case: SC dismisses convict Chandana's review petition against conviction
 
-## Accused of fraud, Indian-origin man used US Treasury contacts to broker US-Iran peace talks
-Gaurav Srivastava claimed to have access to senior Treasury officials as well as top Iranian leaders like the country’s parliamentary speaker.
+## Additional solicitor general KM Nataraj recommended for Supreme Court, in line to become CJI in 2033
+Nataraj would also enter the succession line for Chief Justice of India, with a possible tenure beginning in November 2033.
 
-## Ashwini Vaishnaw reviews Mumbai-Ahmedabad bullet train progress; says 2027 launch target on track
-The review meeting was chaired by Vaishnaw and minister of state for railways V Somanna at Rail Bhawan.
+## Four arrested over tribal leader Mahipal Singh Maravi's murder in Madhya Pradesh's Panna
+Tensions escalated on Thursday after his close associate, Nandi Adivasi (50), died during an agitation outside Saleha police station.
 
-## Harvard, Oxford, other global universities to set up offshore campuses in Hyderabad: CM Reddy
-He listed ₹25,000 crore to strengthen government schools, ITIs turned into Advanced Training Centres, and Young India skills and sports universities.
+## Foul play: The best crime novels of 2026
 
-## Experts warn of ‘secondary explosion’ risk; at least 28 still trapped at Asansol mine
-The rescue teams had reached halfway through the mine by Thursday afternoon, with experts warning of possible secondary explosions in the mine.
 
-## China, Poland central banks lead purchases of gold even as some nations offload reserves
-Emerging markets have remained net buyers of gold this year, with China the second-largest purchaser after Poland, providing support for the precious metal amid US monetary policy tightening. China added a cumulative 103 tonnes of gold between January and September, lifting its official gold reserve
+## 25 arrested for protest against Eisenkot’s government in Israel amid anti-Arab clashes
+
+
+## Kerala High Court allows 22-year-old blind student to use desktop for CS exam
+
+
+## US chipmaker Qualcomm announces global job cuts: Report
+
+
+## RSS chief says ‘Hindus don’t need to be apologetic’; Assam CM says Hindu percentage has fallen since 1947
+
+
+## Seema Pahwa says feminism reduced to ‘smoking, drinking’ today: ‘Can you manage without men?’
+
+
+## Mehul Choksi declared fugitive economic offender in Rs 13,000 crore PNB fraud case
+
+
+## NCP (SP) flashes Sharad Pawar’s ‘past sacrifices’ card as Congress moves to snap ties
+
+
+## Hong Kong banking body, clearing agency briefly suspend websites amid cybersecurity worries
+Hong Kong’s interbank clearing agency and the banking industry body on Friday temporarily suspended their public websites to upgrade cybersecurity, according to separate statements from the two organisations. “The Hong Kong Association of Banks (HKAB) has detected unusual activity on its website. Th
+
+## Shanghai party chief urges breakthroughs in Hua Hong visit signalling tech push continuity
+Shanghai’s new party chief has visited semiconductor foundry Hua Hong less than two weeks after taking office, signalling continuity in the city’s commitment to its technology sector despite a leadership reshuffle. Vice-Premier Zhang Guoqing, who took over as Shanghai Communist Party secretary on De
+
+## Hong Kong fund assets fall 2.3% despite US$4.7 billion in net inflows
+Hong Kong saw more locally domiciled funds and capital inflows in the third quarter, but combined assets under management (AUM) fell as rising bond yields and mixed equity market performance weighed on valuations, according to Securities and Futures Commission (SFC) data. The number of Hong Kong-dom
+
+## Nomura out to capitalise on Hong Kong IPO rebound by hiring PNB Paribas’ Parekh: sources
+Nomura Holdings has hired a senior investment banker to lead its equity capital markets (ECM) business in Asia, as Japan’s largest brokerage moves to rebuild its Hong Kong team to capture a rebound in initial public offerings, sources said. Mrinal Parekh, formerly a managing director and head of Asi
+
+## Chinese chipmaker Rayson soars 52% in Hong Kong debut after raising US$129 million
+Chinese independent embedded memory maker Rayson Hi-Tech surged as much as 52 per cent in its Hong Kong debut on Friday after raising HK$1.01 billion (US$129 million) in its initial public offering. The shares opened at HK$279.80, 28 per cent above their offer price of HK$218, before climbing as hig
+
+## China, Poland central banks lead gold purchases as some nations offload reserves
+Emerging markets have remained net buyers of gold this year, with China the second-largest purchaser after Poland, providing support for the precious metal amid US monetary policy tightening. China added a cumulative 103 tonnes (3.63 million ounces) of gold between January and September, lifting its
 
 ## C919 jet supplier Zhejiang Xizi paves way for IPO amid China aviation boom
 Zhejiang Xizi Aviation Industry, a supplier for China’s single-aisle C919 passenger jet, has completed the preparatory work for an initial public offering, as Beijing strives to stabilise the stock market to support the nation’s strategic industries. The company has now concluded the tutoring by its
@@ -117,20 +162,8 @@ Zhejiang Xizi Aviation Industry, a supplier for China’s single-aisle C919 pass
 ## Bessent renews push to cut US pharmaceutical reliance on China despite industry pushback
 Localising the United States’ pharmaceutical supply chain will be a challenge despite renewed calls to bring production home from US Treasury Secretary Scott Bessent, according to analysts, as Washington faces industry backlash over a proposal to deepen scrutiny of cross-border drug deals. Global dr
 
-## Hong Kong Repulse Bay house nets US$29.5m gain after deal over 60 times its 1978 price
-A luxury home in Repulse Bay, one of Hong Kong’s wealthiest districts, has sold for 63.5 times its purchase price nearly five decades ago, handing its long-time owners a gain of HK$231.3 million (US$29.5 million). The property at Stella Maris on South Bay Road was sold by Goldcom Investment, which h
-
-## Hong Kong pension regulator plans wide-ranging MPF fee cuts after US$13b loss
-Hong Kong’s pension regulator will seek to cut a wide range of Mandatory Provident Fund (MPF) fees in coming years to ease the pain of its nearly 5 million members, whose retirement funds suffered HK$103 billion (US$13 billion) in losses over the past three months. Mandatory Provident Fund Schemes A
-
-## Hong Kong needs further listing reforms to attract heavyweight foreign IPOs, Deloitte says
-Hong Kong needs to continue rolling out listing reforms to attract more initial public offerings (IPOs), particularly from heavyweight foreign companies, as overseas applicants to date have been dominated by small- and mid-cap firms, according to Deloitte China. The accounting and consulting firm fo
-
-## China’s Geely Holding explores 2 Volvo factory deals to widen global footprint
-Geely Holding Group, an automotive conglomerate controlled by Chinese billionaire Li Shufu, has taken a step forward in restructuring its global operations as it holds talks with Swedish subsidiary Volvo Cars over potential deals involving two factories in Europe and China. Volvo said in a statement
-
-## AI drives office demand in China’s tech hubs – but only in certain districts
-China’s artificial intelligence boom is supporting office demand in some of its biggest technology hubs, but a shortage of suitable premium space in selected districts has yet to translate into a broader recovery in a market weighed down by vacant buildings and new supply. Mainland China had 620,000
+## China Is Writing the AI Rulebook
+Pax Silica’s lack of attention to governance is short-sighted.
 
 ## Will Trump Take Military Action in Cuba?
 “Something will probably happen with Cuba over the not too distant future,” Trump recently said.
@@ -153,8 +186,11 @@ What 10 days reporting from front-line Ukraine taught me about where the war is 
 ## Violence Mars Nigeria’s Upcoming Elections
 From an alleged assassination attempt to rising civilian deaths, insecurity looms over the vote.
 
-## Trump and Modi Announce ‘Interim’ Trade Deal
-The agreement signed on the sidelines of the G-20 summit may not be final, but it is an accomplishment.
+## Sara Duterte Impeached, Barred From Running in the Philippines’ 2028 Election
+The verdict eliminates the early top contender for the 2028 presidential race.
+
+## Central Asia’s Data Center Water Problem Is a Design Choice
+Most of the region’s AI data centers are still being designed. That makes now the time to decide, and disclose, how they will be cooled.
 
 ## South Korea and Europe: A Partnership at a Crossroads
 The war in Ukraine has brought Seoul and Europe closer, but sustaining their partnership will require more than shared threats.
@@ -173,12 +209,6 @@ Kyrgyzstan is the first target of EU measures aimed at crypto operators, as sanc
 
 ## Why Sri Lanka Finally Acted on Foreign Terrorist Fighters
 It has enacted the Prevention of Foreign Terrorist Fighters Act to avoid being included in the Financial Action Task Force’s gray list.
-
-## Unpacking Danantara’s 2025 Financial Report
-The total assets of Indonesia's state-owned investment fund were recorded at $630 billion at the end of 2025.
-
-## India Redraws Its Energy Map Beyond Hormuz
-India widened its crude oil sourcing to 41 countries in 2026, particularly increasing purchases from Latin America and Africa.
 
 ## Outcomes from the G20 Summit
 The Group of 20 (G20) met in Miami for its annual summit on Dec. 14 and 15. With most of the countries sending their heads of state, the event offered President Donald Trump an opportunity to show off two of his properties and promote U.S. priorities: “limiting regulatory burdens,” securing “energy 
@@ -228,29 +258,32 @@ Statesmen's Forum: The Right Honourable Theresa May, MP, Home Secretary, United 
 ## Strategic Opportunities in the Indo-Asia-Pacific with Admiral Harry B. Harris
 Strategic Opportunities in the Indo-Asia-Pacific with Admiral Harry B. Harris Listing Summary Please join us for a discussion with Admiral Harry B. Harris, Commander, U.S. Pacific Command, on the Strategic Opportunities in the Indo-Asia-Pacific. Drupal Admin Tue, 01/26/2016 - 11:20 Featured Image Im
 
-## Canada suggests Iran link to Toronto shootings, offers few details
-Spy chief says attacks bear ‘hallmarks of Iranian tradecraft’ but stops short of directly blaming Tehran.
+## Death toll from India coal mine explosion rises to 42
+Carbon monoxide levels in parts of the mine have exceeded 40 times the permissible limit.
 
-## Venezuela’s Maduro seeks dismissal of US charges, citing sovereign immunity
-The judge has yet to rule on immunity claims by Maduro and his wife, who face drug trafficking and torture charges.
+## Former Kosovo PM released after supporters violently confront police
+Former Kosovo prime minister Ramush Haradinaj has been released after he slapped a ruling party lawmaker in the face.
 
-## Republicans defy Trump and override veto to release Epstein files
-Republican lawmakers have joined Democrats to override Trump's veto of a law forcing the release of more Epstein files.
+## Everton crush Fleetwood Town’s League Cup dream to reach semifinals
+Everton will face Man City in the last four as they seek to end a trophy drought stretching back more than 30 years.
 
-## Panel refers Andy Ogles to US Justice Department over ‘inflated’ funds
-The US House Ethics Committee has accused the outgoing Republican lawmaker of violating campaign finance law.
+## FIFA confirms Netflix wins US broadcasting rights for 2030, 2034 World Cups
+Netflix wins US rights for the next two editions of the men's World Cup after a bidding war with broadcaster Fox.
 
-## Egypt signs agreement with Board of Peace, Gaza body for police training
-Nearly 400 Palestinians are expected to participate in a training programme in Egypt, The New York Times reports.
+## JD Vance is wrong about the NHS
+The UK’s struggling healthcare system still has much to teach the US.
 
-## Iran war live: Eight oil tankers hit in Hormuz in record single-day toll
-Iran strikes at least eight oil tankers in 24 hours, marking a record daily tally since the US-Israel war began.
+## Beyond the journey: Why migrants matter for MENA’s development
+On International Migrants Day, we must recognise migrants’ contributions to development.
 
-## New climate fund approves first tranche of $84m for five countries
-Funds for Armenia, Somalia, Jamaica, Ivory Coast and Vanuatu meet less than 3 percent of demand, campaigners say.
+## Can AI Break the Locks Protecting Your Data?
+AI labs say they've found weaknesses in some of the cryptography that protects the internet.
 
-## Canada’s Prime Minister Mark Carney urges preparedness for AI cyberattacks
-In an onstage interview, the Canadian leader warned it was possible to see 'urban centres and others being shut off'.
+## How much can a stadium change in 50 years?
+Khalifa International Stadium, Qatar’s first international sports venue, began with 20,000-seats in the 70s.
+
+## India Inc in 2026: Changes that matter to the CFOs
+India’s economy expanded in 2026, even as compliance costs and regulatory shifts weighed on CFO priorities. Tax rules, GST amendments and MAT changes pushed companies to refresh systems, processes and reporting. Finance leaders also assessed AI, business risks, uncertain demand, borrowing costs and 
 
 ## India EU FTA opens 99.5% of Indian exports to preferential access; experts flag implementation challenges
 While the trade pact promises wider access to European markets, experts say customs procedures, rules of origin and documentation requirements will determine how effectively Indian businesses can utilise the concessions.
@@ -272,9 +305,6 @@ Canada to offer preferential access covering 99.64% of trade value, opening oppo
 
 ## Exclusive: Andersen Group appoints tax veteran Sandeepp Jhunjhunwala to lead new India practice
 The NYSE listed professional services group is setting up a dedicated tax firm in Bangalore, with Jhunjhunwala tasked with building the practice and serving domestic and multinational clients.
-
-## India asserts strategic autonomy in AI as US tech firms pledge billions in investment
-India says it will protect autonomy across AI technologies while expanding work with Washington. Kwatra cited India's Pax Silica participation and investments by Google, Microsoft and Amazon. AMD's Keith Strier advocated diversified chip and computing partners, naming semiconductors, data centres, r
 
 ## India-EU FTA signed: Why is 'mother of all trade deals' important for India? 25 FAQs answered
 India-EU FTA: The landmark free trade agreement was signed by Commerce Minister Piyush Goyal and EU Trade Commissioner Maros Sefcovic. How does the free trade agreement with the EU benefit India? Which sectors stand to gain and what does it mean for Indian professionals, farmers and fishermen? Below
