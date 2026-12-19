@@ -1,5 +1,11 @@
 # AION Intelligence
 
+## US soldier who bet on Maduro capture convicted in Polymarket trading case
+Special forces operative made more than $400,000 from prediction market trades on Venezuela raid
+
+## Vance and Rubio pivot away from Trump as 2028 shadow campaign heats up
+Vice-president and secretary of state lay groundwork for a potential run while holding key positions in the unpopular administration
+
 ## China pulls first screenings of ‘Dune: Part Three’
 Cancellations linked to interview with costume designer who said outfits in the film were inspired by the Dalai Lama’s robes
 
@@ -18,12 +24,6 @@ Move by Australian financial services group comes as UK broadband sector battles
 ## Speculation over further UK tax rises could deter investment, warn economists
 Burnham’s decision not to explain how he will pay for his 10-year plan until next autumn risks creating uncertainty over the outlook for fiscal policy
 
-## Anthropic analysts take many paths to non-enlightenment
-The maker of the Claude chatbot’s value hangs on things no mortal can know
-
-## Gabriel Attal takes aim at French pensioners in bid for presidency
-Former premier says nation risks being a ‘gerontocracy’ unless it limits spending on pensions
-
 ## Germany’s Diehl family enters race for TK Elevator business
 Industrialist group seeks to diversify business in deal that has attracted global private equity firms
 
@@ -36,32 +36,29 @@ We all secretly long for a simpler existence in which five gallons of liquid can
 ## Tidings from ‘A Christmas Carol’ for the IPO market
 The two core objectives of a flotation — providing liquidity and broadening ownership — are increasingly detached
 
-## Car finance fiasco gives banks an unwanted Christmas gift
-The nuanced problems with motor finance were ill-suited to a one-size-fits-all solution
+## BJP credits Modi government with lifting 50 crore people out of poverty
+Executive resolution builds welfare record into poll pitch; adds a dig at critics
 
-## Ferrero strengthens premium play, brings Kinder Bueno to India
-The launch adds a globally leading Kinder product to Ferrero’s Indian portfolio as the company targets differentiated snacking and wider consumer reach
+## MA Siddique to be Tamil Nadu’s next Chief Secretary
+He has been appointed OSD to Chief Secretary Sai Kumar on Saturday
 
-## Tax Query: Base for calculating tax for share transfer
-Gift of shares by an individual to a specified relative is not subject to tax in the hands of either the donor or the recipient
+## IPOs in 2026: Bonanza, but for whom?
+In a record fundraising year, IPO allottees earned a median 15.9%, while buyers at the listing-day close barely broke even
 
-## Bullion Cues: Downtrend takes a pause
-Bears retain the upper hand
+## Nayara Energy commits ₹27.5 crore to IIM Mumbai for AI, startups and scholarships
+The allocation includes ₹10 crore each for the incubation centre and scholarships, and ₹7.5 crore for the AI centre
 
-## Crude Check: Bulls attempt a comeback
-Sustained recovery hinges on breakouts
+## Air India files police complaint over alleged ₹2.5-crore theft of aircraft parts
+The complaint names employees facing termination proceedings, contractual personnel and vendors, with the alleged diversion linked to Delhi airport stores
 
-## Index Outlook: Stuck inside a range
-This could be a pause within the broader upmove
+## NSE investor base crosses 14 crore as one crore join in eight months
+The milestone comes as participation expands beyond major cities, with investors under 30 making up 37.6% of the base
 
-## Movers & Shakers: Stocks that will see action this week
-Here is what the charts say about the shares of Central Mine Planning & Design Institute, EIH and Welspun Corp
+## Government sets 20% export financing growth target for public sector banks by March 2027
+The push follows export credit growth of 7.9% in FY26, while the government points to guarantees and RBI relief measures
 
-## F&O Strategy: Consider strangle on DLF
-
-
-## Bandu’s Blockbusters for December 20, 2026
-Guess the stock that will give the best return by next Friday
+## Kotak Mahindra Bank plans to raise up to ₹50,000 crore in FY28
+The proposal covers unsecured non-convertible debentures, bonds or other debt securities, to be issued privately in one or more tranches
 
 ## Mother-in-law, 88, denied her Noida home for 16 years; HC orders son’s wife to vacate
 The mother and son approached the court seeking to recover possession of the Noida property from his wife. On November 30, 2026, the woman secured relief in the Delhi High Court, which directed her daughter-in-law to vacate the house and ordered the son to arrange alternative accommodation for his w
@@ -87,29 +84,29 @@ Starting April 8, 2027, SEBI will extend its common advertising code’s market-
 ## Govt to call Meta over WA bar on rival AI assistants
 India’s minister says the government will call Meta over its limits on competing AI assistants on WhatsApp. The dispute has sharpened since Meta introduced Muse, an agent on the app for shopping, bookings and refunds that works with Zomato, Swiggy and MakeMyTrip and includes UPI payments. Rivals suc
 
-## Gujarat ATS finds chats on temple, railway attacks in phones of 3 JeM-linked suspects
-The three arrested have been booked under the Unlawful Activities (Prevention) Act and relevant provisions of BNS
+## ‘Factually incorrect, devoid of truth’: BSF rejects Pakistan’s ‘civilian’ claim over intruder killed in Punjab
+India’s response comes after Pakistan on Saturday condemned the killing of a person, who it claimed was a civilian, in firing by the Border Security Force.
 
-## Balaji Telefilms firing: Two accused get police custody till Dec 24
-The firing incident took place outside the company's office in Andheri West on Tuesday night.
+## Newly-married Chinakuri mine official ‘forced to join’ duty on day of blast, says father-in-law
+At least 42 persons have been killed and 19 others are still feared trapped inside the Chinakuri 3 mine in West Bengal's Asansol.
 
-## FIR against Sonia Gandhi hours after court order over alleged voter list inclusion before citizenship
-Delhi Police files FIR against Sonia Gandhi hours after court order over alleged voter list inclusion before citizenship
+## BJP national executive vows to further empower women, youth; Nabin says party will give them leadership opportunities
+Addressing the inaugural session, BJP president Nitin Nabin stressed the need to understand the priorities and expectations of the "new generation".
 
-## ASI digitises Tirumala temple inscriptions, says devotees must know its history
-“Every devotee has a right to know the historical legacy of Lord Venkateswara through these inscriptions,” the ASI director said
+## Air India aircraft parts worth ₹2.5 crore stolen, Delhi Police registers FIR
+The FIR came after Air India's complaint regarding theft and unauthorised sale of their valuable aircraft engineering components.
 
-## ‘Avengers may return, but these things won’t’: PM Modi's Marvel-themed post takes aim at naxalism, terrorism
-The post mentions economic and social issues, referring to the traditional cooking methods or “chulha economy”, which PM Modi said was “reduced to ashes.”
+## Days after Karthigai Deepam row, CRPF issues guidelines for temple, dargah visitors in Thiruparankundram
+Visitors have been instructed to follow a decent dress code appropriate for the religious institutions.
 
-## Retired DSP's son found dead at Cong MP Tariq Anwar's guest house in Patna
-A police team reached the premises late Friday evening and found a first-floor room locked from inside.
+## Nitish barred Sanjay Jha from home during 2015 polls over fears he would leak info to BJP: Prashant Kishor
+Prashant Kishor said those interested in verifying the claim could ask Sanjay Jha about his role in the 2015 assembly elections.
 
-## Lok Sabha secretariat warns MPs against protests inside Parliament premises
-Notice No. 6626 asked members not to use the precincts of the House “for any demonstration, dharna, strike or fast”
+## Vajpayee started politics of governance, PM Modi made BJP a party of governance: Nitin Nabin
+Nabin said the BJP government had fulfilled people's aspirations and promised to live up to the expectations of the next generation as well.
 
-## Maharashtra plans ‘yellow number plates’ for e-commerce delivery vehicles under new bike taxi rules
-Currently, most e-commerce deliveries are carried out using private, non-transport two-wheelers with white number plates.
+## Chinakuri rescue efforts hit: Army divers deployed as mine ‘totally flooded’; DNA analysis to begin on Sunday
+While initially FIR was registered against seven persons, including three directors of the company, warrants have been issued against three more persons.
 
 ## China’s blingiest car? Zeekr turns heads with diamond-studded US$200,000 minivan
 A limited-edition car assembled by Zeekr, the premium electric vehicle brand from China’s Geely Auto, has attracted attention from celebrities including property CEO Kimbee Chan Hoi-wan with its lavish, jewel-lined interior. The brand is offering just 99 of its Zeekr 009 Guanghui Dunhuang multipurpo
@@ -231,29 +228,29 @@ Statesmen's Forum: The Right Honourable Theresa May, MP, Home Secretary, United 
 ## Strategic Opportunities in the Indo-Asia-Pacific with Admiral Harry B. Harris
 Strategic Opportunities in the Indo-Asia-Pacific with Admiral Harry B. Harris Listing Summary Please join us for a discussion with Admiral Harry B. Harris, Commander, U.S. Pacific Command, on the Strategic Opportunities in the Indo-Asia-Pacific. Drupal Admin Tue, 01/26/2016 - 11:20 Featured Image Im
 
-## Is Israel funding five Palestinian armed groups accused of Gaza war crimes?
-Israel alleged to provide the groups combatting Hamas with financing, intelligence, tactical equipment and drones.
+## As the US slashes food aid, charities in its capital struggle to keep up
+Across the US, millions of people per month receive aid from the largest food assistance programme in the country.
 
-## Iran targets ship-to-ship transfers – can it drive down Hormuz shipping?
-The IRGC says tankers swapping cargo at sea will be watched 'with greater sensitivity and seriousness'.
+## Gas station explosion injures several and destroys cars in Nigeria
+An explosion and fire started in NIPCO gas station in Lagos on Saturday, injuring three people and damaging vehicles.
 
-## France deploys police nationwide ahead of cost-of-living protests
-Interior Ministry bans protests in key cities following October 17 clashes and looting incidents.
+## Gaza family mourns mother and daughter killed in Israeli strike
+A 15-year-old Palestinian girl and her mother were killed in an Israeli strike on their home in Gaza.
 
-## Russia kills one, injures three in attacks on Ukraine’s Zaporizhzhia
-Ukrainian drone attacks overnight injured several people in Russia's Rostov region and damaged power lines.
+## Saudi-led strikes hit Sanaa as Houthis target Saudi power stations
+Saudi-led airstrikes hit sites in Yemen’s capital, Sanaa, including gas facilities, according to Houthi media.
 
-## Jansen’s IPL exit left Punjab Kings ‘in the lurch’, says coach Ponting
-South Africa's Jansen announced his decision to quit the IPL late last month despite being retained by Punjab.
+## ‘Palestinian prisoners’ protest Israel’s death penalty law outside embassy
+Protesters gathered at Israel’s London embassy to protest Israel's amended death penalty law.
 
-## Senior Iranian scholar says Iraq’s PM has ‘no legitimacy’, is ‘obeying’ US
-Prime Minister al-Zaidi criticised for targeting Iran-backed groups as part of disarmament campaign amid US pressure.
+## Two killed by Israeli strike on southern Lebanon as UN peacekeepers to exit
+The attack comes as UN peacekeepers prepare to leave southern Lebanon, where Israel continues to occupy territory.
 
-## Nepal, Syria want ‘accountability’ after Israeli strike killed peacekeepers
-Nepal's FM, on a trip to Damascus and Tel Aviv, says those responsible for the deaths of four Nepalis must face justice.
+## Jerusalem Daily: Israel tightens grip on occupied West Bank
+Israeli forces launch a large-scale operation across the occupied West Bank, raiding towns and arresting Palestinians.
 
-## Displaced Iraqis return home as Kataib Hezbollah withdraws
-Fighters from Iran-backed Kataib Hezbollah have withdrawn from their stronghold of Jurf al-Nasr in central Iraq.
+## US soldier convicted over Nicolas Maduro Polymarket bets, acquitted on others
+Gannon Van Dyke faces up to 20 years in prison for wire fraud, sentencing set for June 25 by federal judge.
 
 ## India Inc in 2026: Changes that matter to the CFOs
 India’s economy expanded in 2026, even as compliance costs and regulatory shifts weighed on CFO priorities. Tax rules, GST amendments and MAT changes pushed companies to refresh systems, processes and reporting. Finance leaders also assessed AI, business risks, uncertain demand, borrowing costs and 
