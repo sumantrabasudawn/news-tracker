@@ -1,61 +1,67 @@
 # AION Intelligence
 
-## Trump holds meeting with feuding cabinet members Lutnick and Bessent
-Tensions between the commerce and Treasury secretaries have spilled into the open over the Nvidia scandal
+## The BBC’s real problem is with the public
+While politicians debate the views and role of a core British institution, the audience is tuning out
 
-## US soldier who bet on Maduro capture convicted in Polymarket trading case
-Special forces operative made more than $400,000 from prediction market trades on Venezuela raid
+## Macquarie hands KCom to lenders after £500mn writedown
+Move by Australian financial services group comes as UK broadband sector battles fierce competition and rising borrowing costs
 
-## Luigi Mangione sentenced to 35 years over killing of UnitedHealthcare chief
-Murder of Brian Thompson has become a flashpoint for public anger over the US healthcare system
+## Speculation over further UK tax rises could deter investment, warn economists
+Andy Burnham’s decision to push back decisions on paying for his 10-year plan until next autumn risks creating uncertainty over outlook for fiscal policy
 
-## Cambridge university chancellor investigated over sexual misconduct allegations
-Lord Chris Smith has been under investigation about an incident at Pembroke College in 2018
+## Anthropic analysts take many paths to non-enlightenment
+The maker of the Claude chatbot’s value hangs on things no mortal can know
 
-## Perella Weinberg shares plunge as rainmakers set to depart for rival
-Wall Street boutique struggles to retain talent after collapse of merger talks with Piper Sandler this year
+## Gabriel Attal takes aim at French pensioners in bid for presidency
+Former premier says nation risks being a ‘gerontocracy’ unless it limits spending on pensions
 
-## France adopts pre-election budget, warding off market backlash
-Prime minister’s minority government survives confidence votes in the National Assembly after agreeing to more generous state pensions
+## What kids can learn from their first side hustle
+‘Gen Alpha’ are taking their financial future into their own hands
 
-## US stocks extend gains after one-day surge
-Wall Street reverses early losses to add to Thursday’s big rally
+## Deadly factory blast tests Serbia’s fragile transition of power
+Student-led movement must set up government, figure out its own role and investigate disaster all at once
 
-## How the cyber hackers stole Australian Christmas
-Farmers dump produce and shoppers face gaps on shelves as supermarket Woolworths grapples with IT chaos
+## Santa’s satanic little helpers
+Across the eastern Alps, the cosy customs of Christmas have a wilder, weirder side. Oliver Berry goes in search of Krampus in the South Tyrol and finds parties, parades — and a tradition that refuses to die out
 
-## Kevin Warsh’s battle against inflation spells ‘tough love’ for Wall Street
-Fed chair has demonstrated he is prepared to fight inflation even if it rankles Wall Street and Donald Trump
+## For a brief moment, a blue bucket promised a more wholesome world
+We all secretly long for a simpler existence in which five gallons of liquid can be moved with minimal spills
 
-## Citi duped by staff to take on client owned by sanctioned bank, US alleges
-Czech steelmaker secretly owned by Russian state-run bank VEB approved as a borrower despite compliance warnings
+## Tidings from ‘A Christmas Carol’ for the IPO market
+The two core objectives of a flotation — providing liquidity and broadening ownership — are increasingly detached
 
-## Robinhood users trading with Grok AI can opt out of human controls
-Retail-focused brokerages are competing to make AI available to traders
+## Car finance fiasco gives banks an unwanted Christmas gift
+The nuanced problems with motor finance were ill-suited to a one-size-fits-all solution
 
-## Crop insurance pilot launched in 4 states, claims to be paid on losses of each policy holder-farmer
-Scheme rolled out in 10 districts of Uttar Pradesh, Madhya Pradesh, Maharashtra and Rajasthan
+## ‘The truth is too ominous for our brains’: Simon Rich on his OpenAI movie Artificial
+What makes the American comedy writer well-placed to chart the rise of Sam Altman and our replacement by ‘a new species’?
 
-## NCPCR proposes switching off AI chatbots and companions services for children aged 13–15
-The proposed measures aim to curb excessive screen time, protect personal data, and strengthen child-safety oversight across digital platforms
+## Could Christmas toys of yesteryear beat the stock market?
+Nostalgia powers returns from collectible toys, but they struggle to beat global stocks
 
-## Letters to the Editor dated December 18, 2026
+## India watchdog proposes social media curbs, not ban, for children
+India’s draft rules steer away from a ban, demanding age checks, restricted feeds, and limited AI tools for under-18s as tech giants face tighter oversight
 
+## Two Indian companies, their three officials target of US’ Iran-related sanctions
+US actions also target companies based in Iran, Turkiye, China, Pakistan, Oman and the United Arab Emirates
 
-## Canada commits $250 billion investment in India over 15 years under CEPA: Goyal
-Investment commitment modelled on EFTA pact; UPI linkage finalised, focus on critical minerals, mining and potash supplies
+## India calls for urgent UNSC reform, stresses development as top priority under UN80 initiative
+In its statement, India stressed that efficiency gains under Workstream 1 must support effective mandate delivery while safeguarding service quality and staff welfare
 
-## Govt plans an overhaul of airport allocations to facilitate new airlines
-The changes, which come as Adani Group mulls its own airline entry, will be opened to industry consultation before any final rule is enacted
+## Provide data or apologise for misleading nation: Cong to Shah on infiltrator remark
+Home Minister Amit Shah had said the government would identify and deport every infiltrator from the country and delete their names from electoral rolls
 
-## India to offer calibrated tariff cuts on farm goods already imported: Goyal
-Some farm groups express concern over import of subsidised farm products; tariff preference to US on industrial goods will boost manufacturing, says Minister
+## Trump says a meeting with North Korean leader will be arranged next year
+Trump presses Seoul on defense costs and trade deficit as talks foretell a North Korea summit next year and renewed shipbuilding cooperation
 
-## Govt plans to raise foreign investment cap in SBI, 11 PSBs to 49%; mandate woman directors
-The draft bill aims to boost global capital access, board efficiency and gender inclusivity across the public banking sector
+## Judge orders Trump tariff refunds in class action opposed by US
+US Judge Richard Eaton directed the Trump administration to take steps to repay companies that haven’t gotten their money back yet
 
-## Malhotra calls for ‘firm and forceful response’ as inflation broadens
-The RBI Governor said consumer price inflation has risen faster than anticipated and is expected to hover around 6 per cent for a prolonged period
+## The Chinakuri No. 3 mine blast: How and why it happened
+42 miners have been reported dead with 23 bodies recovered and 19 bodies identified but yet to be retrieved from underground
+
+## Nike to freeze hiring, cut back on travel in effort to offset weak sales
+The sportswear company will implement a hiring freeze in H2 of its fiscal year ending in May, CFO Dave Denton said at an all-hands meeting after weak quarterly earnings
 
 ## Infosys raises work from office hours to minimum 6 a day from January 2027
 The move comes amid a broader shift across the IT industry, where companies are placing greater emphasis on bringing teams together to address client requirements in a business environment being rapidly reshaped by technological change and artificial intelligence. The revised attendance policy will 
@@ -81,29 +87,32 @@ Mercedes-Benz India will cut prices on imported cars, citing the stronger rupee 
 ## Venu, Sudarshan agree not to transfer TVS & Sons shares
 Venu Srinivasan and Sudarshan Venu undertook not to disturb 118,944 TVS and Sons shares pending court review of Lakshmi Venu’s partition suit. She seeks an injunction barring their transfer, arguing they are joint-family assets. The judge stressed that the undertaking does not concede her claim to o
 
-## Bengal coal mine blast LIVE: Search continues for 19 miners feared trapped for nearly 122 hours as toll rises to 42
-Bengal coal mine blast LIVE: Teams continue search for 19 miners feared trapped for nearly 122 hours as toll climbs to 42. The toll increased after rescuers discovered six additional bodies.
+## 'Massive disenfranchisement': Rahul Gandhi, Kharge write to PM Modi, seek SIR debate in winter session
+Gandhi and Kharge said the government had promised a detailed deliberation in Parliament on SIR and the "massive disenfranchisement" in several states.
 
-## Not bound by UGC equity panel's interpretation: Supreme Court
-CJI Surya Kant emphasised that the court would independently adjudicate the legal and constitutional issues arising from the equity regulations.
+## Goa govt will ensure secure employment for every youth by next Liberation Day: CM Sawant
+Goa govt will ensure secure employment for every youth by next Liberation Day: CM Sawant
 
-## Andhra man accuses partner of abandoning him after forcing him to sell kidney to clear debts
-Initial probe showed the deal for the kidney transplant was ₹35 lakh and nearly half went to the hospital where the surgery took place.
+## Minor among two held for Punjab Congress leader Kamal Kishore Sharma’s murder
+The police is on a look out for the second shooter who is still absconding with the police saying that there are credible leads and will be arrested soon.
 
-## Centre proposes increase in slots for new airlines at busy airports
-The proposal comes amid reports that the Adani group is exploring a move into India’s airline sector.
+## Microsoft offers ₹74.2 lakh as highest package at IIM Mumbai, average stands at ₹33 lakh
+The highest package is higher than last year's ₹71.4 lakh per annum, recorded for the 2024-26 MBA batch.
 
-## Weather Bee: It's finally winter, but mostly for northern India
-India’s average minimum temp was 1.2°C above normal in Dec so far, but a recent cold spell has pushed both maximum, minimum temperatures below normal in north
+## UIDAI deactivates over 3 crore Aadhar numbers linked to ‘deceased individuals’ to curb ‘identity fraud’
+The source for this exercise was provided via data on deceased individuals gathered from multiple government sources.
 
-## 36-hour India-Mauritius joint operation on the Indian Ocean ends with ₹1,050 crore drug bust
-A joint operation by the Indian Navy and Mauritius National Coast Guard intercepted a vessel carrying 360 kg of suspected crystal meth.
+## Rohit Pawar hospitalised in Pune with fever after tractor rally, overnight protest in Nagpur
+Rohit Pawar participated in a tractor rally with farmers in Nagpur and staged an overnight protest on the steps of the Vidhan Bhavan on Thursday.
 
-## Nagaland expects Centre''s response on RIIN by mid-January: Minister Kenye
-Nagaland expects Centre''s response on RIIN by mid-January: Minister Kenye
+## Jhansi medical college suspends 65 MBBS students for ragging, imposes ₹25,000 fine each: Officials
+Maharani Laxmi Bai Medical College in Jhansi suspended 65 senior MBBS students for a month and fined each ₹25,000 after a probe into ragging complaints.
 
-## Classroom floor caves in mid-lesson at Madhya Pradesh govt school: ‘Felt like an earthquake’ | Video
-The incident took place at the government middle school in Jagmalpur village under Ashta block of Madhya Pradesh's Sehore district on Thursday afternoon.
+## Ramlila Maidan protests: One-day limit, 10-day notice, 10am-5pm window under new Delhi Police SOP
+The SOP comes amid a broader exercise to identify alternative venues for demonstrations in the national capital.
+
+## From Evergrande to Agile, PAG digs deep for gold in distressed property sector
+Hong Kong-based investment firm PAG has emerged as one of the most active buyers in mainland China’s distressed property sector, snapping up income-generating businesses from cash-strapped developers. Over the past three years, the alternative asset manager has struck control deals tied to two of th
 
 ## A star is born? Pop Mart’s Twinkle Twinkle chases Labubu’s success with China gala role
 Chinese collectible toymaker Pop Mart International’s Twinkle Twinkle has been selected as one of three official mascots for the 2027 Spring Festival Gala – the annual variety spectacle that offers a rare nationwide marketing platform similar to the US Super Bowl. The collaboration highlights China’
@@ -125,9 +134,6 @@ From expectations of a Hang Seng Index rally to record-low Chinese government bo
 
 ## Hong Kong banking body, clearing agency briefly suspend websites amid cybersecurity worries
 Hong Kong’s interbank clearing agency and the banking industry body on Friday temporarily suspended their public websites to upgrade cybersecurity, according to separate statements from the two organisations. “The Hong Kong Association of Banks (HKAB) has detected unusual activity on its website. Th
-
-## Shanghai party chief urges breakthroughs in Hua Hong visit signalling tech push continuity
-Shanghai’s new party chief has visited semiconductor foundry Hua Hong less than two weeks after taking office, signalling continuity in the city’s commitment to its technology sector despite a leadership reshuffle. Vice-Premier Zhang Guoqing, who took over as Shanghai Communist Party secretary on De
 
 ## Is Japan Still a Pacifist Nation?
 Tokyo approves a national security and defense strategy that aims to prepare the country for prolonged regional war.
@@ -153,29 +159,29 @@ The country was the only member that refused to sign the summit declaration.
 ## All Ukraine Wants for Christmas Is Weapons
 But Kyiv is still waiting on U.S. decisions on multiple requests, according to Ukraine’s representative in Washington.
 
+## The Rise of the Pro-Aiko Movement and the Future of Japan’s Monarchy
+The emperor’s only child, Princess Aiko, is currently blocked from inheriting the throne.
+
+## Uzbekistan’s Nuclear Gamble: Money, Water, and Geopolitics
+Uzbekistan’s first nuclear power plant, costing $9.5 billion, is intended to strengthen the country’s energy security. But what financial, technological, and environmental price will it have to pay for that independence?
+
+## The Significance of China-Vietnam Counterterrorism Exercises
+The exercise is less about addressing an immediate security threat and more about serving broader political objectives.
+
+## How Bangladesh’s Student Movement Won the Street But Lost the State
+How did a movement that was so broad and so legitimate fail to deliver the structural change it demanded?
+
+## Is Indonesia’s Unique Culture of Forgiveness a Legal Loophole for the Elite?
+"When lower-level people find themselves in court and cite pancasila, forgiveness is rarely granted."
+
+## Canada Follows Japan in Reforming Intelligence Service
+It is not accidental that Japan and Canada are embarking on reform of their intelligence apparati at roughly the same time, for many of the same reasons.
+
 ## Missile Defense Lessons From the Iran War for the Pacific Theater
 The early warning and missile defense networks of the U.S. and its allies are vulnerable to concerted mass missile attack in the Pacific.
 
 ## What a China-US Strategic Stalemate Means for the World
 China-U.S. competition is entering a new phase in which neither side can unilaterally determine the course of their rivalry.
-
-## The Asia Geopolitics of 2026
-From a war in the Middle East to the many Trump-Xi meetings, what were the geopolitical highlights of 2026?
-
-## Why China Banned the ‘1644 View of History’
-What is nominally a historical debate has major implications for China’s ethnic and “national humiliation” narratives.
-
-## What Does Prabowo’s G20 Attendance Reveal About His Position Between the Great Powers?
-In principle, the Prabowo administration seeks to accommodate both the U.S. and China.
-
-## North Korea’s Looming Undersea Threat
-North Korea will soon finish its first nuclear-armed SSBN.
-
-## China Isn’t Killing the Humanities
-Instead of displacing the humanities, China’s AI embrace is giving rise to new thinking as to how they are taught.
-
-## China, Iran, Pakistan, and Russia Talk Afghanistan Without Afghanistan
-The Taliban reportedly decided not to participate.
 
 ## 2026 Closes with Summits, Ceasefires, and Risks
 Welcome to The Adversarial. Every other week, we’ll provide you with expert analysis on America’s greatest challengers: China, Russia, Iran, North Korea, and jihadists. Read more below.***IranIran and the United States continue to trade low-level attacks in and around the Strait of Hormuz, including
@@ -225,29 +231,29 @@ Statesmen's Forum: The Right Honourable Theresa May, MP, Home Secretary, United 
 ## Strategic Opportunities in the Indo-Asia-Pacific with Admiral Harry B. Harris
 Strategic Opportunities in the Indo-Asia-Pacific with Admiral Harry B. Harris Listing Summary Please join us for a discussion with Admiral Harry B. Harris, Commander, U.S. Pacific Command, on the Strategic Opportunities in the Indo-Asia-Pacific. Drupal Admin Tue, 01/26/2016 - 11:20 Featured Image Im
 
-## Belgian inmates stage prison break worthy of cinema
-Two prisoners escaped from Mons prison in Belgium after cutting through their cell bars.
+## Diaz scores to put Bayern back on the winning trail against Bremen
+Vincent Kompany's Bayern Munich are one point behind leaders Borussia Dortmund, who have a game in hand.
 
-## Death toll from mudslide in Peruvian Andes rises to 21
-Rescue teams are searching for 11 people still missing after a torrent of mud and rock swept through Huancavelica.
+## UN extends peacekeeping mission in DR Congo for a year
+France-led UN resolution urges armed groups to halt violence in eastern DRC and calls for Rwandan troop withdrawal.
 
-## Trump threatens to pull US troops in meeting with South Korean leader
-Trump threatens to pull US troops in meeting with South Korean leader
+## Thousands of Arab nomads expelled from Niger seek refuge in Nigeria
+Thousands of Arab nomads expelled from Niger seek refuge in Nigeria
 
-## Chile firefighters, forestry workers get long jail terms for fatal arson
-Defendants receive 21 to 38 years in prison for starting wildfires that killed 138 people in 2024.
+## ‘I just want my son’: Families of Indian miners reject compensation offer
+The loved ones of Indian miners who are still missing after an explosion last Sunday have rejected compensation.
 
-## Mangione sentenced to 35 years in killing of UnitedHealthcare CEO
-Luigi Mangione has been sentenced to more than 35 years in federal prison for stalking and killing UnitedHealthcare CEO.
+## ‘My son struggles to breathe’: Sudan’s displaced face medicine shortages
+Charitable efforts in Sudan fund vital treatment as medicine prices rise 500% due to conflict and infrastructure damage.
 
-## Iran war live: Tehran accuses US of arming dissidents, seizes weapons
-Iran claims the US continues to arm dissidents, saying nearly 500 smuggled weapons have been seized in a month.
+## Hull City under investigation by regulator over stadium security disclosure
+Hull, who play at the 25,000-capacity MKM Stadium, secured promotion to the Premier League last season.
 
-## Canada’s commitment to international law stops at Palestine
-A new tribunal report lays bare the extent of Canadian complicity in Israel's crimes, past and present.
+## Who is David Lisnard, the Cannes mayor shaking up French presidential race?
+His pledges to slash public spending and tighten immigration rules are drawing voters from France’s traditional right.
 
-## Sara Duterte’s impeachment is no victory for Philippine democracy
-The battle for the presidency in 2028 has taken precedence over the fight against corruption.
+## MLS Cup: Vancouver Whitecaps beat New England 1-0 to win first title
+Defender Mathias Laborda scores in the ‌second half as the Vancouver Whitecaps win the 31st MLS Cup.
 
 ## India Inc in 2026: Changes that matter to the CFOs
 India’s economy expanded in 2026, even as compliance costs and regulatory shifts weighed on CFO priorities. Tax rules, GST amendments and MAT changes pushed companies to refresh systems, processes and reporting. Finance leaders also assessed AI, business risks, uncertain demand, borrowing costs and 
@@ -273,6 +279,9 @@ Court rules that missing timelines under customs manuals and circulars does not 
 ## India Canada CEPA to eliminate tariffs on 97.77% of Canadian tariff lines; experts see MSME, services gains
 Canada to offer preferential access covering 99.64% of trade value, opening opportunities for Indian exporters across textiles, gems and jewellery, leather and footwear; experts say pact could help diversify North American market presence amid US tariff uncertainties.
 
+## BCFI welcomes RBI's revised biz correspondent framework, says changes to boost financial inclusion
+BCFI welcomed RBI’s revised framework, which broadened Business Correspondent services to include account opening and eKYC. The update also covered re-KYC, KYC revisions and social security delivery in underserved and remote communities. Banks could offer pre-certification training, potentially acce
+
 ## RBI Board approves review of KYC norms, unclaimed deposits and customer service rules
 The Reserve Bank of India's (RBI) Central Board on Friday approved the selection of Know Your Customer (KYC) and Anti-Money Laundering (AML) norms, unclaimed deposits and customer service regulations for an independent external review.
 
@@ -290,7 +299,4 @@ Morgan Stanley expects India to pause fiscal consolidation in FY28 and retain th
 
 ## CCI, RBI approve Bank of America's Rs 18,268-crore investment in Jio Credit
 The company had on August 12 announced the execution of a share subscription agreement and shareholders' agreement among Jio Credit, N B Holdings Corporation and the company for the proposed investment, subject to statutory and regulatory approvals.
-
-## RBI may hold rates until April 2027 as inflation pressures begin to ease: SBI Research
-The Reserve Bank of India (RBI) is unlikely to change interest rates until April 2027 as retail inflation is expected to ease over the coming months and price pressures have become less widespread, according to a report by SBI Research.
 
