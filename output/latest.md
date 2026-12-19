@@ -1,10 +1,13 @@
 # AION Intelligence
 
-## Luigi Mangione sentenced to 35 years over killing of UnitedHealthcare chief
-Murder of Brian Thompson has become a flashpoint for public anger over the US healthcare system
+## Trump holds meeting with feuding cabinet members Lutnick and Bessent
+Tensions between the commerce and Treasury secretaries have spilled into the open over the Nvidia scandal
 
 ## US soldier who bet on Maduro capture convicted in Polymarket trading case
 Special forces operative made more than $400,000 from prediction market trades on Venezuela raid
+
+## Luigi Mangione sentenced to 35 years over killing of UnitedHealthcare chief
+Murder of Brian Thompson has become a flashpoint for public anger over the US healthcare system
 
 ## Cambridge university chancellor investigated over sexual misconduct allegations
 Lord Chris Smith has been under investigation about an incident at Pembroke College in 2018
@@ -30,9 +33,6 @@ Czech steelmaker secretly owned by Russian state-run bank VEB approved as a borr
 ## Robinhood users trading with Grok AI can opt out of human controls
 Retail-focused brokerages are competing to make AI available to traders
 
-## South East Water put up for sale after fundraising fails
-Troubled utility has been hit by a series of costly supply failures in recent years
-
 ## Crop insurance pilot launched in 4 states, claims to be paid on losses of each policy holder-farmer
 Scheme rolled out in 10 districts of Uttar Pradesh, Madhya Pradesh, Maharashtra and Rajasthan
 
@@ -57,6 +57,9 @@ The draft bill aims to boost global capital access, board efficiency and gender 
 ## Malhotra calls for ‘firm and forceful response’ as inflation broadens
 The RBI Governor said consumer price inflation has risen faster than anticipated and is expected to hover around 6 per cent for a prolonged period
 
+## Infosys raises work from office hours to minimum 6 a day from January 2027
+The move comes amid a broader shift across the IT industry, where companies are placing greater emphasis on bringing teams together to address client requirements in a business environment being rapidly reshaped by technological change and artificial intelligence. The revised attendance policy will 
+
 ## India gets $250 billion FDI commitment from Canada: Piyush Goyal
 India secured a Canadian pledge to invest $250 billion over 15 years under a proposed free trade agreement. The pact could cover services, minerals and technology, while protecting sensitive farm and dairy products. Infrastructure, nuclear power, clean energy and manufacturing are possible investmen
 
@@ -78,8 +81,20 @@ Mercedes-Benz India will cut prices on imported cars, citing the stronger rupee 
 ## Venu, Sudarshan agree not to transfer TVS & Sons shares
 Venu Srinivasan and Sudarshan Venu undertook not to disturb 118,944 TVS and Sons shares pending court review of Lakshmi Venu’s partition suit. She seeks an injunction barring their transfer, arguing they are joint-family assets. The judge stressed that the undertaking does not concede her claim to o
 
-## Government eyes listing of 3 PSUs, rules out fresh OFS
-The government expects to list IIFCL, NLC India Renewables and SECL by March, while launching another Raajmarg InvIT tranche. No fresh sale offers are planned this fiscal; an oil-and-gas merger remains under discussion. SECL’s IPO will sell Coal India shares, and NLC Renewables plans a fresh issue a
+## Bengal coal mine blast LIVE: Search continues for 19 miners feared trapped for nearly 122 hours as toll rises to 42
+Bengal coal mine blast LIVE: Teams continue search for 19 miners feared trapped for nearly 122 hours as toll climbs to 42. The toll increased after rescuers discovered six additional bodies.
+
+## Not bound by UGC equity panel's interpretation: Supreme Court
+CJI Surya Kant emphasised that the court would independently adjudicate the legal and constitutional issues arising from the equity regulations.
+
+## Andhra man accuses partner of abandoning him after forcing him to sell kidney to clear debts
+Initial probe showed the deal for the kidney transplant was ₹35 lakh and nearly half went to the hospital where the surgery took place.
+
+## Centre proposes increase in slots for new airlines at busy airports
+The proposal comes amid reports that the Adani group is exploring a move into India’s airline sector.
+
+## Weather Bee: It's finally winter, but mostly for northern India
+India’s average minimum temp was 1.2°C above normal in Dec so far, but a recent cold spell has pushed both maximum, minimum temperatures below normal in north
 
 ## 36-hour India-Mauritius joint operation on the Indian Ocean ends with ₹1,050 crore drug bust
 A joint operation by the Indian Navy and Mauritius National Coast Guard intercepted a vessel carrying 360 kg of suspected crystal meth.
@@ -90,44 +105,8 @@ Nagaland expects Centre''s response on RIIN by mid-January: Minister Kenye
 ## Classroom floor caves in mid-lesson at Madhya Pradesh govt school: ‘Felt like an earthquake’ | Video
 The incident took place at the government middle school in Jagmalpur village under Ashta block of Madhya Pradesh's Sehore district on Thursday afternoon.
 
-## 19 still trapped as Bengal coal mine rescue ops resume after hours-long halt
-Rescue work was halted following damage to the ventilation system, which had to be repaired. Six more bodies were recovered by teams on Friday.
-
-## UP polls likely in 3-4 phases; CEC-led team may visit state after Jan 7 Council election
-Uttar Pradesh chief electoral officer (CEO) Navdeep Rinwa gave this indication to a television news channel on Friday.
-
-## Rare ‘Markhor’ goat rescued near LoC in J&K’s Baramulla, to be released in Dachigam Wildlife Sanctuary
-Listed under Schedule I of the Wildlife (Protection) Act, 1972, the wild goat found in Uri's Balkote area will be released in Dachigam Wildlife Sanctuary.
-
-## Goa casino firing: 36-year-old man with alleged Bishnoi gang links arrested in Madhya Pradesh
-Goa police arrested Sandip Chauhan in Gwalior over the December 3 shooting outside a Calangute casino, following an alleged ₹10-crore extortion demand.
-
-## Delhi traffic police issues advisory for December 19, 20 as BJP national executive meet set to be held at GGSIPU
-Traffic movement will be regulated, restricted, or diverted depending on the prevailing situation to ensure smooth vehicular movement =.
-
-## Luigi Mangione sentenced to more than 35 years in prison for killing UnitedHealthcare CEO
-
-
-## Asansol mine blast: Ventilation fan glitch, fear of toxic gas stall rescue ops for 12 crucial hours
-
-
-## Equity regulations: Supreme Court agrees to hear plea questioning UGC panel’s terms of reference
-
-
-## Centre betraying trust of J&K people time and again: Farooq Abdullah after L-G nominations
-
-
-## Goa’s hidden history: 7 places that take you beyond its beaches and colonial heritage
-
-
-## Shah Rukh Khan praises Sachin-Jigar duo’s music in King, picks his favourite song
-
-
-## Cops foil ‘Special 26’ operation, rescue 2 brothers kidnapped for Rs 2.5 crores ransom; 4 held
-
-
-## ‘Shai Hope was a steal’: SRH surprised to land Shimron Hetmyer at base price, says Varun Aaron
-
+## A star is born? Pop Mart’s Twinkle Twinkle chases Labubu’s success with China gala role
+Chinese collectible toymaker Pop Mart International’s Twinkle Twinkle has been selected as one of three official mascots for the 2027 Spring Festival Gala – the annual variety spectacle that offers a rare nationwide marketing platform similar to the US Super Bowl. The collaboration highlights China’
 
 ## Hong Kong luxury home rents rise 9% in third quarter, the second-fastest globally
 Hong Kong’s luxury home rents rose 9 per cent in the third quarter from a year earlier, the second-fastest increase among 15 major global cities, as an influx of professionals and a shortage of larger homes supported demand. Sydney led the ranking, with rents up 10.1 per cent annually, while Hong Ko
@@ -149,9 +128,6 @@ Hong Kong’s interbank clearing agency and the banking industry body on Friday 
 
 ## Shanghai party chief urges breakthroughs in Hua Hong visit signalling tech push continuity
 Shanghai’s new party chief has visited semiconductor foundry Hua Hong less than two weeks after taking office, signalling continuity in the city’s commitment to its technology sector despite a leadership reshuffle. Vice-Premier Zhang Guoqing, who took over as Shanghai Communist Party secretary on De
-
-## Hong Kong fund assets fall 2.3% despite US$4.7 billion in net inflows
-Hong Kong saw more locally domiciled funds and capital inflows in the third quarter, but combined assets under management (AUM) fell as rising bond yields and mixed equity market performance weighed on valuations, according to Securities and Futures Commission (SFC) data. The number of Hong Kong-dom
 
 ## Is Japan Still a Pacifist Nation?
 Tokyo approves a national security and defense strategy that aims to prepare the country for prolonged regional war.
@@ -249,29 +225,29 @@ Statesmen's Forum: The Right Honourable Theresa May, MP, Home Secretary, United 
 ## Strategic Opportunities in the Indo-Asia-Pacific with Admiral Harry B. Harris
 Strategic Opportunities in the Indo-Asia-Pacific with Admiral Harry B. Harris Listing Summary Please join us for a discussion with Admiral Harry B. Harris, Commander, U.S. Pacific Command, on the Strategic Opportunities in the Indo-Asia-Pacific. Drupal Admin Tue, 01/26/2016 - 11:20 Featured Image Im
 
-## Cuba’s GDP collapses, US imposes new sanctions: What we know
-The US announced new sanctions targeting financial services, manufacturing and energy sectors in Cuba.
+## Belgian inmates stage prison break worthy of cinema
+Two prisoners escaped from Mons prison in Belgium after cutting through their cell bars.
 
-## How UNESCO’s intangible heritage list became a political flashpoint
-UNESCO set out to help communities pass down their traditions, but heritage listings routinely cause disputes.
+## Death toll from mudslide in Peruvian Andes rises to 21
+Rescue teams are searching for 11 people still missing after a torrent of mud and rock swept through Huancavelica.
 
-## US government to extend Trump tariff refunds to small importers
-Small importers previously excluded from the government's electronic tariff refund system will now be given access.
+## Trump threatens to pull US troops in meeting with South Korean leader
+Trump threatens to pull US troops in meeting with South Korean leader
 
-## China launches new remote sensing satellite
-China launched a new remote sensing satellite which will be used primarily for land surveying and crop yield estimation.
+## Chile firefighters, forestry workers get long jail terms for fatal arson
+Defendants receive 21 to 38 years in prison for starting wildfires that killed 138 people in 2024.
 
-## Luigi Mangione sentenced to more than 35 years after health exec killing
-The case has fuelled a broader debate over public anger towards the US healthcare industry.
+## Mangione sentenced to 35 years in killing of UnitedHealthcare CEO
+Luigi Mangione has been sentenced to more than 35 years in federal prison for stalking and killing UnitedHealthcare CEO.
 
-## UN approves UNIFIL withdrawal from Lebanon after nearly 50 years
-The UN Security Council has approved a resolution setting out the withdrawal of UNIFIL peacekeepers from Lebanon.
+## Iran war live: Tehran accuses US of arming dissidents, seizes weapons
+Iran claims the US continues to arm dissidents, saying nearly 500 smuggled weapons have been seized in a month.
 
-## ‘We are one’: Hundreds gather in NYC to mourn Chinese immigrant Jacky Liang
-Liang’s family and New York officials, including Mamdani, honoured the chef who died after a subway attack in November.
+## Canada’s commitment to international law stops at Palestine
+A new tribunal report lays bare the extent of Canadian complicity in Israel's crimes, past and present.
 
-## US adds 47 entities to trade blacklist, including Megaspeed subsidiary
-Megaspeed Indonesia flagged for aiding 'users of concern', triggering restrictions on access to advanced US technology.
+## Sara Duterte’s impeachment is no victory for Philippine democracy
+The battle for the presidency in 2028 has taken precedence over the fight against corruption.
 
 ## India Inc in 2026: Changes that matter to the CFOs
 India’s economy expanded in 2026, even as compliance costs and regulatory shifts weighed on CFO priorities. Tax rules, GST amendments and MAT changes pushed companies to refresh systems, processes and reporting. Finance leaders also assessed AI, business risks, uncertain demand, borrowing costs and 
