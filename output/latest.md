@@ -1,5 +1,14 @@
 # AION Intelligence
 
+## China pulls first screenings of ‘Dune: Part Three’
+Cancellations linked to interview with costume designer who said outfits in the film were inspired by the Dalai Lama’s robes
+
+## Iran stand-off threatens to derail US defence bill for first time in 65 years
+Lawmakers are deadlocked over Democrats’ push to curtail Donald Trump’s military action against the Islamic republic
+
+## From the archive: ‘Tell them I’m not a bad guy’
+The penitent forger who fooled museums across America. First published in 2011
+
 ## The BBC’s real problem is with the public
 While politicians debate the views and role of a core British institution, the audience is tuning out
 
@@ -7,7 +16,7 @@ While politicians debate the views and role of a core British institution, the a
 Move by Australian financial services group comes as UK broadband sector battles fierce competition and rising borrowing costs
 
 ## Speculation over further UK tax rises could deter investment, warn economists
-Andy Burnham’s decision to push back decisions on paying for his 10-year plan until next autumn risks creating uncertainty over outlook for fiscal policy
+Burnham’s decision not to explain how he will pay for his 10-year plan until next autumn risks creating uncertainty over the outlook for fiscal policy
 
 ## Anthropic analysts take many paths to non-enlightenment
 The maker of the Claude chatbot’s value hangs on things no mortal can know
@@ -15,14 +24,11 @@ The maker of the Claude chatbot’s value hangs on things no mortal can know
 ## Gabriel Attal takes aim at French pensioners in bid for presidency
 Former premier says nation risks being a ‘gerontocracy’ unless it limits spending on pensions
 
-## What kids can learn from their first side hustle
-‘Gen Alpha’ are taking their financial future into their own hands
+## Germany’s Diehl family enters race for TK Elevator business
+Industrialist group seeks to diversify business in deal that has attracted global private equity firms
 
-## Deadly factory blast tests Serbia’s fragile transition of power
-Student-led movement must set up government, figure out its own role and investigate disaster all at once
-
-## Santa’s satanic little helpers
-Across the eastern Alps, the cosy customs of Christmas have a wilder, weirder side. Oliver Berry goes in search of Krampus in the South Tyrol and finds parties, parades — and a tradition that refuses to die out
+## Sports trends to watch in 2027
+K-shaped media economy, stadium boom tensions, AI-proof investments and more
 
 ## For a brief moment, a blue bucket promised a more wholesome world
 We all secretly long for a simpler existence in which five gallons of liquid can be moved with minimal spills
@@ -33,35 +39,35 @@ The two core objectives of a flotation — providing liquidity and broadening ow
 ## Car finance fiasco gives banks an unwanted Christmas gift
 The nuanced problems with motor finance were ill-suited to a one-size-fits-all solution
 
-## ‘The truth is too ominous for our brains’: Simon Rich on his OpenAI movie Artificial
-What makes the American comedy writer well-placed to chart the rise of Sam Altman and our replacement by ‘a new species’?
+## Ferrero strengthens premium play, brings Kinder Bueno to India
+The launch adds a globally leading Kinder product to Ferrero’s Indian portfolio as the company targets differentiated snacking and wider consumer reach
 
-## Could Christmas toys of yesteryear beat the stock market?
-Nostalgia powers returns from collectible toys, but they struggle to beat global stocks
+## Tax Query: Base for calculating tax for share transfer
+Gift of shares by an individual to a specified relative is not subject to tax in the hands of either the donor or the recipient
 
-## India watchdog proposes social media curbs, not ban, for children
-India’s draft rules steer away from a ban, demanding age checks, restricted feeds, and limited AI tools for under-18s as tech giants face tighter oversight
+## Bullion Cues: Downtrend takes a pause
+Bears retain the upper hand
 
-## Two Indian companies, their three officials target of US’ Iran-related sanctions
-US actions also target companies based in Iran, Turkiye, China, Pakistan, Oman and the United Arab Emirates
+## Crude Check: Bulls attempt a comeback
+Sustained recovery hinges on breakouts
 
-## India calls for urgent UNSC reform, stresses development as top priority under UN80 initiative
-In its statement, India stressed that efficiency gains under Workstream 1 must support effective mandate delivery while safeguarding service quality and staff welfare
+## Index Outlook: Stuck inside a range
+This could be a pause within the broader upmove
 
-## Provide data or apologise for misleading nation: Cong to Shah on infiltrator remark
-Home Minister Amit Shah had said the government would identify and deport every infiltrator from the country and delete their names from electoral rolls
+## Movers & Shakers: Stocks that will see action this week
+Here is what the charts say about the shares of Central Mine Planning & Design Institute, EIH and Welspun Corp
 
-## Trump says a meeting with North Korean leader will be arranged next year
-Trump presses Seoul on defense costs and trade deficit as talks foretell a North Korea summit next year and renewed shipbuilding cooperation
+## F&O Strategy: Consider strangle on DLF
 
-## Judge orders Trump tariff refunds in class action opposed by US
-US Judge Richard Eaton directed the Trump administration to take steps to repay companies that haven’t gotten their money back yet
 
-## The Chinakuri No. 3 mine blast: How and why it happened
-42 miners have been reported dead with 23 bodies recovered and 19 bodies identified but yet to be retrieved from underground
+## Bandu’s Blockbusters for December 20, 2026
+Guess the stock that will give the best return by next Friday
 
-## Nike to freeze hiring, cut back on travel in effort to offset weak sales
-The sportswear company will implement a hiring freeze in H2 of its fiscal year ending in May, CFO Dave Denton said at an all-hands meeting after weak quarterly earnings
+## Mother-in-law, 88, denied her Noida home for 16 years; HC orders son’s wife to vacate
+The mother and son approached the court seeking to recover possession of the Noida property from his wife. On November 30, 2026, the woman secured relief in the Delhi High Court, which directed her daughter-in-law to vacate the house and ordered the son to arrange alternative accommodation for his w
+
+## Smaller US importers may get up to $30 billion in tariff refunds after court ruling
+A Manhattan judge has ordered officials to make tariff refunds more accessible to smaller importers within 60 days, after existing procedures largely favored big businesses. Judge Eaton certified eligible importers as a class, enabling them to seek reimbursements without filing individual lawsuits. 
 
 ## Infosys raises work from office hours to minimum 6 a day from January 2027
 The move comes amid a broader shift across the IT industry, where companies are placing greater emphasis on bringing teams together to address client requirements in a business environment being rapidly reshaped by technological change and artificial intelligence. The revised attendance policy will 
@@ -81,35 +87,32 @@ Starting April 8, 2027, SEBI will extend its common advertising code’s market-
 ## Govt to call Meta over WA bar on rival AI assistants
 India’s minister says the government will call Meta over its limits on competing AI assistants on WhatsApp. The dispute has sharpened since Meta introduced Muse, an agent on the app for shopping, bookings and refunds that works with Zomato, Swiggy and MakeMyTrip and includes UPI payments. Rivals suc
 
-## Mercedes to cut prices of select imported cars
-Mercedes-Benz India will cut prices on imported cars, citing the stronger rupee and expected benefits from an India-EU agreement. Locally made models will rise by up to 2.5% from January as input and logistics costs increase. Santosh Iyer said lower component duties would offset expenses, not bring 
+## Gujarat ATS finds chats on temple, railway attacks in phones of 3 JeM-linked suspects
+The three arrested have been booked under the Unlawful Activities (Prevention) Act and relevant provisions of BNS
 
-## Venu, Sudarshan agree not to transfer TVS & Sons shares
-Venu Srinivasan and Sudarshan Venu undertook not to disturb 118,944 TVS and Sons shares pending court review of Lakshmi Venu’s partition suit. She seeks an injunction barring their transfer, arguing they are joint-family assets. The judge stressed that the undertaking does not concede her claim to o
+## Balaji Telefilms firing: Two accused get police custody till Dec 24
+The firing incident took place outside the company's office in Andheri West on Tuesday night.
 
-## 'Massive disenfranchisement': Rahul Gandhi, Kharge write to PM Modi, seek SIR debate in winter session
-Gandhi and Kharge said the government had promised a detailed deliberation in Parliament on SIR and the "massive disenfranchisement" in several states.
+## FIR against Sonia Gandhi hours after court order over alleged voter list inclusion before citizenship
+Delhi Police files FIR against Sonia Gandhi hours after court order over alleged voter list inclusion before citizenship
 
-## Goa govt will ensure secure employment for every youth by next Liberation Day: CM Sawant
-Goa govt will ensure secure employment for every youth by next Liberation Day: CM Sawant
+## ASI digitises Tirumala temple inscriptions, says devotees must know its history
+“Every devotee has a right to know the historical legacy of Lord Venkateswara through these inscriptions,” the ASI director said
 
-## Minor among two held for Punjab Congress leader Kamal Kishore Sharma’s murder
-The police is on a look out for the second shooter who is still absconding with the police saying that there are credible leads and will be arrested soon.
+## ‘Avengers may return, but these things won’t’: PM Modi's Marvel-themed post takes aim at naxalism, terrorism
+The post mentions economic and social issues, referring to the traditional cooking methods or “chulha economy”, which PM Modi said was “reduced to ashes.”
 
-## Microsoft offers ₹74.2 lakh as highest package at IIM Mumbai, average stands at ₹33 lakh
-The highest package is higher than last year's ₹71.4 lakh per annum, recorded for the 2024-26 MBA batch.
+## Retired DSP's son found dead at Cong MP Tariq Anwar's guest house in Patna
+A police team reached the premises late Friday evening and found a first-floor room locked from inside.
 
-## UIDAI deactivates over 3 crore Aadhar numbers linked to ‘deceased individuals’ to curb ‘identity fraud’
-The source for this exercise was provided via data on deceased individuals gathered from multiple government sources.
+## Lok Sabha secretariat warns MPs against protests inside Parliament premises
+Notice No. 6626 asked members not to use the precincts of the House “for any demonstration, dharna, strike or fast”
 
-## Rohit Pawar hospitalised in Pune with fever after tractor rally, overnight protest in Nagpur
-Rohit Pawar participated in a tractor rally with farmers in Nagpur and staged an overnight protest on the steps of the Vidhan Bhavan on Thursday.
+## Maharashtra plans ‘yellow number plates’ for e-commerce delivery vehicles under new bike taxi rules
+Currently, most e-commerce deliveries are carried out using private, non-transport two-wheelers with white number plates.
 
-## Jhansi medical college suspends 65 MBBS students for ragging, imposes ₹25,000 fine each: Officials
-Maharani Laxmi Bai Medical College in Jhansi suspended 65 senior MBBS students for a month and fined each ₹25,000 after a probe into ragging complaints.
-
-## Ramlila Maidan protests: One-day limit, 10-day notice, 10am-5pm window under new Delhi Police SOP
-The SOP comes amid a broader exercise to identify alternative venues for demonstrations in the national capital.
+## China’s blingiest car? Zeekr turns heads with diamond-studded US$200,000 minivan
+A limited-edition car assembled by Zeekr, the premium electric vehicle brand from China’s Geely Auto, has attracted attention from celebrities including property CEO Kimbee Chan Hoi-wan with its lavish, jewel-lined interior. The brand is offering just 99 of its Zeekr 009 Guanghui Dunhuang multipurpo
 
 ## From Evergrande to Agile, PAG digs deep for gold in distressed property sector
 Hong Kong-based investment firm PAG has emerged as one of the most active buyers in mainland China’s distressed property sector, snapping up income-generating businesses from cash-strapped developers. Over the past three years, the alternative asset manager has struck control deals tied to two of th
@@ -131,9 +134,6 @@ Major Hong Kong developers CK Asset Holdings and Sun Hung Kai Properties have su
 
 ## From bullish bets to brutal losses: 5 figures that caught investors’ eyes
 From expectations of a Hang Seng Index rally to record-low Chinese government bond yields and a sharp sell-off in Nvidia shares, financial markets delivered mixed signals as the year headed towards a close. Here are five figures that caught investors’ attention this week. Hang Seng Index’s upper tar
-
-## Hong Kong banking body, clearing agency briefly suspend websites amid cybersecurity worries
-Hong Kong’s interbank clearing agency and the banking industry body on Friday temporarily suspended their public websites to upgrade cybersecurity, according to separate statements from the two organisations. “The Hong Kong Association of Banks (HKAB) has detected unusual activity on its website. Th
 
 ## Is Japan Still a Pacifist Nation?
 Tokyo approves a national security and defense strategy that aims to prepare the country for prolonged regional war.
@@ -231,29 +231,29 @@ Statesmen's Forum: The Right Honourable Theresa May, MP, Home Secretary, United 
 ## Strategic Opportunities in the Indo-Asia-Pacific with Admiral Harry B. Harris
 Strategic Opportunities in the Indo-Asia-Pacific with Admiral Harry B. Harris Listing Summary Please join us for a discussion with Admiral Harry B. Harris, Commander, U.S. Pacific Command, on the Strategic Opportunities in the Indo-Asia-Pacific. Drupal Admin Tue, 01/26/2016 - 11:20 Featured Image Im
 
-## Diaz scores to put Bayern back on the winning trail against Bremen
-Vincent Kompany's Bayern Munich are one point behind leaders Borussia Dortmund, who have a game in hand.
+## Is Israel funding five Palestinian armed groups accused of Gaza war crimes?
+Israel alleged to provide the groups combatting Hamas with financing, intelligence, tactical equipment and drones.
 
-## UN extends peacekeeping mission in DR Congo for a year
-France-led UN resolution urges armed groups to halt violence in eastern DRC and calls for Rwandan troop withdrawal.
+## Iran targets ship-to-ship transfers – can it drive down Hormuz shipping?
+The IRGC says tankers swapping cargo at sea will be watched 'with greater sensitivity and seriousness'.
 
-## Thousands of Arab nomads expelled from Niger seek refuge in Nigeria
-Thousands of Arab nomads expelled from Niger seek refuge in Nigeria
+## France deploys police nationwide ahead of cost-of-living protests
+Interior Ministry bans protests in key cities following October 17 clashes and looting incidents.
 
-## ‘I just want my son’: Families of Indian miners reject compensation offer
-The loved ones of Indian miners who are still missing after an explosion last Sunday have rejected compensation.
+## Russia kills one, injures three in attacks on Ukraine’s Zaporizhzhia
+Ukrainian drone attacks overnight injured several people in Russia's Rostov region and damaged power lines.
 
-## ‘My son struggles to breathe’: Sudan’s displaced face medicine shortages
-Charitable efforts in Sudan fund vital treatment as medicine prices rise 500% due to conflict and infrastructure damage.
+## Jansen’s IPL exit left Punjab Kings ‘in the lurch’, says coach Ponting
+South Africa's Jansen announced his decision to quit the IPL late last month despite being retained by Punjab.
 
-## Hull City under investigation by regulator over stadium security disclosure
-Hull, who play at the 25,000-capacity MKM Stadium, secured promotion to the Premier League last season.
+## Senior Iranian scholar says Iraq’s PM has ‘no legitimacy’, is ‘obeying’ US
+Prime Minister al-Zaidi criticised for targeting Iran-backed groups as part of disarmament campaign amid US pressure.
 
-## Who is David Lisnard, the Cannes mayor shaking up French presidential race?
-His pledges to slash public spending and tighten immigration rules are drawing voters from France’s traditional right.
+## Nepal, Syria want ‘accountability’ after Israeli strike killed peacekeepers
+Nepal's FM, on a trip to Damascus and Tel Aviv, says those responsible for the deaths of four Nepalis must face justice.
 
-## MLS Cup: Vancouver Whitecaps beat New England 1-0 to win first title
-Defender Mathias Laborda scores in the ‌second half as the Vancouver Whitecaps win the 31st MLS Cup.
+## Displaced Iraqis return home as Kataib Hezbollah withdraws
+Fighters from Iran-backed Kataib Hezbollah have withdrawn from their stronghold of Jurf al-Nasr in central Iraq.
 
 ## India Inc in 2026: Changes that matter to the CFOs
 India’s economy expanded in 2026, even as compliance costs and regulatory shifts weighed on CFO priorities. Tax rules, GST amendments and MAT changes pushed companies to refresh systems, processes and reporting. Finance leaders also assessed AI, business risks, uncertain demand, borrowing costs and 
