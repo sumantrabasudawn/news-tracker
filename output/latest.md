@@ -84,6 +84,9 @@ Starting April 8, 2027, SEBI will extend its common advertising code’s market-
 ## Govt to call Meta over WA bar on rival AI assistants
 India’s minister says the government will call Meta over its limits on competing AI assistants on WhatsApp. The dispute has sharpened since Meta introduced Muse, an agent on the app for shopping, bookings and refunds that works with Zomato, Swiggy and MakeMyTrip and includes UPI payments. Rivals suc
 
+## BJP chief lays out blueprint to expand party reach, win polls
+BJP chief Nitin Nabin set a 2030 expansion plan, urging booth-level growth, youth outreach and wins in five upcoming state elections.
+
 ## ‘Factually incorrect, devoid of truth’: BSF rejects Pakistan’s ‘civilian’ claim over intruder killed in Punjab
 India’s response comes after Pakistan on Saturday condemned the killing of a person, who it claimed was a civilian, in firing by the Border Security Force.
 
@@ -104,9 +107,6 @@ Prashant Kishor said those interested in verifying the claim could ask Sanjay Jh
 
 ## Vajpayee started politics of governance, PM Modi made BJP a party of governance: Nitin Nabin
 Nabin said the BJP government had fulfilled people's aspirations and promised to live up to the expectations of the next generation as well.
-
-## Chinakuri rescue efforts hit: Army divers deployed as mine ‘totally flooded’; DNA analysis to begin on Sunday
-While initially FIR was registered against seven persons, including three directors of the company, warrants have been issued against three more persons.
 
 ## China’s blingiest car? Zeekr turns heads with diamond-studded US$200,000 minivan
 A limited-edition car assembled by Zeekr, the premium electric vehicle brand from China’s Geely Auto, has attracted attention from celebrities including property CEO Kimbee Chan Hoi-wan with its lavish, jewel-lined interior. The brand is offering just 99 of its Zeekr 009 Guanghui Dunhuang multipurpo
@@ -228,29 +228,29 @@ Statesmen's Forum: The Right Honourable Theresa May, MP, Home Secretary, United 
 ## Strategic Opportunities in the Indo-Asia-Pacific with Admiral Harry B. Harris
 Strategic Opportunities in the Indo-Asia-Pacific with Admiral Harry B. Harris Listing Summary Please join us for a discussion with Admiral Harry B. Harris, Commander, U.S. Pacific Command, on the Strategic Opportunities in the Indo-Asia-Pacific. Drupal Admin Tue, 01/26/2016 - 11:20 Featured Image Im
 
-## As the US slashes food aid, charities in its capital struggle to keep up
-Across the US, millions of people per month receive aid from the largest food assistance programme in the country.
+## Cuba’s leader warns of ‘hell on earth’ if attacked as tensions with US rise
+Miguel Diaz-Canel says Havana does not seek war with the US but will defend itself.
 
-## Gas station explosion injures several and destroys cars in Nigeria
-An explosion and fire started in NIPCO gas station in Lagos on Saturday, injuring three people and damaging vehicles.
+## Israel imposes sweeping movement restrictions across West Bank
+Israel has launched a major military operation in the occupied West Bank, closing more than 50 checkpoints.
 
-## Gaza family mourns mother and daughter killed in Israeli strike
-A 15-year-old Palestinian girl and her mother were killed in an Israeli strike on their home in Gaza.
+## Spain’s rail operator hit by cyberattack, compromising personal data
+Renfe hasn't confirmed how many customers have been affected but has asked website users to take precautions.
 
-## Saudi-led strikes hit Sanaa as Houthis target Saudi power stations
-Saudi-led airstrikes hit sites in Yemen’s capital, Sanaa, including gas facilities, according to Houthi media.
+## Houthis claim strikes on Saudi power stations, urge port evacuations
+Houthi-run media blames Saudi Arabia for deadly strikes on Yemen’s capital as fighting intensifies.
 
-## ‘Palestinian prisoners’ protest Israel’s death penalty law outside embassy
-Protesters gathered at Israel’s London embassy to protest Israel's amended death penalty law.
+## Spotify Wrapped: How much does it know about you?
+How Spotify Wrapped turned personal listening data into a global marketing phenomenon.
 
-## Two killed by Israeli strike on southern Lebanon as UN peacekeepers to exit
-The attack comes as UN peacekeepers prepare to leave southern Lebanon, where Israel continues to occupy territory.
+## Liverpool edge Tottenham Hotspur 2-1 thanks to Gakpo brace
+Gakpo scores two goal either side of a James Maddison strike for Tottenham, as Spurs let down by wasteful finishing.
 
-## Jerusalem Daily: Israel tightens grip on occupied West Bank
-Israeli forces launch a large-scale operation across the occupied West Bank, raiding towns and arresting Palestinians.
+## Why does London say Wallahi?
+Arabic has made its way into London’s everyday language. Walk down the street and you’d expect to hear wallahi.
 
-## US soldier convicted over Nicolas Maduro Polymarket bets, acquitted on others
-Gannon Van Dyke faces up to 20 years in prison for wire fraud, sentencing set for June 25 by federal judge.
+## Why Nigeria’s battleground state is split ahead of January elections
+Kano State tends to swing one way in presidential elections, but a split has put voters on opposing sides.
 
 ## India Inc in 2026: Changes that matter to the CFOs
 India’s economy expanded in 2026, even as compliance costs and regulatory shifts weighed on CFO priorities. Tax rules, GST amendments and MAT changes pushed companies to refresh systems, processes and reporting. Finance leaders also assessed AI, business risks, uncertain demand, borrowing costs and 
