@@ -1,64 +1,82 @@
 # AION Intelligence
 
-## Vance booed by Republican activists as 2028 shadow campaign heats up
-Tough reception at Turning Point conference highlights challenge for US vice-president and Marco Rubio as they ponder presidential runs
+## Burnham seeks to heal rift with King over House of Lords abolition
+Prime minister says unauthorised briefings against monarch, who has aired concerns over proposal, must ‘stop immediately’
+
+## Dozens injured in Israel as anti-government protests turn violent
+Supporters of Benjamin Netanyahu clash with police, block major highway and start fires
+
+## Can social care in the Scottish Borders offer a model for Andy Burnham?
+An Asda café in Galashiels is a community ‘one-stop shop’ blurring often rigid divisions between different public services
+
+## Gratitude doesn’t have to be a platitude
+This is a good time of year for remembering that your ability to make the most of your life is partly in your own hands
+
+## Foie gras, turkey and politics: France gears up for divisive Christmas
+Presidential candidates arm supporters for festive dinner table debates ahead of wide-open 2027 presidential election
+
+## Shipowners look to Indian ports for safety as Iran steps up attacks
+Rise in strikes off Emirati coast has increased demand for more distant locations to transfer Middle East cargoes
+
+## National Theatre should try on Wall Street’s methods as well as its money
+UK arts organisations keen to attract private donors might consider taking on a little more risk for a little more return
+
+## MoD to work with AI start-up to seek battlefield lessons from Ukraine
+UK government deal with Valarian comes as concerns increase over reliance on foreign suppliers and conflict preparation
+
+## Made in China: homegrown luxury brands challenge Europe’s old guard
+Labels win over Chinese consumers with local designs and lower prices
+
+## India’s data centre backlash
+Shortages of water underline anxiety about the build-out of AI infrastructure
+
+## Europe warned of threat to tax revenues from AI revolution
+Governments must ‘urgently’ game-plan how they would replace income from labour if more jobs are automated, experts warn
+
+## Only one-third of English schools have meaningful AI policies
+Educators call for greater insights and guidance on use of the technology by students
 
 ## US soldier who bet on Maduro capture convicted in Polymarket trading case
 Special forces operative made more than $400,000 from prediction market trades on Venezuela raid
 
-## China pulls first screenings of ‘Dune: Part Three’
-Cancellations linked to interview with costume designer who said outfits in the film were inspired by the Dalai Lama’s robes
+## AP CM Naidu to unveil indigenous 10-qubit quantum processor
+The Quantum Leap Day Summit in Amaravati on Dec 21 will mark commencement of quantum product exports to the US and Europe
 
-## Iran stand-off threatens to derail US defence bill for first time in 65 years
-Lawmakers are deadlocked over Democrats’ push to curtail Donald Trump’s military action against the Islamic republic
+## Maharashtra water shortage puts Industries on alert; automakers step up conservation
+Blue Star, automakers prepare for difficult summer as drought hits 316 talukas; sustainability becomes essential for operations, says Vir S Advani, Chairman & MD, Blue Star
 
-## From the archive: ‘Tell them I’m not a bad guy’
-The penitent forger who fooled museums across America. First published in 2011
+## IRDAI set to release guidelines for Public Insurance Registry
+In September, the insurance reguator issued a consulting paper on PIR and recived ‘extensive’ feedback from the stakeholders
 
-## The BBC’s real problem is with the public
-While politicians debate the views and role of a core British institution, the audience is tuning out
+## Consumer forum settles ₹9.78 lakh health claim after 12 years; policyholder dies awaiting relief
+Commission orders IFFCO Tokyo General Insurance to pay ₹9,78,410 with 9% interest from December 4, 2014, plus ₹50,000 compensation for mental agony; likely payout over ₹30 lakh
 
-## Macquarie hands KCom to lenders after £500mn writedown
-Move by Australian financial services group comes as UK broadband sector battles fierce competition and rising borrowing costs
+## Mutual funds add ₹8.65 lakh cr in 2026, eye ₹100 lakh cr AUM in next year
+The long-term outlook for equities remains positive, supported by India's economic fundamentals and expectations of around 15% earnings growth for Nifty 50 companies in FY28
 
-## Speculation over further UK tax rises could deter investment, warn economists
-Burnham’s decision not to explain how he will pay for his 10-year plan until next autumn risks creating uncertainty over the outlook for fiscal policy
+## India to host global FIU meet in Feb 2027
+The Indian FIU, an organisation under the Union Finance Ministry, will host the four-day global meeting.
 
-## Germany’s Diehl family enters race for TK Elevator business
-Industrialist group seeks to diversify business in deal that has attracted global private equity firms
+## Data has always been Big
+The author, an academic, uses the long sweep of history to highlight how data / information in various shapes and colours has always been the instrument of control across the world
 
-## Sports trends to watch in 2027
-K-shaped media economy, stadium boom tensions, AI-proof investments and more
+## FMCG’s multi-speed consumption year
+Quick commerce and premiumisation boosted revenue, but uneven monsoons and price hikes turn buyers cautious
 
-## For a brief moment, a blue bucket promised a more wholesome world
-We all secretly long for a simpler existence in which five gallons of liquid can be moved with minimal spills
+## Friend defaults on Rs 50,000 loan; court orders guarantors to pay Rs 13,670 plus 15% interest
+In 2004 a resident of Dombivli borrowed Rs 50,000 from a bank in Navi Mumbai to carry out repairs to his house. The bank offered the loan at an interest rate of 15% and required him to arrange two guarantors before the money could be sanctioned. His friends agreed to stand as guarantors, following w
 
-## Tidings from ‘A Christmas Carol’ for the IPO market
-The two core objectives of a flotation — providing liquidity and broadening ownership — are increasingly detached
+## Stock market outlook: Crude oil, FII activity and US data to drive trade this week
+Indian markets could trade sideways next week as investors weigh signals, oil prices and institutional activity. US GDP, PCE inflation, jobless claims and UK releases may influence expectations for Federal Reserve policy. Foreign investors purchased Rs 10,393 crore in shares, while domestic institut
 
-## Trump’s 50% tariff threat on hangs over Canada auto sector as deadline nears
-Each side increased tariffs on the other and Trump threatened to go further and double the headline auto tariff rate on Canadian-made vehicles to 50%, starting Jan. 1
+## Zero duties, fresh investments: How India-EU FTA could reshape trade for Indian exporters
+Effective in 2027, the India-EU agreement could open overseas markets wider to Indian manufacturers. Tariff cuts may strengthen exports of textiles, footwear, marine products, jewellery, toys and sports goods. Businesses will need to meet quality, sustainability, certification, traceability and orig
 
-## PSU disinvestment hits 8-year high at ₹60,262 crore; IDBI privatisation looms large
-IDBI Bank privatisation is the most significant strategic disinvestment initiative of the year.
+## Thousands of Indian tech professionals return from US amid H-1B visa uncertainty
+Indian professionals are returning from the United States as uncertainty over H-1B rules, technology layoffs, and immigration policy reshapes career plans. TeamLease reported returns rising from 9,700 in 2024 to 15,100 in 2025, with visa concerns and job cuts driving decisions. Returnees are finding
 
-## Bengal coal mine disaster prompts review of private mining contract, safety audits
-ECL seeks suspension of private mine operator Innovative Mining’s contract; fresh safety audits planned across all ​underground mines
-
-## CM Vijay assures new houses for homeless families in Kolathur
-CM said that the government was required to carry out the eviction in accordance with the orders of the Madras High Court.
-
-## Higher taxes, redistribution of wealth only viable answer to AI job displacement: Microsoft AI CEO
-Individuals who currently hold capital remain best positioned to benefit from technological shifts, Microsoft AI CEO Mustafa Suleyman says
-
-## Army divers join Asansol mine rescue, scant hope of survivors a week on
-Waterlogging continues to hamper ⁠recovery efforts.
-
-## Rising jewellery revenues and falling gold volumes: Decoding India’s changing gold consumption
-The industry’s growth in the years ahead may come from its ability to create more economic value from every gram of gold that moves through the value chain, through better design, skilled craftsmanship and smarter manufacturing
-
-## From crop planning to market access: How technology is reshaping Indian agriculture
-India has made considerable progress in helping farmers grow more; The next challenge is helping them earn more from what they grow, particularly in an increasingly unpredictable global trading environment
+## GST And Corporate Laws Bills: Lok Sabha takes up four bills; GST changes ease compliance
+Parliament’s Winter Session opens December 21 with the Lok Sabha set to consider three GST amendment bills and corporate law changes. The bills reflect October Council recommendations on compliance, procedures and fewer disputes. Sitharaman said rates would be reviewed annually, with changes effecti
 
 ## Mother-in-law, 88, denied her Noida home for 16 years; HC orders son’s wife to vacate
 The mother and son approached the court seeking to recover possession of the Noida property from his wife. On November 30, 2026, the woman secured relief in the Delhi High Court, which directed her daughter-in-law to vacate the house and ordered the son to arrange alternative accommodation for his w
@@ -69,44 +87,38 @@ A Manhattan judge has ordered officials to make tariff refunds more accessible t
 ## Infosys raises work from office hours to minimum 6 a day from January 2027
 The move comes amid a broader shift across the IT industry, where companies are placing greater emphasis on bringing teams together to address client requirements in a business environment being rapidly reshaped by technological change and artificial intelligence. The revised attendance policy will 
 
-## India gets $250 billion FDI commitment from Canada: Piyush Goyal
-India secured a Canadian pledge to invest $250 billion over 15 years under a proposed free trade agreement. The pact could cover services, minerals and technology, while protecting sensitive farm and dairy products. Infrastructure, nuclear power, clean energy and manufacturing are possible investmen
+## Another passenger dies weeks after Kaziranga accident; toll rises to 28
+The deceased was identified as Beauty Dutta, 19, a student who was travelling in the vehicle on November 13
 
-## Future rate action to be data driven: MPC
-The December meeting showed agreement on raising rates, but not on how far to tighten. Five of six members backed a 50-basis-point increase; Nagesh Kumar preferred 25 basis points. Five favored calibrated tightening, while Ram Singh wanted a neutral stance. Citing inflation above the six per cent li
+## Bareilly man hacks wife to death, dies by suicide after dispute over younger son's vomiting
+The man also critically injured his elder son during the incident, which took place around Saturday midnight.
 
-## PSB foreign investment ceiling may rise to 49%
-As India looks toward its 2047 developed-economy goal, the government is considering a higher foreign ownership ceiling in public banks—up to 49%, from 20%. The proposed bill aims to bring in international investment while retaining government control. It is listed for Parliament’s winter session, s
+## Jay Shah receives honorary doctorate from GLS University, says he wanted Gujarat’s honour first
+Shah said he was going to receive a doctorate from a major international university, but wanted to accept Gujarat’s recognition first
 
-## Not just mutual funds: Regulator widens risk disclaimer
-Starting April 8, 2027, SEBI will extend its common advertising code’s market-risk warnings from mutual funds to securities. Announced Friday, the rules will cover brokers, depository participants, advisers, analysts, bond platforms, portfolio managers and mutual funds, requiring suitable disclaimer
+## FIR against Sonia Gandhi in voter roll case ‘desperate attempt’ by BJP to divert attention from SIR: Congress' Abhishek Singhvi
+The Delhi Police registered an FIR against Gandhi on Saturday after the Rouse Avenue court in Delhi directed it to do so.
 
-## Govt to call Meta over WA bar on rival AI assistants
-India’s minister says the government will call Meta over its limits on competing AI assistants on WhatsApp. The dispute has sharpened since Meta introduced Muse, an agent on the app for shopping, bookings and refunds that works with Zomato, Swiggy and MakeMyTrip and includes UPI payments. Rivals suc
+## Nearly 200 private members' bills pending in Lok Sabha, bulletin reveals
+According to a Lok Sabha bulletin issued on Friday, these bills have been introduced since 2024 and are pending in the House.
 
-## Tamil Nadu seeks release of 9.749 TMC Krishna water from Andhra
-Tamil Nadu seeks release of 9.749 TMC Krishna water from Andhra
+## Reports of pilgrims stranded at Sabarimala 'shocking':Vijayan
+Reports of pilgrims stranded at Sabarimala 'shocking':Vijayan
 
-## At national executive meet, PM Modi says service to poor, nationalism should define BJP’s identity
-Chief ministers and state presidents from poll-bound states presented their electoral strategies and political assessments during the meeting.
+## Cash aid for women to free power: Mallikarjun Kharge lists Congress's ‘guarantees’ ahead of Punjab assembly elections
+Punjab is expected to go to the polls early next year, with Congress eyeing a return after losing the 2022 polls to AAP and chief minister Bhagwant Mann.
 
-## 2 killed, more casualties feared after fire breaks out at furniture warehouse in Gujarat’s Surat: Report
-More casualties are feared, with details about the incident and the extent of the damage awaited.
+## BJD seeks special debate in Parliament on tribal rights, Mahanadi water dispute
+BJD seeks special debate in Parliament on tribal rights, Mahanadi water dispute
 
-## Canada’s new visa pilot for Indian business travellers to begin in 2027
-Canada to launch India business visitor visa pilot in 2027, most applications to be processed in 14 days
+## JAC recalls over 25,000 Huawei-backed Maextro luxury EVs over brake pedal flaw
+Chinese carmaker Anhui Jianghuai Automobile Group (JAC) has begun recalling more than 25,000 luxury vehicles after regulators confirmed a brake pedal design flaw, dealing a blow to its push into China’s premium electric-vehicle (EV) market. The recall covers 25,321 vehicles under the Maextro marque,
 
-## At least 8 rounds fired at fashion designer's residence in Delhi; US-based gangster claims responsibility
-Sandeep Dahiya, a US-based gangster associated with the Deepak Nandal gang, claimed responsibility for the shooting in a purported social media post.
+## Chinese own over half of South Korea’s foreign-held homes. Where are they settling down?
+Chinese businesses dominate a block south of Bucheon Station in Gyeonggi province. Restaurants serving Sichuan specialities, northeastern Chinese dishes and street food sit alongside karaoke bars, billiard halls and mahjong parlours. But the neighbourhood caters to more than familiar tastes. Immigra
 
-## Cannot wait indefinitely for govt decision on new posts for consumer commissions: Kerala HC
-Cannot wait indefinitely for govt decision on new posts for consumer commissions: Kerala HC
-
-## Woman gang-raped at home in Tamil Nadu's Tirunelveli, all four accused arrested
-DMK leader Udhayanidhi Stalin attacked chief minister Vijay over women's safety and cited several other recent crimes against women in the state.
-
-## ‘Mehul Choksi travelled to many countries, could have returned to India', says special PMLA court
-The alleged fraud involved 3 companies linked to Choksi and a consortium of 32 banks that reported outstanding dues of over ₹5,099 crore as of December 2017.
+## Southeast Asian investors looking to cash in on Hong Kong property: RealVantage
+Investors from Southeast Asia are actively scouting Hong Kong property deals due to the city’s stabilising home prices and commercial asset conversions, according to executives at the local arm of Singapore-based private real estate co-investment platform RealVantage. “Over the past year, we have se
 
 ## How Hong Kong’s building cost crunch is forcing a rethink of industrial property projects
 Hong Kong’s high construction costs are reshaping the economics of property development, squeezing returns on industrial projects and forcing investors, contractors and suppliers to find new ways to make them viable. Building industrial and logistics facilities in the city cost nearly, or more than,
@@ -122,15 +134,6 @@ Chinese collectible toymaker Pop Mart International’s Twinkle Twinkle has been
 
 ## Hong Kong luxury home rents rise 9% in third quarter, the second-fastest globally
 Hong Kong’s luxury home rents rose 9 per cent in the third quarter from a year earlier, the second-fastest increase among 15 major global cities, as an influx of professionals and a shortage of larger homes supported demand. Sydney led the ranking, with rents up 10.1 per cent annually, while Hong Ko
-
-## AIIB plans record US$15 billion borrowing in 2027 as demand for loans grows
-The Asian Infrastructure Investment Bank (AIIB) plans to raise about US$15 billion in 2027, up from a record US$11 billion this year, as demand for its loans grows. The increase comes as the Beijing-based multilateral lender expands its crisis-response lending and multicurrency issuance against a ba
-
-## BYD takes Jaguar Land Rover to British court, seeks to defend right to sell Ti7 SUV
-BYD has taken Jaguar Land Rover (JLR) to a British court over an intellectual property dispute that led to a sales ban on the Chinese carmaker’s premium new energy vehicle in Europe. The Shenzhen-based carmaker filed a case in the Patents Court, part of the United Kingdom’s High Court, as it sought 
-
-## Back to bidding: major Hong Kong developers eye Sha Tin plot as home market steadies
-Major Hong Kong developers CK Asset Holdings and Sun Hung Kai Properties have submitted bids for a residential site in Shek Mun, Sha Tin, amid improving sentiment in the housing market that analysts say encourages builders to compete for land in established districts. CK Asset, Sun Hung Kai Properti
 
 ## Is Japan Still a Pacifist Nation?
 Tokyo approves a national security and defense strategy that aims to prepare the country for prolonged regional war.
@@ -228,29 +231,29 @@ Statesmen's Forum: The Right Honourable Theresa May, MP, Home Secretary, United 
 ## Strategic Opportunities in the Indo-Asia-Pacific with Admiral Harry B. Harris
 Strategic Opportunities in the Indo-Asia-Pacific with Admiral Harry B. Harris Listing Summary Please join us for a discussion with Admiral Harry B. Harris, Commander, U.S. Pacific Command, on the Strategic Opportunities in the Indo-Asia-Pacific. Drupal Admin Tue, 01/26/2016 - 11:20 Featured Image Im
 
-## ‘Operation Lame’: Muslims targeted as police in India shoot suspects in leg
-Police across Uttar Pradesh shoot the accused in 'half encounters' as part of a pattern of extrajudicial punishment.
+## JD Vance booed and heckled at conservative conference in Arizona
+US Vice President JD Vance was heckled at the conservative ‘AmericaFest’ conference in Arizona.
 
-## US strike on alleged drug boat in Caribbean kills four
-The US military has released footage it says is a strike on an alleged drug trafficking boat in the Caribbean.
+## Huge storm threatening Christmas travels in US East Coast: What to know
+Severe weather is sweeping across the United States, with the risk of travel disruptions over the holiday period.
 
-## Australia’s Department of Home Affairs hit by cyberattack
-Australia’s most powerful government department has come under cyber attack.
+## War and poverty put pregnant women’s lives at risk in Yemen
+As conflict intensifies and economic challenges persist, many women are unable to access prenatal care.
 
-## US Vice President JD Vance jeered at conservative convention
-When Vance takes the stage at the Turning Point event, young men in the crowd chant 'Never Vance' and 'End the war'.
+## In Sheikh Jarrah, the Palestinians’ uphill battle to stay is never over
+Five years after a global campaign stalled evictions in East Jerusalem neighbourhood, the state and settlers are back.
 
-## Thief robs Brazilian reporter live on air
-A motorcyclist snatched Brazilian reporter Bruna Carvalho’s phone during a live broadcast in Rio de Janeiro.
+## Saudi-led coalition says Houthi drone hits Jeddah gas facility
+Khazeen gas company attacked hours after Houthis warned they would target Saudi Red Sea ports.
 
-## 5.7 magnitude earthquake hits eastern Turkiye
-Surveillance footage captured the moment a 5.7 magnitude earthquake struck Turkiye's Van province Sunday morning.
+## Belgian students protest police brutality and tuition fees
+Belgian students protest police brutality and tuition fees
 
-## Brazilian justice reduces sentences for dozens of Bolsonaro’s supporters
-Supreme Court justice reduces penalties for 100 cases related to the January 2023 storming of Brasilia.
+## Wawrinka bids farewell to tennis in doubles exhibition with Federer
+The Swiss pair teamed up to play Andy Murray and Gael Monfils to raise money for charity.
 
-## Can a US military aircraft sale to Libya unite its rival forces?
-Washington’s proposed $6bn package faces deep political divisions and competing foreign interests.
+## Rhetoric vs reality: Israel’s new PR offensive
+Israel’s new government tries to rehabilitate the state’s image as violence against Palestinians continues.
 
 ## India Inc in 2026: Changes that matter to the CFOs
 India’s economy expanded in 2026, even as compliance costs and regulatory shifts weighed on CFO priorities. Tax rules, GST amendments and MAT changes pushed companies to refresh systems, processes and reporting. Finance leaders also assessed AI, business risks, uncertain demand, borrowing costs and 
