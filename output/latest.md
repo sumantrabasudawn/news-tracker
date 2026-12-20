@@ -36,29 +36,29 @@ We all secretly long for a simpler existence in which five gallons of liquid can
 ## Tidings from ‘A Christmas Carol’ for the IPO market
 The two core objectives of a flotation — providing liquidity and broadening ownership — are increasingly detached
 
-## US blacklists semiconductor and cloud firms amid scrutiny of Nvidia chip controls
-The additions cover entities in 12 destinations, while the department cited activities it said ran counter to US interests
+## Trump’s 50% tariff threat on hangs over Canada auto sector as deadline nears
+Each side increased tariffs on the other and Trump threatened to go further and double the headline auto tariff rate on Canadian-made vehicles to 50%, starting Jan. 1
 
-## ₹92 crore allegedly siphoned from Bank of Maharashtra; BCCI account loses ₹3.5 crore
-Pune police said teams have been formed to identify those involved, while the bank assesses the incident and implements remedial measures now
+## PSU disinvestment hits 8-year high at ₹60,262 crore; IDBI privatisation looms large
+IDBI Bank privatisation is the most significant strategic disinvestment initiative of the year.
 
-## BJP credits Modi government with lifting 50 crore people out of poverty
-Executive resolution builds welfare record into poll pitch; adds a dig at critics
+## Bengal coal mine disaster prompts review of private mining contract, safety audits
+ECL seeks suspension of private mine operator Innovative Mining’s contract; fresh safety audits planned across all ​underground mines
 
-## MA Siddique to be Tamil Nadu’s next Chief Secretary
-He has been appointed OSD to Chief Secretary Sai Kumar on Saturday
+## CM Vijay assures new houses for homeless families in Kolathur
+CM said that the government was required to carry out the eviction in accordance with the orders of the Madras High Court.
 
-## IPOs in 2026: Bonanza, but for whom?
-In a record fundraising year, IPO allottees earned a median 15.9%, while buyers at the listing-day close barely broke even
+## Higher taxes, redistribution of wealth only viable answer to AI job displacement: Microsoft AI CEO
+Individuals who currently hold capital remain best positioned to benefit from technological shifts, Microsoft AI CEO Mustafa Suleyman says
 
-## Nayara Energy commits ₹27.5 crore to IIM Mumbai for AI, startups and scholarships
-The allocation includes ₹10 crore each for the incubation centre and scholarships, and ₹7.5 crore for the AI centre
+## Army divers join Asansol mine rescue, scant hope of survivors a week on
+Waterlogging continues to hamper ⁠recovery efforts.
 
-## Air India files police complaint over alleged ₹2.5-crore theft of aircraft parts
-The complaint names employees facing termination proceedings, contractual personnel and vendors, with the alleged diversion linked to Delhi airport stores
+## Rising jewellery revenues and falling gold volumes: Decoding India’s changing gold consumption
+The industry’s growth in the years ahead may come from its ability to create more economic value from every gram of gold that moves through the value chain, through better design, skilled craftsmanship and smarter manufacturing
 
-## NSE investor base crosses 14 crore as one crore join in eight months
-The milestone comes as participation expands beyond major cities, with investors under 30 making up 37.6% of the base
+## From crop planning to market access: How technology is reshaping Indian agriculture
+India has made considerable progress in helping farmers grow more; The next challenge is helping them earn more from what they grow, particularly in an increasingly unpredictable global trading environment
 
 ## Mother-in-law, 88, denied her Noida home for 16 years; HC orders son’s wife to vacate
 The mother and son approached the court seeking to recover possession of the Noida property from his wife. On November 30, 2026, the woman secured relief in the Delhi High Court, which directed her daughter-in-law to vacate the house and ordered the son to arrange alternative accommodation for his w
@@ -84,29 +84,32 @@ Starting April 8, 2027, SEBI will extend its common advertising code’s market-
 ## Govt to call Meta over WA bar on rival AI assistants
 India’s minister says the government will call Meta over its limits on competing AI assistants on WhatsApp. The dispute has sharpened since Meta introduced Muse, an agent on the app for shopping, bookings and refunds that works with Zomato, Swiggy and MakeMyTrip and includes UPI payments. Rivals suc
 
-## BJP chief lays out blueprint to expand party reach, win polls
-BJP chief Nitin Nabin set a 2030 expansion plan, urging booth-level growth, youth outreach and wins in five upcoming state elections.
+## Tamil Nadu seeks release of 9.749 TMC Krishna water from Andhra
+Tamil Nadu seeks release of 9.749 TMC Krishna water from Andhra
 
-## ‘Factually incorrect, devoid of truth’: BSF rejects Pakistan’s ‘civilian’ claim over intruder killed in Punjab
-India’s response comes after Pakistan on Saturday condemned the killing of a person, who it claimed was a civilian, in firing by the Border Security Force.
+## At national executive meet, PM Modi says service to poor, nationalism should define BJP’s identity
+Chief ministers and state presidents from poll-bound states presented their electoral strategies and political assessments during the meeting.
 
-## Newly-married Chinakuri mine official ‘forced to join’ duty on day of blast, says father-in-law
-At least 42 persons have been killed and 19 others are still feared trapped inside the Chinakuri 3 mine in West Bengal's Asansol.
+## 2 killed, more casualties feared after fire breaks out at furniture warehouse in Gujarat’s Surat: Report
+More casualties are feared, with details about the incident and the extent of the damage awaited.
 
-## BJP national executive vows to further empower women, youth; Nabin says party will give them leadership opportunities
-Addressing the inaugural session, BJP president Nitin Nabin stressed the need to understand the priorities and expectations of the "new generation".
+## Canada’s new visa pilot for Indian business travellers to begin in 2027
+Canada to launch India business visitor visa pilot in 2027, most applications to be processed in 14 days
 
-## Air India aircraft parts worth ₹2.5 crore stolen, Delhi Police registers FIR
-The FIR came after Air India's complaint regarding theft and unauthorised sale of their valuable aircraft engineering components.
+## At least 8 rounds fired at fashion designer's residence in Delhi; US-based gangster claims responsibility
+Sandeep Dahiya, a US-based gangster associated with the Deepak Nandal gang, claimed responsibility for the shooting in a purported social media post.
 
-## Days after Karthigai Deepam row, CRPF issues guidelines for temple, dargah visitors in Thiruparankundram
-Visitors have been instructed to follow a decent dress code appropriate for the religious institutions.
+## Cannot wait indefinitely for govt decision on new posts for consumer commissions: Kerala HC
+Cannot wait indefinitely for govt decision on new posts for consumer commissions: Kerala HC
 
-## Nitish barred Sanjay Jha from home during 2015 polls over fears he would leak info to BJP: Prashant Kishor
-Prashant Kishor said those interested in verifying the claim could ask Sanjay Jha about his role in the 2015 assembly elections.
+## Woman gang-raped at home in Tamil Nadu's Tirunelveli, all four accused arrested
+DMK leader Udhayanidhi Stalin attacked chief minister Vijay over women's safety and cited several other recent crimes against women in the state.
 
-## Vajpayee started politics of governance, PM Modi made BJP a party of governance: Nitin Nabin
-Nabin said the BJP government had fulfilled people's aspirations and promised to live up to the expectations of the next generation as well.
+## ‘Mehul Choksi travelled to many countries, could have returned to India', says special PMLA court
+The alleged fraud involved 3 companies linked to Choksi and a consortium of 32 banks that reported outstanding dues of over ₹5,099 crore as of December 2017.
+
+## How Hong Kong’s building cost crunch is forcing a rethink of industrial property projects
+Hong Kong’s high construction costs are reshaping the economics of property development, squeezing returns on industrial projects and forcing investors, contractors and suppliers to find new ways to make them viable. Building industrial and logistics facilities in the city cost nearly, or more than,
 
 ## China’s blingiest car? Zeekr turns heads with diamond-studded US$200,000 minivan
 A limited-edition car assembled by Zeekr, the premium electric vehicle brand from China’s Geely Auto, has attracted attention from celebrities including property CEO Kimbee Chan Hoi-wan with its lavish, jewel-lined interior. The brand is offering just 99 of its Zeekr 009 Guanghui Dunhuang multipurpo
@@ -128,9 +131,6 @@ BYD has taken Jaguar Land Rover (JLR) to a British court over an intellectual pr
 
 ## Back to bidding: major Hong Kong developers eye Sha Tin plot as home market steadies
 Major Hong Kong developers CK Asset Holdings and Sun Hung Kai Properties have submitted bids for a residential site in Shek Mun, Sha Tin, amid improving sentiment in the housing market that analysts say encourages builders to compete for land in established districts. CK Asset, Sun Hung Kai Properti
-
-## From bullish bets to brutal losses: 5 figures that caught investors’ eyes
-From expectations of a Hang Seng Index rally to record-low Chinese government bond yields and a sharp sell-off in Nvidia shares, financial markets delivered mixed signals as the year headed towards a close. Here are five figures that caught investors’ attention this week. Hang Seng Index’s upper tar
 
 ## Is Japan Still a Pacifist Nation?
 Tokyo approves a national security and defense strategy that aims to prepare the country for prolonged regional war.
@@ -228,29 +228,29 @@ Statesmen's Forum: The Right Honourable Theresa May, MP, Home Secretary, United 
 ## Strategic Opportunities in the Indo-Asia-Pacific with Admiral Harry B. Harris
 Strategic Opportunities in the Indo-Asia-Pacific with Admiral Harry B. Harris Listing Summary Please join us for a discussion with Admiral Harry B. Harris, Commander, U.S. Pacific Command, on the Strategic Opportunities in the Indo-Asia-Pacific. Drupal Admin Tue, 01/26/2016 - 11:20 Featured Image Im
 
-## Anti-govt protests erupt in Israel
-Former Israeli prime minister Benjamin Netanyahu addressed thousands of anti-government protesters in Tel Aviv.
+## ‘Operation Lame’: Muslims targeted as police in India shoot suspects in leg
+Police across Uttar Pradesh shoot the accused in 'half encounters' as part of a pattern of extrajudicial punishment.
 
-## Iran war live: Tehran warns US of ‘greater’ risks if fighting resumes
-Warning comes as Syria and Nepal demand accountability for an Israeli strike that killed four Nepali peacekeepers.
+## US strike on alleged drug boat in Caribbean kills four
+The US military has released footage it says is a strike on an alleged drug trafficking boat in the Caribbean.
 
-## Why has Nigeria’s national power grid crashed again?
-Electricity cuts hit Africa's most populous nation and largest oil producer.
+## Australia’s Department of Home Affairs hit by cyberattack
+Australia’s most powerful government department has come under cyber attack.
 
-## Seven killed as Hasina’s supporters clash with Bangladeshi security forces
-More than 60 injured after security forces open fire to disperse protesters blocking highways in central Bangladesh.
+## US Vice President JD Vance jeered at conservative convention
+When Vance takes the stage at the Turning Point event, young men in the crowd chant 'Never Vance' and 'End the war'.
 
-## Iran claims the US is arming dissidents. Is it true?
-Iran said nearly 500 smuggled weapons have been discovered and seized by the Ministry of Intelligence in the past month.
+## Thief robs Brazilian reporter live on air
+A motorcyclist snatched Brazilian reporter Bruna Carvalho’s phone during a live broadcast in Rio de Janeiro.
 
-## UN set for caretaker leader: Here’s what we know
-Members of the UN Security Council will meet on Monday to formalise their choice for the interim leader.
+## 5.7 magnitude earthquake hits eastern Turkiye
+Surveillance footage captured the moment a 5.7 magnitude earthquake struck Turkiye's Van province Sunday morning.
 
-## Arsenal vs Manchester United: Premier League – teams, prediction, lineups
-Man United could spend Christmas at the bottom of the EPL table, but Arsenal manager says rivals will not be relegated.
+## Brazilian justice reduces sentences for dozens of Bolsonaro’s supporters
+Supreme Court justice reduces penalties for 100 cases related to the January 2023 storming of Brasilia.
 
-## Bangladeshi forces kill five and injure 61 at pro-Sheikh Hasina protests
-Security forces in Bangladesh clashed with supporters of ousted leader Sheikh Hasina at a protest.
+## Can a US military aircraft sale to Libya unite its rival forces?
+Washington’s proposed $6bn package faces deep political divisions and competing foreign interests.
 
 ## India Inc in 2026: Changes that matter to the CFOs
 India’s economy expanded in 2026, even as compliance costs and regulatory shifts weighed on CFO priorities. Tax rules, GST amendments and MAT changes pushed companies to refresh systems, processes and reporting. Finance leaders also assessed AI, business risks, uncertain demand, borrowing costs and 
