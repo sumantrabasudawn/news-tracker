@@ -1,28 +1,28 @@
 # AION Intelligence
 
+## FirstFT: OpenAI faces harsher demands from lenders
+Also in today’s newsletter: US intelligence points to Russia in deadly Serbian blast and Hizbollah’s show of strength in central Beirut
+
+## Is ‘Doomsday’ a big enough hit to save Disney’s ageing Avengers?
+Questions remain over whether the Hollywood studio can continue to rely on revenue from the superhero franchise
+
+## Burnham orders inquiry to find source of briefing against King Charles
+Prime minister attempts to heal rift between Number 10 and Buckingham Palace after monarch’s comments over House of Lords reform
+
+## Hizbollah supporters mobilise in central Beirut, deepening government stand-off
+One man was killed after a gunman opened fire on the Iran-backed militant group’s followers
+
+## Spanish corporate chiefs face uncertain future under new PM
+Incoming rightwing government could replace leaders at defence group Indra, airport operator Aena and Telefónica
+
 ## US intelligence points to Russia in deadly Serbian blast
 Belgrade is reluctant to blame its traditional ally Moscow for the explosion ahead of presidential elections on December 27
 
 ## Serbians to get a new president for Christmas
 Balkan election, early market closures, US and UK GDP updates
 
-## Burnham orders inquiry to find source of briefing against King Charles
-Prime minister attempts to heal rift between Number 10 and Buckingham Palace after monarch’s comments over House of Lords reform
-
 ## China’s AI industry is in a dark mood
 Setbacks severely dented the ability to keep pace with increasingly powerful American models
-
-## There are two affordability crises
-Households can’t afford daily life and governments cannot afford to protect them
-
-## The economics of Manchester United’s decline
-The fall of a footballing giant reveals the costs of a broken production function
-
-## Is the tech sell-off over?
-Market Questions is the FT’s guide to the week ahead
-
-## OpenAI faces harsher demands from lenders as doubts about its future grow
-ChatGPT maker is being offered stricter terms because of ballooning losses and spending
 
 ## Record numbers of people fly home for Christmas
 Global travellers are undeterred by airlines’ higher prices, but travel through Gulf hubs is likely to remain subdued
@@ -30,14 +30,11 @@ Global travellers are undeterred by airlines’ higher prices, but travel throug
 ## Moderna’s surge shows hope in the cancer fight
 New approaches are promising, but early detection and prevention matter too
 
+## OpenAI faces harsher demands from lenders as doubts about its future grow
+ChatGPT maker is being offered stricter terms because of ballooning losses and spending
+
 ## Shipowners look to Indian ports for safety as Iran steps up attacks
 Rise in strikes off Emirati coast has increased demand for more distant locations to transfer Middle East cargoes
-
-## National Theatre should try on Wall Street’s methods as well as its money
-UK arts organisations keen to attract private donors might consider taking on a little more risk for a little more return
-
-## MoD to work with AI start-up to seek battlefield lessons from Ukraine
-UK government deal with Valarian comes as concerns increase over reliance on foreign suppliers and conflict preparation
 
 ## Bank of Maharashtra cyber heist: ₹9 crore frozen, ₹2.5 crore returns to original accounts
 Police are tracking multiple layers of transactions across banking networks after fraudsters allegedly exploited online banking controls to access corporate accounts
@@ -111,6 +108,9 @@ Senior Congress leader Rajendra Pal Gautam said discussions on the seat-sharing 
 ## Two Nihang Sikhs attacked in Sangrur; FIR registered, cops cite monetary dispute
 A man belonging to the opposing faction which allegedly attacked the two Nihang Sikhs, Vishal Kumar, also sustained injuries in the incident.
 
+## As financial sector maps out 2027 risks, AI hacking dominates concerns
+As cybersecurity emerges as a major threat to financial market stability in 2027, financial institutions are planning higher spending on digital defences amid growing risks in Hong Kong, according to PwC. Global cyber threats have continued to mount in recent months alongside the rapid development o
+
 ## Co-op@CUHK wins Silver Award for Nurturing Employability at QS Reimagine Education Awards 2026
 [The content of this article has been produced by our advertising partner.] The Chinese University of Hong Kong’s (CUHK) Co-operative Education Programme, Co-op@CUHK, has won the Silver Award in the Nurturing Employability category at the QS Reimagine Education Awards 2026, becoming the only Asian u
 
@@ -131,9 +131,6 @@ A limited-edition car assembled by Zeekr, the premium electric vehicle brand fro
 
 ## From Evergrande to Agile, PAG digs deep for gold in distressed property sector
 Hong Kong-based investment firm PAG has emerged as one of the most active buyers in mainland China’s distressed property sector, snapping up income-generating businesses from cash-strapped developers. Over the past three years, the alternative asset manager has struck control deals tied to two of th
-
-## A star is born? Pop Mart’s Twinkle Twinkle chases Labubu’s success with China gala role
-Chinese collectible toymaker Pop Mart International’s Twinkle Twinkle has been selected as one of three official mascots for the 2027 Spring Festival Gala – the annual variety spectacle that offers a rare nationwide marketing platform similar to the US Super Bowl. The collaboration highlights China’
 
 ## Is Japan Still a Pacifist Nation?
 Tokyo approves a national security and defense strategy that aims to prepare the country for prolonged regional war.
@@ -231,29 +228,29 @@ Statesmen's Forum: The Right Honourable Theresa May, MP, Home Secretary, United 
 ## Strategic Opportunities in the Indo-Asia-Pacific with Admiral Harry B. Harris
 Strategic Opportunities in the Indo-Asia-Pacific with Admiral Harry B. Harris Listing Summary Please join us for a discussion with Admiral Harry B. Harris, Commander, U.S. Pacific Command, on the Strategic Opportunities in the Indo-Asia-Pacific. Drupal Admin Tue, 01/26/2016 - 11:20 Featured Image Im
 
+## Indian mine blast death toll rises to 50 as rescue enters final phase
+Authorities urged families of missing miners to prepare for the worst, a week after coal mine explosion in West Bengal.
+
+## What will the end of the UN mission in Lebanon mean?
+United Nations peacekeepers are to leave Lebanon in a phased withdrawal, but the UN mission in Syria has been extended.
+
+## Jerusalem’s Latin Patriarch leads pre-Christmas Mass in Gaza amid war
+Jerusalem's Latin Patriarch Cardinal Pizzaballa led Gaza's pre-Christmas Mass.
+
+## Local New York governments sue Trump over Lake Ontario name change
+The lake lies along the US-Canada border and its Indigenous name predates both countries by more than a century.
+
+## Who is Iran’s new oil minister, Hamid Bovard?
+Iran's parliament approves Hamid Bovard as oil minister amid mounting US sanctions and energy pressures.
+
+## US Senate fails to pass defence policy budget maybe breaking 65-year streak
+Lawmakers rejected the $1.15 trillion defence bill, marking its fourth congressional defeat this month.
+
 ## Beirut shooting leaves one person dead after Hezbollah rally
 Gunfire erupted in Beirut after a mass rally by Hezbollah supporters, leaving one person dead and many others wounded.
 
 ## More than 60 Palestinians arrested in Israeli raids on occupied West Bank
 The arrests coincided with a string of settler attacks across the territory, as France condemns 'acts of terror'.
-
-## Manchester United go bottom of Premier League table after defeat to Arsenal
-Arsenal beat Manchester United 3-2 for a six-point lead at the top of the league as Pochettino's side sink.
-
-## Jerusalem Daily: Israeli protests against Eisenkot government intensify
-Protests in Israel against the new government intensify, with over 7,000 protestors blocking Tel Aviv’s Ayalon highway.
-
-## Chile suspends Anglo American copper mine after toxic river spill
-Chile ordered Anglo American's Los Bronces copper mine to suspend its operations after it polluted the Mapocho river.
-
-## Bipartisan compromise clears US spy powers renewal, heads to Trump’s desk
-US Senate approves FISA renewal, extending spy powers amid heated debates over privacy and national security concerns.
-
-## Cuba ‘ready for dialogue’, ambassador to UN says
-The remarks come as speculation grows Washington is planning a military operation to overthrow Cuban government.
-
-## WHO chief calls for ceasefire during visit to Ebola-hit eastern DRC
-The WHO chief calls for a ceasefire during his visit to an Ebola-hit district in eastern DRC.
 
 ## India Inc in 2026: Changes that matter to the CFOs
 India’s economy expanded in 2026, even as compliance costs and regulatory shifts weighed on CFO priorities. Tax rules, GST amendments and MAT changes pushed companies to refresh systems, processes and reporting. Finance leaders also assessed AI, business risks, uncertain demand, borrowing costs and 
