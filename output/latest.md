@@ -1,5 +1,17 @@
 # AION Intelligence
 
+## US intelligence points to Russia in deadly Serbian blast
+Belgrade is reluctant to blame its traditional ally Moscow for explosion that killed 16 people ahead of presidential election
+
+## The economics of Manchester United’s decline
+The fall of a footballing giant reveals the costs of a broken production function
+
+## Is the tech sell-off over?
+Market Questions is the FT’s guide to the week ahead
+
+## OpenAI faces harsher demands from lenders as doubts about its future grow
+ChatGPT maker is being offered stricter terms because of ballooning losses and spending
+
 ## Burnham seeks to heal rift with King over House of Lords abolition
 Prime minister says unauthorised briefings against monarch, who has aired concerns over proposal, must ‘stop immediately’
 
@@ -12,14 +24,14 @@ An Asda café in Galashiels is a community ‘one-stop shop’ blurring often ri
 ## Gratitude doesn’t have to be a platitude
 This is a good time of year for remembering that your ability to make the most of your life is partly in your own hands
 
-## Foie gras, turkey and politics: France gears up for divisive Christmas
-Presidential candidates arm supporters for festive dinner table debates ahead of wide-open 2027 presidential election
-
-## Shipowners look to Indian ports for safety as Iran steps up attacks
-Rise in strikes off Emirati coast has increased demand for more distant locations to transfer Middle East cargoes
+## Moderna’s surge shows hope in the cancer fight
+New approaches are promising, but early detection and prevention matter too
 
 ## National Theatre should try on Wall Street’s methods as well as its money
 UK arts organisations keen to attract private donors might consider taking on a little more risk for a little more return
+
+## Shipowners look to Indian ports for safety as Iran steps up attacks
+Rise in strikes off Emirati coast has increased demand for more distant locations to transfer Middle East cargoes
 
 ## MoD to work with AI start-up to seek battlefield lessons from Ukraine
 UK government deal with Valarian comes as concerns increase over reliance on foreign suppliers and conflict preparation
@@ -33,35 +45,47 @@ Shortages of water underline anxiety about the build-out of AI infrastructure
 ## Europe warned of threat to tax revenues from AI revolution
 Governments must ‘urgently’ game-plan how they would replace income from labour if more jobs are automated, experts warn
 
-## Only one-third of English schools have meaningful AI policies
-Educators call for greater insights and guidance on use of the technology by students
+## MCA notifies new accounting standard to overhaul corporate financial reporting from FY28
+The new reporting standard will apply to annual reporting periods beginning on or after April 1, 2027
 
-## US soldier who bet on Maduro capture convicted in Polymarket trading case
-Special forces operative made more than $400,000 from prediction market trades on Venezuela raid
+## UP’s CM Kamal Yojana crosses 1.43 crore registrations amid portal glitches, fake websites and illegal charges
+Besides the ₹20,000 grant, the scheme also proposes interest-free loans of ₹5 lakh to ₹10 lakh to encourage self-employment and entrepreneurship among women
 
-## AP CM Naidu to unveil indigenous 10-qubit quantum processor
-The Quantum Leap Day Summit in Amaravati on Dec 21 will mark commencement of quantum product exports to the US and Europe
-
-## Maharashtra water shortage puts Industries on alert; automakers step up conservation
-Blue Star, automakers prepare for difficult summer as drought hits 316 talukas; sustainability becomes essential for operations, says Vir S Advani, Chairman & MD, Blue Star
-
-## IRDAI set to release guidelines for Public Insurance Registry
-In September, the insurance reguator issued a consulting paper on PIR and recived ‘extensive’ feedback from the stakeholders
-
-## Consumer forum settles ₹9.78 lakh health claim after 12 years; policyholder dies awaiting relief
-Commission orders IFFCO Tokyo General Insurance to pay ₹9,78,410 with 9% interest from December 4, 2014, plus ₹50,000 compensation for mental agony; likely payout over ₹30 lakh
-
-## Mutual funds add ₹8.65 lakh cr in 2026, eye ₹100 lakh cr AUM in next year
-The long-term outlook for equities remains positive, supported by India's economic fundamentals and expectations of around 15% earnings growth for Nifty 50 companies in FY28
-
-## India to host global FIU meet in Feb 2027
-The Indian FIU, an organisation under the Union Finance Ministry, will host the four-day global meeting.
-
-## Data has always been Big
-The author, an academic, uses the long sweep of history to highlight how data / information in various shapes and colours has always been the instrument of control across the world
+## ADA moves metformin to third-line therapy in new diabetes guidelines
+For India, the recommendations underline the challenge of balancing newer treatment options with affordability and access
 
 ## FMCG’s multi-speed consumption year
-Quick commerce and premiumisation boosted revenue, but uneven monsoons and price hikes turn buyers cautious
+Quick commerce and premiumisation boosted revenue, but buyers turn cautious due to uneven monsoons and price hikes
+
+## Letters to the Editor dated December 20, 2026
+
+
+## India-EU FTA safeguards apple growers, opens European market for Indian farm products
+The agreement stipulates a minimum import price of ₹80 per kg for these apples, ensuring that cheaper European produce does not directly compete with domestic varieties
+
+## BJP resolution targets Leader of the Opposition, links ‘dynastic rule’ to ‘anarchy’
+Amit Shah said in the entire history of democracies across the world, there has never been an opposition or an Opposition leader as incompetent as the Congress and its leadership
+
+## India to host global FIU meet in Feb 2027
+The Indian FIU, an organisation under the Union Finance Ministry, will host the four-day global meeting
+
+## Bank of Maharashtra returns Rs 90 crore stolen in cyber fraud from govt, BCCI accounts
+
+
+## OpenAI faces tougher loan conditions as lenders question its financial standing: Report
+OpenAI's lenders are tightening borrowing terms as the company faces rising spending on artificial intelligence infrastructure. The company is projected to burn $45 billion in 2026 and another $40 billion in 2027. OpenAI has approached banks about expanding its credit facility while preparing financ
+
+## Improve business loan readiness: Keep records, repay on time; digitisation aids lenders
+For new businesses, demonstrating their creditworthiness, however, is complicated, stemming from relatively weaker financial documentation, limited operating history, a lack of established credit records, and, in some cases, being entirely new-to-credit. Most large lenders are typically cautious abo
+
+## Ethanol makers face shutdown risk as maize prices rise and govt procurement rates fall
+Maize prices have risen while government procurement rates have fallen, squeezing grain-based ethanol manufacturers’ margins. The tender cut payments to Rs 68.86 per litre, while maize exceeded Rs 30 per kilogram. Together, these changes add nearly Rs 18.80 per litre in costs and raise manufacturers
+
+## Homeowners object to only 29 parking slots for 42 flats: What court ruled
+The case involved three flat owners in a Panvel housing society. The society had 42 flats and 29 parking spaces spread across 18 parking areas. The advocate who represented the three homeowners, said some residents had been allotted parking spaces after purchasing them separately from the builder, e
+
+## Gold, silver prices outlook: US data, Fed signals to keep bullion volatile next week
+Gold and silver futures declined globally last week as the Federal Reserve signaled a cautious approach to easing policy. This week, investors will watch November PCE inflation, jobless claims, dollar movements and crude prices for clues about inflation and interest rates. Middle East developments a
 
 ## Friend defaults on Rs 50,000 loan; court orders guarantors to pay Rs 13,670 plus 15% interest
 In 2004 a resident of Dombivli borrowed Rs 50,000 from a bank in Navi Mumbai to carry out repairs to his house. The bank offered the loan at an interest rate of 15% and required him to arrange two guarantors before the money could be sanctioned. His friends agreed to stand as guarantors, following w
@@ -69,47 +93,56 @@ In 2004 a resident of Dombivli borrowed Rs 50,000 from a bank in Navi Mumbai to 
 ## Stock market outlook: Crude oil, FII activity and US data to drive trade this week
 Indian markets could trade sideways next week as investors weigh signals, oil prices and institutional activity. US GDP, PCE inflation, jobless claims and UK releases may influence expectations for Federal Reserve policy. Foreign investors purchased Rs 10,393 crore in shares, while domestic institut
 
-## Zero duties, fresh investments: How India-EU FTA could reshape trade for Indian exporters
-Effective in 2027, the India-EU agreement could open overseas markets wider to Indian manufacturers. Tariff cuts may strengthen exports of textiles, footwear, marine products, jewellery, toys and sports goods. Businesses will need to meet quality, sustainability, certification, traceability and orig
+## NE’s first multi-organ donation: Assam donor’s heart reach WB, other organs go to Guwahati patients
+Bezbaruah told HT on Sunday that doctors diagnosed Goswami with a cerebrovascular accident (CVA) involving intracerebral haemorrhage
 
-## Thousands of Indian tech professionals return from US amid H-1B visa uncertainty
-Indian professionals are returning from the United States as uncertainty over H-1B rules, technology layoffs, and immigration policy reshapes career plans. TeamLease reported returns rising from 9,700 in 2024 to 15,100 in 2025, with visa concerns and job cuts driving decisions. Returnees are finding
+## ‘World never lacked faith in India, Congress misdeeds pushed nation among fragile economies’: PM Modi
+Modi also accused Congress of stifling India's potential for decades, saying the country was now emerging from that shadow through sustained hard work.
 
-## GST And Corporate Laws Bills: Lok Sabha takes up four bills; GST changes ease compliance
-Parliament’s Winter Session opens December 21 with the Lok Sabha set to consider three GST amendment bills and corporate law changes. The bills reflect October Council recommendations on compliance, procedures and fewer disputes. Sitharaman said rates would be reviewed annually, with changes effecti
+## MP govt defers ministers’ performance review amid speculation of cabinet reshuffle
+A senior official involved in the preparations said the administration needed to focus its resources on the two events scheduled for December 23 and 24
 
-## Mother-in-law, 88, denied her Noida home for 16 years; HC orders son’s wife to vacate
-The mother and son approached the court seeking to recover possession of the Noida property from his wife. On November 30, 2026, the woman secured relief in the Delhi High Court, which directed her daughter-in-law to vacate the house and ordered the son to arrange alternative accommodation for his w
+## 3-year-old girl dies after falling from 7th-floor balcony in Faridabad
+According to police, the mother briefly went inside the house, leaving the child unattended. During this time, the girl climbed onto the railing and fell.
 
-## Smaller US importers may get up to $30 billion in tariff refunds after court ruling
-A Manhattan judge has ordered officials to make tariff refunds more accessible to smaller importers within 60 days, after existing procedures largely favored big businesses. Judge Eaton certified eligible importers as a class, enabling them to seek reimbursements without filing individual lawsuits. 
+## '50% of world’s economy open for India’: PM Modi hails trade deals at BJP national executive meet
+PM Modi said the trade deals with Canada, the United States and the EU had opened half of the global economy for India, providing unlimited opportunities.
 
-## Infosys raises work from office hours to minimum 6 a day from January 2027
-The move comes amid a broader shift across the IT industry, where companies are placing greater emphasis on bringing teams together to address client requirements in a business environment being rapidly reshaped by technological change and artificial intelligence. The revised attendance policy will 
+## ‘Spirit of service is laudatory’: PM Modi greets SSB personnel on Raising Day; hails courage in 'challenging' conditions
+In a post on X, PM Modi stated that the nation takes immense pride in how SSB personnel protect India's frontiers.
 
-## Another passenger dies weeks after Kaziranga accident; toll rises to 28
-The deceased was identified as Beauty Dutta, 19, a student who was travelling in the vehicle on November 13
+## CBI registers FIR against STES founder, trustees over 'misappropriation' of funds
+CBI registers FIR against STES founder, trustees over 'misappropriation' of funds
 
-## Bareilly man hacks wife to death, dies by suicide after dispute over younger son's vomiting
-The man also critically injured his elder son during the incident, which took place around Saturday midnight.
+## Fake emergencies, falsified records: How Air India aircraft parts worth ₹2.5 cr were stolen from warehouses, stores
+The theft, involving Air India employees, contractual staff, and representatives of two external vendors, came to light during an internal inquiry.
 
-## Jay Shah receives honorary doctorate from GLS University, says he wanted Gujarat’s honour first
-Shah said he was going to receive a doctorate from a major international university, but wanted to accept Gujarat’s recognition first
+## PM Modi urges BJP workers to pitch trade pacts door-to-door, cites Rs 15 lakh crore push
 
-## FIR against Sonia Gandhi in voter roll case ‘desperate attempt’ by BJP to divert attention from SIR: Congress' Abhishek Singhvi
-The Delhi Police registered an FIR against Gandhi on Saturday after the Rouse Avenue court in Delhi directed it to do so.
 
-## Nearly 200 private members' bills pending in Lok Sabha, bulletin reveals
-According to a Lok Sabha bulletin issued on Friday, these bills have been introduced since 2024 and are pending in the House.
+## Glenn Phillips reveals why he turned down PSL to stay with Gujarat Titans
 
-## Reports of pilgrims stranded at Sabarimala 'shocking':Vijayan
-Reports of pilgrims stranded at Sabarimala 'shocking':Vijayan
 
-## Cash aid for women to free power: Mallikarjun Kharge lists Congress's ‘guarantees’ ahead of Punjab assembly elections
-Punjab is expected to go to the polls early next year, with Congress eyeing a return after losing the 2022 polls to AAP and chief minister Bhagwant Mann.
+## How to manage high fasting blood sugar when your post-meal readings are normal
 
-## BJD seeks special debate in Parliament on tribal rights, Mahanadi water dispute
-BJD seeks special debate in Parliament on tribal rights, Mahanadi water dispute
+
+## ‘Quite a timid showing by us’: Bavuma after South Africa’s loss to England
+
+
+## Singur out, Darivit students’ protest and Barun Biswas murder make way into Bengal school books
+
+
+## Girls gang-raped, tortured in UK care homes, whistleblower tells inquiry
+
+
+## ‘Think big and bold, aim for Nobel deserving research’, government research body tells scientists
+
+
+## A 7-year-old boy’s body was found in Ramnagar. Then cops spotted a missing finger
+
+
+## Co-op@CUHK wins Silver Award for Nurturing Employability at QS Reimagine Education Awards 2026
+[The content of this article has been produced by our advertising partner.] The Chinese University of Hong Kong’s (CUHK) Co-operative Education Programme, Co-op@CUHK, has won the Silver Award in the Nurturing Employability category at the QS Reimagine Education Awards 2026, becoming the only Asian u
 
 ## JAC recalls over 25,000 Huawei-backed Maextro luxury EVs over brake pedal flaw
 Chinese carmaker Anhui Jianghuai Automobile Group (JAC) has begun recalling more than 25,000 luxury vehicles after regulators confirmed a brake pedal design flaw, dealing a blow to its push into China’s premium electric-vehicle (EV) market. The recall covers 25,321 vehicles under the Maextro marque,
@@ -131,9 +164,6 @@ Hong Kong-based investment firm PAG has emerged as one of the most active buyers
 
 ## A star is born? Pop Mart’s Twinkle Twinkle chases Labubu’s success with China gala role
 Chinese collectible toymaker Pop Mart International’s Twinkle Twinkle has been selected as one of three official mascots for the 2027 Spring Festival Gala – the annual variety spectacle that offers a rare nationwide marketing platform similar to the US Super Bowl. The collaboration highlights China’
-
-## Hong Kong luxury home rents rise 9% in third quarter, the second-fastest globally
-Hong Kong’s luxury home rents rose 9 per cent in the third quarter from a year earlier, the second-fastest increase among 15 major global cities, as an influx of professionals and a shortage of larger homes supported demand. Sydney led the ranking, with rents up 10.1 per cent annually, while Hong Ko
 
 ## Is Japan Still a Pacifist Nation?
 Tokyo approves a national security and defense strategy that aims to prepare the country for prolonged regional war.
@@ -231,29 +261,29 @@ Statesmen's Forum: The Right Honourable Theresa May, MP, Home Secretary, United 
 ## Strategic Opportunities in the Indo-Asia-Pacific with Admiral Harry B. Harris
 Strategic Opportunities in the Indo-Asia-Pacific with Admiral Harry B. Harris Listing Summary Please join us for a discussion with Admiral Harry B. Harris, Commander, U.S. Pacific Command, on the Strategic Opportunities in the Indo-Asia-Pacific. Drupal Admin Tue, 01/26/2016 - 11:20 Featured Image Im
 
-## JD Vance booed and heckled at conservative conference in Arizona
-US Vice President JD Vance was heckled at the conservative ‘AmericaFest’ conference in Arizona.
+## Hidden In Plain Sight | True Crime Reports
+A house fire leads to a shocking discovery: a 32-year-old man who says his parents hid him away for nearly 20 years.
 
-## Huge storm threatening Christmas travels in US East Coast: What to know
-Severe weather is sweeping across the United States, with the risk of travel disruptions over the holiday period.
+## Israel funding Palestinian militias in Gaza to fight Hamas, Reuters reveals
+Israel has allegedly provided anti-Hamas militias in Gaza with funds, an investigation by Reuters news agency revealed.
 
-## War and poverty put pregnant women’s lives at risk in Yemen
-As conflict intensifies and economic challenges persist, many women are unable to access prenatal care.
+## What’s the cost of US troops in S Korea? Why Trump wants Seoul to pay more
+US and South Korea face heightened tensions over trade deficits and military cost disagreements.
 
-## In Sheikh Jarrah, the Palestinians’ uphill battle to stay is never over
-Five years after a global campaign stalled evictions in East Jerusalem neighbourhood, the state and settlers are back.
+## US Senate scraps Trump’s Colombia ambassador pick, stalls Saudi nomination
+In its waning days, Republican-controlled Senate lets more than 100 Trump nominations sail through.
 
-## Saudi-led coalition says Houthi drone hits Jeddah gas facility
-Khazeen gas company attacked hours after Houthis warned they would target Saudi Red Sea ports.
+## England beat South Africa by 218 runs in first Test to take 1-0 series lead
+Gus Atkinson takes ⁠⁠4-51 as ⁠⁠England claim a convincing 218-run win over South Africa ⁠⁠on day four of ​the first Test.
 
-## Belgian students protest police brutality and tuition fees
-Belgian students protest police brutality and tuition fees
+## Cuba warns against US invasion: Will Trump topple its communist government?
+Cuban President Diaz-Canel says invaders will face ‘hell on earth’ as reports of potential US military action circulate.
 
-## Wawrinka bids farewell to tennis in doubles exhibition with Federer
-The Swiss pair teamed up to play Andy Murray and Gael Monfils to raise money for charity.
+## Trump’s Iran dilemma: Is ‘no war, no peace’ working?
+Analyst Vali Nasr argues that Trump cannot sign a deal with Iran because it would be 'politically costly' at home.
 
-## Rhetoric vs reality: Israel’s new PR offensive
-Israel’s new government tries to rehabilitate the state’s image as violence against Palestinians continues.
+## Rohingya ‘held for ransom’ on uninhabited Thai island
+Over 100 people from Bangladesh, Myanmar, and ethnic Rohingya, have been found on an uninhabited island in Thailand.
 
 ## India Inc in 2026: Changes that matter to the CFOs
 India’s economy expanded in 2026, even as compliance costs and regulatory shifts weighed on CFO priorities. Tax rules, GST amendments and MAT changes pushed companies to refresh systems, processes and reporting. Finance leaders also assessed AI, business risks, uncertain demand, borrowing costs and 
