@@ -1,10 +1,10 @@
 # AION Intelligence
 
+## Vance booed by Republican activists as 2028 shadow campaign heats up
+Tough reception at Turning Point conference highlights challenge for US vice-president and Marco Rubio as they ponder presidential runs
+
 ## US soldier who bet on Maduro capture convicted in Polymarket trading case
 Special forces operative made more than $400,000 from prediction market trades on Venezuela raid
-
-## Vance and Rubio pivot away from Trump as 2028 shadow campaign heats up
-Vice-president and secretary of state lay groundwork for a potential run while holding key positions in the unpopular administration
 
 ## China pulls first screenings of ‘Dune: Part Three’
 Cancellations linked to interview with costume designer who said outfits in the film were inspired by the Dalai Lama’s robes
@@ -36,6 +36,12 @@ We all secretly long for a simpler existence in which five gallons of liquid can
 ## Tidings from ‘A Christmas Carol’ for the IPO market
 The two core objectives of a flotation — providing liquidity and broadening ownership — are increasingly detached
 
+## US blacklists semiconductor and cloud firms amid scrutiny of Nvidia chip controls
+The additions cover entities in 12 destinations, while the department cited activities it said ran counter to US interests
+
+## ₹92 crore allegedly siphoned from Bank of Maharashtra; BCCI account loses ₹3.5 crore
+Pune police said teams have been formed to identify those involved, while the bank assesses the incident and implements remedial measures now
+
 ## BJP credits Modi government with lifting 50 crore people out of poverty
 Executive resolution builds welfare record into poll pitch; adds a dig at critics
 
@@ -53,12 +59,6 @@ The complaint names employees facing termination proceedings, contractual person
 
 ## NSE investor base crosses 14 crore as one crore join in eight months
 The milestone comes as participation expands beyond major cities, with investors under 30 making up 37.6% of the base
-
-## Government sets 20% export financing growth target for public sector banks by March 2027
-The push follows export credit growth of 7.9% in FY26, while the government points to guarantees and RBI relief measures
-
-## Kotak Mahindra Bank plans to raise up to ₹50,000 crore in FY28
-The proposal covers unsecured non-convertible debentures, bonds or other debt securities, to be issued privately in one or more tranches
 
 ## Mother-in-law, 88, denied her Noida home for 16 years; HC orders son’s wife to vacate
 The mother and son approached the court seeking to recover possession of the Noida property from his wife. On November 30, 2026, the woman secured relief in the Delhi High Court, which directed her daughter-in-law to vacate the house and ordered the son to arrange alternative accommodation for his w
@@ -228,29 +228,29 @@ Statesmen's Forum: The Right Honourable Theresa May, MP, Home Secretary, United 
 ## Strategic Opportunities in the Indo-Asia-Pacific with Admiral Harry B. Harris
 Strategic Opportunities in the Indo-Asia-Pacific with Admiral Harry B. Harris Listing Summary Please join us for a discussion with Admiral Harry B. Harris, Commander, U.S. Pacific Command, on the Strategic Opportunities in the Indo-Asia-Pacific. Drupal Admin Tue, 01/26/2016 - 11:20 Featured Image Im
 
-## Cuba’s leader warns of ‘hell on earth’ if attacked as tensions with US rise
-Miguel Diaz-Canel says Havana does not seek war with the US but will defend itself.
+## Anti-govt protests erupt in Israel
+Former Israeli prime minister Benjamin Netanyahu addressed thousands of anti-government protesters in Tel Aviv.
 
-## Israel imposes sweeping movement restrictions across West Bank
-Israel has launched a major military operation in the occupied West Bank, closing more than 50 checkpoints.
+## Iran war live: Tehran warns US of ‘greater’ risks if fighting resumes
+Warning comes as Syria and Nepal demand accountability for an Israeli strike that killed four Nepali peacekeepers.
 
-## Spain’s rail operator hit by cyberattack, compromising personal data
-Renfe hasn't confirmed how many customers have been affected but has asked website users to take precautions.
+## Why has Nigeria’s national power grid crashed again?
+Electricity cuts hit Africa's most populous nation and largest oil producer.
 
-## Houthis claim strikes on Saudi power stations, urge port evacuations
-Houthi-run media blames Saudi Arabia for deadly strikes on Yemen’s capital as fighting intensifies.
+## Seven killed as Hasina’s supporters clash with Bangladeshi security forces
+More than 60 injured after security forces open fire to disperse protesters blocking highways in central Bangladesh.
 
-## Spotify Wrapped: How much does it know about you?
-How Spotify Wrapped turned personal listening data into a global marketing phenomenon.
+## Iran claims the US is arming dissidents. Is it true?
+Iran said nearly 500 smuggled weapons have been discovered and seized by the Ministry of Intelligence in the past month.
 
-## Liverpool edge Tottenham Hotspur 2-1 thanks to Gakpo brace
-Gakpo scores two goal either side of a James Maddison strike for Tottenham, as Spurs let down by wasteful finishing.
+## UN set for caretaker leader: Here’s what we know
+Members of the UN Security Council will meet on Monday to formalise their choice for the interim leader.
 
-## Why does London say Wallahi?
-Arabic has made its way into London’s everyday language. Walk down the street and you’d expect to hear wallahi.
+## Arsenal vs Manchester United: Premier League – teams, prediction, lineups
+Man United could spend Christmas at the bottom of the EPL table, but Arsenal manager says rivals will not be relegated.
 
-## Why Nigeria’s battleground state is split ahead of January elections
-Kano State tends to swing one way in presidential elections, but a split has put voters on opposing sides.
+## Bangladeshi forces kill five and injure 61 at pro-Sheikh Hasina protests
+Security forces in Bangladesh clashed with supporters of ousted leader Sheikh Hasina at a protest.
 
 ## India Inc in 2026: Changes that matter to the CFOs
 India’s economy expanded in 2026, even as compliance costs and regulatory shifts weighed on CFO priorities. Tax rules, GST amendments and MAT changes pushed companies to refresh systems, processes and reporting. Finance leaders also assessed AI, business risks, uncertain demand, borrowing costs and 
