@@ -1,7 +1,19 @@
 # AION Intelligence
 
 ## US intelligence points to Russia in deadly Serbian blast
-Belgrade is reluctant to blame its traditional ally Moscow for explosion that killed 16 people ahead of presidential election
+Belgrade is reluctant to blame its traditional ally Moscow for the explosion ahead of presidential elections on December 27
+
+## Serbians to get a new president for Christmas
+Balkan election, early market closures, US and UK GDP updates
+
+## Burnham orders inquiry to find source of briefing against King Charles
+Prime minister attempts to heal rift between Number 10 and Buckingham Palace after monarch’s comments over House of Lords reform
+
+## China’s AI industry is in a dark mood
+Setbacks severely dented the ability to keep pace with increasingly powerful American models
+
+## There are two affordability crises
+Households can’t afford daily life and governments cannot afford to protect them
 
 ## The economics of Manchester United’s decline
 The fall of a footballing giant reveals the costs of a broken production function
@@ -12,44 +24,38 @@ Market Questions is the FT’s guide to the week ahead
 ## OpenAI faces harsher demands from lenders as doubts about its future grow
 ChatGPT maker is being offered stricter terms because of ballooning losses and spending
 
-## Burnham seeks to heal rift with King over House of Lords abolition
-Prime minister says unauthorised briefings against monarch, who has aired concerns over proposal, must ‘stop immediately’
-
-## Dozens injured in Israel as anti-government protests turn violent
-Supporters of Benjamin Netanyahu clash with police, block major highway and start fires
-
-## Can social care in the Scottish Borders offer a model for Andy Burnham?
-An Asda café in Galashiels is a community ‘one-stop shop’ blurring often rigid divisions between different public services
-
-## Gratitude doesn’t have to be a platitude
-This is a good time of year for remembering that your ability to make the most of your life is partly in your own hands
+## Record numbers of people fly home for Christmas
+Global travellers are undeterred by airlines’ higher prices, but travel through Gulf hubs is likely to remain subdued
 
 ## Moderna’s surge shows hope in the cancer fight
 New approaches are promising, but early detection and prevention matter too
 
-## National Theatre should try on Wall Street’s methods as well as its money
-UK arts organisations keen to attract private donors might consider taking on a little more risk for a little more return
-
 ## Shipowners look to Indian ports for safety as Iran steps up attacks
 Rise in strikes off Emirati coast has increased demand for more distant locations to transfer Middle East cargoes
+
+## National Theatre should try on Wall Street’s methods as well as its money
+UK arts organisations keen to attract private donors might consider taking on a little more risk for a little more return
 
 ## MoD to work with AI start-up to seek battlefield lessons from Ukraine
 UK government deal with Valarian comes as concerns increase over reliance on foreign suppliers and conflict preparation
 
-## Made in China: homegrown luxury brands challenge Europe’s old guard
-Labels win over Chinese consumers with local designs and lower prices
+## Bank of Maharashtra cyber heist: ₹9 crore frozen, ₹2.5 crore returns to original accounts
+Police are tracking multiple layers of transactions across banking networks after fraudsters allegedly exploited online banking controls to access corporate accounts
 
-## India’s data centre backlash
-Shortages of water underline anxiety about the build-out of AI infrastructure
+## Gap between India-US government bond yields narrows to a 23-month low
+But it may not affect foreign portfolio flows into debt, say experts
 
-## Europe warned of threat to tax revenues from AI revolution
-Governments must ‘urgently’ game-plan how they would replace income from labour if more jobs are automated, experts warn
+## GST-driven auto demand losing steam, MPC member flags slowdown
+Higher EMIs, price hikes and rural distress could weigh on vehicle sales into February
+
+## UP’s CM Kamal Yojana crosses 1.43 crore registrations amid portal glitches, fake websites, illegal charges
+Besides the ₹20,000 grant, the scheme also proposes interest-free loans of ₹5 lakh to ₹10 lakh to encourage self-employment and entrepreneurship among women
+
+## BJP casts itself as a party that takes allies along, calls Congress ‘anarchic’
+PM Modi dwells on women’s reservation and trade deals
 
 ## MCA notifies new accounting standard to overhaul corporate financial reporting from FY28
 The new reporting standard will apply to annual reporting periods beginning on or after April 1, 2027
-
-## UP’s CM Kamal Yojana crosses 1.43 crore registrations amid portal glitches, fake websites and illegal charges
-Besides the ₹20,000 grant, the scheme also proposes interest-free loans of ₹5 lakh to ₹10 lakh to encourage self-employment and entrepreneurship among women
 
 ## ADA moves metformin to third-line therapy in new diabetes guidelines
 For India, the recommendations underline the challenge of balancing newer treatment options with affordability and access
@@ -57,89 +63,53 @@ For India, the recommendations underline the challenge of balancing newer treatm
 ## FMCG’s multi-speed consumption year
 Quick commerce and premiumisation boosted revenue, but buyers turn cautious due to uneven monsoons and price hikes
 
-## Letters to the Editor dated December 20, 2026
+## Tata Sons may induct Chandra as additional director if AGM deadline missed
+Tata Sons may appoint N Chandrasekaran as additional director if its AGM misses the deadline. Its August AGM was adjourned for lack of quorum, prompting an extension through December 31. If missed, Tata Sons and officers face fines, while shareholders seek tribunal orders to convene. Tata Trusts exc
 
+## Govt explores desi operating system for smartphones, PCs
+C-DAC is seeking industry partners to develop an indigenous operating system for devices across India. The initiative aims to reduce reliance on foreign software and give India greater control over updates and security. The platform could serve smartphones, computers, servers, supercomputers and emb
 
-## India-EU FTA safeguards apple growers, opens European market for Indian farm products
-The agreement stipulates a minimum import price of ₹80 per kg for these apples, ensuring that cheaper European produce does not directly compete with domestic varieties
+## Ranjan Pai’s Claypond now betting bigger with $20 million cheques
+Claypond Capital is targeting four or five annual Series B deals, each worth about $20 million. Pai favors consumer companies pairing digital distribution with physical operations, while considering AI. After passing on Anthropic, the firm sought access through a fund but found its structure unsuita
 
-## BJP resolution targets Leader of the Opposition, links ‘dynastic rule’ to ‘anarchy’
-Amit Shah said in the entire history of democracies across the world, there has never been an opposition or an Opposition leader as incompetent as the Congress and its leadership
+## IndiGo board okays record order for 1,000 CFM engines
+IndiGo’s board approved an agreement with CFM International for more than 1,000 LEAP-1 engines, a record order for the manufacturer, to power 510 Airbus A320neo family aircraft. It also backed an India maintenance, repair and overhaul facility, with CFM supplying parts and materials. The order contr
 
-## India to host global FIU meet in Feb 2027
-The Indian FIU, an organisation under the Union Finance Ministry, will host the four-day global meeting
+## Maharashtra discom’s offer to reduce debt by Rs 9,500 crore
+MSEDCL’s challenge is balancing growth with debt reduction. It aims to raise Rs 10,000 crore through an IPO by March 2027, chiefly to repay borrowings, while planning Rs 62,871 crore in network upgrades through FY30. Restructuring shifted over Rs 32,000 crore of debt to the Maharashtra government an
 
-## Bank of Maharashtra returns Rs 90 crore stolen in cyber fraud from govt, BCCI accounts
+## PSU banks’ profits set to top record Rs 2 lakh crore in FY27
+A strong earnings outlook puts the 12 public sector banks on track to exceed Rs 2 lakh crore in profit in FY27. They earned Rs 1.1 lakh crore in the first half, up 17% year on year, after recording Rs 1.98 lakh crore in FY26. Lower NPAs and lending growth have helped, but funding pressures, interest
 
+## Can ‘boomerang’ CEOs make a 2nd splash?
+Nvidia’s return renewed debate on whether former leaders can guide companies through changing conditions. Indian executives Narayana Murthy, Nandan Nilekani and Gopal Vittal have returned to steer organisations through transitions. RPG Group supports senior employees returning, citing cultural famil
 
-## OpenAI faces tougher loan conditions as lenders question its financial standing: Report
-OpenAI's lenders are tightening borrowing terms as the company faces rising spending on artificial intelligence infrastructure. The company is projected to burn $45 billion in 2026 and another $40 billion in 2027. OpenAI has approached banks about expanding its credit facility while preparing financ
+## PM Modi says trade deals open up half the world economy, $15 trillion opportunity for India
+PM Modi urged businesses to pursue trade agreements opening markets worth $15 trillion across 30 countries. He said the deals offered farmers, youth, workers and exporters access to international markets. Negotiations stalled before 2014 were completed after 12 years, and Australian exports doubled 
 
-## Improve business loan readiness: Keep records, repay on time; digitisation aids lenders
-For new businesses, demonstrating their creditworthiness, however, is complicated, stemming from relatively weaker financial documentation, limited operating history, a lack of established credit records, and, in some cases, being entirely new-to-credit. Most large lenders are typically cautious abo
+## Tourist vehicle skids in J&K's Sonamarg injuring 21; one critical
+At least 21 people, including tourists from Kerala and Tamil Nadu, were injured after a vehicle skidded off the road in Sonamarg, Jammu and Kashmir.
 
-## Ethanol makers face shutdown risk as maize prices rise and govt procurement rates fall
-Maize prices have risen while government procurement rates have fallen, squeezing grain-based ethanol manufacturers’ margins. The tender cut payments to Rs 68.86 per litre, while maize exceeded Rs 30 per kilogram. Together, these changes add nearly Rs 18.80 per litre in costs and raise manufacturers
+## Bhopal Metro tunnel work begins amid protests, heavy police deployment
+Bhopal Metro’s underground excavation began beneath Shahi Qabristan amid protests and heavy police deployment.
 
-## Homeowners object to only 29 parking slots for 42 flats: What court ruled
-The case involved three flat owners in a Panvel housing society. The society had 42 flats and 29 parking spaces spread across 18 parking areas. The advocate who represented the three homeowners, said some residents had been allotted parking spaces after purchasing them separately from the builder, e
+## Man assaulted during quarrel at cafe in south Delhi's Lado Sarai; case registered
+Police have registered an FIR under relevant sections and initiated further investigation.
 
-## Gold, silver prices outlook: US data, Fed signals to keep bullion volatile next week
-Gold and silver futures declined globally last week as the Federal Reserve signaled a cautious approach to easing policy. This week, investors will watch November PCE inflation, jobless claims, dollar movements and crude prices for clues about inflation and interest rates. Middle East developments a
+## ‘Shallow understanding of woman’s dignity’: TVK’s Keerthana slams AIADMK minister over remarks on attire
+Speaking to reporters in Madurai, AIADMK leader Sellur K Raju criticised Tamil Nadu minister Keerthana for wearing jeans and shirt in public.
 
-## Friend defaults on Rs 50,000 loan; court orders guarantors to pay Rs 13,670 plus 15% interest
-In 2004 a resident of Dombivli borrowed Rs 50,000 from a bank in Navi Mumbai to carry out repairs to his house. The bank offered the loan at an interest rate of 15% and required him to arrange two guarantors before the money could be sanctioned. His friends agreed to stand as guarantors, following w
+## LKG student beaten with stick by teacher in Telangana
+The incident on December 17 was captured on the school's CCTV cameras.
 
-## Stock market outlook: Crude oil, FII activity and US data to drive trade this week
-Indian markets could trade sideways next week as investors weigh signals, oil prices and institutional activity. US GDP, PCE inflation, jobless claims and UK releases may influence expectations for Federal Reserve policy. Foreign investors purchased Rs 10,393 crore in shares, while domestic institut
+## Bengal mine rescue ops: Remotely operated vehicles and cadaver dogs deployed to trace trapped miners
+Rescue teams working inside the mine have yet to recover the seven bodies located on Thursday, even as 19 more miners are feared to be trapped.
 
-## NE’s first multi-organ donation: Assam donor’s heart reach WB, other organs go to Guwahati patients
-Bezbaruah told HT on Sunday that doctors diagnosed Goswami with a cerebrovascular accident (CVA) involving intracerebral haemorrhage
+## Congress, SP to finalise seat-sharing over next couple of days, says senior party leader
+Senior Congress leader Rajendra Pal Gautam said discussions on the seat-sharing arrangement are in final stages and a deal is likely to be announced soon.
 
-## ‘World never lacked faith in India, Congress misdeeds pushed nation among fragile economies’: PM Modi
-Modi also accused Congress of stifling India's potential for decades, saying the country was now emerging from that shadow through sustained hard work.
-
-## MP govt defers ministers’ performance review amid speculation of cabinet reshuffle
-A senior official involved in the preparations said the administration needed to focus its resources on the two events scheduled for December 23 and 24
-
-## 3-year-old girl dies after falling from 7th-floor balcony in Faridabad
-According to police, the mother briefly went inside the house, leaving the child unattended. During this time, the girl climbed onto the railing and fell.
-
-## '50% of world’s economy open for India’: PM Modi hails trade deals at BJP national executive meet
-PM Modi said the trade deals with Canada, the United States and the EU had opened half of the global economy for India, providing unlimited opportunities.
-
-## ‘Spirit of service is laudatory’: PM Modi greets SSB personnel on Raising Day; hails courage in 'challenging' conditions
-In a post on X, PM Modi stated that the nation takes immense pride in how SSB personnel protect India's frontiers.
-
-## CBI registers FIR against STES founder, trustees over 'misappropriation' of funds
-CBI registers FIR against STES founder, trustees over 'misappropriation' of funds
-
-## Fake emergencies, falsified records: How Air India aircraft parts worth ₹2.5 cr were stolen from warehouses, stores
-The theft, involving Air India employees, contractual staff, and representatives of two external vendors, came to light during an internal inquiry.
-
-## PM Modi urges BJP workers to pitch trade pacts door-to-door, cites Rs 15 lakh crore push
-
-
-## Glenn Phillips reveals why he turned down PSL to stay with Gujarat Titans
-
-
-## How to manage high fasting blood sugar when your post-meal readings are normal
-
-
-## ‘Quite a timid showing by us’: Bavuma after South Africa’s loss to England
-
-
-## Singur out, Darivit students’ protest and Barun Biswas murder make way into Bengal school books
-
-
-## Girls gang-raped, tortured in UK care homes, whistleblower tells inquiry
-
-
-## ‘Think big and bold, aim for Nobel deserving research’, government research body tells scientists
-
-
-## A 7-year-old boy’s body was found in Ramnagar. Then cops spotted a missing finger
-
+## Two Nihang Sikhs attacked in Sangrur; FIR registered, cops cite monetary dispute
+A man belonging to the opposing faction which allegedly attacked the two Nihang Sikhs, Vishal Kumar, also sustained injuries in the incident.
 
 ## Co-op@CUHK wins Silver Award for Nurturing Employability at QS Reimagine Education Awards 2026
 [The content of this article has been produced by our advertising partner.] The Chinese University of Hong Kong’s (CUHK) Co-operative Education Programme, Co-op@CUHK, has won the Silver Award in the Nurturing Employability category at the QS Reimagine Education Awards 2026, becoming the only Asian u
@@ -261,29 +231,29 @@ Statesmen's Forum: The Right Honourable Theresa May, MP, Home Secretary, United 
 ## Strategic Opportunities in the Indo-Asia-Pacific with Admiral Harry B. Harris
 Strategic Opportunities in the Indo-Asia-Pacific with Admiral Harry B. Harris Listing Summary Please join us for a discussion with Admiral Harry B. Harris, Commander, U.S. Pacific Command, on the Strategic Opportunities in the Indo-Asia-Pacific. Drupal Admin Tue, 01/26/2016 - 11:20 Featured Image Im
 
-## Hidden In Plain Sight | True Crime Reports
-A house fire leads to a shocking discovery: a 32-year-old man who says his parents hid him away for nearly 20 years.
+## Beirut shooting leaves one person dead after Hezbollah rally
+Gunfire erupted in Beirut after a mass rally by Hezbollah supporters, leaving one person dead and many others wounded.
 
-## Israel funding Palestinian militias in Gaza to fight Hamas, Reuters reveals
-Israel has allegedly provided anti-Hamas militias in Gaza with funds, an investigation by Reuters news agency revealed.
+## More than 60 Palestinians arrested in Israeli raids on occupied West Bank
+The arrests coincided with a string of settler attacks across the territory, as France condemns 'acts of terror'.
 
-## What’s the cost of US troops in S Korea? Why Trump wants Seoul to pay more
-US and South Korea face heightened tensions over trade deficits and military cost disagreements.
+## Manchester United go bottom of Premier League table after defeat to Arsenal
+Arsenal beat Manchester United 3-2 for a six-point lead at the top of the league as Pochettino's side sink.
 
-## US Senate scraps Trump’s Colombia ambassador pick, stalls Saudi nomination
-In its waning days, Republican-controlled Senate lets more than 100 Trump nominations sail through.
+## Jerusalem Daily: Israeli protests against Eisenkot government intensify
+Protests in Israel against the new government intensify, with over 7,000 protestors blocking Tel Aviv’s Ayalon highway.
 
-## England beat South Africa by 218 runs in first Test to take 1-0 series lead
-Gus Atkinson takes ⁠⁠4-51 as ⁠⁠England claim a convincing 218-run win over South Africa ⁠⁠on day four of ​the first Test.
+## Chile suspends Anglo American copper mine after toxic river spill
+Chile ordered Anglo American's Los Bronces copper mine to suspend its operations after it polluted the Mapocho river.
 
-## Cuba warns against US invasion: Will Trump topple its communist government?
-Cuban President Diaz-Canel says invaders will face ‘hell on earth’ as reports of potential US military action circulate.
+## Bipartisan compromise clears US spy powers renewal, heads to Trump’s desk
+US Senate approves FISA renewal, extending spy powers amid heated debates over privacy and national security concerns.
 
-## Trump’s Iran dilemma: Is ‘no war, no peace’ working?
-Analyst Vali Nasr argues that Trump cannot sign a deal with Iran because it would be 'politically costly' at home.
+## Cuba ‘ready for dialogue’, ambassador to UN says
+The remarks come as speculation grows Washington is planning a military operation to overthrow Cuban government.
 
-## Rohingya ‘held for ransom’ on uninhabited Thai island
-Over 100 people from Bangladesh, Myanmar, and ethnic Rohingya, have been found on an uninhabited island in Thailand.
+## WHO chief calls for ceasefire during visit to Ebola-hit eastern DRC
+The WHO chief calls for a ceasefire during his visit to an Ebola-hit district in eastern DRC.
 
 ## India Inc in 2026: Changes that matter to the CFOs
 India’s economy expanded in 2026, even as compliance costs and regulatory shifts weighed on CFO priorities. Tax rules, GST amendments and MAT changes pushed companies to refresh systems, processes and reporting. Finance leaders also assessed AI, business risks, uncertain demand, borrowing costs and 
