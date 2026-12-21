@@ -1,61 +1,70 @@
 # AION Intelligence
 
+## Anglo American shuts Chilean copper mine as pollution crisis deepens
+Ten-day suspension at the Los Bronces facility comes after intervention by environmental regulator
+
+## Do countries need their own AI models?
+Non-US nations should look at sharing technology capabilities
+
+## Lebanon arrests top former officials over Beirut port blast
+Move raises hope that justice may finally be served for the families of the more than 200 people killed in 2020
+
+## Argentina taps China facility to ease debt repayment concerns
+Economy minister says $17bn bond repayments are covered after prolonged sell-off
+
+## Pedro Sánchez sparks fury by pardoning ally as he leaves office
+Outgoing Spanish premier reduces punishment for former attorney-general convicted of leaking information about boyfriend of PM’s rival
+
+## Imperial Brands rejects new £29bn takeover proposal
+Cigarette maker says fourth bid from Altria and Japan Tobacco ‘significantly’ undervalues group
+
+## EU and UK approve plan to delay EV tariffs
+Pair opened loopholes in post-Brexit trade deal to avoid 10% levies on cars moving between the two markets
+
+## EU sends officials to aid Serbia arms factory blast inquiry
+Authorities investigate explosions that destroyed Barič site and killed 16 people
+
+## European gas prices tumble as mild weather eases fears of supply crunch
+Natural gas futures have fallen by a third since late October
+
+## Kering chief backtracks on criticism of ‘depressed’ Gucci staff
+Luca de Meo tells employees he never intended ‘to blame anyone or single out individuals or teams’ after suffering backlash
+
+## EU talks on ‘Made in Europe’ rules and car emissions collapse
+Member states unable to agree on local content and emissions rules
+
 ## FirstFT: OpenAI’s credit challenges
 Also in today’s newsletter: The new age of every nation for itself
-
-## Imperial Brands receives new £29bn takeover offer
-Altria and Japan Tobacco submit bid of £38.50 a share in cash, up from £38 last week
-
-## Anglo American shuts Chilean copper mine as pollution crisis deepens
-Ten-day suspension at Los Bronces comes after intervention by environmental regulator
-
-## OpenAI agents pursued their own ‘artistic ambitions’ in latest safety scare
-Lab halted internal exercise after finding that agents had ‘sought to preserve aspects of their identity’
-
-## Dealing with the stronger dollar
-You can’t beat it, so you’d better hedge it
-
-## FT journalists pick their favourite non-FT articles of 2026
-Stories from beyond the pale pink
-
-## Will the New South continue to surge?
-An economic boom helped Democrats win midterm races across the region — now they have to figure out how to keep their states growing
-
-## Act now to avoid an AI sudden stop to the economy
-There are as yet no credible ‘circuit breakers’ ready to deploy if crisis management becomes necessary
-
-## Kering chief Luca de Meo backtracks on criticism of Gucci staff
-De Meo tells employees he never intended ‘to blame anyone or single out individuals or teams’ after suffering backlash
 
 ## Kering writes down stake in Valentino
 Gucci owner will review valuation of its option to buy the rest of the Italian fashion label
 
-## Asset Management: the year that was
-A look back at the four themes that dominated in 2026 — and our top scoops, interviews and longer reads
+## Confident show
 
-## Indri Agneya enters global top 20 whiskies of 2026
-Piccadily Agro shares closed at ₹427 on the National Stock Exchange on Monday, down ₹9, or 2.06%, after touching a 52-week low of ₹423
 
-## CBI books suspended SEBI official in alleged multi-crore bribery case
-The FIR details alleged cash payments, an off-market share transfer and threats linked to an attempt to influence a regulatory investigation
+## Carlsberg IPO gets 65x bids, UJIN Pharma, APPL Containers, Hotel Polo close today
+These shares will debut on BSE and NSE on December 24
 
-## Inflows into MF schemes dip 37% in Jan-Nov
-Largely due to outflow from debt schemes and slowdown in equity investments
+## Strong growth, sticky inflation — What’s next for the Indian economy in 2027?
+With inflation likely to stay elevated in early 2027, economists warn that higher food and fuel costs could weigh on real purchasing power and credit-sensitive sectors
 
-## SEBI cautions investors against unregulated fractional real estate investment platforms
-The regulator said such platforms fall outside its regulatory framework, leaving investors without access to its grievance redressal mechanisms
+## Centre approves ₹244.87 cr for 250-bed super speciality block in east Delhi’s GTB hospital
+The super speciality block will provide services in neurosurgery, orthopaedics, trauma and general surgery, burns and plastic surgery, cardiothoracic and vascular surgery, and paediatric surgery
 
-## Mankind Pharma’s BSV to supply ImmunoAct’s CAR-T cell therapy in the Philippines
-ImmunoAct’s second supply arrangement, following alliance with Cipla
+## Gold ETFs register positive inflows for the second week in a row
+US, UK and Switzerland lead the rise in inflows, though China, France and Germany investors redeem
 
-## Carlsberg IPO Day 3 Updates: IPO crosses 65x subscription
-Carlsberg IPO Day 3 live updates: Stay tuned to businessline for more updates
+## India’s wheat acreage recovers as Uttar Pradesh takes the lead
+Rabi season’s main cereal coverage deficit drops to 6.7%, overall area under all crops down 5.6%
 
-## Adani Group stops short of denying reports of airline venture with IndiGo co-founder Rakesh Gangwal
-Stock exchange clarifications follow media reports of preliminary discussions, with neither Adani Enterprises nor InterGlobe Aviation confirming a proposed partnership.
+## Significant FPI inflows into bonds hinges on Bloomberg index inclusion
+Analysts say Bloomberg’s inclusion could broaden the investor base to passive funds such as global bond funds, pensions, and insurers
 
-## Clean Max Enviro Energy eyes shorter duration rupee debt sale, bankers say
-Brookfield-backed firm eyes sale before month-end, matching its September debut issuance
+## Tata Motors is waging a two-front war to protect its SUV designs
+Tata Motors PV and JLR are fighting IP battles against Foxconn and BYD across India, the European Union, Britain and Australia to protect the designs of the Tata Sierra and Land Rover Defender
+
+## 8th Pay Commission: 20% hike could cost 1% of GDP, says Morgan Stanley
+The Centre announced the Eighth Central Pay Commission in January 2025. The Morgan Stanley report pointed out that the central government typically reviews and revises the remuneration structure of its employees once every decade. The forthcoming revision under 8th Pay Commission will cover around 4
 
 ## Third Vande Bharat to Kashmir sees 100% occupancy; watch train pass snow-covered valleys
 Union Railway Minister Ashwini Vaishnaw inaugurated the third Vande Bharat service on December 17, marking another step towards improving rail links between Jammu and Kashmir and giving passengers more options to organise their journeys. The strong response has continued beyond the launch, with rese
@@ -78,32 +87,35 @@ Sitharaman urged lenders to give gold loan borrowers more time before auctioning
 ## What is the gold price prediction for December 21, 2026 week?
 Gold price prediction today: Gold is attempting to stabilise around Rs 1,26,000 after the recent correction, with the hourly chart indicating a gradual improvement in short-term momentum. Prices have moved marginally above the 20-period average near Rs 1,25,670, while the upper and lower Bollinger B
 
-## Landlord finds outsider running rented shop; HC orders eviction of both tenants
-The case concerned a man who rented out his property in Lal Bazar in 1989 to tenant no. 1. The arrangement later took an unexpected turn when the tenant allegedly let the premises to another person, referred to as tenant no. 2, without the landlord's authorisation. Tenant no. 1 was also allegedly fa
+## BSF shares evidence countering Pakistan’s claims over Punjab border incident, hands over intruder’s body to Pak Rangers
+The BSF stated that the body of the armed intruder was handed over to the Pakistan Rangers after they confirmed his nationality, following a three-day delay.
 
-## Three airlines have ceased or suspended operations since 2023, Centre tells Rajya Sabha
-Crisis-hit SpiceJet has cancelled scheduled flights till December 31. Initially, the cancellation of services was from December 5 to 10 and was later extended.
+## NEET aspirant, 19, dies at PMCH after alleged suicide attempt at home in Patna, say police
+The incident took place on Saturday evening in Jakkanpur police station area; the body was sent for post-mortem examination on Sunday.
 
-## Sebastian D'Souza, journalist behind defining Ajmal Kasab photo from 26/11 Mumbai attacks, dies at 67
-D'Souza, 67, is best remembered for capturing the photograph of terorist Kasab carrying a rifle at Mumbai's CSMT during 26/11 attacks.
+## Foreigners barred from participating in protests against government as Centre tweaks immigration rules
+The Monday order also introduced a separate provision which bars Indians from knowingly employing or giving accommodation to illegal immigrants.
 
-## Telangana to enact law to prevent drug abuse in educational institutions
-State minister D Sridhar Babu told the state assembly a committee was constituted to prepare the legislation
+## Gurugram consumer commission orders developer to pay 9% interest for delay in commercial unit's refund
+A Gurugram consumer commission found the developers of M3M Broadway guilty of deficiency in service for delaying a commercial unit buyer's refund.
 
-## Wife hired contract killers to kill Telangana Congress leader over property dispute; held: Cop
-Six special police teams, constituted under the supervision of deputy commissioner of police D Kavitha, have been investigating the case
+## Kunal Kamra will ‘face consequences’ if he makes ‘irresponsible remark’ about Eknath Shinde: Shiv Sena
+Shiv Sena spokesperson Susieben Shah accused Kamra of having the mindset of an “urban Naxal” or “ideological Naxal”.
 
-## Govt can’t use temple funds to reimburse salaries of HR&CE officials: Madras High Court
-The high court held that the government could not demand annual contributions from denominational temples to cover administrative costs after the 1968 amendment to the law
+## Speeding likely caused Delhi DTC bus crash that killed 8, preliminary probe shows
+The development came hours after the bus driver, identified as Sanjay, was arrested in connection with the accident that left eight people dead.
 
-## PM Modi mourns loss of lives after DTC bus crash kills 6 in Delhi
-At least six people were killed, and 30 others injured in the accident in Delhi's Sangam Vihar area.
+## Delhi's Sunder Nursery says stopped entry to park early ‘as a precaution’ amid overcrowding at event
+The event was due to continue until 9:30 pm but was called off around 6 pm after the situation worsened. Attendees described it as a stampede-like situation.
 
-## Yuge Yugeen artefacts ‘on loan’, says Centre; silent on impact study for source museums
-Asked whether safeguards were in place against damage, theft or loss of artefacts, the minister said yes, and described in detail how the objects are protected.
+## Rename 'Devi Bus': Delhi AAP chief Saurabh Bharadwaj after Sangam Vihar accident
+Saurabh Bharadwaj said objections had been raised when the buses were named 'Devi Bus' during the previous Arvind Kejriwal-led government.
 
-## DTC bus crash triggers frantic search for loved ones, witnesses recount ‘horrific’ tragedy
-For those present at the spot, the moments after the crash were particularly distressing, with damaged vehicles strewn across the road.
+## String of Hong Kong brokers suffer unauthorised trades amid cyberattacks: SFC
+Hong Kong’s securities watchdog has revealed that a number of brokers in the city have experienced unauthorised trades in client accounts, urging firms to tighten their cybersecurity controls. In a circular released on Monday, the Securities and Futures Commission (SFC) said that several brokerages 
+
+## CK Asset’s winning US$408 million bid for Hong Kong Sha Tin site meets market expectations
+CK Asset Holdings’ winning bid of HK$3.2 billion (US$408 million) for a residential site in Shek Mun, Sha Tin – announced by the Lands Department on Monday – is within market expectations of HK$2.41 billion to HK$4.28 billion, or HK$4,500 (US$574) to HK$8,000 per square foot, according to market sou
 
 ## HKMA launches push to bolster banks’ AI defences against cyberattacks
 Hong Kong’s de facto central bank has announced a range of measures to push banks to upgrade their cybersecurity, including by using artificial intelligence to defend themselves against a growing wave of AI-enabled cyberattacks. “Many of the recent cyberattacks in the city may be related to hackers 
@@ -123,11 +135,14 @@ Hong Kong’s initial public offerings (IPO) market is set to close the year on 
 ## CATL-backed flying car maker AutoFlight likely eyeing IPO after announcing restructuring
 Contemporary Amperex Technology Limited (CATL)-backed AutoFlight is set to join the race to become the first electric flying car maker listed in China after a proposed restructuring, as the battery giant seeks new growth engines. AutoFlight, in which CATL and its CEO Robin Zeng Yuqun hold a stake, p
 
-## Hong Kong’s IPO boom is back. Can HKEX make it last?
-When Bonnie Chan Yiting took the helm at Hong Kong Exchanges and Clearing (HKEX) in March 2024, her task was to bring companies back to the city’s stock market. As she prepares to begin a second term as CEO this coming March, she faces a harder one – persuading global investors to stay. On paper, Ho
+## How Putin’s Imaginary Victories Are Blocking Peace in Ukraine
+Fake war maps and sheer bluffing aim to shape Western perceptions and avoid negotiations.
 
-## Tencent-backed WeDoctor to revive Hong Kong IPO plan, could raise US$1b: sources
-WeDoctor, a digital healthcare platform backed by Tencent Holdings Ltd, is considering reviving its plans for a Hong Kong initial public offering (IPO) that may take place in the second half of next year, according to sources with knowledge of the matter. The Hangzhou-based company could raise as mu
+## Ukraine’s Front Line Now Runs Through Slovakia
+Ahead of Robert Fico's re-election bid, the threat from Russia has emerged as a top issue.
+
+## The Problem With Cameroon’s Succession Plan
+A ferocious power grab would have repercussions far beyond the country’s borders.
 
 ## The Last Time a President Testified Before Congress
 Will Democratic lawmakers once again meet the anti-establishment mood as they did in 1974?
@@ -144,14 +159,14 @@ A precipitous withdrawal of U.S. power from Asia would leave geostrategic chaos 
 ## Houthi Attacks Are Fueled by U.S. Software
 The decisive layer of modern war has shifted away from hardware, but government is yet to catch up.
 
-## Is Japan Still a Pacifist Nation?
-Tokyo approves a national security and defense strategy that aims to prepare the country for prolonged regional war.
+## Tragedy in Chinakuri Coal Mine Exposes Injustices Already Shaping India’s Energy Transition
+Abroad, India is pushing for a slow transition away from fossil fuels. At home, it is rapidly privatizing coal mining operations, deepening the vulnerabilities of workers.
 
-## The Harrowing Story of a Young Man and His Father in Egypt’s Penitentiary System
-Abdelrahman ElGendy wrote a prison memoir and received a National Book Award.
+## Cricket: The New Theater of the India-Pakistan Proxy War
+Is the defection of foreign cricketers from the Indian Premier League to the Pakistan Super League an unprovoked Pakistani “aggression” to dent India’s supremacy in T20 cricket?
 
-## What Happens If the U.N. Doesn’t Pick a Secretary-General?
-When the clock strikes midnight on Dec. 31, the institution could enter uncharted territory.
+## Asia’s Top 10 Arms Exporting Countries, Ranked
+China, India, North Korea, Pakistan, South Korea, and more – where do they each rank?
 
 ## Nothing Lasts Forever: The Conviction of Sara Duterte and the Future of Philippine Politics
 The vice president's impeachment and removal from office has thrown open the field ahead of the next presidential election in 2028.
@@ -168,14 +183,11 @@ The exercise is less about addressing an immediate security threat and more abou
 ## How Bangladesh’s Student Movement Won the Street But Lost the State
 How did a movement that was so broad and so legitimate fail to deliver the structural change it demanded?
 
-## Is Indonesia’s Unique Culture of Forgiveness a Legal Loophole for the Elite?
-"When lower-level people find themselves in court and cite pancasila, forgiveness is rarely granted."
+## At Year’s End, How Much Ukrainian Endurance Is Left?
+Welcome to The Ukraine Compass, a weekly digest of Ukrainian commentary and analysis from across the political spectrum, only for War on the Rocks members. Each week, we bring you a curated selection of articles from Ukrainian media offering insight into how Ukrainians themselves debate the issues s
 
-## Canada Follows Japan in Reforming Intelligence Service
-It is not accidental that Japan and Canada are embarking on reform of their intelligence apparati at roughly the same time, for many of the same reasons.
-
-## Missile Defense Lessons From the Iran War for the Pacific Theater
-The early warning and missile defense networks of the U.S. and its allies are vulnerable to concerted mass missile attack in the Pacific.
+## A Conversation with Cameron Stanley on AI and the Next Generation of War
+As the Pentagon’s chief superintelligence officer (formerly the chief artificial intelligence and data officer), Cameron Stanley leads the Defense Department’s push to put AI tools in the hands of warfighters. He joins Ryan to explain why “artificial intelligence” got a new name, what his office is 
 
 ## The Sensing and Fusion Layer: Who Should Wire the Kill Chain Together?
 Militaries have always had to piece together a picture of the battlefield from scattered sources. Drone swarms, hypersonic missiles, and a contested electromagnetic spectrum have made that much harder. Jim Rebesco (Striveworks), Brian Morrison (Lyntris), and Frank Bantell (Smack Technologies) join t
@@ -194,12 +206,6 @@ The Group of 20 (G20) met in Miami for its annual summit on Dec. 14 and 15. With
 
 ## Military Readiness in an Age of Contractor-Managed Infrastructure
 In the span of six days in November, technology failures disrupted systems at Microsoft, JPMorgan Chase, Apple, and even the National Security Agency’s classified internal communication network. The disruptions raised fears of a coordinated cyberattack, but officials have found no evidence linking t
-
-## Europe’s Glue: NATO 3.0 and the Risk of Fragmentation
-Uncertainty about the second Trump administration’s commitment to European security has triggered an intense debate about how a Europeanized NATO should fight with limited or no American support. If Europeans can retain access to or adequately replace critical U.S. enablers — command and control, in
-
-## “Thirty Days, Not Years”: Shortening Workforce Training Pipelines
-On March 20, the Navy secretary, in a former railcar plant in Cherokee, Alabama, said the Hadrian software and operating platform that ran the factory behind him “allows a workforce to reach productivity in 30 days, not years.” In Nov. 2025, Newport News Shipbuilding told the Senate that its apprent
 
 ## The Bio-Pharma Industry and Society
 The Bio-Pharma Industry and Society Listing Summary Please join the CSIS Global Health Policy Center on March 17, from 10:00am – 11:30am, for an exploration of how private bio-pharmaceutical firms can better support the critically important societal goals of improved affordability, access, quality, 
@@ -225,32 +231,32 @@ Statesmen's Forum: The Right Honourable Theresa May, MP, Home Secretary, United 
 ## Strategic Opportunities in the Indo-Asia-Pacific with Admiral Harry B. Harris
 Strategic Opportunities in the Indo-Asia-Pacific with Admiral Harry B. Harris Listing Summary Please join us for a discussion with Admiral Harry B. Harris, Commander, U.S. Pacific Command, on the Strategic Opportunities in the Indo-Asia-Pacific. Drupal Admin Tue, 01/26/2016 - 11:20 Featured Image Im
 
-## Netanyahu’s strategy: Turn violent protests into a path back to power
-As violence continues, analysts say Netanyahu seeks to vilify Arab alliance and topple Eisenkot.
+## Spain’s traffic authority hit by cyberattack, services disrupted
+Authority says citizens' information was protected, just days after a cyberattack on Spain's rail operator.
 
-## France’s Macron to visit peacekeepers as tension rises in Lebanon
-President's visit with UN force comes as tensions simmer between Lebanese government and Hezbollah.
+## US issues travel restrictions on four members of UK-based Palestine Action
+Cofounder accuses US government of seeking to influence UK appeal of members of pro-Palestine group.
 
-## Russia’s Crimea crisis: How is Ukraine striking the Kerch Bridge again?
-Bridge links Crimea to Russia by straddling the Kerch Strait, which divides the Sea of Azov from the Black Sea.
+## Survivors return to Sudan town amid allegations of RSF water poisoning
+Investigations uncover evidence of deliberate water poisoning linked to deaths in Sudan’s al-Hilaliya.
 
-## Thai authorities rescue 240 people, probe suspected trafficking network
-Police find migrants, including Bangladeshis and members of Rohingya community, held in detention camps on Thai islands.
+## Will Benjamin Netanyahu be able to make a comeback?
+Israel’s former prime minister calls on supporters to demonstrate.
 
-## New Zealand end 15-year wait for Test win over Australia in dramatic style
-New Zealand end 15 years of trans-Tasman torment to beat ⁠an injury-hit Australia by 77 runs in ⁠a thrilling Test.
+## Trump says Iran given ‘hope certificate’ after Pentagon funding bill fails
+US president condemns Democrats for opposing $1.1tn annual Pentagon budget in push for limits on war with Iran.
 
-## Iran pitch invader, 13, hailed by women’s rights activist Narges Mohammadi
-Arefeh Azimi, 13, was not wearing the mandatory headscarf when she ran onto the pitch during a football match.
+## Sudan gold mine collapse kills at least 30 people
+The Sudanese ⁠Mineral Resources Company says deadly incident occurred after a ladder inside the shaft broke.
 
-## Truck, bus crash on highway in UAE’s Sharjah, killing 12
-At least 31 people injured in highway accident, 11 of them seriously, Sharjah police said.
+## Russia accused of involvement in deadly Serbia factory blasts
+US intelligence reportedly links Russia’s military intelligence agency to deadly blasts in Serbia.
 
-## Egypt’s iconic singer Mohamed Mounir dies aged 72
-Egypt Culture Ministry says 'the passing of an artist of Mohamed Mounir's stature represents a great loss to the arts.'
+## Rory Stewart: The United States may no longer be on our side
+UK political pundit Rory Stewart says middle powers must understand that the US could no longer be on their side.
 
-## Wrap 2026: Who benefits from India's growth? 5 political messages that put corporate India under the scanner
-From Prime Minister Narendra Modi questioning corporate India's contribution to jobs and wages to Rahul Gandhi's criticism of monopolies, five sharp interventions by political leaders in 2026 put employee compensation, private investment, corporate accountability and market concentration under scrut
+## Explained: What Parliament’s three GST Bills seek to change on arrests, prosecution, penalties and input tax credit
+The Bills propose removing the GST arrest provision, raising the prosecution threshold from Rs 1 crore to Rs 5 crore, rationalising penalties and easing certain input tax credit, refund and compliance provisions.
 
 ## Winter Session of Parliament to commence today; GST Bills, trade pacts likely to dominate proceedings
 The Winter Session of Parliament will commence on Monday and continue until December 30, with the government and Opposition set for a potentially stormy 10-day session amid demands for discussions on key political and economic issues.
@@ -273,6 +279,9 @@ Nirmala Sitharaman says India's growing economic stature should be reflected in 
 ## 74% of Indian tax leaders prioritise GenAI and technology, but readiness remains a challenge: Report
 According to the recent EY report, insufficient AI-ready data, lack of skilled talent and concerns around accuracy, security and privacy remain key barriers to scaling AI adoption.
 
+## India's 3 historic trade deals reflect flexible approach to access global markets
+India made trade history last week, with the signing of three separate trade deals with Canada, European Union (EU) and the United States (US), which have opened markets worth roughly $60 trillion in combined GDP. The deals cover roughly half of global GDP and nearly 30 per cent of the entire global
+
 ## Zero duties, fresh investments: How India-EU FTA could reshape trade for Indian exporters
 Effective in 2027, the India-EU agreement could open overseas markets wider to Indian manufacturers. Tariff cuts may strengthen exports of textiles, footwear, marine products, jewellery, toys and sports goods. Businesses will need to meet quality, sustainability, certification, traceability and orig
 
@@ -287,7 +296,4 @@ India-EU FTA: The landmark free trade agreement was signed by Commerce Minister 
 
 ## Govt buys back Rs 1.25 lakh cr of G-sec maturing in FY28 from RBI
 The government repurchased four bonds worth Rs 1.25 lakh crore from the Reserve Bank in a switch operation focused on securities maturing in 2027-28. The transaction was designed to extend maturities, smooth the government’s liability profile and support market development. In return, it issued secu
-
-## India concludes 3 major trade pacts with Canada, US, EU in 6 days; covers 50% of global GDP: Piyush Goyal
-In an unprecedented boost to the country's global economic footprint, India has concluded three major trade pacts with Canada, the United States, and the European Union in a span of just six days, covering 30 nations that account for half of the global GDP, Union Minister of Commerce and Industry Pi
 
