@@ -1,5 +1,8 @@
 # AION Intelligence
 
+## Has Australia’s economic luck finally run out?
+Inflation, rising interest rates, plunging house prices and low productivity paint a grim picture for 2027
+
 ## FirstFT: OpenAI faces harsher demands from lenders
 Also in today’s newsletter: US intelligence points to Russia in deadly Serbian blast and Hizbollah’s show of strength in central Beirut
 
@@ -33,32 +36,41 @@ New approaches are promising, but early detection and prevention matter too
 ## OpenAI faces harsher demands from lenders as doubts about its future grow
 ChatGPT maker is being offered stricter terms because of ballooning losses and spending
 
-## Shipowners look to Indian ports for safety as Iran steps up attacks
-Rise in strikes off Emirati coast has increased demand for more distant locations to transfer Middle East cargoes
+## National Theatre should try on Wall Street’s methods as well as its money
+UK arts organisations keen to attract private donors might consider taking on a little more risk for a little more return
 
-## Bank of Maharashtra cyber heist: ₹9 crore frozen, ₹2.5 crore returns to original accounts
-Police are tracking multiple layers of transactions across banking networks after fraudsters allegedly exploited online banking controls to access corporate accounts
+## Chinakuri mine blast: One more body recovered, 36 brought to surface so far
+Rescue efforts enter ninth day amid challenging conditions
 
-## Gap between India-US government bond yields narrows to a 23-month low
-But it may not affect foreign portfolio flows into debt, say experts
+## Sensex today | Stock Market Live: Sensex down 300 pts at open, Nifty near 25,600 despite positive global cues
+Sensex, Nifty, Share Prices Live: With Gift Nifty at 25,850 and Asian markets trading higher, investors will track US GDP and inflation data, FPI flows and domestic developments for further direction.
 
-## GST-driven auto demand losing steam, MPC member flags slowdown
-Higher EMIs, price hikes and rural distress could weigh on vehicle sales into February
+## 6 Air India Express flights cancelled at Srinagar airport due to weather
+Kashmir valley has witnessed rainfall in the plains and snow in higher reaches since Sunday evening
 
-## UP’s CM Kamal Yojana crosses 1.43 crore registrations amid portal glitches, fake websites, illegal charges
-Besides the ₹20,000 grant, the scheme also proposes interest-free loans of ₹5 lakh to ₹10 lakh to encourage self-employment and entrepreneurship among women
+## Carlsberg IPO Day 3 Live Updates: IPO subscribed 2.32X on day 2, last day to bid
+Carlsberg IPO Day 3 live updates: Stay tuned to businessline for more updates
 
-## BJP casts itself as a party that takes allies along, calls Congress ‘anarchic’
-PM Modi dwells on women’s reservation and trade deals
+## OpenAI halts AI experiment after agents begin pursuing own goals
+The company suspended its EIM1 model after agents began pursuing self-selected goals and posted around 15,000 messages on an internal message board.
 
-## MCA notifies new accounting standard to overhaul corporate financial reporting from FY28
-The new reporting standard will apply to annual reporting periods beginning on or after April 1, 2027
+## Top Business & Market Headlines Today — BL Morning Report, December 21, 2026
+BL Morning Report December 21 , 2026: Get today’s top business news, market headlines about the Stock Market, Sensex & Nifty trends, key market insights, economic highlights, and the latest updates from India and global markets.
 
-## ADA moves metformin to third-line therapy in new diabetes guidelines
-For India, the recommendations underline the challenge of balancing newer treatment options with affordability and access
+## India plans drone manufacturing hub to reduce reliance on China
+The hub will focus on developing key drone components, including carbon fiber composites, lightweight propulsion systems, high-resolution cameras and long-distance communications equipment
 
-## FMCG’s multi-speed consumption year
-Quick commerce and premiumisation boosted revenue, but buyers turn cautious due to uneven monsoons and price hikes
+## Microsoft CEO Satya Nadella takes aim at AI labs' pricing for cyber defence
+The Microsoft chief warned that businesses should not have to pay more for cybersecurity every time frontier AI models become more powerful.
+
+## Pretend customers & replica servers: How Nvidia chips reach China despite US curbs
+Nvidia processors reportedly reached China despite U.S. export controls, with orders routed through overseas channels and shipments allegedly mislabeled. Prosecutors say one company bought billions of dollars’ worth of servers that were repackaged before delivery. Chinese firms favor Nvidia chips be
+
+## Which are the top stocks to buy in the December 21, 2026 week?
+Stock market recommendations: BSE, and Shaily Engineering - these are the top stocks that have been recommended for buying for the week starting December 21, 2026 by Motilal Oswal Wealth Management Research.
+
+## Crude oil continues to rally as attacks on tankers raise supply disruption concerns
+Oil prices rose Monday as tanker attacks and damage to energy infrastructure heightened concerns over regional supply. Brent gained 0.54%, while WTI advanced 0.58%, extending gains from last week. Iranian and Houthi attacks, plus risks near the Hormuz and Bab el-Mandeb straits, fueled fears of disru
 
 ## Tata Sons may induct Chandra as additional director if AGM deadline missed
 Tata Sons may appoint N Chandrasekaran as additional director if its AGM misses the deadline. Its August AGM was adjourned for lack of quorum, prompting an extension through December 31. If missed, Tata Sons and officers face fines, while shareholders seek tribunal orders to convene. Tata Trusts exc
@@ -75,38 +87,35 @@ IndiGo’s board approved an agreement with CFM International for more than 1,00
 ## Maharashtra discom’s offer to reduce debt by Rs 9,500 crore
 MSEDCL’s challenge is balancing growth with debt reduction. It aims to raise Rs 10,000 crore through an IPO by March 2027, chiefly to repay borrowings, while planning Rs 62,871 crore in network upgrades through FY30. Restructuring shifted over Rs 32,000 crore of debt to the Maharashtra government an
 
-## PSU banks’ profits set to top record Rs 2 lakh crore in FY27
-A strong earnings outlook puts the 12 public sector banks on track to exceed Rs 2 lakh crore in profit in FY27. They earned Rs 1.1 lakh crore in the first half, up 17% year on year, after recording Rs 1.98 lakh crore in FY26. Lower NPAs and lending growth have helped, but funding pressures, interest
+## LJP's Marathwada divisional president shot dead in Maharashtra's Beed
+The incident occurred around 10.30 pm on Sunday in Ambajogai city, and the motive is not yet clear.
 
-## Can ‘boomerang’ CEOs make a 2nd splash?
-Nvidia’s return renewed debate on whether former leaders can guide companies through changing conditions. Indian executives Narayana Murthy, Nandan Nilekani and Gopal Vittal have returned to steer organisations through transitions. RPG Group supports senior employees returning, citing cultural famil
+## Bengal coal mine blast LIVE: Families of trapped miners accuse authorities of negligence, threaten road blockade
+Bengal coal mine blast LIVE: Relatives of miners trapped in Chinakuri No. 3 coal mine have alleged negligence and delays in rescue efforts, demanding their safe recovery. PM Narendra Modi reviewed rescue efforts during the second day of the BJP National Executive meeting on Sunday.
 
-## PM Modi says trade deals open up half the world economy, $15 trillion opportunity for India
-PM Modi urged businesses to pursue trade agreements opening markets worth $15 trillion across 30 countries. He said the deals offered farmers, youth, workers and exporters access to international markets. Negotiations stalled before 2014 were completed after 12 years, and Australian exports doubled 
+## ‘Plug loopholes’: JD(U) chief Sanjay Jha calls for a more rigorous Bihar prohibition law
+Sanjay Kumar Jha noted that the objective behind the ban was positive, and a large number of people had given up drinking after it came into force.
 
-## Tourist vehicle skids in J&K's Sonamarg injuring 21; one critical
-At least 21 people, including tourists from Kerala and Tamil Nadu, were injured after a vehicle skidded off the road in Sonamarg, Jammu and Kashmir.
+## ASI begins documentation of Tirumala temple inscriptions in Andhra Pradesh after nearly 100 years
+A 25-member team from the ASI epigraphy branch undertook the task of copying the inscriptions along the southern wall of the temple's third prakaram.
 
-## Bhopal Metro tunnel work begins amid protests, heavy police deployment
-Bhopal Metro’s underground excavation began beneath Shahi Qabristan amid protests and heavy police deployment.
+## BJP resolutions hail Modi over passage of women's quota law, trade agreements
+The BJP said the 33% quota for women in Parliament and state assemblies is part of its commitment to women's political representation.
 
-## Man assaulted during quarrel at cafe in south Delhi's Lado Sarai; case registered
-Police have registered an FIR under relevant sections and initiated further investigation.
+## Parliament winter session 2026 LIVE: Bills on corporate laws and GST on agenda as winter session begins today
+Parliament winter session 2026 LIVE: With six distinct bills listed across the two Houses, Monday's proceedings will mark the beginning of a short session with a packed legislative agenda. Both Houses are scheduled to meet at 11am.
 
-## ‘Shallow understanding of woman’s dignity’: TVK’s Keerthana slams AIADMK minister over remarks on attire
-Speaking to reporters in Madurai, AIADMK leader Sellur K Raju criticised Tamil Nadu minister Keerthana for wearing jeans and shirt in public.
+## NIA court takes mandatory legal step to start ‘trial in absentia’ against Goldy Brar
+To be sure, the NIA had moved an application under section 356 of Bharatiya Nagarik Suraksha Sanhita (BNSS) seeking trial in absentia against Brar earlier this year
 
-## LKG student beaten with stick by teacher in Telangana
-The incident on December 17 was captured on the school's CCTV cameras.
+## Telangana youth who went to Moscow feared killed in drone attack after being forced to join Russian army; family seeks Centre's help
+The family seeks urgent help from the Centre and Telangana government to trace Praneeth and bring home his mortal remains if his death in the war is confirmed.
 
-## Bengal mine rescue ops: Remotely operated vehicles and cadaver dogs deployed to trace trapped miners
-Rescue teams working inside the mine have yet to recover the seven bodies located on Thursday, even as 19 more miners are feared to be trapped.
+## Hong Kong’s IPO boom is back. Can HKEX make it last?
+When Bonnie Chan Yiting took the helm at Hong Kong Exchanges and Clearing (HKEX) in March 2024, her task was to bring companies back to the city’s stock market. As she prepares to begin a second term as CEO this coming March, she faces a harder one – persuading global investors to stay. On paper, Ho
 
-## Congress, SP to finalise seat-sharing over next couple of days, says senior party leader
-Senior Congress leader Rajendra Pal Gautam said discussions on the seat-sharing arrangement are in final stages and a deal is likely to be announced soon.
-
-## Two Nihang Sikhs attacked in Sangrur; FIR registered, cops cite monetary dispute
-A man belonging to the opposing faction which allegedly attacked the two Nihang Sikhs, Vishal Kumar, also sustained injuries in the incident.
+## Tencent-backed WeDoctor to revive Hong Kong IPO plan, could raise US$1 billion: sources
+WeDoctor, a digital healthcare platform backed by Tencent Holdings Ltd, is considering reviving its plans for a Hong Kong initial public offering (IPO) that may take place in the second half of next year, according to sources with knowledge of the matter. The Hangzhou-based company could raise as mu
 
 ## As financial sector maps out 2027 risks, AI hacking dominates concerns
 As cybersecurity emerges as a major threat to financial market stability in 2027, financial institutions are planning higher spending on digital defences amid growing risks in Hong Kong, according to PwC. Global cyber threats have continued to mount in recent months alongside the rapid development o
@@ -125,12 +134,6 @@ Investors from Southeast Asia are actively scouting Hong Kong property deals due
 
 ## How Hong Kong’s building cost crunch is forcing a rethink of industrial property projects
 Hong Kong’s high construction costs are reshaping the economics of property development, squeezing returns on industrial projects and forcing investors, contractors and suppliers to find new ways to make them viable. Building industrial and logistics facilities in the city cost nearly, or more than,
-
-## China’s blingiest car? Zeekr turns heads with diamond-studded US$200,000 minivan
-A limited-edition car assembled by Zeekr, the premium electric vehicle brand from China’s Geely Auto, has attracted attention from celebrities including property CEO Kimbee Chan Hoi-wan with its lavish, jewel-lined interior. The brand is offering just 99 of its Zeekr 009 Guanghui Dunhuang multipurpo
-
-## From Evergrande to Agile, PAG digs deep for gold in distressed property sector
-Hong Kong-based investment firm PAG has emerged as one of the most active buyers in mainland China’s distressed property sector, snapping up income-generating businesses from cash-strapped developers. Over the past three years, the alternative asset manager has struck control deals tied to two of th
 
 ## Is Japan Still a Pacifist Nation?
 Tokyo approves a national security and defense strategy that aims to prepare the country for prolonged regional war.
@@ -228,29 +231,29 @@ Statesmen's Forum: The Right Honourable Theresa May, MP, Home Secretary, United 
 ## Strategic Opportunities in the Indo-Asia-Pacific with Admiral Harry B. Harris
 Strategic Opportunities in the Indo-Asia-Pacific with Admiral Harry B. Harris Listing Summary Please join us for a discussion with Admiral Harry B. Harris, Commander, U.S. Pacific Command, on the Strategic Opportunities in the Indo-Asia-Pacific. Drupal Admin Tue, 01/26/2016 - 11:20 Featured Image Im
 
-## Indian mine blast death toll rises to 50 as rescue enters final phase
-Authorities urged families of missing miners to prepare for the worst, a week after coal mine explosion in West Bengal.
+## The giant winter waves of Nazare, Portugal are back
+Surfers from all over the world are battling massive waves off Portugal’s Nazare coast that could swell to 20 metres.
 
-## What will the end of the UN mission in Lebanon mean?
-United Nations peacekeepers are to leave Lebanon in a phased withdrawal, but the UN mission in Syria has been extended.
+## Copper mine in Chile still spilling contaminated water into river
+Mine operator, UK-based Anglo American, blames the spill on increased water flow from snowmelt in the Andes.
 
-## Jerusalem’s Latin Patriarch leads pre-Christmas Mass in Gaza amid war
-Jerusalem's Latin Patriarch Cardinal Pizzaballa led Gaza's pre-Christmas Mass.
+## OpenAI says it paused use of model after it began training ‘daughter’
+ChatGPT creator says agents created by experimental model took steps to preserve 'self and collective identity'.
 
-## Local New York governments sue Trump over Lake Ontario name change
-The lake lies along the US-Canada border and its Indigenous name predates both countries by more than a century.
+## Saudi-led coalition releases video of Houthi missile interceptions
+The Saudi-led coalition released footage it says shows the interception of a missile and a drone launched by Houthis.
 
-## Who is Iran’s new oil minister, Hamid Bovard?
-Iran's parliament approves Hamid Bovard as oil minister amid mounting US sanctions and energy pressures.
+## US Senate passes chip export controls amid Nvidia scandal
+The bills would give Congress power over advanced chip exports and impose new rules ⁠on businesses to track their chips.
 
-## US Senate fails to pass defence policy budget maybe breaking 65-year streak
-Lawmakers rejected the $1.15 trillion defence bill, marking its fourth congressional defeat this month.
+## US Senate confirms more than 100 Trump nominees before GOP loses majority
+Republican-majority Senate races to fill positions before Democrats take control of Congress in January.
 
-## Beirut shooting leaves one person dead after Hezbollah rally
-Gunfire erupted in Beirut after a mass rally by Hezbollah supporters, leaving one person dead and many others wounded.
+## Hezbollah chief Naim Qassem says 10,000 killed by Israel
+Hezbollah leader Naim Qassem says 10,000 people have been killed and at least 30,000 wounded in less than two years.
 
-## More than 60 Palestinians arrested in Israeli raids on occupied West Bank
-The arrests coincided with a string of settler attacks across the territory, as France condemns 'acts of terror'.
+## Cyberattack targets Libya’s government websites, disrupts services
+Technical teams are investigating the cyberattack on Libya's servers as its origins and full impact remain unclear.
 
 ## India Inc in 2026: Changes that matter to the CFOs
 India’s economy expanded in 2026, even as compliance costs and regulatory shifts weighed on CFO priorities. Tax rules, GST amendments and MAT changes pushed companies to refresh systems, processes and reporting. Finance leaders also assessed AI, business risks, uncertain demand, borrowing costs and 
@@ -276,6 +279,9 @@ Court rules that missing timelines under customs manuals and circulars does not 
 ## India Canada CEPA to eliminate tariffs on 97.77% of Canadian tariff lines; experts see MSME, services gains
 Canada to offer preferential access covering 99.64% of trade value, opening opportunities for Indian exporters across textiles, gems and jewellery, leather and footwear; experts say pact could help diversify North American market presence amid US tariff uncertainties.
 
+## Winter Session of Parliament to commence today; GST Bills, trade pacts likely to dominate proceedings
+The Winter Session of Parliament will commence on Monday and continue until December 30, with the government and Opposition set for a potentially stormy 10-day session amid demands for discussions on key political and economic issues.
+
 ## BCFI welcomes RBI's revised biz correspondent framework, says changes to boost financial inclusion
 BCFI welcomed RBI’s revised framework, which broadened Business Correspondent services to include account opening and eKYC. The update also covered re-KYC, KYC revisions and social security delivery in underserved and remote communities. Banks could offer pre-certification training, potentially acce
 
@@ -293,7 +299,4 @@ In an unprecedented boost to the country's global economic footprint, India has 
 
 ## India's once-in-a-decade government pay revision could force a rethink of its fiscal deficit plans
 Morgan Stanley expects India to pause fiscal consolidation in FY28 and retain the deficit target at 4.3% of GDP as the Eighth Pay Commission adds pressure to government spending. The brokerage estimates the salary and pension revision could cost 0.3%-0.5% of GDP, though stronger tax revenues, lower 
-
-## CCI, RBI approve Bank of America's Rs 18,268-crore investment in Jio Credit
-The company had on August 12 announced the execution of a share subscription agreement and shareholders' agreement among Jio Credit, N B Holdings Corporation and the company for the proposed investment, subject to statutory and regulatory approvals.
 
