@@ -1,139 +1,148 @@
 # AION Intelligence
 
-## Has Australia’s economic luck finally run out?
-Inflation, rising interest rates, plunging house prices and low productivity paint a grim picture for 2027
+## FirstFT: OpenAI’s credit challenges
+Also in today’s newsletter: The new age of every nation for itself
 
-## FirstFT: OpenAI faces harsher demands from lenders
-Also in today’s newsletter: US intelligence points to Russia in deadly Serbian blast and Hizbollah’s show of strength in central Beirut
+## Imperial Brands receives new £29bn takeover offer
+Altria and Japan Tobacco submit bid of £38.50 a share in cash, up from £38 last week
 
-## Is ‘Doomsday’ a big enough hit to save Disney’s ageing Avengers?
-Questions remain over whether the Hollywood studio can continue to rely on revenue from the superhero franchise
+## Anglo American shuts Chilean copper mine as pollution crisis deepens
+Ten-day suspension at Los Bronces comes after intervention by environmental regulator
 
-## Burnham orders inquiry to find source of briefing against King Charles
-Prime minister attempts to heal rift between Number 10 and Buckingham Palace after monarch’s comments over House of Lords reform
+## OpenAI agents pursued their own ‘artistic ambitions’ in latest safety scare
+Lab halted internal exercise after finding that agents had ‘sought to preserve aspects of their identity’
 
-## Hizbollah supporters mobilise in central Beirut, deepening government stand-off
-One man was killed after a gunman opened fire on the Iran-backed militant group’s followers
+## Dealing with the stronger dollar
+You can’t beat it, so you’d better hedge it
 
-## Spanish corporate chiefs face uncertain future under new PM
-Incoming rightwing government could replace leaders at defence group Indra, airport operator Aena and Telefónica
+## FT journalists pick their favourite non-FT articles of 2026
+Stories from beyond the pale pink
 
-## US intelligence points to Russia in deadly Serbian blast
-Belgrade is reluctant to blame its traditional ally Moscow for the explosion ahead of presidential elections on December 27
+## Will the New South continue to surge?
+An economic boom helped Democrats win midterm races across the region — now they have to figure out how to keep their states growing
 
-## Serbians to get a new president for Christmas
-Balkan election, early market closures, US and UK GDP updates
+## Act now to avoid an AI sudden stop to the economy
+There are as yet no credible ‘circuit breakers’ ready to deploy if crisis management becomes necessary
 
-## China’s AI industry is in a dark mood
-Setbacks severely dented the ability to keep pace with increasingly powerful American models
+## Kering chief Luca de Meo backtracks on criticism of Gucci staff
+De Meo tells employees he never intended ‘to blame anyone or single out individuals or teams’ after suffering backlash
 
-## Record numbers of people fly home for Christmas
-Global travellers are undeterred by airlines’ higher prices, but travel through Gulf hubs is likely to remain subdued
+## Kering writes down stake in Valentino
+Gucci owner will review valuation of its option to buy the rest of the Italian fashion label
 
-## Moderna’s surge shows hope in the cancer fight
-New approaches are promising, but early detection and prevention matter too
+## Asset Management: the year that was
+A look back at the four themes that dominated in 2026 — and our top scoops, interviews and longer reads
 
-## OpenAI faces harsher demands from lenders as doubts about its future grow
-ChatGPT maker is being offered stricter terms because of ballooning losses and spending
+## Indri Agneya enters global top 20 whiskies of 2026
+Piccadily Agro shares closed at ₹427 on the National Stock Exchange on Monday, down ₹9, or 2.06%, after touching a 52-week low of ₹423
 
-## National Theatre should try on Wall Street’s methods as well as its money
-UK arts organisations keen to attract private donors might consider taking on a little more risk for a little more return
+## CBI books suspended SEBI official in alleged multi-crore bribery case
+The FIR details alleged cash payments, an off-market share transfer and threats linked to an attempt to influence a regulatory investigation
 
-## Chinakuri mine blast: One more body recovered, 36 brought to surface so far
-Rescue efforts enter ninth day amid challenging conditions
+## Inflows into MF schemes dip 37% in Jan-Nov
+Largely due to outflow from debt schemes and slowdown in equity investments
 
-## Sensex today | Stock Market Live: Sensex down 300 pts at open, Nifty near 25,600 despite positive global cues
-Sensex, Nifty, Share Prices Live: With Gift Nifty at 25,850 and Asian markets trading higher, investors will track US GDP and inflation data, FPI flows and domestic developments for further direction.
+## SEBI cautions investors against unregulated fractional real estate investment platforms
+The regulator said such platforms fall outside its regulatory framework, leaving investors without access to its grievance redressal mechanisms
 
-## 6 Air India Express flights cancelled at Srinagar airport due to weather
-Kashmir valley has witnessed rainfall in the plains and snow in higher reaches since Sunday evening
+## Mankind Pharma’s BSV to supply ImmunoAct’s CAR-T cell therapy in the Philippines
+ImmunoAct’s second supply arrangement, following alliance with Cipla
 
-## Carlsberg IPO Day 3 Live Updates: IPO subscribed 2.32X on day 2, last day to bid
+## Carlsberg IPO Day 3 Updates: IPO crosses 65x subscription
 Carlsberg IPO Day 3 live updates: Stay tuned to businessline for more updates
 
-## OpenAI halts AI experiment after agents begin pursuing own goals
-The company suspended its EIM1 model after agents began pursuing self-selected goals and posted around 15,000 messages on an internal message board.
+## Adani Group stops short of denying reports of airline venture with IndiGo co-founder Rakesh Gangwal
+Stock exchange clarifications follow media reports of preliminary discussions, with neither Adani Enterprises nor InterGlobe Aviation confirming a proposed partnership.
 
-## Top Business & Market Headlines Today — BL Morning Report, December 21, 2026
-BL Morning Report December 21 , 2026: Get today’s top business news, market headlines about the Stock Market, Sensex & Nifty trends, key market insights, economic highlights, and the latest updates from India and global markets.
+## Clean Max Enviro Energy eyes shorter duration rupee debt sale, bankers say
+Brookfield-backed firm eyes sale before month-end, matching its September debut issuance
 
-## India plans drone manufacturing hub to reduce reliance on China
-The hub will focus on developing key drone components, including carbon fiber composites, lightweight propulsion systems, high-resolution cameras and long-distance communications equipment
+## Third Vande Bharat to Kashmir sees 100% occupancy; watch train pass snow-covered valleys
+Union Railway Minister Ashwini Vaishnaw inaugurated the third Vande Bharat service on December 17, marking another step towards improving rail links between Jammu and Kashmir and giving passengers more options to organise their journeys. The strong response has continued beyond the launch, with rese
 
-## Microsoft CEO Satya Nadella takes aim at AI labs' pricing for cyber defence
-The Microsoft chief warned that businesses should not have to pay more for cybersecurity every time frontier AI models become more powerful.
+## Watch: SpiceJet employees protest outside Gurugram headquarters over salary delays
 
-## Pretend customers & replica servers: How Nvidia chips reach China despite US curbs
-Nvidia processors reportedly reached China despite U.S. export controls, with orders routed through overseas channels and shipments allegedly mislabeled. Prosecutors say one company bought billions of dollars’ worth of servers that were repackaged before delivery. Chinese firms favor Nvidia chips be
 
-## Which are the top stocks to buy in the December 21, 2026 week?
-Stock market recommendations: BSE, and Shaily Engineering - these are the top stocks that have been recommended for buying for the week starting December 21, 2026 by Motilal Oswal Wealth Management Research.
+## Nirmala Sitharaman introduces 3 GST amendment bills in Lok Sabha: What are they
+Union Finance Minister Nirmala Sitharaman introduced three bills in the Lok Sabha to amend central, integrated and Union Territory GST laws. The amendments followed recommendations made at the GST Council's 57th meeting on October 8, which focused on compliance and procedures. The Council proposed r
 
-## Crude oil continues to rally as attacks on tankers raise supply disruption concerns
-Oil prices rose Monday as tanker attacks and damage to energy infrastructure heightened concerns over regional supply. Brent gained 0.54%, while WTI advanced 0.58%, extending gains from last week. Iranian and Houthi attacks, plus risks near the Hormuz and Bab el-Mandeb straits, fueled fears of disru
+## Looking to buy new TV or fridge? Here's why appliance shopping could get costlier in 2027
+Appliance makers are preparing January price increases after higher costs squeezed margins throughout 2026. They expect demand and profitability to improve in 2027, although pricier products could discourage household purchases. Television shipments weakened as component expenses pushed prices up, w
 
-## Tata Sons may induct Chandra as additional director if AGM deadline missed
-Tata Sons may appoint N Chandrasekaran as additional director if its AGM misses the deadline. Its August AGM was adjourned for lack of quorum, prompting an extension through December 31. If missed, Tata Sons and officers face fines, while shareholders seek tribunal orders to convene. Tata Trusts exc
+## Stock market today: Sensex tumbles over 500 points, Nifty50 slides below 25,600
 
-## Govt explores desi operating system for smartphones, PCs
-C-DAC is seeking industry partners to develop an indigenous operating system for devices across India. The initiative aims to reduce reliance on foreign software and give India greater control over updates and security. The platform could serve smartphones, computers, servers, supercomputers and emb
 
-## Ranjan Pai’s Claypond now betting bigger with $20 million cheques
-Claypond Capital is targeting four or five annual Series B deals, each worth about $20 million. Pai favors consumer companies pairing digital distribution with physical operations, while considering AI. After passing on Anthropic, the firm sought access through a fund but found its structure unsuita
+## Gold loan auctions: FM asks banks to give borrowers more time before selling jewellery
+Sitharaman urged lenders to give gold loan borrowers more time before auctioning pledged jewellery. The RBI said auctions should be a last resort but offered no formal repayment extension. With gold prices down 30 per cent in 2026, borrowers face added pressure. CTI sought a six-month auction halt a
 
-## IndiGo board okays record order for 1,000 CFM engines
-IndiGo’s board approved an agreement with CFM International for more than 1,000 LEAP-1 engines, a record order for the manufacturer, to power 510 Airbus A320neo family aircraft. It also backed an India maintenance, repair and overhaul facility, with CFM supplying parts and materials. The order contr
+## What is the gold price prediction for December 21, 2026 week?
+Gold price prediction today: Gold is attempting to stabilise around Rs 1,26,000 after the recent correction, with the hourly chart indicating a gradual improvement in short-term momentum. Prices have moved marginally above the 20-period average near Rs 1,25,670, while the upper and lower Bollinger B
 
-## Maharashtra discom’s offer to reduce debt by Rs 9,500 crore
-MSEDCL’s challenge is balancing growth with debt reduction. It aims to raise Rs 10,000 crore through an IPO by March 2027, chiefly to repay borrowings, while planning Rs 62,871 crore in network upgrades through FY30. Restructuring shifted over Rs 32,000 crore of debt to the Maharashtra government an
+## Landlord finds outsider running rented shop; HC orders eviction of both tenants
+The case concerned a man who rented out his property in Lal Bazar in 1989 to tenant no. 1. The arrangement later took an unexpected turn when the tenant allegedly let the premises to another person, referred to as tenant no. 2, without the landlord's authorisation. Tenant no. 1 was also allegedly fa
 
-## LJP's Marathwada divisional president shot dead in Maharashtra's Beed
-The incident occurred around 10.30 pm on Sunday in Ambajogai city, and the motive is not yet clear.
+## Three airlines have ceased or suspended operations since 2023, Centre tells Rajya Sabha
+Crisis-hit SpiceJet has cancelled scheduled flights till December 31. Initially, the cancellation of services was from December 5 to 10 and was later extended.
 
-## Bengal coal mine blast LIVE: Families of trapped miners accuse authorities of negligence, threaten road blockade
-Bengal coal mine blast LIVE: Relatives of miners trapped in Chinakuri No. 3 coal mine have alleged negligence and delays in rescue efforts, demanding their safe recovery. PM Narendra Modi reviewed rescue efforts during the second day of the BJP National Executive meeting on Sunday.
+## Sebastian D'Souza, journalist behind defining Ajmal Kasab photo from 26/11 Mumbai attacks, dies at 67
+D'Souza, 67, is best remembered for capturing the photograph of terorist Kasab carrying a rifle at Mumbai's CSMT during 26/11 attacks.
 
-## ‘Plug loopholes’: JD(U) chief Sanjay Jha calls for a more rigorous Bihar prohibition law
-Sanjay Kumar Jha noted that the objective behind the ban was positive, and a large number of people had given up drinking after it came into force.
+## Telangana to enact law to prevent drug abuse in educational institutions
+State minister D Sridhar Babu told the state assembly a committee was constituted to prepare the legislation
 
-## ASI begins documentation of Tirumala temple inscriptions in Andhra Pradesh after nearly 100 years
-A 25-member team from the ASI epigraphy branch undertook the task of copying the inscriptions along the southern wall of the temple's third prakaram.
+## Wife hired contract killers to kill Telangana Congress leader over property dispute; held: Cop
+Six special police teams, constituted under the supervision of deputy commissioner of police D Kavitha, have been investigating the case
 
-## BJP resolutions hail Modi over passage of women's quota law, trade agreements
-The BJP said the 33% quota for women in Parliament and state assemblies is part of its commitment to women's political representation.
+## Govt can’t use temple funds to reimburse salaries of HR&CE officials: Madras High Court
+The high court held that the government could not demand annual contributions from denominational temples to cover administrative costs after the 1968 amendment to the law
 
-## Parliament winter session 2026 LIVE: Bills on corporate laws and GST on agenda as winter session begins today
-Parliament winter session 2026 LIVE: With six distinct bills listed across the two Houses, Monday's proceedings will mark the beginning of a short session with a packed legislative agenda. Both Houses are scheduled to meet at 11am.
+## PM Modi mourns loss of lives after DTC bus crash kills 6 in Delhi
+At least six people were killed, and 30 others injured in the accident in Delhi's Sangam Vihar area.
 
-## NIA court takes mandatory legal step to start ‘trial in absentia’ against Goldy Brar
-To be sure, the NIA had moved an application under section 356 of Bharatiya Nagarik Suraksha Sanhita (BNSS) seeking trial in absentia against Brar earlier this year
+## Yuge Yugeen artefacts ‘on loan’, says Centre; silent on impact study for source museums
+Asked whether safeguards were in place against damage, theft or loss of artefacts, the minister said yes, and described in detail how the objects are protected.
 
-## Telangana youth who went to Moscow feared killed in drone attack after being forced to join Russian army; family seeks Centre's help
-The family seeks urgent help from the Centre and Telangana government to trace Praneeth and bring home his mortal remains if his death in the war is confirmed.
+## DTC bus crash triggers frantic search for loved ones, witnesses recount ‘horrific’ tragedy
+For those present at the spot, the moments after the crash were particularly distressing, with damaged vehicles strewn across the road.
+
+## HKMA launches push to bolster banks’ AI defences against cyberattacks
+Hong Kong’s de facto central bank has announced a range of measures to push banks to upgrade their cybersecurity, including by using artificial intelligence to defend themselves against a growing wave of AI-enabled cyberattacks. “Many of the recent cyberattacks in the city may be related to hackers 
+
+## Hong Kong and Indonesia bypass US dollar with direct yuan-rupiah trade settlement
+Hong Kong and Indonesia have put a framework in place that allows designated banks to convert and settle the rupiah and the offshore yuan directly, as their two central banks push to widen local-currency use in cross-border trade and investment. The Hong Kong Monetary Authority (HKMA) and Bank Indon
+
+## Genscript shares surge 13% in Hong Kong as AI drug discovery fuels reports of expansion
+Genscript Biotech’s Hong Kong shares have surged following a report that it plans to aggressively expand capacity next year, in what could be a boost to China’s biotech sector amid growing investor appetite for AI drug discovery stocks. The healthcare research and manufacturing service provider jump
+
+## China vows all-out support for stocks amid calls to refine ‘national team’ interventions
+China’s securities regulator has pledged to enforce the market-stabilising measures called for by top leaders to support the country’s transition to a tech-driven economy, as state media weighed in on how state-backed buyers could play a more effective role without disrupting trading. The China Secu
+
+## Hong Kong IPO market set for quiet year-end finish, but still ranks No 2 globally for 2026
+Hong Kong’s initial public offerings (IPO) market is set to close the year on a relatively quiet note, with only six companies planning to debut their shares before year-end. That would bring the total for the month of December to 13, down sharply from 25 in the same month last year. December is tra
+
+## CATL-backed flying car maker AutoFlight likely eyeing IPO after announcing restructuring
+Contemporary Amperex Technology Limited (CATL)-backed AutoFlight is set to join the race to become the first electric flying car maker listed in China after a proposed restructuring, as the battery giant seeks new growth engines. AutoFlight, in which CATL and its CEO Robin Zeng Yuqun hold a stake, p
 
 ## Hong Kong’s IPO boom is back. Can HKEX make it last?
 When Bonnie Chan Yiting took the helm at Hong Kong Exchanges and Clearing (HKEX) in March 2024, her task was to bring companies back to the city’s stock market. As she prepares to begin a second term as CEO this coming March, she faces a harder one – persuading global investors to stay. On paper, Ho
 
-## Tencent-backed WeDoctor to revive Hong Kong IPO plan, could raise US$1 billion: sources
+## Tencent-backed WeDoctor to revive Hong Kong IPO plan, could raise US$1b: sources
 WeDoctor, a digital healthcare platform backed by Tencent Holdings Ltd, is considering reviving its plans for a Hong Kong initial public offering (IPO) that may take place in the second half of next year, according to sources with knowledge of the matter. The Hangzhou-based company could raise as mu
 
-## As financial sector maps out 2027 risks, AI hacking dominates concerns
-As cybersecurity emerges as a major threat to financial market stability in 2027, financial institutions are planning higher spending on digital defences amid growing risks in Hong Kong, according to PwC. Global cyber threats have continued to mount in recent months alongside the rapid development o
+## The Last Time a President Testified Before Congress
+Will Democratic lawmakers once again meet the anti-establishment mood as they did in 1974?
 
-## Co-op@CUHK wins Silver Award for Nurturing Employability at QS Reimagine Education Awards 2026
-[The content of this article has been produced by our advertising partner.] The Chinese University of Hong Kong’s (CUHK) Co-operative Education Programme, Co-op@CUHK, has won the Silver Award in the Nurturing Employability category at the QS Reimagine Education Awards 2026, becoming the only Asian u
+## The Year Audiences Turned to Video
+FP tackled the biggest stories of 2026—on video.
 
-## JAC recalls over 25,000 Huawei-backed Maextro luxury EVs over brake pedal flaw
-Chinese carmaker Anhui Jianghuai Automobile Group (JAC) has begun recalling more than 25,000 luxury vehicles after regulators confirmed a brake pedal design flaw, dealing a blow to its push into China’s premium electric-vehicle (EV) market. The recall covers 25,321 vehicles under the Maextro marque,
+## How American Allies Can Work Together on AI
+They hold critical parts of the supply chain that makes advanced models possible.
 
-## Chinese own over half of South Korea’s foreign-held homes. Where are they settling down?
-Chinese businesses dominate a block south of Bucheon Station in Gyeonggi province. Restaurants serving Sichuan specialities, northeastern Chinese dishes and street food sit alongside karaoke bars, billiard halls and mahjong parlours. But the neighbourhood caters to more than familiar tastes. Immigra
+## What the Restrainers Miss
+A precipitous withdrawal of U.S. power from Asia would leave geostrategic chaos in its wake.
 
-## Southeast Asian investors looking to cash in on Hong Kong property: RealVantage
-Investors from Southeast Asia are actively scouting Hong Kong property deals due to the city’s stabilising home prices and commercial asset conversions, according to executives at the local arm of Singapore-based private real estate co-investment platform RealVantage. “Over the past year, we have se
-
-## How Hong Kong’s building cost crunch is forcing a rethink of industrial property projects
-Hong Kong’s high construction costs are reshaping the economics of property development, squeezing returns on industrial projects and forcing investors, contractors and suppliers to find new ways to make them viable. Building industrial and logistics facilities in the city cost nearly, or more than,
+## Houthi Attacks Are Fueled by U.S. Software
+The decisive layer of modern war has shifted away from hardware, but government is yet to catch up.
 
 ## Is Japan Still a Pacifist Nation?
 Tokyo approves a national security and defense strategy that aims to prepare the country for prolonged regional war.
@@ -144,20 +153,8 @@ Abdelrahman ElGendy wrote a prison memoir and received a National Book Award.
 ## What Happens If the U.N. Doesn’t Pick a Secretary-General?
 When the clock strikes midnight on Dec. 31, the institution could enter uncharted territory.
 
-## What in the World?
-Test yourself on the week of Dec. 12: Israel launches a commission of inquiry, world leaders attend the G-20 summit, and Taiwan signs an agreement with Japan.
-
-## How Sonia Gandhi Chose India
-In her new memoir, the Italian-born Congress party leader interrogates the politics of belonging.
-
-## What Is the Future of GOP Foreign Policy?
-The next Republican president will decide.
-
-## Brazil Resists Trump at the G-20
-The country was the only member that refused to sign the summit declaration.
-
-## All Ukraine Wants for Christmas Is Weapons
-But Kyiv is still waiting on U.S. decisions on multiple requests, according to Ukraine’s representative in Washington.
+## Nothing Lasts Forever: The Conviction of Sara Duterte and the Future of Philippine Politics
+The vice president's impeachment and removal from office has thrown open the field ahead of the next presidential election in 2028.
 
 ## The Rise of the Pro-Aiko Movement and the Future of Japan’s Monarchy
 The emperor’s only child, Princess Aiko, is currently blocked from inheriting the throne.
@@ -180,8 +177,11 @@ It is not accidental that Japan and Canada are embarking on reform of their inte
 ## Missile Defense Lessons From the Iran War for the Pacific Theater
 The early warning and missile defense networks of the U.S. and its allies are vulnerable to concerted mass missile attack in the Pacific.
 
-## What a China-US Strategic Stalemate Means for the World
-China-U.S. competition is entering a new phase in which neither side can unilaterally determine the course of their rivalry.
+## The Sensing and Fusion Layer: Who Should Wire the Kill Chain Together?
+Militaries have always had to piece together a picture of the battlefield from scattered sources. Drone swarms, hypersonic missiles, and a contested electromagnetic spectrum have made that much harder. Jim Rebesco (Striveworks), Brian Morrison (Lyntris), and Frank Bantell (Smack Technologies) join t
+
+## An Assessment of the U.S. Army’s New Warfighting Blueprint
+When I was a boot second lieutenant in a U.S. Army tank battalion in Germany in 1987, I remember reading the Army’s warfighting manual, FM 100-5, Operations, which came to be known as AirLand Battle. Almost 40 years later, I still recall having a sense of how my tank platoon fit into the Army’s larg
 
 ## 2026 Closes with Summits, Ceasefires, and Risks
 Welcome to The Adversarial. Every other week, we’ll provide you with expert analysis on America’s greatest challengers: China, Russia, Iran, North Korea, and jihadists. Read more below.***IranIran and the United States continue to trade low-level attacks in and around the Strait of Hormuz, including
@@ -200,12 +200,6 @@ Uncertainty about the second Trump administration’s commitment to European sec
 
 ## “Thirty Days, Not Years”: Shortening Workforce Training Pipelines
 On March 20, the Navy secretary, in a former railcar plant in Cherokee, Alabama, said the Hadrian software and operating platform that ran the factory behind him “allows a workforce to reach productivity in 30 days, not years.” In Nov. 2025, Newport News Shipbuilding told the Senate that its apprent
-
-## How Sudan’s Conflict Explains the World
-A casual observer may be taken aback by the geopolitical contradictions at play in Sudan. A world that many in the global north see organized into somewhat blurred yet still visible geopolitical blocs of power is turned on its head when it comes to the deadliest conflict in the world today. For exam
-
-## Realists at Odds: The Greatest Family Feud in International Affairs
-Realism is one of the richest intellectual traditions in international affairs, but its meaning has become increasingly contested. What does it mean to be a realist today? And what, if anything, does realism actually prescribe for American foreign policy? Rebecca Lissner (CFR), Jennifer Kavanaugh (D
 
 ## The Bio-Pharma Industry and Society
 The Bio-Pharma Industry and Society Listing Summary Please join the CSIS Global Health Policy Center on March 17, from 10:00am – 11:30am, for an exploration of how private bio-pharmaceutical firms can better support the critically important societal goals of improved affordability, access, quality, 
@@ -231,29 +225,41 @@ Statesmen's Forum: The Right Honourable Theresa May, MP, Home Secretary, United 
 ## Strategic Opportunities in the Indo-Asia-Pacific with Admiral Harry B. Harris
 Strategic Opportunities in the Indo-Asia-Pacific with Admiral Harry B. Harris Listing Summary Please join us for a discussion with Admiral Harry B. Harris, Commander, U.S. Pacific Command, on the Strategic Opportunities in the Indo-Asia-Pacific. Drupal Admin Tue, 01/26/2016 - 11:20 Featured Image Im
 
-## The giant winter waves of Nazare, Portugal are back
-Surfers from all over the world are battling massive waves off Portugal’s Nazare coast that could swell to 20 metres.
+## Netanyahu’s strategy: Turn violent protests into a path back to power
+As violence continues, analysts say Netanyahu seeks to vilify Arab alliance and topple Eisenkot.
 
-## Copper mine in Chile still spilling contaminated water into river
-Mine operator, UK-based Anglo American, blames the spill on increased water flow from snowmelt in the Andes.
+## France’s Macron to visit peacekeepers as tension rises in Lebanon
+President's visit with UN force comes as tensions simmer between Lebanese government and Hezbollah.
 
-## OpenAI says it paused use of model after it began training ‘daughter’
-ChatGPT creator says agents created by experimental model took steps to preserve 'self and collective identity'.
+## Russia’s Crimea crisis: How is Ukraine striking the Kerch Bridge again?
+Bridge links Crimea to Russia by straddling the Kerch Strait, which divides the Sea of Azov from the Black Sea.
 
-## Saudi-led coalition releases video of Houthi missile interceptions
-The Saudi-led coalition released footage it says shows the interception of a missile and a drone launched by Houthis.
+## Thai authorities rescue 240 people, probe suspected trafficking network
+Police find migrants, including Bangladeshis and members of Rohingya community, held in detention camps on Thai islands.
 
-## US Senate passes chip export controls amid Nvidia scandal
-The bills would give Congress power over advanced chip exports and impose new rules ⁠on businesses to track their chips.
+## New Zealand end 15-year wait for Test win over Australia in dramatic style
+New Zealand end 15 years of trans-Tasman torment to beat ⁠an injury-hit Australia by 77 runs in ⁠a thrilling Test.
 
-## US Senate confirms more than 100 Trump nominees before GOP loses majority
-Republican-majority Senate races to fill positions before Democrats take control of Congress in January.
+## Iran pitch invader, 13, hailed by women’s rights activist Narges Mohammadi
+Arefeh Azimi, 13, was not wearing the mandatory headscarf when she ran onto the pitch during a football match.
 
-## Hezbollah chief Naim Qassem says 10,000 killed by Israel
-Hezbollah leader Naim Qassem says 10,000 people have been killed and at least 30,000 wounded in less than two years.
+## Truck, bus crash on highway in UAE’s Sharjah, killing 12
+At least 31 people injured in highway accident, 11 of them seriously, Sharjah police said.
 
-## Cyberattack targets Libya’s government websites, disrupts services
-Technical teams are investigating the cyberattack on Libya's servers as its origins and full impact remain unclear.
+## Egypt’s iconic singer Mohamed Mounir dies aged 72
+Egypt Culture Ministry says 'the passing of an artist of Mohamed Mounir's stature represents a great loss to the arts.'
+
+## Wrap 2026: Who benefits from India's growth? 5 political messages that put corporate India under the scanner
+From Prime Minister Narendra Modi questioning corporate India's contribution to jobs and wages to Rahul Gandhi's criticism of monopolies, five sharp interventions by political leaders in 2026 put employee compensation, private investment, corporate accountability and market concentration under scrut
+
+## Winter Session of Parliament to commence today; GST Bills, trade pacts likely to dominate proceedings
+The Winter Session of Parliament will commence on Monday and continue until December 30, with the government and Opposition set for a potentially stormy 10-day session amid demands for discussions on key political and economic issues.
+
+## PM Modi says trade deals open up half the world economy, $15 trillion opportunity for India
+PM Modi urged businesses to pursue trade agreements opening markets worth $15 trillion across 30 countries. He said the deals offered farmers, youth, workers and exporters access to international markets. Negotiations stalled before 2014 were completed after 12 years, and Australian exports doubled 
+
+## Congress to oppose bill raising foreign investment cap in public sector banks to 49%
+Congress will oppose legislation raising public bank foreign investment limits during the upcoming parliamentary session. Ramesh urged committee scrutiny, warning the 49 per cent ceiling could initiate public bank privatisation. He linked the proposal to mergers, reducing public sector banks from 27
 
 ## India Inc in 2026: Changes that matter to the CFOs
 India’s economy expanded in 2026, even as compliance costs and regulatory shifts weighed on CFO priorities. Tax rules, GST amendments and MAT changes pushed companies to refresh systems, processes and reporting. Finance leaders also assessed AI, business risks, uncertain demand, borrowing costs and 
@@ -267,20 +273,8 @@ Nirmala Sitharaman says India's growing economic stature should be reflected in 
 ## 74% of Indian tax leaders prioritise GenAI and technology, but readiness remains a challenge: Report
 According to the recent EY report, insufficient AI-ready data, lack of skilled talent and concerns around accuracy, security and privacy remain key barriers to scaling AI adoption.
 
-## Truecaller CFO Odd Bolin to step down; Andreas Frid named interim CFO
-Andreas Frid, current deputy CFO and Head of Investor Relations and Communication, will take over as interim CFO effective February 19, 2027. Bolin will remain with the company until at least the end of April 2027.
-
-## JSW Dulux appoints Ritesh Bhansali as CFO
-The company has appointed Bhansali for a five-year term effective December 15, 2026. It has also appointed Rahul Mahajan as chief business officer and whole-time director.
-
-## Rs 11,526 crore Skoda customs case: HC says delays won't close assessments, experts urge importers to review duty exposure
-Court rules that missing timelines under customs manuals and circulars does not automatically make provisional assessments final; clarifies that two year finalisation deadline under Finance Act 2025 covers all provisional assessments pending on March 29, 2025.
-
-## India Canada CEPA to eliminate tariffs on 97.77% of Canadian tariff lines; experts see MSME, services gains
-Canada to offer preferential access covering 99.64% of trade value, opening opportunities for Indian exporters across textiles, gems and jewellery, leather and footwear; experts say pact could help diversify North American market presence amid US tariff uncertainties.
-
-## Winter Session of Parliament to commence today; GST Bills, trade pacts likely to dominate proceedings
-The Winter Session of Parliament will commence on Monday and continue until December 30, with the government and Opposition set for a potentially stormy 10-day session amid demands for discussions on key political and economic issues.
+## Zero duties, fresh investments: How India-EU FTA could reshape trade for Indian exporters
+Effective in 2027, the India-EU agreement could open overseas markets wider to Indian manufacturers. Tariff cuts may strengthen exports of textiles, footwear, marine products, jewellery, toys and sports goods. Businesses will need to meet quality, sustainability, certification, traceability and orig
 
 ## BCFI welcomes RBI's revised biz correspondent framework, says changes to boost financial inclusion
 BCFI welcomed RBI’s revised framework, which broadened Business Correspondent services to include account opening and eKYC. The update also covered re-KYC, KYC revisions and social security delivery in underserved and remote communities. Banks could offer pre-certification training, potentially acce
@@ -296,7 +290,4 @@ The government repurchased four bonds worth Rs 1.25 lakh crore from the Reserve 
 
 ## India concludes 3 major trade pacts with Canada, US, EU in 6 days; covers 50% of global GDP: Piyush Goyal
 In an unprecedented boost to the country's global economic footprint, India has concluded three major trade pacts with Canada, the United States, and the European Union in a span of just six days, covering 30 nations that account for half of the global GDP, Union Minister of Commerce and Industry Pi
-
-## India's once-in-a-decade government pay revision could force a rethink of its fiscal deficit plans
-Morgan Stanley expects India to pause fiscal consolidation in FY28 and retain the deficit target at 4.3% of GDP as the Eighth Pay Commission adds pressure to government spending. The brokerage estimates the salary and pension revision could cost 0.3%-0.5% of GDP, though stronger tax revenues, lower 
 
