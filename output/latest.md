@@ -1,61 +1,82 @@
 # AION Intelligence
 
-## Anthropic expects self-improving AI to arrive by next summer
-Company believes systems will be able to build and upgrade themselves without human input within the next six months
+## Chip stocks fall on US export curbs
+Legislation passed on Monday threatens to reignite trade tensions between Washington and Beijing
 
-## China summons its chipmakers over threat from new US controls
-CXMT and YMTC called in to report on stocks of key chipmaking equipment targeted by legislation
+## Fed to deliver more tightening in first half of 2027
+Read the Monetary Policy Radar team’s December scenario for the Federal Reserve
 
-## UK public sector borrowing falls by £1.1bn in November
-Drop largely reflects expected rise in student loan repayments
+## Euro set for biggest yearly drop in more than a decade
+France’s bond market sell-off and high energy prices help reverse most of last year’s gains for the single currency
 
-## What US chip export controls will mean for Nvidia and the world
-Powerful package of legislation could unsettle American allies, including the Netherlands, Japan and South Korea
+## Chile files criminal complaint against Anglo staff over water pollution crisis
+Spills from Los Bronces mine have stirred public anger in the capital city of the world’s largest copper producer
 
-## The sell-off in bank stocks
-Plus, more on the chip-dollar
+## Leonard Blavatnik buys Comcast chief’s stake in CNBC owner Versant
+Billionaire to acquire shares with a third of the voting power in $5bn cable business spun out of Comcast
 
-## Best of FT Alphaville’s 2026
-Come all ye faithful
+## The crumbling of Iran’s axis of resistance
+Tehran’s regional project is beginning to exhaust itself — but its dying gasps will be violent
 
-## FirstFT: US lawmakers back curbs on AI chip exports to China
-Also in today’s newsletter: euro depreciation and self-improving AI
+## University Challenge and the merits of a mental MOT
+My revision for the TV quiz was a refreshingly analogue experiment in finding out how much it is possible to remember without a digital aid
 
-## ECB likely to raise rates again at start of the de Cos era
-Read the December scenario by the FT’s Monetary Policy Radar team
+## Zelenskyy names Ukraine’s new ambassadors to US and UK
+Oleksii Havrysh and Andrii Yanevskyi set to take over in Washington and London respectively in diplomatic shake-up
 
-## Carl Icahn’s empire brought low by billions in bad market bets
-Famous corporate raider faces a financial reckoning after a series of hedges unravelled
+## Grid operator likely to need more cash amid electricity strains
+Neso issues financial warning as cost of country’s strained managing power system soars
 
-## Winter Wonderland is lost in translation
-The Christmas funfair in London’s Hyde Park faces growing pains as its new operators try to export the concept
+## Spanish court upholds Andrea Orcel’s Santander payout claim
+Lender ordered to pay Italian banker €41mn in ruling that concludes seven-year legal battle
 
-## Italian agribusiness group explores London IPO of international division
-Parent company of Bonifiche Ferraresi is seeking capital to fund expansion in Africa and South America
+## Shareholders have a chance to prevent the next Nvidia-style scandal
+Real investor oversight rather than mere stern words is needed to shake Corporate America’s traditional reverence for all-powerful CEOs
 
-## HDFC Bank slips as sellers dominate
-Trading volume reached 1.81 crore shares worth ₹1,561.12 crore, with sell orders making up 65.54% of pending quantity
+## The genius of being human
+AI can outcompute us, but it cannot match our moral wisdom
 
-## Adani says no ‘material engagement’ with Gangwal on airline
-Adani Enterprises shares traded at ₹2,273.90 on the NSE at 2.45 pm on Tuesday, up ₹8.10, or 0.36%, from the previous close of ₹2,265.80
+## Gucci staff vent anger over Demna’s Los Angeles move
+Employees hit out at creative director’s expensive relocation as struggling Italian fashion house slashes costs at home
 
-## Sensex today | Stock Market Live: Sensex down by 500 points as Banking, IT stocks slide
-Sensex, Nifty, Share Prices LIVE: By 3 pm, Sensex traded 564.18 pts or 0.68% lower at 82,713.64. Nifty 50 was down 145.40 pts or 0.57% to 25,417.15.
+## Sagar Defence IPO: Autonomous growth, at premium valuations
+Serves the shifting defence paradigm towards unmanned maritime systems
 
-## Twin weather systems to trigger snow, rain over parts of north and south
-The ECMWF sees isolated to scattered showers over Rayalaseema, south coastal Andhra Pradesh, Tamil Nadu, Karaikal and Puducherry, particularly over the southern Western Ghats, next week
+## Advantage India?
 
-## Krishna Buildspace IPO Day 1 Live: IPO subscribed 12% by noon
-Krishna Buildspace IPO Day 1 live updates: Stay tuned to businessline for more
 
-## Indian Bank netbanking services down; customers seek response on social media
-The public sector lender also shared similar responses to customers who took to social media on Tuesday
+## India draws back tech talent amid US immigration uncertainty and layoffs
+This trend of Indian professionals returning to India is shaped by global economic, immigration-related and domestic employment factors
 
-## Sensex down 781 points as Banking, IT stocks slide
-Bharti Airtel, HDFC Bank, Reliance Industries and Kotak Mahindra Bank were among the major drags on the market
+## CFO Story Club puts tough financial questions to India’s finance leaders
+The December 11 summit brought finance executives together to examine real-world business scenarios involving liquidity, profitability, investments and financial risk
 
-## RBI consults banks on rebuilding forex reserves without hurting rupee
-A sharp revival in foreign capital inflows has presented the Reserve Bank of India with an opportunity ‌to rebuild reserves depleted after months of defending the rupee
+## Gold loans shine amid growing risks
+
+
+## UP tops in PM Surya Ghar with thermal power capacity increased by 80%, says FM Sitharaman
+Lok Sabha approved additional allocation through Supplementary Demands for Grants and appropriation bill to withdraw additional fund from Consolidated Fund of India
+
+## JSW Group proposes EV manufacturing hub in Singur, plans ₹45,000 crore investment
+Marking a potential industrial revival for Singur, 18 years after Tata Motors exit
+
+## Adani Green targets 30 GW pumped storage portfolio, flags regulatory clearances as key hurdle
+Sumit Verma, VP and Head of BD for PSP and Hydro at Adani Green Energy, said about 3 GW of pumped storage is under construction, with site investigations for another 6 GW
+
+## Sebi halves minimum SME IPO application size to Rs 1 lakh, allows single-share trading
+Sebi approved SME listing reforms, lowering the minimum IPO application to Rs 1 lakh and allowing single-share trading. It set a 500-allottee minimum and market-capitalisation thresholds for SME and main-board listings. The changes end mandatory market-making and full underwriting but retain 90% min
+
+## Scotch on the rocks: Why customs sought higher tariff despite India-UK deal
+The disagreement centred on the import-duty treatment of Scotch whisky brought into India in bulk and bottled domestically. The question is whether such consignments qualify for the lower preferential duty applicable to bottled whisky under the India-UK free trade agreement or should they be classif
+
+## Government summons Meta over takedowns of posts on Facebook, Instagram
+MeitY has summoned Meta officials to explain content takedowns and blocking on Facebook and Instagram. The move follows government concerns about Meta’s policy barring rival artificial intelligence assistants from WhatsApp. Ashwini Vaishnaw said officials would discuss restrictions limiting rival as
+
+## The year India struck big bargains: What its biggest trade breakthroughs bring to table
+India is building a trade network with the US, EU and Canada, opening gains for exporters. The US arrangement still needs a signature but could lower tariffs and ease access. The EU pact adds services opportunities and tariff cuts, pending approvals. Canada negotiations are complete, with trade targ
+
+## Low water reserves, slow Rabi sowing raise concerns over food inflation in coming months
+Low reservoir levels and delayed Rabi sowing could sustain food inflation, while prolonged El Nino threatens next year's monsoon. JM Financial reported reservoirs below 60 per cent capacity nationwide, with northern and southern regions facing particular concerns. Rabi planting trailed last year's p
 
 ## Stock market crash today: BSE Sensex tanks over 1,100 points - top reasons for fall
 Stock market crash today: At 12:53 PM, Nifty50 was trading at 25,283.15, down 279 points or 1.09%. BSE Sensex was at 82,246.84, down 1,031 points or 1.24%. The selloff also eroded over Rs 8.76 lakh crore from the combined market capitalisation of BSE-listed companies, bringing the total down to Rs 5
@@ -66,44 +87,35 @@ Vande Bharat sleeper: Contracts worth several thousand crore rupees for 200 trai
 ## What is the gold price prediction on December 22, 2026?
 Gold price prediction today: Gold posted its second straight weekly loss in the week ending December 18. It closed with a weekly loss of nearly 2% at $3657. At the time of writing this, the yellow metal was trading with a daily loss of around 1% at $3622 as the US yields rose.
 
-## Landlord withholds Rs 2.24 cr deposit; HC orders refund with 15% interest or sale of two flats
-The tenant paid an interest-free security deposit of Rs 2.24 crore to the landlord. Both the agreements were subsequently renewed in 2016 for a further two-year period. However, in March 2017 the tenant told the landlord through a notice that he wanted to end the rental agreement from July 2017. The
+## No decision on construction of Siang dam without consultations with affected communities in Arunachal, says Centre
+The assertion came after an inter-ministerial central team concluded its visit to Arunachal from Dec 17-21, following an assurance given by Amit Shah.
 
-## Which are the top stocks to buy or sell on December 22, 2026?
-Stock market recommendations: Force Motors, Bharat Dynamics Ltd, and Persistent Systems are the top stocks to buy today on December 22, 2026, according to Somil Mehta, Head of Retail Research, Mirae Asset ShareKhan.
+## Bhupender Yadav chairs meeting of Standing Committee of National Board for Wildlife
+India’s wildlife panel reviewed 52 proposals near protected areas, advanced gharial conservation plans and formed a committee to standardize project conditions.
 
-## Lottery agent earns Rs 95 lakh but declares Rs 10 lakh income, gets notice; what ITAT said
-A man, who was an authorised agent of the Kerala State Lotteries Department, got Rs 95.09 lakh in commission from lottery ticket sales. This was for the assessment year 2020-21. Apart from this, the man reported another Rs 5.6 lakh income from other sources. This took his total gross income for the 
+## Chhattisgarh reconstitutes 25-member panel to address tribal demands after Assembly violence
+The committee's reconstitution is part of the government's effort to engage with tribal representatives and address their concerns through dialogue.
 
-## FSDC sub-committee looks to simplify KYC
+## DTC bus driver was earlier booked in accident case that injured traffic cop, says Delhi Police
+On further investigation, it was found that a previous road accident case had been registered against Sanjay Kumar at Delhi's Kotwali police station.
 
+## Kunal Kamra says Mumbai shows cancelled: ‘The goons have won again’
+Kunal Kamra had planned to return to Mumbai despite an earlier warning from the Shiv Sena that he would not be allowed to perform in the city.
 
-## Pernod Ricard files confidential papers for IPO
+## Govt revises protected areas in J&K, Ladakh, Uttarakhand, lists trekking routes for foreigners
+The Immigration and Foreigners (second amendment) order, 2026, issued on Monday, replaces the existing entries in the Third Schedule of the Immigration and Foreigners order, 2025
 
+## Semi-naked body of missing contractor found in Delhi’s Mehrauli forest; murder suspected
+The body of a 35-year-old contractor missing since December 20 was found in a south Delhi forest on Tuesday; neck marks suggest strangulation, police said.
 
-## ‘Did nothing for women when in power’: PM Modi launches salvo against SP at Varanasi rally
-‘Did nothing for women when in power’: PM Modi launches salvo against SP at Varanasi rally
+## Airline employee kills wife with hammer at Delhi home, calls police to confess
+The woman, identified as Pooja Agarwal, was allegedly bludgeoned to death by her husband, Nitin, who reportedly works for an airline.
 
-## Keralam govt approves new liquor policy advocating 'responsible drinking'
-Keralam govt approves new liquor policy advocating 'responsible drinking'
+## Hong Kong’s infrastructure bond issuance rises 18% amid Northern Metropolis boom
+Hong Kong’s issuance of infrastructure bonds rose 18 per cent year on year to HK$124.1 billion (US$15.8 billion) in the financial year ended March, as the government stepped up borrowing to finance major construction projects, including the Northern Metropolis. That brought cumulative issuance since
 
-## Fake CNG dealership racket busted, 1 held from Bengal: Delhi Police
-Fake CNG dealership racket busted, 1 held from Bengal: Delhi Police
-
-## IMD website facing cyberattack for nearly a week
-IMD chief Mrutyunjay Mohapatra said the department has written to the National Informatics Centre to find a fix
-
-## Manipur: 153 cadres from proscribed outfit surrender at homecoming ceremony
-Addressing the ceremony, Manipur director general of police Mukesh Singh thanked the families of the surrendered cadres for their patience and support
-
-## Traffic congestion at Delhi-Ghaziabad border as protesting lawyers' march to Parliament blocked; police issue advisory
-Police personnel were reportedly deployed in large numbers at the Ghazipur border ahead of a lawyers' march to Parliament.
-
-## NIA raids 13 Tamil Nadu locations over propagation of LTTE, TNLA ideologies
-The agency registered a case in the matter in August this year against a Tiruchirappalli resident, identified as Thamizharasan alias Narayanan
-
-## Dressed as lawyers, assailants gun down 2 inside Ajmer district court
-The firing is suspected to have stemmed from a long-standing gang rivalry between the groups led by Sanjay Meena and Varun Chaudhary.
+## New World’s HK$24.9 billion debt rescue wins key backing – but shareholders face a dilemma
+Proxy advisers Institutional Shareholder Services (ISS) and Glass Lewis have recommended that New World Development (NWD) shareholders vote in favour of its HK$24.9 billion (US$3.2 billion) rights issue and a related whitewash waiver allowing controlling shareholder Chow Tai Fook Enterprises (CTFE) 
 
 ## SCMP Plus’ year in review 2026
 A historic trilateral meeting between the leaders of China, the United States and Russia and the four face-to-face meetings between Chinese President Xi Jinping and his US counterpart Donald Trump were headline news in 2026. So, too, were the efforts of Chinese policymakers to contain the economic f
@@ -123,11 +135,20 @@ The year brought a reversal of fortunes for Chinese stocks, with defensive secto
 ## How China’s booming microdramas grab audience attention, challenge listed video platforms
 The phenomenal rise of microdramas in China has cast a long shadow on listed video platforms as their advertising revenue falls and investors’ concerns grow. Nasdaq-listed Chinese video platform iQiyi, which is facing mounting pressure from Wall Street investors, is one of the traditional streaming 
 
-## Hong Kong luxury home prices set to rise 8% next year: Ricacorp
-Hong Kong luxury home prices are forecast to climb 8 per cent in 2027, outperforming a projected 5 per cent gain for small and medium-sized flats, according to Ricacorp Properties. Rents for luxury homes were also expected to rise 8 per cent next year, compared with a 6 per cent increase for mass-ma
+## The Baltic Sea Sabotage That Wasn’t
+The story of a mysterious tip and a closely watched shadow vessel.
 
-## BYD prepares to roll out Ti7 SUV in Australia even as dispute with JLR escalates
-Electric car giant BYD has announced plans to begin selling its premium sport-utility vehicle in Australia despite an escalating legal dispute with Jaguar Land Rover (JLR) over the model. The Australia launch for the Fang Cheng Bao Ti7 would take place in February, the Chinese carmaker said in a sta
+## The Year That Latin America Turned Toward Trump
+Brazil and Mexico bucked a trend as regional leaders seemed to get on board with growing U.S. aggression.
+
+## 5 Times Tooze in 2026
+Notable episodes of FP’s economics podcast from the past year.
+
+## Trump’s Spell Is Breaking Across Europe
+The White House has lost much of the leverage it loves to exploit.
+
+## Europe Has Plans for a Security Deal With Russia
+But not at any cost.
 
 ## Ukraine Takes Down Putin’s Bridge
 It was the second strike on the bridge linking Crimea to Russia in a month.
@@ -138,44 +159,29 @@ Fake war maps and bluffing aim to shape Western perceptions and avoid negotiatio
 ## Ukraine’s Front Line Now Runs Through Slovakia
 Ahead of Robert Fico's re-election bid, the threat from Russia has emerged as a top issue.
 
-## The Problem With Cameroon’s Succession Plan
-A ferocious power grab would have repercussions far beyond the country’s borders.
+## Separating Real Security Risks from Hype in China’s Overseas Ports
+The reasons various parties fret about Chinese port involvement are numerous and many worries are sound, but some anxieties lack a strong factual or logical basis.
 
-## The Last Time a President Testified Before Congress
-Will Democratic lawmakers once again meet the anti-establishment mood as they did in 1974?
+## The Anti-corruption Weapon Behind Sara Duterte’s Downfall
+At least for now, Duterte’s ouster has strengthened the president’s hand – with which he wields the cudgel of the Ombudsman.
 
-## The Year Audiences Turned to Video
-FP tackled the biggest stories of 2026—on video.
+## South Korea’s New Interior Minister Batters the Government’s Approval Ratings
+Han Jun-ho could make or break the Lee Jae-myung administration’s future momentum.
 
-## How American Allies Can Work Together on AI
-They hold critical parts of the supply chain that makes advanced models possible.
+## How Post-Soviet Security Cooperation Enables Transnational Repression
+Regional law enforcement mechanisms designed to combat crime can also be used to pursue political opponents, journalists, and human rights defenders across national borders.
 
-## What the Restrainers Miss
-A precipitous withdrawal of U.S. power from Asia would leave geostrategic chaos in its wake.
+## The True Costs of Japan’s $65 Billion Energy Push in Bangladesh
+Fishing communities in the Bay of Bengal are suffering under Japan-backed fossil fuel projects.
+
+## Trump Ties US Troops in Korea to Trade Gap as Lee Visits Mar-a-Lago
+Trump inflated the U.S. troop presence again and invoked a cost-sharing deal that never existed as he treated an ally like an unpaid invoice.
 
 ## Tragedy in Chinakuri Coal Mine Exposes Injustices Already Shaping India’s Energy Transition
 Abroad, India is pushing for a slow transition away from fossil fuels. At home, it is rapidly privatizing coal mining operations, deepening the vulnerabilities of workers.
 
 ## Cricket: The New Theater of the India-Pakistan Proxy War
 Is the defection of foreign cricketers from the Indian Premier League to the Pakistan Super League an unprovoked Pakistani “aggression” to dent India’s supremacy in T20 cricket?
-
-## Asia’s Top 10 Arms Exporting Countries, Ranked
-China, India, North Korea, Pakistan, South Korea, and more – where do they each rank?
-
-## Nothing Lasts Forever: The Conviction of Sara Duterte and the Future of Philippine Politics
-The vice president's impeachment and removal from office has thrown open the field ahead of the next presidential election in 2028.
-
-## The Rise of the Pro-Aiko Movement and the Future of Japan’s Monarchy
-The emperor’s only child, Princess Aiko, is currently blocked from inheriting the throne.
-
-## Uzbekistan’s Nuclear Gamble: Money, Water, and Geopolitics
-Uzbekistan’s first nuclear power plant, costing $9.5 billion, is intended to strengthen the country’s energy security. But what financial, technological, and environmental price will it have to pay for that independence?
-
-## The Significance of China-Vietnam Counterterrorism Exercises
-The exercise is less about addressing an immediate security threat and more about serving broader political objectives.
-
-## How Bangladesh’s Student Movement Won the Street But Lost the State
-How did a movement that was so broad and so legitimate fail to deliver the structural change it demanded?
 
 ## At Year’s End, How Much Ukrainian Endurance Is Left?
 Welcome to The Ukraine Compass, a weekly digest of Ukrainian commentary and analysis from across the political spectrum, only for War on the Rocks members. Each week, we bring you a curated selection of articles from Ukrainian media offering insight into how Ukrainians themselves debate the issues s
@@ -225,29 +231,29 @@ Statesmen's Forum: The Right Honourable Theresa May, MP, Home Secretary, United 
 ## Strategic Opportunities in the Indo-Asia-Pacific with Admiral Harry B. Harris
 Strategic Opportunities in the Indo-Asia-Pacific with Admiral Harry B. Harris Listing Summary Please join us for a discussion with Admiral Harry B. Harris, Commander, U.S. Pacific Command, on the Strategic Opportunities in the Indo-Asia-Pacific. Drupal Admin Tue, 01/26/2016 - 11:20 Featured Image Im
 
-## Saudi-led coalition strikes Houthi targets as UN warns of Taiz famine
-Fighting intensifies around the besieged Yemeni city as UNICEF says 12.2 million children need humanitarian aid.
+## Maradona doctors given prison terms of up to 10 years over his death
+Six members of the Argentinean football legend's medical team were convicted on charges related to his death in 2020.
 
-## The German government risks losing the public on foreign policy
-The political centre has lost the language of peace to the fringes on the right and left.
+## Mystery drone attack kills one Iraqi and three Iranians: What do we know?
+Iraq has been caught between the competing ambitions of Tehran and Washington as it aims to strengthen its sovereignty.
 
-## Kuwait condemns Iran attacks after IRGC says it hit US Patriot missile site
-Iran's Islamic Revolutionary Guard Corps (IRGC) says it targeted a US Patriot missile defence system.
+## Diego Maradona: The people’s anti-colonial footballer
+Al Jazeera’s Ahmed Ghoneim explores how Maradona’s anti-colonial politics helped shape his larger-than-life legend.
 
-## MERS cases confirmed in China: Here’s what you need to know
-Three people infected with MERS in Urumqi, but the UN health agency has advised against travel restrictions on China.
+## India’s coal mine disaster: Families clash with government over delays
+Explosion renews calls to end private-sector involvement as government confirms 58 missing, 36 bodies recovered.
 
-## Famine to hit several areas of South Sudan imminently, experts warn
-Famine Review Committee expects it to occur in three largely opposition-held counties of Jonglei State.
+## Fifth baby dies from cold as Israel restricts aid to Gaza
+Five babies have died from hypothermia in Gaza in just six weeks, as Israel continues restrictions on aid.
 
-## As the AfD enters power, some in eastern Germany organise to resist
-After a far-right triumph in east Germany, local politicians and activists resist by building on community engagement.
+## Senegal secures $2 billion IMF bailout amid unpaid Olympic wages
+Senegal has secured a $2 billion IMF bailout as it grapples with a debt crisis sparked by billions
 
-## Are Israel’s far-right media outlets and Nation State Law under attack?
-PM Eisenkot denies plans to repeal the law or shut down far-right media outlets following accusations by Netanyahu.
+## US approves $12bn ballistic warning system sale to Saudi Arabia
+Riyadh has contended with onslaught of attacks from Yemen-based Houthis, raising questions about air defence.
 
-## Why cleaning human waste in Pakistan is a question of caste
-They descend into sewers, clear human waste with their bare hands and risk dying from toxic gases.
+## Grieving families receive bodies of miners killed in India blast
+Families have been receiving the bodies of coal miners killed in an explosion at India’s Chinakuri mine on December 13.
 
 ## GST 2026: GSTAT, export tax relief and enforcement reset among five big developments for India Inc
 From the operationalisation of the GST Appellate Tribunal to wider input tax credit, changes in export taxation and a proposed overhaul of enforcement, five developments that shaped India's indirect tax landscape in 2026.
@@ -273,6 +279,9 @@ While the trade pact promises wider access to European markets, experts say cust
 ## FM calls for consolidation of Indian accounting firms to build global rivals, pitches ‘Certified in India’ trust mark
 Nirmala Sitharaman says India's growing economic stature should be reflected in the global standing of its accounting and financial services firms; identifies AI assurance and sustainability disclosures as emerging opportunities for chartered accountants.
 
+## India's RBI consults banks on rebuilding FX reserves without hurting rupee, sources say
+The Indian central bank has held discussions with large banks on how it should go about replenishing its FX reserves without unsettling the rupee's recent recovery, four people directly familiar with the talks said.
+
 ## RBI Governor-led FSDC sub-committee reviews financial stability risks, stresses monitoring of weather uncertainty, geopolitical tensions
 RBI Governor Sanjay Malhotra chaired a meeting in Mumbai to assess trends and risks to financial stability. Participants considered regulatory issues, investment-financing recommendations, and ways to simplify Know Your Customer procedures. They supported financial access alongside customer protecti
 
@@ -287,7 +296,4 @@ BCFI welcomed RBI’s revised framework, which broadened Business Correspondent 
 
 ## RBI Board approves review of KYC norms, unclaimed deposits and customer service rules
 The Reserve Bank of India's (RBI) Central Board on Friday approved the selection of Know Your Customer (KYC) and Anti-Money Laundering (AML) norms, unclaimed deposits and customer service regulations for an independent external review.
-
-## India-EU FTA signed: Why is 'mother of all trade deals' important for India? 25 FAQs answered
-India-EU FTA: The landmark free trade agreement was signed by Commerce Minister Piyush Goyal and EU Trade Commissioner Maros Sefcovic. How does the free trade agreement with the EU benefit India? Which sectors stand to gain and what does it mean for Indian professionals, farmers and fishermen? Below
 
