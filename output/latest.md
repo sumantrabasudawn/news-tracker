@@ -1,67 +1,79 @@
 # AION Intelligence
 
-## India looks to increase foreign ownership in public sector banks
-Also, your top stories of 2026
+## Anthropic expects self-improving AI to arrive by next summer
+Company believes systems will be able to build and upgrade themselves without human input within the next six months
 
-## US lawmakers vote for sweeping controls on AI chip exports to China
-Bipartisan support for legislation is a rebuke to the Trump administration’s handling of the Nvidia scandal
+## China summons its chipmakers over threat from new US controls
+CXMT and YMTC called in to report on stocks of key chipmaking equipment targeted by legislation
 
-## Your doomscrolling is Big Tech’s profit-maxing secret weapon
-Europe's objections to TikTok’s ‘infinite scroll’ take aim at a powerful means of keeping users of social media engaged
+## UK public sector borrowing falls by £1.1bn in November
+Drop largely reflects expected rise in student loan repayments
 
-## AI could blow £110bn hole in UK public finances, think-tank warns
-IPPR says the government needs to overhaul the tax system, particularly if the technology changes how income is generated
+## What US chip export controls will mean for Nvidia and the world
+Powerful package of legislation could unsettle American allies, including the Netherlands, Japan and South Korea
 
-## China is strengthening the plumbing for global use of the renminbi
-London is playing a key role in the development of offshore hubs for the currency
+## The sell-off in bank stocks
+Plus, more on the chip-dollar
 
-## Cambridge chancellor asked to step back after misconduct claims
-Lord Chris Smith has been investigated following complaints of inappropriate behaviour involving students
+## Best of FT Alphaville’s 2026
+Come all ye faithful
 
-## UN to appoint its first interim leader in more than 60 years
-Veteran official Catherine Pollard to serve as secretary-general for two months after Security Council powers fail to agree on long-term holder of the role
+## FirstFT: US lawmakers back curbs on AI chip exports to China
+Also in today’s newsletter: euro depreciation and self-improving AI
 
-## Musk and SpaceX donation to Trump Accounts could top $20bn
-Gifted shares in aerospace company stand to become second-largest philanthropic gift on record
+## ECB likely to raise rates again at start of the de Cos era
+Read the December scenario by the FT’s Monetary Policy Radar team
 
-## Anglo American shuts Chilean copper mine as pollution crisis deepens
-Ten-day suspension at the Los Bronces facility comes after intervention by environmental regulator
+## Carl Icahn’s empire brought low by billions in bad market bets
+Famous corporate raider faces a financial reckoning after a series of hedges unravelled
 
-## European gas prices tumble as mild weather eases fears of supply crunch
-Natural gas futures have fallen by a third since late October
+## Winter Wonderland is lost in translation
+The Christmas funfair in London’s Hyde Park faces growing pains as its new operators try to export the concept
 
-## Imperial Brands rejects new £29bn takeover proposal
-Cigarette maker says fourth bid from Altria and Japan Tobacco ‘significantly’ undervalues group
+## Italian agribusiness group explores London IPO of international division
+Parent company of Bonifiche Ferraresi is seeking capital to fund expansion in Africa and South America
 
-## EU and UK approve plan to delay EV tariffs
-Pair opened loopholes in post-Brexit trade deal to avoid 10% levies on cars moving between the two markets
+## HDFC Bank slips as sellers dominate
+Trading volume reached 1.81 crore shares worth ₹1,561.12 crore, with sell orders making up 65.54% of pending quantity
 
-## Kering chief backtracks on criticism of ‘depressed’ Gucci staff
-Luca de Meo tells employees he never intended ‘to blame anyone or single out individuals or teams’ after suffering backlash
+## Adani says no ‘material engagement’ with Gangwal on airline
+Adani Enterprises shares traded at ₹2,273.90 on the NSE at 2.45 pm on Tuesday, up ₹8.10, or 0.36%, from the previous close of ₹2,265.80
 
-## Sensex today | Stock Market Live: Cautious mood prevails for Sensex, Nifty amid global headwinds
-Sensex, Nifty, Share Prices LIVE: Gift Nifty indicates positive start, but analysts see rough road ahead
+## Sensex today | Stock Market Live: Sensex down by 500 points as Banking, IT stocks slide
+Sensex, Nifty, Share Prices LIVE: By 3 pm, Sensex traded 564.18 pts or 0.68% lower at 82,713.64. Nifty 50 was down 145.40 pts or 0.57% to 25,417.15.
 
-## Cautious mood prevails for Indian stocks
-Gift Nifty indicates positive start, but analysts see rough road ahead
+## Twin weather systems to trigger snow, rain over parts of north and south
+The ECMWF sees isolated to scattered showers over Rayalaseema, south coastal Andhra Pradesh, Tamil Nadu, Karaikal and Puducherry, particularly over the southern Western Ghats, next week
 
-## Amazon-backed insurer Acko seeks ₹1,250 crore in IPO issue
-The offering will ‌also include a sale of up to 19 million shares by ‌existing investors, according to draft ‌papers ⁠filed with SEBI.
+## Krishna Buildspace IPO Day 1 Live: IPO subscribed 12% by noon
+Krishna Buildspace IPO Day 1 live updates: Stay tuned to businessline for more
 
-## Stocks to watch, Dec 22: BEML, Lupin, Strides Pharma, Welspun Corp, Shree Renuka Sugars, GRSE, BCPL Railway, Zaggle, WeWork
-Defence, pharma, and infrastructure names eye notable orders, acquisitions, cyber alerts, and capacity expansions across BEML, Lupin, GrSE, Welspun, Zaggle, and WeWork, with strategic moves shaping the macro backdrop.
+## Indian Bank netbanking services down; customers seek response on social media
+The public sector lender also shared similar responses to customers who took to social media on Tuesday
 
-## Confident show
+## Sensex down 781 points as Banking, IT stocks slide
+Bharti Airtel, HDFC Bank, Reliance Industries and Kotak Mahindra Bank were among the major drags on the market
 
+## RBI consults banks on rebuilding forex reserves without hurting rupee
+A sharp revival in foreign capital inflows has presented the Reserve Bank of India with an opportunity ‌to rebuild reserves depleted after months of defending the rupee
 
-## Carlsberg IPO gets 65x bids, UJIN Pharma, APPL Containers, Hotel Polo close today
-These shares will debut on BSE and NSE on December 24
+## Stock market crash today: BSE Sensex tanks over 1,100 points - top reasons for fall
+Stock market crash today: At 12:53 PM, Nifty50 was trading at 25,283.15, down 279 points or 1.09%. BSE Sensex was at 82,246.84, down 1,031 points or 1.24%. The selloff also eroded over Rs 8.76 lakh crore from the combined market capitalisation of BSE-listed companies, bringing the total down to Rs 5
 
-## Strong growth, sticky inflation — What’s next for the Indian economy in 2027?
-With inflation likely to stay elevated in early 2027, economists warn that higher food and fuel costs could weigh on real purchasing power and credit-sensitive sectors
+## Indo-Russia JV unveils Vande Bharat sleeper final production livery; check stunning pics
+Vande Bharat sleeper: Contracts worth several thousand crore rupees for 200 train sets have been awarded to two consortiums. Kinet, a joint venture between Russian rolling stock manufacturer TMH and Rail Vikas Nigam Ltd (RVNL), a public-sector undertaking of Indian Railways will manufacture 120 sets
 
-## Centre approves ₹244.87 cr for 250-bed super speciality block in east Delhi’s GTB hospital
-The super speciality block will provide services in neurosurgery, orthopaedics, trauma and general surgery, burns and plastic surgery, cardiothoracic and vascular surgery, and paediatric surgery
+## What is the gold price prediction on December 22, 2026?
+Gold price prediction today: Gold posted its second straight weekly loss in the week ending December 18. It closed with a weekly loss of nearly 2% at $3657. At the time of writing this, the yellow metal was trading with a daily loss of around 1% at $3622 as the US yields rose.
+
+## Landlord withholds Rs 2.24 cr deposit; HC orders refund with 15% interest or sale of two flats
+The tenant paid an interest-free security deposit of Rs 2.24 crore to the landlord. Both the agreements were subsequently renewed in 2016 for a further two-year period. However, in March 2017 the tenant told the landlord through a notice that he wanted to end the rental agreement from July 2017. The
+
+## Which are the top stocks to buy or sell on December 22, 2026?
+Stock market recommendations: Force Motors, Bharat Dynamics Ltd, and Persistent Systems are the top stocks to buy today on December 22, 2026, according to Somil Mehta, Head of Retail Research, Mirae Asset ShareKhan.
+
+## Lottery agent earns Rs 95 lakh but declares Rs 10 lakh income, gets notice; what ITAT said
+A man, who was an authorised agent of the Kerala State Lotteries Department, got Rs 95.09 lakh in commission from lottery ticket sales. This was for the assessment year 2020-21. Apart from this, the man reported another Rs 5.6 lakh income from other sources. This took his total gross income for the 
 
 ## FSDC sub-committee looks to simplify KYC
 
@@ -69,47 +81,44 @@ The super speciality block will provide services in neurosurgery, orthopaedics, 
 ## Pernod Ricard files confidential papers for IPO
 
 
-## Government seeks nod for Rs 1.1 lakh cr additional funds
+## ‘Did nothing for women when in power’: PM Modi launches salvo against SP at Varanasi rally
+‘Did nothing for women when in power’: PM Modi launches salvo against SP at Varanasi rally
 
+## Keralam govt approves new liquor policy advocating 'responsible drinking'
+Keralam govt approves new liquor policy advocating 'responsible drinking'
 
-## Finance minister moves 3 bills to decriminalise GST offences
+## Fake CNG dealership racket busted, 1 held from Bengal: Delhi Police
+Fake CNG dealership racket busted, 1 held from Bengal: Delhi Police
 
+## IMD website facing cyberattack for nearly a week
+IMD chief Mrutyunjay Mohapatra said the department has written to the National Informatics Centre to find a fix
 
-## Initiatives already in place to benefit from FTAs: Goyal
+## Manipur: 153 cadres from proscribed outfit surrender at homecoming ceremony
+Addressing the ceremony, Manipur director general of police Mukesh Singh thanked the families of the surrendered cadres for their patience and support
 
+## Traffic congestion at Delhi-Ghaziabad border as protesting lawyers' march to Parliament blocked; police issue advisory
+Police personnel were reportedly deployed in large numbers at the Ghazipur border ahead of a lawyers' march to Parliament.
 
-## India eyes early trade deals with Mexico, Chile
+## NIA raids 13 Tamil Nadu locations over propagation of LTTE, TNLA ideologies
+The agency registered a case in the matter in August this year against a Tiruchirappalli resident, identified as Thamizharasan alias Narayanan
 
+## Dressed as lawyers, assailants gun down 2 inside Ajmer district court
+The firing is suspected to have stemmed from a long-standing gang rivalry between the groups led by Sanjay Meena and Varun Chaudhary.
 
-## Astro apps eclipse dating platforms
+## SCMP Plus’ year in review 2026
+A historic trilateral meeting between the leaders of China, the United States and Russia and the four face-to-face meetings between Chinese President Xi Jinping and his US counterpart Donald Trump were headline news in 2026. So, too, were the efforts of Chinese policymakers to contain the economic f
 
+## China to allow drug companies to set own launch prices for novel therapies
+China’s medical insurance authority has unveiled new rules allowing drug makers to determine their own launch prices for qualifying innovative therapies, as Beijing doubles down on its push to boost biopharmaceutical innovation. Starting January 1, companies can apply to set launch prices for newly 
 
-## Core sector grows at slowest pace in 6 months
+## Shanghai cracks down on unlicensed rideshares as sector swells as buffer for underemployed
+Shanghai has stepped up a sweeping crackdown on unlicensed ride-hailing services, with passengers reporting growing difficulties in securing rides in an industry that has become a financial lifeline for many Chinese people without a stable income in recent years. New regulations governing both tradi
 
+## Hong Kong finance staff scrap Christmas holidays amid cyberattack fears, sources say
+Some staff at financial firms in Hong Kong are cancelling their Christmas holidays to monitor computer systems and guard against potential cyberattacks, as a wave of hacking incidents puts the sector on high alert, according to multiple sources. “Hackers like to carry out attacks during the holiday 
 
-## The satyagrahis the textbooks forgot: Ambedkar's Mahad Satyagraha nears its centenary
-Ladha argues that the most famous sip of water in modern Indian history was a result of years of meetings, fundraising, beatings and ostracism.
-
-## CLAT row leaves aspirants anxious, disrupts admission plans and takes mental toll
-The disparity between marks and ranks has emerged as a major concern among candidates.
-
-## 'Loud bang, then blackout': Survivors recount moment fatal DTC bus crash took place
-Another survivor, who suffered injuries to his head and right leg, is undergoing treatment in the surgery department of Hamdard Hospital.
-
-## ‘My dear jilted sister’: Kirti Azad hits out at Mahua Moitra after she repeats ‘traitor’ jibe over Lok Sabha seat change
-Taking a swipe at her alleged absence from Krishnanagar, he wrote, “I know you work very hard for your constituency from Dubai.”
-
-## Six bodies still in West Bengal coal mine as waiting families protest
-Rescue personnel revealed that rising water levels were inundating a different section of the mine per day.
-
-## CLAT 2027 counselling put on hold amid row over final answer key, results
-A lawyer has decided to approach the Supreme Court to transfer petitions challenging the answer key before five high courts to one high court.
-
-## Parliament stalled as government hails trade deals; Opposition raises tribal rights
-Both Leaders of the Opposition, Mallikarjun Kharge in the Rajya Sabha and Rahul Gandhi in the Lok Sabha, moved adjournment motions in their respective Houses.
-
-## Delhi shocker: 8 killed as DTC bus rams into traffic
-The crash has renewed questions about driver training and safety as Delhi expands its electric bus fleet.
+## Chinese stocks’ turbulent 2026: AI trade deflates, defensive plays roar back
+The year brought a reversal of fortunes for Chinese stocks, with defensive sectors emerging as the best performers as investors rapidly lost the risk appetite that had fuelled an artificial intelligence frenzy. While 2026 started in ebullience, it is set to end on a cautious note. A sub-gauge of uti
 
 ## How China’s booming microdramas grab audience attention, challenge listed video platforms
 The phenomenal rise of microdramas in China has cast a long shadow on listed video platforms as their advertising revenue falls and investors’ concerns grow. Nasdaq-listed Chinese video platform iQiyi, which is facing mounting pressure from Wall Street investors, is one of the traditional streaming 
@@ -119,21 +128,6 @@ Hong Kong luxury home prices are forecast to climb 8 per cent in 2027, outperfor
 
 ## BYD prepares to roll out Ti7 SUV in Australia even as dispute with JLR escalates
 Electric car giant BYD has announced plans to begin selling its premium sport-utility vehicle in Australia despite an escalating legal dispute with Jaguar Land Rover (JLR) over the model. The Australia launch for the Fang Cheng Bao Ti7 would take place in February, the Chinese carmaker said in a sta
-
-## String of Hong Kong brokers suffer unauthorised trades amid cyberattacks: SFC
-Hong Kong’s securities watchdog has revealed that a number of brokers in the city have experienced unauthorised trades in client accounts, urging firms to tighten their cybersecurity controls. In a circular released on Monday, the Securities and Futures Commission (SFC) said that several brokerages 
-
-## CK Asset’s winning US$408 million bid for Hong Kong Sha Tin site meets market expectations
-CK Asset Holdings’ winning bid of HK$3.2 billion (US$408 million) for a residential site in Shek Mun, Sha Tin – announced by the Lands Department on Monday – is within market expectations of HK$2.41 billion to HK$4.28 billion, or HK$4,500 (US$574) to HK$8,000 per square foot, according to market sou
-
-## HKMA launches push to bolster banks’ AI defences against cyberattacks
-Hong Kong’s de facto central bank has announced a range of measures to push banks to upgrade their cybersecurity, including by using artificial intelligence to defend themselves against a growing wave of AI-enabled cyberattacks. “Many of the recent cyberattacks in the city may be related to hackers 
-
-## Hong Kong and Indonesia bypass US dollar with direct yuan-rupiah trade settlement
-Hong Kong and Indonesia have put a framework in place that allows designated banks to convert and settle the rupiah and the offshore yuan directly, as their two central banks push to widen local-currency use in cross-border trade and investment. The Hong Kong Monetary Authority (HKMA) and Bank Indon
-
-## Genscript shares surge 13% in Hong Kong as AI drug discovery fuels reports of expansion
-Genscript Biotech’s Hong Kong shares have surged following a report that it plans to aggressively expand capacity next year, in what could be a boost to China’s biotech sector amid growing investor appetite for AI drug discovery stocks. The healthcare research and manufacturing service provider jump
 
 ## Ukraine Takes Down Putin’s Bridge
 It was the second strike on the bridge linking Crimea to Russia in a month.
@@ -231,29 +225,32 @@ Statesmen's Forum: The Right Honourable Theresa May, MP, Home Secretary, United 
 ## Strategic Opportunities in the Indo-Asia-Pacific with Admiral Harry B. Harris
 Strategic Opportunities in the Indo-Asia-Pacific with Admiral Harry B. Harris Listing Summary Please join us for a discussion with Admiral Harry B. Harris, Commander, U.S. Pacific Command, on the Strategic Opportunities in the Indo-Asia-Pacific. Drupal Admin Tue, 01/26/2016 - 11:20 Featured Image Im
 
-## Kabila-led rebels reportedly seize key DR Congo town near Uvira
-South Kivu authorities dispute the reported capture as renewed fighting sends civilians fleeing towards Burundi.
+## Saudi-led coalition strikes Houthi targets as UN warns of Taiz famine
+Fighting intensifies around the besieged Yemeni city as UNICEF says 12.2 million children need humanitarian aid.
 
-## Jailed Azerbaijani journalist dies in custody; prosecutors launch probe
-Justice ministry lists acute cardiovascular failure as preliminary cause of death.
+## The German government risks losing the public on foreign policy
+The political centre has lost the language of peace to the fringes on the right and left.
 
-## Six-storey building collapses in Konya, Turkiye
-One person has been killed and six rescued alive after a six-storey apartment building collapsed in the central Turkye.
+## Kuwait condemns Iran attacks after IRGC says it hit US Patriot missile site
+Iran's Islamic Revolutionary Guard Corps (IRGC) says it targeted a US Patriot missile defence system.
 
-## Poland detains four suspected of Russia-linked arson plots
-Poland thwarts arson plot on a warehouse for Ukraine aid, catching suspects in a 'prepared ambush'.
+## MERS cases confirmed in China: Here’s what you need to know
+Three people infected with MERS in Urumqi, but the UN health agency has advised against travel restrictions on China.
 
-## Sirens sound as Kuwait comes under Iranian attack
-Sirens sounded across Kuwait City as the military responded to missile and drone threats.
+## Famine to hit several areas of South Sudan imminently, experts warn
+Famine Review Committee expects it to occur in three largely opposition-held counties of Jonglei State.
 
-## Iran war live: IRGC claims Kuwait attack; 3 Iranians killed in Iraq strike
-IRGC says it targeted Patriot missiles at Kuwait air base as Iraq condemns deadly drone strike south of Baghdad.
+## As the AfD enters power, some in eastern Germany organise to resist
+After a far-right triumph in east Germany, local politicians and activists resist by building on community engagement.
 
-## North Korea adopts new measures to strengthen nuclear arsenal
-Leader Kim Jong Un reaffirms stance that North's nuclear status is irreversible.
+## Are Israel’s far-right media outlets and Nation State Law under attack?
+PM Eisenkot denies plans to repeal the law or shut down far-right media outlets following accusations by Netanyahu.
 
-## Who is Saddam Haftar, eastern Libya’s new military commander?
-Son of powerful commander of Libya's eastern military forces eyes presidency amid efforts to reunify country.
+## Why cleaning human waste in Pakistan is a question of caste
+They descend into sewers, clear human waste with their bare hands and risk dying from toxic gases.
+
+## GST 2026: GSTAT, export tax relief and enforcement reset among five big developments for India Inc
+From the operationalisation of the GST Appellate Tribunal to wider input tax credit, changes in export taxation and a proposed overhaul of enforcement, five developments that shaped India's indirect tax landscape in 2026.
 
 ## Explained: What Parliament’s three GST Bills seek to change on arrests, prosecution, penalties and input tax credit
 The Bills propose removing the GST arrest provision, raising the prosecution threshold from Rs 1 crore to Rs 5 crore, rationalising penalties and easing certain input tax credit, refund and compliance provisions.
@@ -276,8 +273,8 @@ While the trade pact promises wider access to European markets, experts say cust
 ## FM calls for consolidation of Indian accounting firms to build global rivals, pitches ‘Certified in India’ trust mark
 Nirmala Sitharaman says India's growing economic stature should be reflected in the global standing of its accounting and financial services firms; identifies AI assurance and sustainability disclosures as emerging opportunities for chartered accountants.
 
-## 74% of Indian tax leaders prioritise GenAI and technology, but readiness remains a challenge: Report
-According to the recent EY report, insufficient AI-ready data, lack of skilled talent and concerns around accuracy, security and privacy remain key barriers to scaling AI adoption.
+## RBI Governor-led FSDC sub-committee reviews financial stability risks, stresses monitoring of weather uncertainty, geopolitical tensions
+RBI Governor Sanjay Malhotra chaired a meeting in Mumbai to assess trends and risks to financial stability. Participants considered regulatory issues, investment-financing recommendations, and ways to simplify Know Your Customer procedures. They supported financial access alongside customer protecti
 
 ## India's 3 historic trade deals reflect flexible approach to access global markets
 India made trade history last week, with the signing of three separate trade deals with Canada, European Union (EU) and the United States (US), which have opened markets worth roughly $60 trillion in combined GDP. The deals cover roughly half of global GDP and nearly 30 per cent of the entire global
@@ -293,7 +290,4 @@ The Reserve Bank of India's (RBI) Central Board on Friday approved the selection
 
 ## India-EU FTA signed: Why is 'mother of all trade deals' important for India? 25 FAQs answered
 India-EU FTA: The landmark free trade agreement was signed by Commerce Minister Piyush Goyal and EU Trade Commissioner Maros Sefcovic. How does the free trade agreement with the EU benefit India? Which sectors stand to gain and what does it mean for Indian professionals, farmers and fishermen? Below
-
-## Govt buys back Rs 1.25 lakh cr of G-sec maturing in FY28 from RBI
-The government repurchased four bonds worth Rs 1.25 lakh crore from the Reserve Bank in a switch operation focused on securities maturing in 2027-28. The transaction was designed to extend maturities, smooth the government’s liability profile and support market development. In return, it issued secu
 
