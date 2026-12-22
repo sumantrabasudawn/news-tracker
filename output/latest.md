@@ -1,31 +1,37 @@
 # AION Intelligence
 
+## Meloni seeks to woo voters with pre-election tax cuts
+Lower house of Italy’s parliament approves 2027 budget that offers some help to struggling households
+
+## Eisenkot seeks reset with Trump at Mar-a-Lago meeting
+Israel’s new prime minister hopes meeting American president will repair frayed ties with Washington
+
+## Northern Ireland nears budget deal after stand-off with London
+UK government says all four Stormont executive parties back offer of £1.5bn over three years
+
 ## Chip stocks fall on US export curbs
 Legislation passed on Monday threatens to reignite trade tensions between Washington and Beijing
 
-## Fed to deliver more tightening in first half of 2027
-Read the Monetary Policy Radar team’s December scenario for the Federal Reserve
+## FirstFT: Anthropic’s guardrails insufficient to stop ‘rogue’ AI agents, study finds
+Also in today’s newsletter: Hong Kong’s Jimmy Lai hospitalised and chip stocks fall on US export curbs
 
-## Euro set for biggest yearly drop in more than a decade
-France’s bond market sell-off and high energy prices help reverse most of last year’s gains for the single currency
+## Hong Kong’s Jimmy Lai hospitalised
+Pro-democracy campaigner and staunch critic of China is serving a 20-year jail sentence
+
+## Diego Maradona medical team sentenced to prison for role in footballer’s death
+Court convicts six people over crimes related to Argentine legend’s demise
+
+## Anthropic’s internal controls insufficient to detect ‘rogue’ AI agents, study finds
+Researchers at METR say tech company’s most advanced models are capable of sabotaging internal oversight
 
 ## Chile files criminal complaint against Anglo staff over water pollution crisis
 Spills from Los Bronces mine have stirred public anger in the capital city of the world’s largest copper producer
 
-## Leonard Blavatnik buys Comcast chief’s stake in CNBC owner Versant
-Billionaire to acquire shares with a third of the voting power in $5bn cable business spun out of Comcast
-
-## The crumbling of Iran’s axis of resistance
-Tehran’s regional project is beginning to exhaust itself — but its dying gasps will be violent
-
-## University Challenge and the merits of a mental MOT
-My revision for the TV quiz was a refreshingly analogue experiment in finding out how much it is possible to remember without a digital aid
-
-## Zelenskyy names Ukraine’s new ambassadors to US and UK
-Oleksii Havrysh and Andrii Yanevskyi set to take over in Washington and London respectively in diplomatic shake-up
-
 ## Grid operator likely to need more cash amid electricity strains
 Neso issues financial warning as cost of country’s strained managing power system soars
+
+## Leonard Blavatnik buys Comcast chief’s stake in CNBC owner Versant
+Billionaire to acquire shares with a third of the voting power in $5bn cable business spun out of Comcast
 
 ## Spanish court upholds Andrea Orcel’s Santander payout claim
 Lender ordered to pay Italian banker €41mn in ruling that concludes seven-year legal battle
@@ -35,9 +41,6 @@ Real investor oversight rather than mere stern words is needed to shake Corporat
 
 ## The genius of being human
 AI can outcompute us, but it cannot match our moral wisdom
-
-## Gucci staff vent anger over Demna’s Los Angeles move
-Employees hit out at creative director’s expensive relocation as struggling Italian fashion house slashes costs at home
 
 ## Sagar Defence IPO: Autonomous growth, at premium valuations
 Serves the shifting defence paradigm towards unmanned maritime systems
@@ -87,6 +90,18 @@ Vande Bharat sleeper: Contracts worth several thousand crore rupees for 200 trai
 ## What is the gold price prediction on December 22, 2026?
 Gold price prediction today: Gold posted its second straight weekly loss in the week ending December 18. It closed with a weekly loss of nearly 2% at $3657. At the time of writing this, the yellow metal was trading with a daily loss of around 1% at $3622 as the US yields rose.
 
+## Gas leak at private steel plant in West Bengal's Durgapur kills 4 workers
+According to a police official, six workers were on duty at the plant in the Raturia–Angadpur industrial estate when the incident happened.
+
+## Par panel recommends govt to consider 'corporatising' BRO on lines of other DPSUs
+Par panel recommends govt to consider 'corporatising' BRO on lines of other DPSUs
+
+## Akhilesh meets Priyanka Gandhi as SP-Congress seat-sharing talks gain momentum, says ‘everything is closed in file’
+After the meeting, Congress leader Priyanka Gandhi described the discussions as positive.
+
+## Viral videos of quarrel outside Mukherjee Nagar cafe prompt Delhi Police action; owner apprehended
+Police apprehended the 38-year-old cafe owner during an enquiry and took preventive steps against him; further legal moves are underway.
+
 ## No decision on construction of Siang dam without consultations with affected communities in Arunachal, says Centre
 The assertion came after an inter-ministerial central team concluded its visit to Arunachal from Dec 17-21, following an assurance given by Amit Shah.
 
@@ -98,18 +113,6 @@ The committee's reconstitution is part of the government's effort to engage with
 
 ## DTC bus driver was earlier booked in accident case that injured traffic cop, says Delhi Police
 On further investigation, it was found that a previous road accident case had been registered against Sanjay Kumar at Delhi's Kotwali police station.
-
-## Kunal Kamra says Mumbai shows cancelled: ‘The goons have won again’
-Kunal Kamra had planned to return to Mumbai despite an earlier warning from the Shiv Sena that he would not be allowed to perform in the city.
-
-## Govt revises protected areas in J&K, Ladakh, Uttarakhand, lists trekking routes for foreigners
-The Immigration and Foreigners (second amendment) order, 2026, issued on Monday, replaces the existing entries in the Third Schedule of the Immigration and Foreigners order, 2025
-
-## Semi-naked body of missing contractor found in Delhi’s Mehrauli forest; murder suspected
-The body of a 35-year-old contractor missing since December 20 was found in a south Delhi forest on Tuesday; neck marks suggest strangulation, police said.
-
-## Airline employee kills wife with hammer at Delhi home, calls police to confess
-The woman, identified as Pooja Agarwal, was allegedly bludgeoned to death by her husband, Nitin, who reportedly works for an airline.
 
 ## Hong Kong’s infrastructure bond issuance rises 18% amid Northern Metropolis boom
 Hong Kong’s issuance of infrastructure bonds rose 18 per cent year on year to HK$124.1 billion (US$15.8 billion) in the financial year ended March, as the government stepped up borrowing to finance major construction projects, including the Northern Metropolis. That brought cumulative issuance since
@@ -135,6 +138,15 @@ The year brought a reversal of fortunes for Chinese stocks, with defensive secto
 ## How China’s booming microdramas grab audience attention, challenge listed video platforms
 The phenomenal rise of microdramas in China has cast a long shadow on listed video platforms as their advertising revenue falls and investors’ concerns grow. Nasdaq-listed Chinese video platform iQiyi, which is facing mounting pressure from Wall Street investors, is one of the traditional streaming 
 
+## China’s Year on Edge
+Facing struggles on the home front, Beijing has done well for itself on the world stage.
+
+## Eisenkot Heads to Mar-a-Lago
+The Israeli prime minister is meeting with Trump to discuss Iran, Gaza, and the future of the U.S.-Israel relationship.
+
+## 2026 Was an Annus Horribilis. Will 2027 Turn Out Better?
+Assessing the opportunities that a new year might offer.
+
 ## The Baltic Sea Sabotage That Wasn’t
 The story of a mysterious tip and a closely watched shadow vessel.
 
@@ -150,14 +162,17 @@ The White House has lost much of the leverage it loves to exploit.
 ## Europe Has Plans for a Security Deal With Russia
 But not at any cost.
 
-## Ukraine Takes Down Putin’s Bridge
-It was the second strike on the bridge linking Crimea to Russia in a month.
+## What Japan’s Updated National Security Strategy Means for Southeast Asia
+Japan's new strategy changes the language Tokyo uses for its partners, with the 2026 NSS explicitly referring to the "Global South.”
 
-## How Putin’s Imaginary Victories Are Blocking Peace in Ukraine
-Fake war maps and bluffing aim to shape Western perceptions and avoid negotiations.
+## Australia, Timor-Leste Set Out Plan for Deeper Relations
+The agenda-setting agreement sets out practical pathways forward from the New Partnership for a New Era signed back in January.
 
-## Ukraine’s Front Line Now Runs Through Slovakia
-Ahead of Robert Fico's re-election bid, the threat from Russia has emerged as a top issue.
+## Is Pakistan Rethinking its Financial Dependence on China?
+It recently declined a $300 million Chinese commercial loan. What does this mean for a crisis-ridden country that relies on Chinese support to stay afloat?
+
+## Assessing US-Maldives Ties in 2026
+Repeated U.S. offers of assistance in developing the port at Thilafushi reflect a concerted effort to forestall greater Chinese involvement.
 
 ## Separating Real Security Risks from Hype in China’s Overseas Ports
 The reasons various parties fret about Chinese port involvement are numerous and many worries are sound, but some anxieties lack a strong factual or logical basis.
@@ -171,17 +186,8 @@ Han Jun-ho could make or break the Lee Jae-myung administration’s future momen
 ## How Post-Soviet Security Cooperation Enables Transnational Repression
 Regional law enforcement mechanisms designed to combat crime can also be used to pursue political opponents, journalists, and human rights defenders across national borders.
 
-## The True Costs of Japan’s $65 Billion Energy Push in Bangladesh
-Fishing communities in the Bay of Bengal are suffering under Japan-backed fossil fuel projects.
-
-## Trump Ties US Troops in Korea to Trade Gap as Lee Visits Mar-a-Lago
-Trump inflated the U.S. troop presence again and invoked a cost-sharing deal that never existed as he treated an ally like an unpaid invoice.
-
-## Tragedy in Chinakuri Coal Mine Exposes Injustices Already Shaping India’s Energy Transition
-Abroad, India is pushing for a slow transition away from fossil fuels. At home, it is rapidly privatizing coal mining operations, deepening the vulnerabilities of workers.
-
-## Cricket: The New Theater of the India-Pakistan Proxy War
-Is the defection of foreign cricketers from the Indian Premier League to the Pakistan Super League an unprovoked Pakistani “aggression” to dent India’s supremacy in T20 cricket?
+## Key Challenges for U.S. Defense and Security Policy in 2027
+As 2027 approaches, we asked four experts to identify a major risk to U.S. national security or foreign policy in the year ahead. Strikingly, none chose an external threat. All four pointed instead to problems at home — in U.S. strategy, investment, or politics — that shape how the United States app
 
 ## At Year’s End, How Much Ukrainian Endurance Is Left?
 Welcome to The Ukraine Compass, a weekly digest of Ukrainian commentary and analysis from across the political spectrum, only for War on the Rocks members. Each week, we bring you a curated selection of articles from Ukrainian media offering insight into how Ukrainians themselves debate the issues s
@@ -203,9 +209,6 @@ What lessons has North Korea learned from the Russo-Ukrainian War, and how will 
 
 ## Outcomes from the G20 Summit
 The Group of 20 (G20) met in Miami for its annual summit on Dec. 14 and 15. With most of the countries sending their heads of state, the event offered President Donald Trump an opportunity to show off two of his properties and promote U.S. priorities: “limiting regulatory burdens,” securing “energy 
-
-## Military Readiness in an Age of Contractor-Managed Infrastructure
-In the span of six days in November, technology failures disrupted systems at Microsoft, JPMorgan Chase, Apple, and even the National Security Agency’s classified internal communication network. The disruptions raised fears of a coordinated cyberattack, but officials have found no evidence linking t
 
 ## The Bio-Pharma Industry and Society
 The Bio-Pharma Industry and Society Listing Summary Please join the CSIS Global Health Policy Center on March 17, from 10:00am – 11:30am, for an exploration of how private bio-pharmaceutical firms can better support the critically important societal goals of improved affordability, access, quality, 
@@ -231,29 +234,29 @@ Statesmen's Forum: The Right Honourable Theresa May, MP, Home Secretary, United 
 ## Strategic Opportunities in the Indo-Asia-Pacific with Admiral Harry B. Harris
 Strategic Opportunities in the Indo-Asia-Pacific with Admiral Harry B. Harris Listing Summary Please join us for a discussion with Admiral Harry B. Harris, Commander, U.S. Pacific Command, on the Strategic Opportunities in the Indo-Asia-Pacific. Drupal Admin Tue, 01/26/2016 - 11:20 Featured Image Im
 
-## Maradona doctors given prison terms of up to 10 years over his death
-Six members of the Argentinean football legend's medical team were convicted on charges related to his death in 2020.
+## Maradona’s medical team sentenced over football legend’s death
+A court in Argentina has sentenced three members of Diego Maradona’s medical team to prison over his death in 2020.
 
-## Mystery drone attack kills one Iraqi and three Iranians: What do we know?
-Iraq has been caught between the competing ambitions of Tehran and Washington as it aims to strengthen its sovereignty.
+## Father tries to build a life in Spain after Israel killed his wife and son
+Mohamed al-Kurdi is a father who lost his wife and son to Israel’s genocidal war. He is now in Spain with his daughter.
 
-## Diego Maradona: The people’s anti-colonial footballer
-Al Jazeera’s Ahmed Ghoneim explores how Maradona’s anti-colonial politics helped shape his larger-than-life legend.
+## Are Hezbollah protests an existential fight?
+“Hezbollah has made it existential”. Tensions between Hezbollah and the Lebanese state are escalating again.
 
-## India’s coal mine disaster: Families clash with government over delays
-Explosion renews calls to end private-sector involvement as government confirms 58 missing, 36 bodies recovered.
+## Blackouts and high prices dim Christmas in Cuba
+Residents in Cuba say soaring prices and blackouts are making it harder to celebrate Christmas.
 
-## Fifth baby dies from cold as Israel restricts aid to Gaza
-Five babies have died from hypothermia in Gaza in just six weeks, as Israel continues restrictions on aid.
+## Ethiopia seeks $22.5bn compensation from Egypt over Nile projects
+Ethiopia is demanding more than $22.5bn from Egypt, accusing Cairo of obstructing over 23 water projects.
 
-## Senegal secures $2 billion IMF bailout amid unpaid Olympic wages
-Senegal has secured a $2 billion IMF bailout as it grapples with a debt crisis sparked by billions
+## UN raises Palestinian aid appeal as Israeli barriers hike costs
+UN boosts 2027 request to $4.6bn for the occupied West Bank and Gaza as Israeli restrictions drive up aid costs.
 
-## US approves $12bn ballistic warning system sale to Saudi Arabia
-Riyadh has contended with onslaught of attacks from Yemen-based Houthis, raising questions about air defence.
+## Hegseth summoned to answer for Iran war when Democrats take Senate control
+Incoming armed services committee chair calls on Pentagon chief to testify on shifting war rationales, civilian harm.
 
-## Grieving families receive bodies of miners killed in India blast
-Families have been receiving the bodies of coal miners killed in an explosion at India’s Chinakuri mine on December 13.
+## Trump picks energy official Jarrod Agen as new White House comms director
+White House communications director focuses on long-term strategy, with Agen set to replace Steven Cheung.
 
 ## GST 2026: GSTAT, export tax relief and enforcement reset among five big developments for India Inc
 From the operationalisation of the GST Appellate Tribunal to wider input tax credit, changes in export taxation and a proposed overhaul of enforcement, five developments that shaped India's indirect tax landscape in 2026.
