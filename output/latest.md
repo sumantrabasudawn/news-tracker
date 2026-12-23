@@ -1,64 +1,79 @@
 # AION Intelligence
 
-## Toyota makes more hybrids than petrol cars for first time
-Hybrids help profits hold up at world’s biggest automaker despite US tariffs and plunging sales in China
+## High PCE inflation reinforces hawkish Fed stance
+Headline inflation was stronger than expected in November
 
-## Looking back at our 2026 predictions
-And a few for 2027
+## Russian strikes pummel Ukraine ahead of Trump’s Christmas truce
+Local authorities said at least 16 people killed shortly before start of two-day ceasefire on Christmas Eve
+
+## In tomorrow’s markets, what will abide?
+The leaders of digital monopolies see their golden age slipping away
+
+## Bank of Japan to stick with quarterly rate rises for now
+Read the BoJ’s December forecast from the FT’s Monetary Policy Radar team
+
+## UK appoints diplomat Alex Ellis to lead EU reset
+Britain’s current ambassador to Spain to oversee a year of ‘brainstorming’ with Brussels
+
+## Brussels moves to ‘reset’ ties with Israel
+European Commission says it has agreed ‘roadmap’ to restore frayed ties after change of government in Israel
+
+## Hizbollah blocks roads in Beirut as protests intensify
+Militant group distances itself from torching of Christmas tree after Lebanon’s prime minister accuses Iran-backed movement of sowing ‘discord’
+
+## Academics seek Zohran Mamdani’s help to rescue historic New York university
+The progressive New School faces sharp cuts to its programmes as students reject liberal arts courses
+
+## The new AI hacking tools that are accelerating cyber attacks
+Artex, Hermes and others are powered mostly by Chinese open-weight models and are enabling even novice criminals to launch multiple raids
+
+## Altria and Japan Tobacco make final bid to buy Imperial Brands
+Takeover proposal of £40 a share for London-listed company comes after four previous proposals were rebuffed
+
+## The art of being the right kind of horrible boss
+Bluntness can be a virtue, but only when delivered with civility
+
+## Oil prices to fall in 2027 as Middle East exports return, Wall Street banks forecast
+Analysts expect greater supplies of crude but a continuing shortage of refining capacity
+
+## The ‘insane’ rules holding back Aston Villa’s rise
+Financial regulations are enshrining power of rivals that the club regularly outshines on the pitch, say executives
+
+## PwC boss sparked concern by downing whiskey on stage with Jensen Huang
+Paul Griggs’ behaviour in front of hundreds of colleagues came weeks before Nvidia scandal erupted
 
 ## FirstFT: Anthropic’s AI agent guardrails are insufficient, study warns
-Also in today’s newsletter: Trump-Eisenkot meeting and stock market winners
+Also in today’s newsletter: Trump-Eisenkot meeting, and the stock market winners of 2026
 
-## Bank of England to raise rates in February and then pause in a central scenario
-Read the BoE’s December forecast from the FT’s Monetary Policy Radar team
+## CBI books Laxmipathi Balaji Sugar for cheating Union Bank of ₹267.15 crore
+A complaint alleges the accused conspired to obtain credit facilities, including cash credit and a term loan, totaling ₹265.84 crore from Union Bank of India, Nariman Point (MMO) Branch, Mumbai
 
-## It’s December, and coats stay on the racks as warmer temperatures leave retailers cold
-Companies are adjusting materials, product mix and stock calendars to account for changes in the climate
+## Norton Motorcycles names former Ducati executive Jason Chinnock as the new CEO
+Chinnock’s appointment is part of a planned leadership transition as Richard Arnold concludes his tenure as Executive Director and Head of Downstream Business after his contract ends
 
-## Andreessen Horowitz has invested in ‘nudify’ apps and sex chatbots
-Influential venture capital firm’s portfolio includes companies that offer explicit images, including AI-generated bikini or lingerie snaps
+## RBI’s control function overhaul may be costly for small banks
+The RBI merged risk management, internal audit, and compliance into a single control function to strengthen the independence of its leaders from business activities
 
-## Tell AI to keep it brief when suing bosses, judge tells litigants
-Guidance reflects growing concerns over strains in employment tribunal system in England and Wales
+## NaBFID raises $1 billion loan led by Citi to fund India’s clean energy projects
+The financing, backed by a World Bank Group agency guarantee, will help mobilise international private capital for energy-transition investments
 
-## The growing prospect of a united Ireland
-Polls show there is increasing support for reunification, but unionists fear a future outside the UK
+## Dense fog disrupts flight operations at Delhi airport; over 150 flights delayed
+More than 20 flights cancelled as visibility drops to 50 metres at Palam
 
-## Imperial Brands is right to mount a spirited defence
-Altria and Japan Tobacco’s offer is still on the low side
+## Housing affordability has worsened in Delhi, Mumbai, Bengaluru : Knight Frank report
+Housing affordability index of Delhi-NCR, MMR, and Bengaluru worsened this year but remained stable in Chennai, Hyderabad, Pune, Kolkata, and Ahmedabad
 
-## Marston’s could give shareholders a bigger splash of cash
-While the pub operator has focused on paying back debt, investors deserve something for their patience
+## IPO not the only option to raise funds: Samsung’s JB Park
+OFFBEAT TRACK: Says the company will continue to invest in India; most of its sales now comes from AI products
 
-## Energy supply shock from Iran war will cast ‘dark and long shadow’, warns IEA
-Agency chief says a ‘new world’ now exists where countries prioritise secure supplies even if they have to pay a premium
+## India tech funding reaches $11.9 billion in 2026: Tracxn report
+Data centre, digital lending among top-funded segments
 
-## AI transcription tool fails to ease police workload, watchdog finds
-Officers in England and Wales spend more time verifying automated documents than they save by using technology
+## Gold vs silver: Which precious metal should you buy in 2027?
+Gold is traditionally seen as a safe haven during turbulent times, while silver has a dual identity: it is both an investment asset and an industrial metal. But this year saw safe haven bets also hitting a new low for gold. As we end 2026 and look to 2027, which metal should form part of your portfo
 
-## Sensex today | Stock Market Live: Markets make a slight recovery, Sensex up over 200 pts, Nifty trades above 25,500; Eternal, Asian Paints top gainers
-Sensex, Nifty, Share Prices LIVE: Benchmark indices traded lower on Wednesday afternoon as IT stocks fell, although they had recovered part of their early losses
-
-## Nokia’s ex-country head Tarun Chhabra appointed CMD of BSNL, first industry executive to head PSU
-Chhabra to take charge for three years, replacing Robert J Ravi who served since July 2024
-
-## IPO Listing LIVE Updates: Svatantra Microfin dips after debut, Sillverton Industries slightly above ₹72 IPO price
-Svatantra Microfin, Sillverton Microfin IPO listing & share price live updates: Stay tuned to businessline for more updates
-
-## Indian Bank restores netbanking services
-Indian Bank’s mobile banking app (INDSMART) was functional providing uninterrupted services to customers
-
-## Indian Bank restores internet banking
-Disruption from early hours of December 23 resolved; mobile app INDSMART with 2.80 crore users remained functional throughout
-
-## India court sets aside order for Franklin Templeton to refund ₹500 crore to investors
-Securities Appellate Tribunal (SAT), ‌in an oral order also ‌revised ⁠total penalties of ₹5 crore for various Franklin Templeton entities to ₹50 lakh
-
-## IT stocks weigh on Sensex, Nifty; Rupee nears 93
-Sensex was down 119.97 points, or 0.14%, at 82,711.59; Nifty was down 50.70 points, or 0.20%, at 25,414.50
-
-## SEBI eyes mid-2027 for completing corporate bond tokenisation pilot
-Secondary market trading infrastructure targeted by March; regulator in talks with RBI to enable retail participation through digital rupee wallets
+## IndusInd bank to diversify nature of loans sold through mfi arm
+IndusInd Bank plans to expand rural lending through BFIL, adding merchant loans, gold loans, small mortgages and farm finance. BFIL will originate loans, while the bank retains underwriting and risk management, building on its distribution role. Merchant loans total Rs 9,000 crore, with the bank tar
 
 ## Planning to buy a house in Delhi-NCR or Mumbai? Your home loan EMI could take up nearly 70% of your monthly income
 Home-loan EMIs take 70% of income in Mumbai and 69% in Delhi-NCR, above the 50% affordability threshold. Six cities stayed below the limit, while Bengaluru’s ratio climbed to 38% from 34% last year. Ahmedabad stood at 23%; Kolkata, Pune, Chennai and Hyderabad recorded 25%, 28%, 29% and 41%. Knight F
@@ -78,35 +93,44 @@ Stock market recommendations: Titan Company, Infosys, and Avanti Feeds are the t
 ## Gold loan auction notices rise as gold crashes 35%; govt urges lenders not to rush
 The gold price rally allowed borrowers to take larger loans against their jewellery, but the subsequent correction has weakened the security backing those borrowings. Gold prices have dropped 35% from their January peak and are heading towards their steepest annual decline since 2013. With the value
 
-## Government: Infosys, NHAI among cos with tax ‘irregularities’
+## ‘Unprecedented rush’: Kerala CM defends Sabarimala arrangements; pitches Tirupati-like entry
+The CM's remarks came amid Opposition criticism of the overcrowding at Sabarimala, with reports claiming g long delays in darshan and crowd management issues.
 
+## ‘People are shivering in Delhi’: SP MP Iqra Hasan responds to Nishikant Dubey’s ‘symbols of slavery’ remark
+She was reacting to BJP MP Nishikant Dubey, who asked the Lok Sabha to remove Mughal- and British-era 'symbols of slavery' dating from 1526 by January 26.
 
-## Shoffr halts cab services amid cash crunch
+## India condemns Pakistan's airstrikes on Afghanistan: ‘Persistent series of heinous acts of aggression’
+This is yet another attack in the persistent series of heinous acts of aggression by Pakistan, the ministry of external affairs (MEA) said.
 
+## Rajbir Ghuman, CM’s OSD who made it to AAP’s Punjab list, was under ED scanner weeks ago
+AAP released its final list of seven candidates on Wednesday, thus announcing candidates for all 117 assembly segments in the state.
 
-## Review rural jobs funds under VB-G RAM G every quarter: Parliamentary panel
-The committee said the exercise should take into account demanded employment, work provided, unmet demand, seasonal conditions and emerging indicators of distress
+## PM Modi meets Smit Machchhar, flydubai captain stabbed in cockpit attack: ‘He shows courage with remarkable ease’
+Machchar was the captain onboard a September 30 flydubai flight, wherein he was attacked by his co-pilot but managed to open the cockpit door and raise alarm.
 
-## How can bar licenses be denied to 5-star hotels, asks Keralam CM
-How can bar licenses be denied to 5-star hotels, asks Keralam CM
+## ‘There is no confusion’: Bihar Congress ends decade-old alliance with RJD
+The announcement comes after the state Congress held a series of meetings and unanimously passed a resolution to detach itself from RJD
 
-## 'Correcting few answers will not fix this': CJP calls for re-examination of CLAT UG 2027 amid answer key row
-The letters to CJP claimed that the CLAT UG was riddled with editorial errors and the use of artificial intelligence agents to draft them was obvious.
+## ‘Was promoting Made-in-India carpets’: PM Modi counters Congress over dig at his meet with Trump
+PM pays tribute to Chaudhary Charan Singh in Hapur, accuses Congress, SP of spreading fertiliser, diesel shortage rumours
 
-## PM Modi in Hapur LIVE: PM Modi to hold rally in UP's Hapur, Mohammed Shami arrives to attend event
-PM Modi in Hapur LIVE: PM Modi will commemorate the 125th birth anniversary of former prime minister and 'Bharat Ratna' recipient Chaudhary Charan Singh on the occasion of National Farmers' Day.
+## Gauhati HC asks Assam govt to follow due process before acquiring land for Defence Park
+The Gauhati High Court records the Assam government’s assurance that three petitioners whose land falls within the project area will receive due process and compensation.
 
-## Foreigners Tribunal ‘manufactured evidence’ to declare Assam woman foreigner: Gauhati HC
-The high court examined the tribunal’s records and found that it created evidence unavailable in the case record
+## HashKey and HKUST Unveil 2027 Digital Asset Outlook Using 480 AI Agents
+[The content of this article has been produced by our advertising partner.] HONG KONG, December 21, 2026 — HashKey Holdings Limited ("HashKey" or the "Company", Stock Code: 3887.HK) , an established comprehensive digital asset company in Asia with a global footprint, has partnered with a research te
 
-## No additional power needed in Nov-Dec, hence no GNA deal: Keralam CM
-No additional power needed in Nov-Dec, hence no GNA deal: Keralam CM
+## Citadel Securities CEO leads donors for US$25 million safety fund after Jacky Liang death
+Citadel Securities CEO Peng Zhao has united with prominent finance and tech titans of Chinese descent to back a US$25 million safety fund protecting New York City’s Asian-American community after a string of violent attacks. Joining Zhao among the donors are Himalaya Capital founder Li Lu, AMD CEO L
 
-## Parth Pawar flags aviation safety gaps, seeks timely accident investigation reports
-Referring to the crash which killed his father Ajit Pawar, and last year's AI 171 crash, Parth Pawar said both accidents were deeply concerning.
+## Developer seeks to turn Hong Kong’s largest transitional housing site into ‘talent flats’
+Henderson Land Development’s plan to transform Hong Kong’s largest transitional housing project in Yuen Long into a permanent private residential development for professionals working in the Northern Metropolis aligns with the government’s long-term vision and could pave the way for similar moves by
 
-## ‘Productive conversation’: PM Modi meets Muslim World League Secretary-General in Delhi
-Mohammad Bin Abdulkarim Al-Issa, Secretary-General of the Muslim World League (MWL) was speaking at an event held in Delhi.
+## Hong Kong, Macau link cross-border data platforms to boost Greater Bay Area lending
+Hong Kong and Macau have officially linked their separate cross-border data validation platforms with mainland cities, a landmark move that will help banks in the Greater Bay Area cities issue credit cards and loans, according to the Hong Kong Monetary Authority (HKMA). The official linking of the t
+
+## Beijing tax authorities publicly name property tycoon Pan Shiyi’s wife over offshore trust
+Beijing tax authorities issued notices on their website on Wednesday, publicly reminding five individuals, including Pan Zhang Xin Marita – property tycoon Pan Shiyi’s wife – to file personal income tax returns related to offshore trusts in a timely manner. The specific amount was not disclosed. Aut
 
 ## SFC holds urgent meetings with brokers after losses of US$12.8m in cyberattacks this year
 Hong Kong’s market regulator has met four major stockbroker associations this week to urge the industry to boost cybersecurity measures after hacker attacks resulted in about 100 investors losing a total of HK$100 million (US$12.8 million) this year. The Securities and Futures Commission (SFC) may p
@@ -117,20 +141,14 @@ We have put together stories from our coverage on electric and new energy vehicl
 ## Beijing encourages private firms to spearhead major tech breakthrough projects
 Beijing is following through on its pledge to widen market access in strategic industries, allowing private capital to take a larger role. Under a National Development and Reform Commission (NDRC) action plan issued Tuesday, Beijing singled out several emerging sectors and frontier technologies – in
 
-## Tariff thaw: electric SUVs spearhead Geely’s foray into Canada amid China’s go-global push
-Geely Auto, China’s second-largest carmaker by sales volume, has taken a significant step towards tapping into the Canadian market with its first shipment of 1,000 intelligent electric vehicles, accelerating its go-global push following a trade agreement between Beijing and Ottawa. The company said 
+## The Stories That Stood Out in South Asia This Year
+The year in review, from India’s protests to Nepal’s floods.
 
-## FDA’s new clinical trial rules will not blunt China’s biotech edge, analysts say
-The US drug regulator’s first major clinical trial reform in decades marks a meaningful step in Washington’s push to reduce reliance on China, but it is unlikely to erode the country’s edge any time soon, according to analysts. “The US is now competing directly for early-stage clinical trials, the p
+## The Best Conversations of the Year
+FP Live’s guests included the U.S. ambassador to the United Nations and an expert on Elon Musk.
 
-## Agents take the wheel: Robinhood’s AI retail trading leap draws contrast with China
-US retail brokerage Robinhood has opened its platform to artificial intelligence agents that can trade stocks and other investments on behalf of clients, marking a deeper adoption of the cutting-edge technology in financial markets in contrast to China’s more cautious approach to automated investing
-
-## Bank of East Asia’s ‘Your Home for Wealth’ value proposition ensures clients’ long-term success
-[The content of this article has been produced by our advertising partner.] Founded in 1918 in Hong Kong, the Bank of East Asia (BEA) has been helping farsighted clients grow, protect and manage their wealth for more than a century. With regional and global investment opportunities more accessible t
-
-## Chinese hotpot chain Haidilao gives US$15 million in gold rewards to long-term employees
-China’s largest hotpot chain Haidilao International Holding is giving its employees commemorative gold coins and ingots as tenure-based bonuses, spending nearly 100 million yuan (US$15 million) this year. The perk, formally named the “long-term service award” this year, includes customised coins eng
+## This Year’s U.S.-China Summitry Lacked Substance
+Amid a turbulent 2026, Trump and Xi met four times—with few tangible outcomes to show for it.
 
 ## The Through Lines of an Eventful Year in Southeast Asia
 2026 in four big stories.
@@ -147,14 +165,17 @@ Assessing the opportunities that a new year might offer.
 ## The Baltic Sea Sabotage That Wasn’t
 The story of a mysterious tip and a closely watched shadow vessel.
 
-## The Year That Latin America Turned Toward Trump
-Brazil and Mexico bucked a trend as regional leaders seemed to get on board with growing U.S. aggression.
+## China’s Marriage Markets Are Selling a Future Young People Don’t Want
+In parks across the country, parents convene as informal matchmakers in a last-ditch attempt to reverse falling marriage rates.
 
-## 5 Times Tooze in 2026
-Notable episodes of FP’s economics podcast from the past year.
+## Asia at a Demographic Crossroads: Preparing for an Aging Future
+For decades, Asia’s development story has been closely associated with its ability to leverage the demographic dividend. What comes next?
 
-## Trump’s Spell Is Breaking Across Europe
-The White House has lost much of the leverage it loves to exploit.
+## Malaysia’s Adulterous Political Alliances
+Unholy alliances, strange bedfellows and marriages of convenience have become the norm in Malaysian politics.
+
+## Chinese AI and Robots are Coming to Latin America
+Beijing’s advances in AI and robotics in Latin America are still at an early stage but have significant strategic implications.
 
 ## Fear and Loathing in New Bangladesh
 Dr. Smruti S. Pattanaik and Dr. Mubashar Hasan join to discuss Bangladesh's democratic transition.
@@ -167,18 +188,6 @@ The agenda-setting agreement sets out practical pathways forward from the New Pa
 
 ## Is Pakistan Rethinking its Financial Dependence on China?
 It recently declined a $300 million Chinese commercial loan. What does this mean for a crisis-ridden country that relies on Chinese support to stay afloat?
-
-## Assessing US-Maldives Ties in 2026
-Repeated U.S. offers of assistance in developing the port at Thilafushi reflect a concerted effort to forestall greater Chinese involvement.
-
-## Separating Real Security Risks from Hype in China’s Overseas Ports
-The reasons various parties fret about Chinese port involvement are numerous and many worries are sound, but some anxieties lack a strong factual or logical basis.
-
-## The Anti-corruption Weapon Behind Sara Duterte’s Downfall
-At least for now, Duterte’s ouster has strengthened the president’s hand – with which he wields the cudgel of the Ombudsman.
-
-## South Korea’s New Interior Minister Batters the Government’s Approval Ratings
-Han Jun-ho could make or break the Lee Jae-myung administration’s future momentum.
 
 ## Modular Aircrew for Modular Aircraft: Getting Ahead of Air Force Machine Teaming
 A decade into the deployment of the Air Force MQ-1 Predator, one of its remotely piloted aircraft squadrons was practically in revolt. Squadron aircrew had been working six days a week, up to 12 hours a day, for months. The pilots were mostly involuntary transfers from manned aircraft and were suppo
@@ -228,29 +237,29 @@ Statesmen's Forum: The Right Honourable Theresa May, MP, Home Secretary, United 
 ## Strategic Opportunities in the Indo-Asia-Pacific with Admiral Harry B. Harris
 Strategic Opportunities in the Indo-Asia-Pacific with Admiral Harry B. Harris Listing Summary Please join us for a discussion with Admiral Harry B. Harris, Commander, U.S. Pacific Command, on the Strategic Opportunities in the Indo-Asia-Pacific. Drupal Admin Tue, 01/26/2016 - 11:20 Featured Image Im
 
-## ‘Outrageous’: Florida blacklists EU nations over Israeli settlement curbs
-The expansion of anti-boycott legislation has been pushed by the Israeli government.
+## People in Lebanon adapt to protests and road closures
+People in Lebanon are affected by road closures as pro-Hezbollah protests enter their fourth week.
 
-## Lights amid the rubble: Displaced Christians prepare for Christmas in Gaza
-Holy Family Church offers refuge and traditions for Gaza Christians facing war's devastation this Christmas season.
+## Settler raids and demolitions mount as Israel pushes ‘Greater Jerusalem’
+Masked settler attacks, home demolitions and 'Greater Jerusalem' settlement plans squeeze West Bank Palestinians.
 
-## Christmas tree in Beirut’s Martyrs’ Square set ablaze
-The Christmas tree in Beirut’s Martyrs’ Square was set ablaze amid ongoing protests, prompting an emergency response
+## Spain withdraws from Eurovision over Gaza for second consecutive year
+The country is the third to boycott next year's competition after Ireland and the Netherlands.
 
-## Did Trump and Eisenkot strike a chord on Iran war in first meeting?
-Israel’s PM Gadi Eisenkot had his first meeting with US President Donald Trump. Al Jazeera’s Alan Fisher reports.
+## Kenya officially Ebola-free after 42 days with no new case: Health Ministry
+The country recorded its first case in October, linked to a traveller who came to Kenya from the DRC.
 
-## Qatar’s hedge against Hormuz, and the opportunity beyond it
-Buying US LNG can help Qatar diversify supplies, but long-term economic resilience requires investing beyond gas.
+## Iran’s strategy for a wider war and building economic resilience
+Tehran is expanding the scope of military deterrence while restructuring the economy to withstand the US sanctions.
 
-## Pakistan launches deadly air raids on Afghanistan
-Pakistan says military hit two sites in Afghanistan’s Paktika province, killing 19 members of armed groups.
+## Chelsea’s Cole Palmer has home burgled during Premier League game
+England forward's house on London's outskirts burgled while playing game against Aston Villa in Premier League.
 
-## US military kills two people in strike on alleged drug boat in Caribbean
-Rights groups say US's continued campaign of striking alleged drug trafficking boats amounts to extrajudicial killing.
+## England cricketer Carse reprimanded over nightclub incident but escapes ban
+Reprimand follows incident in which fast bowler was handcuffed by police on suspicion of being drunk and disorderly.
 
-## Mexican fisherman says SpaceX is hurting his catch
-A Mexican fisherman says repeated SpaceX rocket launches across the border in Texas are scaring away fish.
+## Ukrainians shelter in Kyiv’s metro station before Christmas ceasefire
+Footage shows Ukrainians taking shelter in a Kyiv metro station during an air raid alert on Wednesday
 
 ## Corporate financial statements need stronger audit evidence of assets, liabilities as recovery risks mount: Industry veterans
 Unverified receivables, uncertain funding commitments and unconfirmed liabilities can weaken confidence in financial statements, with experts calling for stronger verification and disclosure practices.
@@ -276,6 +285,9 @@ Congress will oppose legislation raising public bank foreign investment limits d
 ## India Inc in 2026: Changes that matter to the CFOs
 India’s economy expanded in 2026, even as compliance costs and regulatory shifts weighed on CFO priorities. Tax rules, GST amendments and MAT changes pushed companies to refresh systems, processes and reporting. Finance leaders also assessed AI, business risks, uncertain demand, borrowing costs and 
 
+## India cuts back bulk of treasury bill sale
+India's central bank rejected all bids for the longer duration treasury bills at an auction on Wednesday, while accepting less than half of the planned
+
 ## Parliamentary panel flags lack of clear policy amid airline closures and financial stress
 The committee urged officials to investigate why airlines fail and create policies to prevent repeat closures. Citing eleven shutdowns over a decade, members asked why regulators had not acted sooner. Representatives from the ministry, IndiGo and Air India attended, but MPs found the response inadeq
 
@@ -293,7 +305,4 @@ Effective in 2027, the India-EU agreement could open overseas markets wider to I
 
 ## BCFI welcomes RBI's revised biz correspondent framework, says changes to boost financial inclusion
 BCFI welcomed RBI’s revised framework, which broadened Business Correspondent services to include account opening and eKYC. The update also covered re-KYC, KYC revisions and social security delivery in underserved and remote communities. Banks could offer pre-certification training, potentially acce
-
-## RBI Board approves review of KYC norms, unclaimed deposits and customer service rules
-The Reserve Bank of India's (RBI) Central Board on Friday approved the selection of Know Your Customer (KYC) and Anti-Money Laundering (AML) norms, unclaimed deposits and customer service regulations for an independent external review.
 
