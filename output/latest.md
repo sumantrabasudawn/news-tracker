@@ -1,16 +1,19 @@
 # AION Intelligence
 
-## Meloni seeks to woo voters with pre-election tax cuts
-Lower house of Italy’s parliament approves 2027 budget that offers some help to struggling households
+## Trump says ‘no immediate plan’ to take new military action in Iran with Israel
+US president confirms Washington will stop annual aid after meeting with new prime minister Gadi Eisenkot
 
-## Eisenkot seeks reset with Trump at Mar-a-Lago meeting
-Israel’s new prime minister hopes meeting American president will repair frayed ties with Washington
-
-## Northern Ireland nears budget deal after stand-off with London
-UK government says all four Stormont executive parties back offer of £1.5bn over three years
+## Japan is exposed by its cyber-risk vulnerability
+The country’s companies have emerged as a prime target for hackers
 
 ## Chip stocks fall on US export curbs
 Legislation passed on Monday threatens to reignite trade tensions between Washington and Beijing
+
+## Meloni seeks to woo voters with pre-election tax cuts
+Lower house of Italy’s parliament approves 2027 budget that offers some help to struggling households
+
+## Northern Ireland nears budget deal after stand-off with London
+UK government says all four Stormont executive parties back offer of £1.5bn over three years
 
 ## FirstFT: Anthropic’s guardrails insufficient to stop ‘rogue’ AI agents, study finds
 Also in today’s newsletter: Hong Kong’s Jimmy Lai hospitalised and chip stocks fall on US export curbs
@@ -20,6 +23,12 @@ Pro-democracy campaigner and staunch critic of China is serving a 20-year jail s
 
 ## Diego Maradona medical team sentenced to prison for role in footballer’s death
 Court convicts six people over crimes related to Argentine legend’s demise
+
+## Largest US grid operator fails to secure full power supply it targeted
+PJM Interconnection says price caps are part of the reason it fell 16.3 gigawatts short of reliability goal in latest auction
+
+## PwC international executives rush to limit damage from Japan accounting fraud
+Big Four accounting firm has repeatedly refused to sign off Nidec’s financial results
 
 ## Anthropic’s internal controls insufficient to detect ‘rogue’ AI agents, study finds
 Researchers at METR say tech company’s most advanced models are capable of sabotaging internal oversight
@@ -33,38 +42,41 @@ Neso issues financial warning as cost of country’s strained managing power sys
 ## Leonard Blavatnik buys Comcast chief’s stake in CNBC owner Versant
 Billionaire to acquire shares with a third of the voting power in $5bn cable business spun out of Comcast
 
-## Spanish court upholds Andrea Orcel’s Santander payout claim
-Lender ordered to pay Italian banker €41mn in ruling that concludes seven-year legal battle
+## The travails of bringing back the deceased from Gulf
+As no single system exists, relatives find themselves dealing with a hospital, the police, an employer, a consulate, and several government departments
 
-## Shareholders have a chance to prevent the next Nvidia-style scandal
-Real investor oversight rather than mere stern words is needed to shake Corporate America’s traditional reverence for all-powerful CEOs
+## Sensex today | Stock Market Live: Sensex, Nifty likely to see muted open amid mixed global cues; Crude oil holds at $94
+Sensex, Nifty, Share Prices LIVE: Gift Nifty futures traded at 25,474 points ​at 7:48 am, indicating a flat-to-negative start ⁠for the benchmark Nifty 50, which closed at 25,465.20 on Tuesday.
 
-## The genius of being human
-AI can outcompute us, but it cannot match our moral wisdom
+## Sensex, Nifty seen opening flat; crude oil at $94 dents sentiment
+The GIFT Nifty futures traded at 25,474 points ​at 7:48 am, indicating a flat start ⁠for the benchmark Nifty 50, which closed at 25,465.20 on Tuesday.
 
-## Sagar Defence IPO: Autonomous growth, at premium valuations
-Serves the shifting defence paradigm towards unmanned maritime systems
+## Clint Eastwood, iconic movie star and Oscar-winning director, dies at 96
+A television actor in the 1950s, a movie star since the 1960s, Eastwood was among an elite group who left indelible legacies on both sides of the camera.
 
-## Advantage India?
+## SpaceX achieves first full recovery of an orbital launch vehicle with Starship Flight 16
+Elon Musk said both vehicles were in good condition and would be reflown, calling reusability essential for multiplanetary ambitions
+
+## BIS clarifies it has not approved GoldSense Karatometer for gold purity testingy
+The clarification follows media reports claiming the device had received certification, prompting the standards body to explain the registration’s limited scope
+
+## Lloyds Metals signs agreement to redevelop copper-gold mine in Papua New Guinea
+The proposed project comes amid rising demand for copper driven by electrification, renewable energy, electric mobility and infrastructure development worldwide
+
+## Dr Reddy’s receives USFDA action letter for Hyderabad biologics facility
+The company said it would address the regulator’s observations within the stipulated timeline while continuing engagement with the USFDA
+
+## Government quick to manage inflation, consumption healthy: Finance minister
 
 
-## India draws back tech talent amid US immigration uncertainty and layoffs
-This trend of Indian professionals returning to India is shaped by global economic, immigration-related and domestic employment factors
-
-## CFO Story Club puts tough financial questions to India’s finance leaders
-The December 11 summit brought finance executives together to examine real-world business scenarios involving liquidity, profitability, investments and financial risk
-
-## Gold loans shine amid growing risks
+## Three Indian-educated AI founders lead US startups to $7bn in funding
 
 
-## UP tops in PM Surya Ghar with thermal power capacity increased by 80%, says FM Sitharaman
-Lok Sabha approved additional allocation through Supplementary Demands for Grants and appropriation bill to withdraw additional fund from Consolidated Fund of India
+## Indian Bank net banking outage hits 1.2cr users
 
-## JSW Group proposes EV manufacturing hub in Singur, plans ₹45,000 crore investment
-Marking a potential industrial revival for Singur, 18 years after Tata Motors exit
 
-## Adani Green targets 30 GW pumped storage portfolio, flags regulatory clearances as key hurdle
-Sumit Verma, VP and Head of BD for PSP and Hydro at Adani Green Energy, said about 3 GW of pumped storage is under construction, with site investigations for another 6 GW
+## Sebi scraps extra disclosure norms for foreign investors
+
 
 ## Sebi halves minimum SME IPO application size to Rs 1 lakh, allows single-share trading
 Sebi approved SME listing reforms, lowering the minimum IPO application to Rs 1 lakh and allowing single-share trading. It set a 500-allottee minimum and market-capitalisation thresholds for SME and main-board listings. The changes end mandatory market-making and full underwriting but retain 90% min
@@ -78,41 +90,38 @@ MeitY has summoned Meta officials to explain content takedowns and blocking on F
 ## The year India struck big bargains: What its biggest trade breakthroughs bring to table
 India is building a trade network with the US, EU and Canada, opening gains for exporters. The US arrangement still needs a signature but could lower tariffs and ease access. The EU pact adds services opportunities and tariff cuts, pending approvals. Canada negotiations are complete, with trade targ
 
-## Low water reserves, slow Rabi sowing raise concerns over food inflation in coming months
-Low reservoir levels and delayed Rabi sowing could sustain food inflation, while prolonged El Nino threatens next year's monsoon. JM Financial reported reservoirs below 60 per cent capacity nationwide, with northern and southern regions facing particular concerns. Rabi planting trailed last year's p
+## Yusuf Pathan files defamation suit against TMC MP Mahua Moitra over ‘traitor’ remark
+Responding to the legal notice, Mahua Moitra defended her use of the word “traitor” and said it referred to someone who betrays a person, a cause or trust.
 
-## Stock market crash today: BSE Sensex tanks over 1,100 points - top reasons for fall
-Stock market crash today: At 12:53 PM, Nifty50 was trading at 25,283.15, down 279 points or 1.09%. BSE Sensex was at 82,246.84, down 1,031 points or 1.24%. The selloff also eroded over Rs 8.76 lakh crore from the combined market capitalisation of BSE-listed companies, bringing the total down to Rs 5
+## ‘I voted against delimitation’: Engineer Rashid seeks independent inquiry into the row
+The row dates to December 1, when the Lok Sabha passed the Constitution (132nd Amendment) Bill, 2026, by 363 votes to 166, with one abstention.
 
-## Indo-Russia JV unveils Vande Bharat sleeper final production livery; check stunning pics
-Vande Bharat sleeper: Contracts worth several thousand crore rupees for 200 train sets have been awarded to two consortiums. Kinet, a joint venture between Russian rolling stock manufacturer TMH and Rail Vikas Nigam Ltd (RVNL), a public-sector undertaking of Indian Railways will manufacture 120 sets
+## Over 6.8 million voters deleted in Telangana SIR; final list has 27 million
+The 6.8 million reduction followed verification. Voters may appeal deletions, while women remain the majority of the electorate.
 
-## What is the gold price prediction on December 22, 2026?
-Gold price prediction today: Gold posted its second straight weekly loss in the week ending December 18. It closed with a weekly loss of nearly 2% at $3657. At the time of writing this, the yellow metal was trading with a daily loss of around 1% at $3622 as the US yields rose.
+## Parliament panel calls for BRO corporatisation to boost efficiency, India-China border infra
+The panel said a state-owned defence PSU model could give the BRO greater institutional and functional autonomy to undertake future infrastructure development.
 
-## Gas leak at private steel plant in West Bengal's Durgapur kills 4 workers
-According to a police official, six workers were on duty at the plant in the Raturia–Angadpur industrial estate when the incident happened.
+## Azim Premji to receive 2026 Indira Gandhi prize for Peace, Disarmament and Development
+An international jury chaired by Shivshankar Menon, former foreign secretary and National Security Advisor in the UPA government, chose Azim Premji.
 
-## Par panel recommends govt to consider 'corporatising' BRO on lines of other DPSUs
-Par panel recommends govt to consider 'corporatising' BRO on lines of other DPSUs
+## Lok Sabha clears supplementary demands for grants
+Union finance minister Nirmala Sitharaman on Tuesday said the government intends to limit supplementary demands for grants to a maximum of two in a financial year, while seeking approval of the Parliament for the first supplementary of ₹1
 
-## Akhilesh meets Priyanka Gandhi as SP-Congress seat-sharing talks gain momentum, says ‘everything is closed in file’
-After the meeting, Congress leader Priyanka Gandhi described the discussions as positive.
+## Lakshadweep MP targets government over police brutality
+New Delhi: Congress MP from Lakshadweep Muhammad Hamdullah Sayeed on Tuesday raised concerns in Lok Sabha over what he described as “police Raj” in the Union territory – alleging police brutality against residents protesting over restrictions on the transportation of construction materials and urged
 
-## Viral videos of quarrel outside Mukherjee Nagar cafe prompt Delhi Police action; owner apprehended
-Police apprehended the 38-year-old cafe owner during an enquiry and took preventive steps against him; further legal moves are underway.
+## Rahul slams BJP govt over tribal row
+Leader of the Opposition Rahul Gandhi said the country has been divided between fearless people and cowards and that the Chhattisgarh agitation shows only a fraction of the anger among Adivasis as the BJP-RSS is working for the corporates to dispossess tribal communities of their resources.
 
-## No decision on construction of Siang dam without consultations with affected communities in Arunachal, says Centre
-The assertion came after an inter-ministerial central team concluded its visit to Arunachal from Dec 17-21, following an assurance given by Amit Shah.
+## Chinese hotpot chain Haidilao gives US$15 million in gold rewards to long-term employees
+China’s largest hotpot chain Haidilao International Holding is giving its employees commemorative gold coins and ingots as tenure-based bonuses, spending nearly 100 million yuan (US$15 million). The perk, formally named the “long-term service award” this year, includes customised coins engraved with
 
-## Bhupender Yadav chairs meeting of Standing Committee of National Board for Wildlife
-India’s wildlife panel reviewed 52 proposals near protected areas, advanced gharial conservation plans and formed a committee to standardize project conditions.
+## Sunlight Reit receives boost with AA- credit rating from ‘big name’ in Japan
+Henderson Land Development’s Sunlight Reit has received an AA- credit rating with a stable outlook from the Japan Credit Rating Agency (JCR), which could pave the way for the Hong Kong-listed investment vehicle to further diversify its funding sources, according to an analyst. The real estate invest
 
-## Chhattisgarh reconstitutes 25-member panel to address tribal demands after Assembly violence
-The committee's reconstitution is part of the government's effort to engage with tribal representatives and address their concerns through dialogue.
-
-## DTC bus driver was earlier booked in accident case that injured traffic cop, says Delhi Police
-On further investigation, it was found that a previous road accident case had been registered against Sanjay Kumar at Delhi's Kotwali police station.
+## How will Australia’s extension of ban and higher rates affect Chinese demand for homes?
+Australia’s extension of a ban on foreigners buying homes and higher interest rates are poised to further dent Chinese demand for property Down Under, according to analysts. In the financial year that ended in June, approved foreign investment in Australian residential property fell 4 per cent year 
 
 ## Hong Kong’s infrastructure bond issuance rises 18% amid Northern Metropolis boom
 Hong Kong’s issuance of infrastructure bonds rose 18 per cent year on year to HK$124.1 billion (US$15.8 billion) in the financial year ended March, as the government stepped up borrowing to finance major construction projects, including the Northern Metropolis. That brought cumulative issuance since
@@ -128,15 +137,6 @@ China’s medical insurance authority has unveiled new rules allowing drug maker
 
 ## Shanghai cracks down on unlicensed rideshares as sector swells as buffer for underemployed
 Shanghai has stepped up a sweeping crackdown on unlicensed ride-hailing services, with passengers reporting growing difficulties in securing rides in an industry that has become a financial lifeline for many Chinese people without a stable income in recent years. New regulations governing both tradi
-
-## Hong Kong finance staff scrap Christmas holidays amid cyberattack fears, sources say
-Some staff at financial firms in Hong Kong are cancelling their Christmas holidays to monitor computer systems and guard against potential cyberattacks, as a wave of hacking incidents puts the sector on high alert, according to multiple sources. “Hackers like to carry out attacks during the holiday 
-
-## Chinese stocks’ turbulent 2026: AI trade deflates, defensive plays roar back
-The year brought a reversal of fortunes for Chinese stocks, with defensive sectors emerging as the best performers as investors rapidly lost the risk appetite that had fuelled an artificial intelligence frenzy. While 2026 started in ebullience, it is set to end on a cautious note. A sub-gauge of uti
-
-## How China’s booming microdramas grab audience attention, challenge listed video platforms
-The phenomenal rise of microdramas in China has cast a long shadow on listed video platforms as their advertising revenue falls and investors’ concerns grow. Nasdaq-listed Chinese video platform iQiyi, which is facing mounting pressure from Wall Street investors, is one of the traditional streaming 
 
 ## China’s Year on Edge
 Facing struggles on the home front, Beijing has done well for itself on the world stage.
@@ -234,29 +234,29 @@ Statesmen's Forum: The Right Honourable Theresa May, MP, Home Secretary, United 
 ## Strategic Opportunities in the Indo-Asia-Pacific with Admiral Harry B. Harris
 Strategic Opportunities in the Indo-Asia-Pacific with Admiral Harry B. Harris Listing Summary Please join us for a discussion with Admiral Harry B. Harris, Commander, U.S. Pacific Command, on the Strategic Opportunities in the Indo-Asia-Pacific. Drupal Admin Tue, 01/26/2016 - 11:20 Featured Image Im
 
-## Maradona’s medical team sentenced over football legend’s death
-A court in Argentina has sentenced three members of Diego Maradona’s medical team to prison over his death in 2020.
+## Trump meets Israel’s Eisenkot, says he has ‘no immediate plan’ on Iran
+US president meets Israel's Eisenkot in Florida, says he would back Israel if it acts against Hamas for not disarming.
 
-## Father tries to build a life in Spain after Israel killed his wife and son
-Mohamed al-Kurdi is a father who lost his wife and son to Israel’s genocidal war. He is now in Spain with his daughter.
+## Anti-Eisenkot government protests in Israel
+Thousands of Israelis are protesting for another night against Prime Minister Gadi Eisenkot’s government.
 
-## Are Hezbollah protests an existential fight?
-“Hezbollah has made it existential”. Tensions between Hezbollah and the Lebanese state are escalating again.
+## Eisenkot thanks ‘best friend of Israel’ Trump
+Israel's new Prime Minister Gadi Eisenkot says he’s ‘appreciative’ of US President Donald Trump's support.
 
-## Blackouts and high prices dim Christmas in Cuba
-Residents in Cuba say soaring prices and blackouts are making it harder to celebrate Christmas.
+## Lebanon’s ex-PM among more than 50 accused of murder over Beirut blast
+The August 4, 2020, blast killed more than 220 people, wounded thousands and shattered swathes of the Lebanese capital.
 
-## Ethiopia seeks $22.5bn compensation from Egypt over Nile projects
-Ethiopia is demanding more than $22.5bn from Egypt, accusing Cairo of obstructing over 23 water projects.
+## SpaceX completes historic double-catch of orbital rocket
+SpaceX has successfully pulled off an historic double-catch of its Starship spacecraft.
 
-## UN raises Palestinian aid appeal as Israeli barriers hike costs
-UN boosts 2027 request to $4.6bn for the occupied West Bank and Gaza as Israeli restrictions drive up aid costs.
+## IMF approves $2bn loan for Senegal as Olympic workers await pay
+More than 800 Olympic workers in Senegal remain unpaid despite a $2bn IMF loan.
 
-## Hegseth summoned to answer for Iran war when Democrats take Senate control
-Incoming armed services committee chair calls on Pentagon chief to testify on shifting war rationales, civilian harm.
+## Russia pounds Ukraine’s Kyiv, Zaporizhzhia ahead of Christmas ceasefire
+Officials say one person was killed in a ballistic missile attack on Kyiv and six others in strikes on Zaporizhzhia.
 
-## Trump picks energy official Jarrod Agen as new White House comms director
-White House communications director focuses on long-term strategy, with Agen set to replace Steven Cheung.
+## Iran war live: IRGC says four Iranians killed in Iraq attack, vows response
+Iran's IRGC says four Iranians have been killed in an attack in Iraq and warns the US will receive a 'harsh response'.
 
 ## GST 2026: GSTAT, export tax relief and enforcement reset among five big developments for India Inc
 From the operationalisation of the GST Appellate Tribunal to wider input tax credit, changes in export taxation and a proposed overhaul of enforcement, five developments that shaped India's indirect tax landscape in 2026.
