@@ -1,5 +1,20 @@
 # AION Intelligence
 
+## US and China agree 6-month extension to trade truce
+Treasury secretary Scott Bessent says the two nations agree to move Busan Agreement expiration to July
+
+## India’s Christians complain of rising threats
+Number of reported attacks on the increase despite constitutional guarantees of religious freedom
+
+## Investors backed by powerful UAE royal divest from Trump crypto firm
+Abu Dhabi braces for greater scrutiny over deals with US president and his affiliates as Democrats circle
+
+## US new home sales fall to four-year low
+Declining purchases are the latest sign that high mortgage rates are hitting the housing market
+
+## Nissan turns to rivals Toyota and Honda in fight for survival
+Carmaker explores technology alliance with Toyota while reviving merger talks with Honda, as it faces large debt repayments next year
+
 ## High PCE inflation reinforces hawkish Fed stance
 Headline inflation was stronger than expected in November
 
@@ -8,21 +23,6 @@ Local authorities said at least 16 people killed shortly before start of two-day
 
 ## In tomorrow’s markets, what will abide?
 The leaders of digital monopolies see their golden age slipping away
-
-## Bank of Japan to stick with quarterly rate rises for now
-Read the BoJ’s December forecast from the FT’s Monetary Policy Radar team
-
-## UK appoints diplomat Alex Ellis to lead EU reset
-Britain’s current ambassador to Spain to oversee a year of ‘brainstorming’ with Brussels
-
-## Brussels moves to ‘reset’ ties with Israel
-European Commission says it has agreed ‘roadmap’ to restore frayed ties after change of government in Israel
-
-## Hizbollah blocks roads in Beirut as protests intensify
-Militant group distances itself from torching of Christmas tree after Lebanon’s prime minister accuses Iran-backed movement of sowing ‘discord’
-
-## Academics seek Zohran Mamdani’s help to rescue historic New York university
-The progressive New School faces sharp cuts to its programmes as students reject liberal arts courses
 
 ## The new AI hacking tools that are accelerating cyber attacks
 Artex, Hermes and others are powered mostly by Chinese open-weight models and are enabling even novice criminals to launch multiple raids
@@ -39,11 +39,8 @@ Analysts expect greater supplies of crude but a continuing shortage of refining 
 ## The ‘insane’ rules holding back Aston Villa’s rise
 Financial regulations are enshrining power of rivals that the club regularly outshines on the pitch, say executives
 
-## PwC boss sparked concern by downing whiskey on stage with Jensen Huang
-Paul Griggs’ behaviour in front of hundreds of colleagues came weeks before Nvidia scandal erupted
-
-## FirstFT: Anthropic’s AI agent guardrails are insufficient, study warns
-Also in today’s newsletter: Trump-Eisenkot meeting, and the stock market winners of 2026
+## SEBI chief calls for evidence-led regulation, stronger AI safeguards in financial markets
+Addressing the India Finance Conference, Pandey highlighted regulatory reforms, expanding investor participation and emerging priorities for India’s financial markets
 
 ## CBI books Laxmipathi Balaji Sugar for cheating Union Bank of ₹267.15 crore
 A complaint alleges the accused conspired to obtain credit facilities, including cash credit and a term loan, totaling ₹265.84 crore from Union Bank of India, Nariman Point (MMO) Branch, Mumbai
@@ -65,9 +62,6 @@ Housing affordability index of Delhi-NCR, MMR, and Bengaluru worsened this year 
 
 ## IPO not the only option to raise funds: Samsung’s JB Park
 OFFBEAT TRACK: Says the company will continue to invest in India; most of its sales now comes from AI products
-
-## India tech funding reaches $11.9 billion in 2026: Tracxn report
-Data centre, digital lending among top-funded segments
 
 ## Gold vs silver: Which precious metal should you buy in 2027?
 Gold is traditionally seen as a safe haven during turbulent times, while silver has a dual identity: it is both an investment asset and an industrial metal. But this year saw safe haven bets also hitting a new low for gold. As we end 2026 and look to 2027, which metal should form part of your portfo
@@ -93,6 +87,21 @@ Stock market recommendations: Titan Company, Infosys, and Avanti Feeds are the t
 ## Gold loan auction notices rise as gold crashes 35%; govt urges lenders not to rush
 The gold price rally allowed borrowers to take larger loans against their jewellery, but the subsequent correction has weakened the security backing those borrowings. Gold prices have dropped 35% from their January peak and are heading towards their steepest annual decline since 2013. With the value
 
+## Probe in Dwarapalaka idols gold loss case completed; draft chargesheet ready: SIT to Kerala HC
+Probe in Dwarapalaka idols gold loss case completed; draft chargesheet ready: SIT to Kerala HC
+
+## Ayush sector supports 17.6 lakh livelihoods, womem accpunt for 43 pc: Jadhav
+Ayush sector supports 17.6 lakh livelihoods, womem accpunt for 43 pc: Jadhav
+
+## Anti-doping bill passed in Rajya Sabha; Union minister Mansukh Mandaviya says no criminal action against athletes
+The bill proposes jail terms ranging from five to 10 years, with the maximum punishment for those found guilty of smuggling prohibited substances to minors.
+
+## ‘Grateful for your warmth’: Mohammed Shami's Insta post after meeting PM Modi
+Cricketer Mohammed Shami called it an 'honour' to meet PM Narendra Modi at a Hapur event on National Farmers' Day, where the PM hugged him.
+
+## ‘Don't try to become my mother-in-law’: Delhi CM Rekha Gupta slams AAP over saree jibe during building collapse visit
+The Delhi CM alleged that AAP leaders were more interested in commenting on her clothes than focusing on rescue operations.
+
 ## ‘Unprecedented rush’: Kerala CM defends Sabarimala arrangements; pitches Tirupati-like entry
 The CM's remarks came amid Opposition criticism of the overcrowding at Sabarimala, with reports claiming g long delays in darshan and crowd management issues.
 
@@ -101,21 +110,6 @@ She was reacting to BJP MP Nishikant Dubey, who asked the Lok Sabha to remove Mu
 
 ## India condemns Pakistan's airstrikes on Afghanistan: ‘Persistent series of heinous acts of aggression’
 This is yet another attack in the persistent series of heinous acts of aggression by Pakistan, the ministry of external affairs (MEA) said.
-
-## Rajbir Ghuman, CM’s OSD who made it to AAP’s Punjab list, was under ED scanner weeks ago
-AAP released its final list of seven candidates on Wednesday, thus announcing candidates for all 117 assembly segments in the state.
-
-## PM Modi meets Smit Machchhar, flydubai captain stabbed in cockpit attack: ‘He shows courage with remarkable ease’
-Machchar was the captain onboard a September 30 flydubai flight, wherein he was attacked by his co-pilot but managed to open the cockpit door and raise alarm.
-
-## ‘There is no confusion’: Bihar Congress ends decade-old alliance with RJD
-The announcement comes after the state Congress held a series of meetings and unanimously passed a resolution to detach itself from RJD
-
-## ‘Was promoting Made-in-India carpets’: PM Modi counters Congress over dig at his meet with Trump
-PM pays tribute to Chaudhary Charan Singh in Hapur, accuses Congress, SP of spreading fertiliser, diesel shortage rumours
-
-## Gauhati HC asks Assam govt to follow due process before acquiring land for Defence Park
-The Gauhati High Court records the Assam government’s assurance that three petitioners whose land falls within the project area will receive due process and compensation.
 
 ## HashKey and HKUST Unveil 2027 Digital Asset Outlook Using 480 AI Agents
 [The content of this article has been produced by our advertising partner.] HONG KONG, December 21, 2026 — HashKey Holdings Limited ("HashKey" or the "Company", Stock Code: 3887.HK) , an established comprehensive digital asset company in Asia with a global footprint, has partnered with a research te
@@ -141,6 +135,9 @@ We have put together stories from our coverage on electric and new energy vehicl
 ## Beijing encourages private firms to spearhead major tech breakthrough projects
 Beijing is following through on its pledge to widen market access in strategic industries, allowing private capital to take a larger role. Under a National Development and Reform Commission (NDRC) action plan issued Tuesday, Beijing singled out several emerging sectors and frontier technologies – in
 
+## El Salvador Says Its Troops Are Turning the Tide in Haiti. Is That True?
+Haitians have largely welcomed Bukele’s forces to fight gangs—but they might be making the country more dangerous.
+
 ## The Stories That Stood Out in South Asia This Year
 The year in review, from India’s protests to Nepal’s floods.
 
@@ -161,9 +158,6 @@ The Israeli prime minister is meeting with Trump to discuss Iran, Gaza, and the 
 
 ## 2026 Was an Annus Horribilis. Will 2027 Turn Out Better?
 Assessing the opportunities that a new year might offer.
-
-## The Baltic Sea Sabotage That Wasn’t
-The story of a mysterious tip and a closely watched shadow vessel.
 
 ## China’s Marriage Markets Are Selling a Future Young People Don’t Want
 In parks across the country, parents convene as informal matchmakers in a last-ditch attempt to reverse falling marriage rates.
@@ -237,29 +231,29 @@ Statesmen's Forum: The Right Honourable Theresa May, MP, Home Secretary, United 
 ## Strategic Opportunities in the Indo-Asia-Pacific with Admiral Harry B. Harris
 Strategic Opportunities in the Indo-Asia-Pacific with Admiral Harry B. Harris Listing Summary Please join us for a discussion with Admiral Harry B. Harris, Commander, U.S. Pacific Command, on the Strategic Opportunities in the Indo-Asia-Pacific. Drupal Admin Tue, 01/26/2016 - 11:20 Featured Image Im
 
-## People in Lebanon adapt to protests and road closures
-People in Lebanon are affected by road closures as pro-Hezbollah protests enter their fourth week.
+## South Korean students protest ousting of Supreme Court chief justice
+Thousands of South Korean students protest the government's push to oust the Supreme Court chief justice.
 
-## Settler raids and demolitions mount as Israel pushes ‘Greater Jerusalem’
-Masked settler attacks, home demolitions and 'Greater Jerusalem' settlement plans squeeze West Bank Palestinians.
+## International force to deploy to Gaza by February: Board of Peace official
+Board of Peace senior adviser Grunbaum says Hamas must demilitarise, diplomatic pathway has 'concrete timeline'.
 
-## Spain withdraws from Eurovision over Gaza for second consecutive year
-The country is the third to boycott next year's competition after Ireland and the Netherlands.
+## Borrowing to eat: How Yemeni families are surviving on credit
+Grocery shop owners in Yemen grapple with unpaid debts, forcing tough choices between helping others and staying afloat.
 
-## Kenya officially Ebola-free after 42 days with no new case: Health Ministry
-The country recorded its first case in October, linked to a traveller who came to Kenya from the DRC.
+## Beirut port blast: Are victims’ families closer to justice?
+A Lebanese judge has indicted more than 50 people, but the families could still wait years for a verdict.
 
-## Iran’s strategy for a wider war and building economic resilience
-Tehran is expanding the scope of military deterrence while restructuring the economy to withstand the US sanctions.
+## Is Trump planning to invade Cuba? What we know
+US military drills near Guantanamo Bay raise tensions as Cuba's top envoy in Washington says Havana is 'not a threat'.
 
-## Chelsea’s Cole Palmer has home burgled during Premier League game
-England forward's house on London's outskirts burgled while playing game against Aston Villa in Premier League.
+## Record El Nino unleashes deadly South American floods ahead of holidays
+Torrential rain inundates the region, leaving 34 Bolivian miners trapped, thousands displaced across Paraguay and Peru.
 
-## England cricketer Carse reprimanded over nightclub incident but escapes ban
-Reprimand follows incident in which fast bowler was handcuffed by police on suspicion of being drunk and disorderly.
+## Russia refuses to compromise ahead of Ukraine Christmas ceasefire
+Russia launched a series of ballistic missiles into Ukraine ahead of the 48-hour Christmas ceasefire
 
-## Ukrainians shelter in Kyiv’s metro station before Christmas ceasefire
-Footage shows Ukrainians taking shelter in a Kyiv metro station during an air raid alert on Wednesday
+## Russian strikes kill at least 7 in Kyiv hours before Christmas ceasefire
+Canada summons Moscow's ambassador to Ottawa after Russian drone hit a Canadian diplomatic residential building.
 
 ## Corporate financial statements need stronger audit evidence of assets, liabilities as recovery risks mount: Industry veterans
 Unverified receivables, uncertain funding commitments and unconfirmed liabilities can weaken confidence in financial statements, with experts calling for stronger verification and disclosure practices.
