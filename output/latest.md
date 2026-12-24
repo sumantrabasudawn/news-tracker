@@ -1,115 +1,118 @@
 # AION Intelligence
 
-## Nissan turns to rivals Toyota and Honda in fight for survival
-Carmaker explores technology alliance with Toyota while reviving merger talks with Honda as large debt repayments loom
-
-## Anime goes from local hit to global licensing machine
-A successful franchise can become a commercial asset monetised across games, toys, merchandise, music and film
-
-## SpaceX confirms it slowed satellite communication system in Ukraine
-Elon Musk’s group acknowledges for the first time that it restricted the war-torn country’s use of its Starshield system
+## Carlsberg and Pernod chase growth in India with stock market listings
+Shares in Danish brewer’s local unit soar on their debut in Mumbai after near-$400mn IPO
 
 ## US and China agree 6-month extension to trade truce
 Treasury secretary Scott Bessent says two nations agree to move Busan Agreement expiration to July
 
-## Brazil police foil group alleged to be plotting violence before Lula’s inauguration
-Intercepted communications suggest network was planning to attack public institutions and transport hubs prior to a ceremony set to be attended by dozens of heads of state
+## The SpaceX moonshot | FT Film
+SpaceX’s $1.8tn IPO: can Musk deliver?
 
-## Nigerian judges uphold ruling that voids opposition leader’s presidential bid
-Appeal court backs decision that Atiku Abubakar’s party had been improperly constituted, throwing election campaign into further disarray
+## Pimco weighs $300mn football transfer rights deal with Apollo
+Package includes rights to payments owed to Premier League clubs for player purchases
 
-## India’s Christians complain of rising threats
-Number of reported attacks on the increase despite constitutional guarantees of religious freedom
+## US eyes $45bn windfall from EU ban on Russian LNG
+US ambassador to Belgium Bill White tells the FT that there is a ‘huge gap’ that America is going to fill
 
-## Investors backed by powerful UAE royal divest from Trump crypto firm
-Abu Dhabi braces for greater scrutiny over deals with US president and his affiliates as Democrats circle
+## UK imports of prefabricated Chinese steel more than doubled in 2026
+Influx of cheap products poses existential threat to domestic industry despite introduction of trade defences
 
-## US new home sales fall to four-year low
-Declining purchases are the latest sign that high mortgage rates are hitting the housing market
+## National Lottery under pressure to meet giving pledges as ticket sales fall
+Contributions by UK prize draw operator to ‘good causes’ hit lowest quarterly figure on record this year
 
-## The new AI hacking tools that are accelerating cyber attacks
-Artex, Hermes and others are powered mostly by Chinese open-weight models and are enabling even novice criminals to launch multiple raids
+## Scottish salmon farms paid too little rent for the seabed, say experts
+Crown Estate Scotland collected just £12.5mn in rents from the aquaculture industry in the year to March 2025
 
-## In tomorrow’s markets, what will abide?
-The leaders of digital monopolies see their golden age slipping away
+## Imperial Brands board ‘minded’ to back £30bn takeover bid
+Company says it is inclined to recommend latest offer of £40 per share from Altria and Japan Tobacco
 
-## Altria and Japan Tobacco make final bid to buy Imperial Brands
-Takeover proposal of £40 a share for London-listed company comes after four previous proposals were rebuffed
+## Novotel owner Accor explores splitting CEO and chair roles
+French hotel group is under pressure from activist investor Parvus to overhaul its leadership and governance
 
-## The art of being the right kind of horrible boss
-Bluntness can be a virtue, but only when delivered with civility
+## US turns spotlight on overseas GCCs, weighs offshoring curbs
+Trump orders 45-day economic assessment and 90-day procurement review; nearly 1,800 overseas GCCs employ two million people
 
-## Sensex today | Stock Market Live: Stocks to watch today: NHPC, Eicher Motors, Horizon Industrial, TVS Supply Chain, Eicher Motors, Gujarat Alkalies, Clean Max in focus
-Sensex, Nifty, Share Prices LIVE: A roundup of portfolio expansions, strategic stakes, and new manufacturing and alliance ventures across energy, real estate, logistics, and mobility as markets digest a flurry of deal activity and capacity additions ahead of year-end.
+## Sensex today | Stock Market Live: Sensex drops 600 pts, Nifty slips near 25,300 at mid-day; Tech Mahindra, Unilever lead losers
+Sensex, Nifty, Share Prices LIVE: Benchmark indices extended losses on Thursday afternoon, led by information technology and fast-moving consumer goods (FMCG) stocks.
 
-## Weak opening seen for Indian stocks ahead of holidays
-Global markets remain firm
+## Carlsberg Share Price Live: Carlsberg shares trade 21% above IPO price
+Carlsberg IPO listing today, Carlsberg share price live updates: Stay tuned to businessline for more updates
 
-## Stocks to watch, Dec 24: NHPC, Horizon Industrial, Nephrocare, Binny, Keystone Realtors, TVS Supply Chain, Eicher Motors, Xtranet, Central Mine Planning, Fujiyama, Gujarat Alkalies, Clean Max
-A roundup of portfolio expansions, strategic stakes, and new manufacturing and alliance ventures across energy, real estate, logistics, and mobility as markets digest a flurry of deal activity and capacity additions ahead of year-end.
+## JioHotstar casts its spell with Cricket, Cinema
+HBO Original premieres in India on December 25 on HBO Max; campaign uses cinema and cricket to reach fans across six languages
 
-## Bank of Maharashtra fraud: ₹51 crore withdrawn through mule accounts across 14 States
-Pune Police are tracing a multi-State network of cash withdrawals, with investigators examining account holders and suspected links to the perpetrators
+## Sensex slumps over 600 points as IT, FMCG stocks drag; Nifty near 25,300
+Hindustan Unilever led the Nifty50 losers, falling 2.96 per cent to ₹2,124.20.
 
-## US, China extend trade truce by six months to July 10, 2027
-The decision follows recent talks between Donald Trump and Xi Jinping, offering both economies additional time to manage trade and technology disputes
+## Madras High Court quashes ₹138-cr tax demand on Tamilnad Mercantile Bank
+The court ruled that customers’ commitment to maintain minimum average balances does not constitute consideration for banking services, removing the proposed tax demand.
 
-## Financial Services brands take the fun route to win consumer mindspace
-The CheQAU Credit Card campaign featuring Vishy and Shastri is the latest example of bold and memorable advertising by the sector
+## Hyundai Motor India CFO resigns citing personal reasons
+Function heads for quality and Pune production also step down effective December 31; shares trade 0.38% lower at ₹1,832.50
 
-## SEBI chief calls for evidence-led regulation, stronger AI safeguards in financial markets
-Addressing the India Finance Conference, Pandey highlighted regulatory reforms, expanding investor participation and emerging priorities for India’s financial markets
+## Four IPOs list today: Carlsberg India jumps 20%, Ujin Pharma and APPL Containers gain, Hotel Polo falls 10%
+Carlsberg shares open at ₹510 on BSE after 64.76 times subscription; Hotel Polo Towers opens nearly 10% below issue price
 
-## CBI books Laxmipathi Balaji Sugar for cheating Union Bank of ₹267.15 crore
-A complaint alleges the accused conspired to obtain credit facilities, including cash credit and a term loan, totaling ₹265.84 crore from Union Bank of India, Nariman Point (MMO) Branch, Mumbai
+## Air India to double international flights from Mumbai on newly bought Boeing jets
+Air India plans to more than double its international services from Mumbai starting in April, boosting both long-haul and short-haul routes. To support the expansion, it expects to add 13 aircraft, including A350-1000s and Boeing 787s, with some potentially based in Mumbai. From January 9, 2027, Boe
+
+## Son gives father Rs 31.44 lakh received as wedding sagan, gets tax notice; what ITAT ruled
+After obtaining approval from the Additional Commissioner of Income Tax, Range 1, Gurgaon, the officer issued a notice under Section 148 of the Income Tax Act, 1961 to reopen the assessment. The man filed his return in response on April 26, 2021, declaring the same income as before. The reassessment
+
+## Cash is still king? Currency in circulation jumps 142% in 10 years despite digital boom
+India's cash stock reached Rs 43.46 lakh crore by October 2026, while officials said demand reflects economic needs and growth remains below pre-demonetisation levels. Digital payment volumes grew 33-fold between 2016 and 2025 as smartphones and UPI spread. Defending demonetisation, the government c
+
+## Shirt trader's deposits during demonetisation draw Rs 1.38 crore tax addition; what ITAT said
+During the assessment, however, the AO found from the ITS data available on the ITBA portal that the man had deposited approximately Rs 73.19 lakh in cash into his bank accounts during the demonetisation period, between November 9 and 30, 2016. The man was asked to explain the deposits. He said the 
+
+## UP adds 5,700 km of rail tracks in 12 years, Switzerland has 5,500 kilometres: Vaishnaw
+Railway Minister Ashwini Vaishnaw also said that approximately 5,700 kilometres of railway tracks had been laid across Uttar Pradesh over the past 12 years. To illustrate the scale of this expansion by Indian Railways, he compared this with the length with Switzerland's railway network, which spans 
+
+## Which stocks should you buy on December 24, 2026?
+Top stock market recommendations: Exide Industries, Tata Consumer Products, and Fortis Healthcare are the top stocks to buy today on December 24, 2026, according to Aakash K Hindocha, Vice President - Research, Nuvama Professional Clients Group/Nuvama Wealth.
+
+## Oil prices continue to fall as Trump rules out immediate military action against Iran
+Markets faced competing signals as oil slipped: Trump’s rejection of military action against Iran eased immediate supply fears, but attacks on Saudi energy sites and three tankers near Iraq’s Basra port kept regional risks in focus. Brent and WTI had already dropped over 3% Wednesday. Libya restarte
 
 ## In a first, private sector executive to helm BSNL
 
 
-## Net banking hit by malicious traffic, says Indian Bank
+## Educator Khan Sir visits Hanuman temple, dargah in Patna days after major road accident
+Khan Sir and his driver sustained injuries in a road accident near the Sakaddi toll plaza in Bihar's Bhojpur district in early December.
 
+## 50 students injured after school bus overturns in 15-foot-deep gorge in Andhra Pradesh
+The bus carrying students from Andhra Pradesh’s Sri Sathya Sai district to Tamil Nadu plunged into a 15-foot-deep gorge near Madanapalle around 1am.
 
-## GST law tweaks to ensure ease of doing business: Finance minister
+## Prominent local BJP leader Ram Shankar Shukla burnt to death after car hits tree in UP’s Lakhimpur Kheri
+The driver, Harjinder, escaped by jumping out of the vehicle after it caught fire, while Shukla died at the spot, police said.
 
+## ‘We will never move away’: Kanimozhi assures minorities of DMK support
+At a Christmas celebration in New Delhi, the Thoothukudi MP says her party will keep fighting for minority rights and that the country “belongs to all of us”
 
-## Young hires decline as IT workforce gets older
+## Allahabad HC allows UPPSC appeals, sets aside order to redraw PCS, APO exam results
+A bench of justices Saumitra Dayal Singh and Swarupama Chaturvedi pronounced its decision to allow appeals filed by UPPSC
 
+## 'Not a mining expert', 'spent 2 mins': Row erupts over Rahul Gandhi's Asansol mine visit
+Addressing a press conference with the families of the deceased, Gandhi alleged that the blast at the Chinakuri mine was a result of "criminal negligence."
 
-## Samsung weighs expanding exports amid FTA boost
+## Govt has no immediate plans for comprehensive regulatory framework for AI, says IT ministry
+The information technology ministry said the current AI policy was based on the vision of democratising technology while creating economic opportunities.
 
+## NC moves J&K high court against Lt Gov's nomination of 5 MLAs, calls it 'colourable exercise of power'
+The National Conference has approached the Jammu and Kashmir and Ladakh HC, seeking to quash the Lieutenant Governor’s nominations of five Assembly members.
 
-## Svatantra lists at 2% premium, microfin co valued at Rs 10.4k cr
+## HKMA warns lenders to stay alert over holidays amid wave of cyber incidents
+Hong Kong’s banking regulator has told lenders to stay on high alert and keep sufficient staff on duty over the holidays as the city deals with hacking incidents at local brokerages and a series of cyberattacks. The Hong Kong Monetary Authority (HKMA) reminded senior managers that “this heightened v
 
+## Xiaomi invests nearly US$100 million in CALB as China’s EV battery makers challenge CATL
+Chinese electric vehicle (EV) battery maker CALB Group will raise HK$778.2 million (US$99.3 million) from Xiaomi through share issuance, deepening ties between the two companies as some domestic carmakers push to diversify beyond industry leader Contemporary Amperex Technology Limited (CATL). CALB s
 
-## Customer loyalty cannot be taken for granted: Tata chairman Chandrasekaran
+## Pure EVs cross 50% milestone as battery tech drives electrification on China’s roads
+Pure electric vehicle (EV) sales in China now account for more than half of total car deliveries, buoyed by mature battery technology and the country’s vast charging infrastructure network. The rising penetration of battery-powered vehicles, known as BEVs, reflects China’s leading position in the ra
 
-
-## Gold vs silver: Which precious metal should you buy in 2027?
-Gold is traditionally seen as a safe haven during turbulent times, while silver has a dual identity: it is both an investment asset and an industrial metal. But this year saw safe haven bets also hitting a new low for gold. As we end 2026 and look to 2027, which metal should form part of your portfo
-
-## Gurugram fire: Water lines for fire-extinguishing system in society were diverted to taps, overhead tanks
-Parveen Kumar, the society’s technical engineer, said one of the firefighting pumps was rigged to send water to the Tower C tank.
-
-## Red alert for fog in Delhi; IGI airport, airlines issue advisories over flight disruptions
-The IMD has forecast dense to very dense fog across Delhi-NCR during the morning hours, while a red alert remains in place for parts of the national capital.
-
-## Director of firm operating Asansol coal mine arrested, West Bengal CMO says all 10 accused in blast case held
-The Chinakuri mine blast near Asansol initially trapped around 60 workers. So far, 42 bodies have been located, with 36 brought to the surface.
-
-## Probe in Dwarapalaka idols gold loss case completed; draft chargesheet ready: SIT to Kerala HC
-Probe in Dwarapalaka idols gold loss case completed; draft chargesheet ready: SIT to Kerala HC
-
-## Ayush sector supports 17.6 lakh livelihoods, womem accpunt for 43 pc: Jadhav
-Ayush sector supports 17.6 lakh livelihoods, womem accpunt for 43 pc: Jadhav
-
-## Four of Delhi family returning from Shimla, killed in Ambala pile-up
-The victims were travelling back to Delhi after a holiday in Shimla when their Maruti Suzuki XL6 was caught in the pileup.
-
-## Anti-doping bill passed in Rajya Sabha; Union minister Mansukh Mandaviya says no criminal action against athletes
-The bill proposes jail terms ranging from five to 10 years, with the maximum punishment for those found guilty of smuggling prohibited substances to minors.
-
-## ‘Grateful for your warmth’: Mohammed Shami's Insta post after meeting PM Modi
-Cricketer Mohammed Shami called it an 'honour' to meet PM Narendra Modi at a Hapur event on National Farmers' Day, where the PM hugged him.
+## Tencent leads Hong Kong’s US$19 billion buy-backs this year as share prices slump
+Tencent Holdings is leading stock buy-backs among Hong Kong-listed companies this year as total repurchases reach HK$149.2 billion (US$19 billion), with companies doubling down on efforts to defend their share prices amid a rout that has made the city’s market one of the worst performers across the 
 
 ## Peet’s Coffee expands burger line in China to make a splash in tough market
 Californian coffee chain Peet’s Coffee has brought a line of burgers to eastern China this month at a branch in Hangzhou, as foreign brands seek new ways to stand out in the country’s fiercely competitive coffee market. Peet’s Coffee has renovated its store at a high-end mall in the Zhejiang provinc
@@ -123,17 +126,8 @@ A decline in Chinese travel to Europe and weakening appetite for luxury spending
 ## Buyers more cautious as higher interest rates hit Hong Kong’s residential property market
 Buyer caution has intensified across Hong Kong’s residential property market after the one-month Hong Kong interbank offered rate (Hibor) held above the 4 per cent threshold, at a near 20-month high, for a third consecutive day on Wednesday. Driven by year-end liquidity demand, a recent US interest 
 
-## HashKey and HKUST Unveil 2027 Digital Asset Outlook Using 480 AI Agents
-[The content of this article has been produced by our advertising partner.] HONG KONG, December 21, 2026 — HashKey Holdings Limited ("HashKey" or the "Company", Stock Code: 3887.HK) , an established comprehensive digital asset company in Asia with a global footprint, has partnered with a research te
-
-## Citadel Securities CEO leads donors for US$25 million safety fund after Jacky Liang death
-Citadel Securities CEO Peng Zhao has united with prominent finance and tech titans of Chinese descent to back a US$25 million safety fund protecting New York City’s Asian-American community after a string of violent attacks. Joining Zhao among the donors are Himalaya Capital founder Li Lu, AMD CEO L
-
-## Developer seeks to turn Hong Kong’s largest transitional housing site into ‘talent flats’
-Henderson Land Development’s plan to transform Hong Kong’s largest transitional housing project in Yuen Long into a permanent private residential development for professionals working in the Northern Metropolis aligns with the government’s long-term vision and could pave the way for similar moves by
-
-## Hong Kong, Macau link cross-border data platforms to boost Greater Bay Area lending
-Hong Kong and Macau have officially linked their separate cross-border data validation platforms with mainland cities, a landmark move that will help banks in the Greater Bay Area cities issue credit cards and loans, according to the Hong Kong Monetary Authority (HKMA). The official linking of the t
+## How a Piece of Sandpaper Roughed Up Australia’s Self-Image
+The national cricket team was caught out eight years ago—so why won’t this scandal go away?
 
 ## Trump’s Cryptic Cuba Threats
 Concern is rising in both parties about a possible U.S. military operation in Cuba.
@@ -155,9 +149,6 @@ FP Live’s guests included the U.S. ambassador to the United Nations and an exp
 
 ## This Year’s U.S.-China Summitry Lacked Substance
 Amid a turbulent 2026, Trump and Xi met four times—with few tangible outcomes to show for it.
-
-## The Through Lines of an Eventful Year in Southeast Asia
-2026 in four big stories.
 
 ## China’s Marriage Markets Are Selling a Future Young People Don’t Want
 In parks across the country, parents convene as informal matchmakers in a last-ditch attempt to reverse falling marriage rates.
@@ -183,6 +174,12 @@ The agenda-setting agreement sets out practical pathways forward from the New Pa
 ## Is Pakistan Rethinking its Financial Dependence on China?
 It recently declined a $300 million Chinese commercial loan. What does this mean for a crisis-ridden country that relies on Chinese support to stay afloat?
 
+## All I Want for Christmas Is Fungible Counter Drone Systems
+As currently configured, the U.S. military would waste a $12 million dollar interceptor once the North American Aerospace Defense Command’s Santa Tracker configured Saint Nick was inbound with twelve reindeer showering one-way attack drones across the night sky.The reality of modern war is that prec
+
+## “NUTS!” — McAuliffe’s 1944 Christmas Letter
+Editor’s Note: In honor of Christmas, we proudly publish the text of Brig. Gen. Anthony McAuliffe’s 1944 Christmas letter to the U.S. 101st Airborne Division at Bastogne. An image of the letter can be found here. Read the story behind this famous letter.MERRY CHRISTMASHEADQUARTERS 101ST AIRBORNE DIV
+
 ## Modular Aircrew for Modular Aircraft: Getting Ahead of Air Force Machine Teaming
 A decade into the deployment of the Air Force MQ-1 Predator, one of its remotely piloted aircraft squadrons was practically in revolt. Squadron aircrew had been working six days a week, up to 12 hours a day, for months. The pilots were mostly involuntary transfers from manned aircraft and were suppo
 
@@ -200,12 +197,6 @@ Welcome to The Ukraine Compass, a weekly digest of Ukrainian commentary and anal
 
 ## A Conversation with Cameron Stanley on AI and the Next Generation of War
 As the Pentagon’s chief superintelligence officer (formerly the chief artificial intelligence and data officer), Cameron Stanley leads the Defense Department’s push to put AI tools in the hands of warfighters. He joins Ryan to explain why “artificial intelligence” got a new name, what his office is 
-
-## The Sensing and Fusion Layer: Who Should Wire the Kill Chain Together?
-Militaries have always had to piece together a picture of the battlefield from scattered sources. Drone swarms, hypersonic missiles, and a contested electromagnetic spectrum have made that much harder. Jim Rebesco (Striveworks), Brian Morrison (Lyntris), and Frank Bantell (Smack Technologies) join t
-
-## An Assessment of the U.S. Army’s New Warfighting Blueprint
-When I was a boot second lieutenant in a U.S. Army tank battalion in Germany in 1987, I remember reading the Army’s warfighting manual, FM 100-5, Operations, which came to be known as AirLand Battle. Almost 40 years later, I still recall having a sense of how my tank platoon fit into the Army’s larg
 
 ## The Bio-Pharma Industry and Society
 The Bio-Pharma Industry and Society Listing Summary Please join the CSIS Global Health Policy Center on March 17, from 10:00am – 11:30am, for an exploration of how private bio-pharmaceutical firms can better support the critically important societal goals of improved affordability, access, quality, 
@@ -231,29 +222,38 @@ Statesmen's Forum: The Right Honourable Theresa May, MP, Home Secretary, United 
 ## Strategic Opportunities in the Indo-Asia-Pacific with Admiral Harry B. Harris
 Strategic Opportunities in the Indo-Asia-Pacific with Admiral Harry B. Harris Listing Summary Please join us for a discussion with Admiral Harry B. Harris, Commander, U.S. Pacific Command, on the Strategic Opportunities in the Indo-Asia-Pacific. Drupal Admin Tue, 01/26/2016 - 11:20 Featured Image Im
 
-## US judge halts Trump administration’s bid to expel Somali refugees
-Campaigners welcome stay order, describing the administration's bid to expel Somali refugees as a 'baseless attack'.
+## What’s an FP-7, Ukraine’s first indigenously produced ballistic missile?
+President Zelenskyy lauds Ukraine's FP-7 missile success as a pivotal advancement in the nation's defence capabilities.
 
-## Catherine Pollard becomes first woman to lead UN on interim basis
-The United Nations has appointed Catherine Pollard of Guyana as caretaker secretary-general.
+## Church vandalised ahead of Christmas in Syria
+Church vandalised ahead of Christmas in Syria
 
-## US and China extend trade truce by 6 months, Trump administration says
-US Treasury Secretary Scott Bessent and US Trade Representative Jamieson Greer say pause will extend to July 10, 2027.
+## South Korean students protest against chief justice’s impeachment
+The South Korean president's popularity ratings have fallen in the wake of the impeachment.
 
-## Malaysia’s Anwar survives Barisan Nasional exit, but tough tests lie ahead
-Anwar Ibrahim clings on to power after Barisan Nasional quits, but faces turbulent months and a tough election by 2028.
+## The Arab world must tame the panther of identity
+From Morocco to Iraq, the struggle for recognition exposes the need for a common civic identity.
 
-## Iran war live: Houthi drones target Riyadh; 4 tankers ablaze in Hormuz
-Saudi-led coalition downs four Houthi drones launched at Riyadh as Iran says four oil tankers hit sea mines in Hormuz.
+## Can India challenge China’s manufacturing dominance?
+India's trade deals with the US, EU and Canada open new markets but industrial bottlenecks and reliance on China remain.
 
-## Myanmar to pause offensives over Christmas as air strikes continue
-President Min Aung Hlaing says offensives will stop from December 24 to 26. The opposition calls the move untrustworthy.
+## Bomb kills at least 13 people at funeral ceremony in northwestern Pakistan
+Dozens wounded in blast in Qambar Khel village in Khyber Pakhtunkhwa province, sources tell Al Jazeera.
 
-## Catherine Pollard sworn in as interim UN chief amid leadership deadlock
-General Assembly unanimously approves Pollard as caretaker UN chief while Security Council remains split on successor.
+## ‘It wasn’t easy’: The Rohingya who went to ICJ to win rare genocide ruling
+Refugees collected testimonies of Myanmar's atrocities and travelled from Bangladeshi camps to The Hague for the trial.
 
-## Zelenskyy condemns Russian strikes ahead of Christmas ceasefire
-Ukrainian President Volodymyr Zelenskyy condemned Russian missile and drone strikes ahead of the agreed upon ceasefire.
+## Malaysia king orders ministers who resigned to stay on amid political row
+The Barisian Nasional faction's exit is PM Anwar’s greatest test of power since he took office in 2022.
+
+## Mafatal aims to scale up uniform biz, eyes Rs 10,000 crore in revenue by FY30: CFO Smita Jhanwar
+Mafatlal Industries plans to expand textiles and digital infrastructure while reassessing its consumer durables business. CFO Smita Jhanwar said Mafatlal targets Rs 10,000 crore revenue by FY30 despite recent declines. Textiles and digital infrastructure grew over 20% on average, while consumer dura
+
+## Indian CEOs upbeat on growth despite rising cyber, geopolitical and economic risks: KPMG survey
+The survey found that 69 per cent of Indian CEOs expect annual earnings growth of more than 2.5 per cent over the next three years, while 92 per cent expect to increase headcount over the same period.
+
+## Top 10 IPOs of 2026: Jio Platforms, NSE dominate India's primary market
+Companies raised a total of Rs 1,96,628 crore through 138 issues during 2026, according to Prime Database
 
 ## Corporate financial statements need stronger audit evidence of assets, liabilities as recovery risks mount: Industry veterans
 Unverified receivables, uncertain funding commitments and unconfirmed liabilities can weaken confidence in financial statements, with experts calling for stronger verification and disclosure practices.
@@ -270,14 +270,11 @@ The Bills propose removing the GST arrest provision, raising the prosecution thr
 ## Winter Session of Parliament to commence today; GST Bills, trade pacts likely to dominate proceedings
 The Winter Session of Parliament will commence on Monday and continue until December 30, with the government and Opposition set for a potentially stormy 10-day session amid demands for discussions on key political and economic issues.
 
-## PM Modi says trade deals open up half the world economy, $15 trillion opportunity for India
-PM Modi urged businesses to pursue trade agreements opening markets worth $15 trillion across 30 countries. He said the deals offered farmers, youth, workers and exporters access to international markets. Negotiations stalled before 2014 were completed after 12 years, and Australian exports doubled 
+## Fintech stocks decline as govt says proposed UPI MDR rollout remains deferred
+Shares of fintech companies declined on Thursday after the Finance Ministry informed the Rajya Sabha that the proposed implementation of the Merchant Discount Rate (MDR) framework on select Unified Payments Interface (UPI) transactions remains deferred, without announcing a fresh timeline.
 
-## Congress to oppose bill raising foreign investment cap in public sector banks to 49%
-Congress will oppose legislation raising public bank foreign investment limits during the upcoming parliamentary session. Ramesh urged committee scrutiny, warning the 49 per cent ceiling could initiate public bank privatisation. He linked the proposal to mergers, reducing public sector banks from 27
-
-## India Inc in 2026: Changes that matter to the CFOs
-India’s economy expanded in 2026, even as compliance costs and regulatory shifts weighed on CFO priorities. Tax rules, GST amendments and MAT changes pushed companies to refresh systems, processes and reporting. Finance leaders also assessed AI, business risks, uncertain demand, borrowing costs and 
+## RBI rejects 182 and 364-day Treasury bill bids amid liquidity deficit
+The Reserve Bank of India (RBI) has rejected bids for 182-day and 364-day Treasury bills (T-bills) and accepted less than half the notified amount for the 91-day paper, amid investor demand for higher yields during a liquidity deficit situation.
 
 ## India cuts back bulk of treasury bill sale
 India's central bank rejected all bids for the longer duration treasury bills at an auction on Wednesday, while accepting less than half of the planned
@@ -296,7 +293,4 @@ India made trade history last week, with the signing of three separate trade dea
 
 ## Zero duties, fresh investments: How India-EU FTA could reshape trade for Indian exporters
 Effective in 2027, the India-EU agreement could open overseas markets wider to Indian manufacturers. Tariff cuts may strengthen exports of textiles, footwear, marine products, jewellery, toys and sports goods. Businesses will need to meet quality, sustainability, certification, traceability and orig
-
-## BCFI welcomes RBI's revised biz correspondent framework, says changes to boost financial inclusion
-BCFI welcomed RBI’s revised framework, which broadened Business Correspondent services to include account opening and eKYC. The update also covered re-KYC, KYC revisions and social security delivery in underserved and remote communities. Banks could offer pre-certification training, potentially acce
 
