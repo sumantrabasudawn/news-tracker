@@ -1,5 +1,20 @@
 # AION Intelligence
 
+## Russia and Ukraine largely observe holiday ceasefire
+Conflict slows but both sides report violations of truce brokered by US President Donald Trump
+
+## Ben Wallace charged with terrorism by Russian military court
+Former UK defence secretary is accused in absentia of ‘assisting terrorist activity’
+
+## London’s legal poaching slows in sign of market peak
+Partner hires fell in 2026 for the first time since 2020 despite the collapse of Weil, Gotshal & Manges
+
+## Winemaker Dermot Sugrue: ‘We need to get better at selling English wine’
+The vineyard owner on making Sussex fizz to rival the best champagne — and what he thinks about ‘newbies’ piling into the industry
+
+## Buying a castle — the ultimate ‘Irish dream’
+Mark Zuckerberg becomes latest billionaire to snap up a country pile in a nation with a severe housing crisis
+
 ## Carlsberg and Pernod chase growth in India with stock market listings
 Shares in Danish brewer’s local unit soar on their debut in Mumbai after near-$400mn IPO
 
@@ -9,50 +24,56 @@ Treasury secretary Scott Bessent says two nations agree to move Busan Agreement 
 ## The SpaceX moonshot | FT Film
 SpaceX’s $1.8tn IPO: can Musk deliver?
 
+## Embattled asset managers notch up record dealmaking streak
+Value of industry consolidation hits all-time high as groups seek to diversify in face of pressure on profits
+
+## Imperial Brands board ‘minded’ to back £30bn takeover bid
+Company says it is inclined to recommend latest offer of £40 per share from Altria and Japan Tobacco
+
 ## Pimco weighs $300mn football transfer rights deal with Apollo
 Package includes rights to payments owed to Premier League clubs for player purchases
 
 ## US eyes $45bn windfall from EU ban on Russian LNG
 US ambassador to Belgium Bill White tells the FT that there is a ‘huge gap’ that America is going to fill
 
-## UK imports of prefabricated Chinese steel more than doubled in 2026
-Influx of cheap products poses existential threat to domestic industry despite introduction of trade defences
+## India’s southern region heads for trouble as storage in reservoirs drops to 37%
+Level in India’s 178 major reservoirs declines to 54% of the capacity; situation grim in Telangana, Andhra
 
-## National Lottery under pressure to meet giving pledges as ticket sales fall
-Contributions by UK prize draw operator to ‘good causes’ hit lowest quarterly figure on record this year
+## RBI sells $23.8 billion net in spot forex market in October
+The central bank’s latest data also showed a decline in its outstanding net forward short position during the month.
 
-## Scottish salmon farms paid too little rent for the seabed, say experts
-Crown Estate Scotland collected just £12.5mn in rents from the aquaculture industry in the year to March 2025
+## South India tea output set for a sharper decline in Q1 2027 amid dry spell
+With both monsoons delivering deficit rains, poor groundwater recharge will impact output in coming months, stakeholders said
 
-## Imperial Brands board ‘minded’ to back £30bn takeover bid
-Company says it is inclined to recommend latest offer of £40 per share from Altria and Japan Tobacco
+## Shapoorji Pallonji repays ₹1,800 crore debt using fresh bond proceeds
+Group raises ₹3,600 crore through Eqyizen bond issue as talks over monetising its Tata Sons stake gather momentum
 
-## Novotel owner Accor explores splitting CEO and chair roles
-French hotel group is under pressure from activist investor Parvus to overhaul its leadership and governance
+## Sarvam AI’s FY26 net loss widens to ₹366 crore as GPU expenses surge 550%
+Revenue from operations stood at ₹45.1 crore in FY26, up from ₹1.5 crore in FY25
 
-## US turns spotlight on overseas GCCs, weighs offshoring curbs
+## India’s GCC boom could face uncertainty as US reviews corporate offshoring
 Trump orders 45-day economic assessment and 90-day procurement review; nearly 1,800 overseas GCCs employ two million people
 
-## Sensex today | Stock Market Live: Sensex drops 600 pts, Nifty slips near 25,300 at mid-day; Tech Mahindra, Unilever lead losers
-Sensex, Nifty, Share Prices LIVE: Benchmark indices extended losses on Thursday afternoon, led by information technology and fast-moving consumer goods (FMCG) stocks.
+## Centre floats consulation paper on “Online Safety”
+Citzens’ safety is more important than profits of the big tech companies: Ashwini Vaishnaw
 
-## Carlsberg Share Price Live: Carlsberg shares trade 21% above IPO price
-Carlsberg IPO listing today, Carlsberg share price live updates: Stay tuned to businessline for more updates
+## Shoffr halts operations in Delhi, Bengaluru amid cash crunch, founder dispute
+The company has cancelled all future bookings and processed customer refunds
 
-## JioHotstar casts its spell with Cricket, Cinema
-HBO Original premieres in India on December 25 on HBO Max; campaign uses cinema and cricket to reach fans across six languages
+## GST amendments: Lok Sabha clears three bills, how businesses benefit - explained in 10 points
+GST amendments: The steps assume significance at a time when India is signing new trade deals with an aim to push exports and enhance ability to do business. The amendments are expected to benefit small businesses, traders, manufacturers and exporters in several ways. While India’s free trade agreem
 
-## Sensex slumps over 600 points as IT, FMCG stocks drag; Nifty near 25,300
-Hindustan Unilever led the Nifty50 losers, falling 2.96 per cent to ₹2,124.20.
+## Accenture's IIT offer row: Is AI changing how students 'cheat' for jobs?
+A recent report by HirePro, a recruitment technology and hiring-services platform highlights the growing instances of AI-based cheating in interviews. The biggest takeaway is that remote hiring assessments are becoming more vulnerable to cheating. The share of assessments that were flagged for integ
 
-## Madras High Court quashes ₹138-cr tax demand on Tamilnad Mercantile Bank
-The court ruled that customers’ commitment to maintain minimum average balances does not constitute consideration for banking services, removing the proposed tax demand.
+## Govt mulls easing pilot notice periods, relaxing international flying rules: Report
+India is considering aviation rule changes to attract airlines and reduce the dominance of IndiGo and Air India. Proposals include changes to pilot notices, rules for routes abroad and service beyond cities, and airport slots for entrants. The government is also weighing fuel tax changes as airlines
 
-## Hyundai Motor India CFO resigns citing personal reasons
-Function heads for quality and Pune production also step down effective December 31; shares trade 0.38% lower at ₹1,832.50
+## Bengaluru's gain, America's pain? Trump puts the hex on India's GCC gold rush
 
-## Four IPOs list today: Carlsberg India jumps 20%, Ujin Pharma and APPL Containers gain, Hotel Polo falls 10%
-Carlsberg shares open at ₹510 on BSE after 64.76 times subscription; Hotel Polo Towers opens nearly 10% below issue price
+
+## Education Ministry seeks details from IITs after Accenture withdraws over 80 job offers
+The ministry has written to all IITs, asking them to report the number of placement offers withdrawn at respective campuses. The exercise is intended to establish the scale of the issue across the institutions. Although the ministry has no direct role in campus placements at the IITs, the government
 
 ## Air India to double international flights from Mumbai on newly bought Boeing jets
 Air India plans to more than double its international services from Mumbai starting in April, boosting both long-haul and short-haul routes. To support the expansion, it expects to add 13 aircraft, including A350-1000s and Boeing 787s, with some potentially based in Mumbai. From January 9, 2027, Boe
@@ -63,44 +84,35 @@ After obtaining approval from the Additional Commissioner of Income Tax, Range 1
 ## Cash is still king? Currency in circulation jumps 142% in 10 years despite digital boom
 India's cash stock reached Rs 43.46 lakh crore by October 2026, while officials said demand reflects economic needs and growth remains below pre-demonetisation levels. Digital payment volumes grew 33-fold between 2016 and 2025 as smartphones and UPI spread. Defending demonetisation, the government c
 
-## Shirt trader's deposits during demonetisation draw Rs 1.38 crore tax addition; what ITAT said
-During the assessment, however, the AO found from the ITS data available on the ITBA portal that the man had deposited approximately Rs 73.19 lakh in cash into his bank accounts during the demonetisation period, between November 9 and 30, 2016. The man was asked to explain the deposits. He said the 
+## Headless body of 24-year-old IT employee found in Coimbatore; police form teams to trace missing head
+Coimbatore police have formed four special teams to trace the missing head of the 24-year-old woman, whose headless body was found near a burial ground.
 
-## UP adds 5,700 km of rail tracks in 12 years, Switzerland has 5,500 kilometres: Vaishnaw
-Railway Minister Ashwini Vaishnaw also said that approximately 5,700 kilometres of railway tracks had been laid across Uttar Pradesh over the past 12 years. To illustrate the scale of this expansion by Indian Railways, he compared this with the length with Switzerland's railway network, which spans 
+## Amit Shah attacks Congress over 2G scam, targets Rahul Gandhi on women’s reservation
+Amit Shah accused the Congress-led UPA of tarnishing India’s telecom sector through the 2G controversy and praised the Vajpayee government’s telecom reforms.
 
-## Which stocks should you buy on December 24, 2026?
-Top stock market recommendations: Exide Industries, Tata Consumer Products, and Fortis Healthcare are the top stocks to buy today on December 24, 2026, according to Aakash K Hindocha, Vice President - Research, Nuvama Professional Clients Group/Nuvama Wealth.
+## Akhilesh Yadav’s reply to Rahul Gandhi’s traitor remark: ‘No villain greater than circumstances’
+Rahul Gandhi on Thursday defended using the word traitor to target some Opposition parties and MPs who backed the delimitation-linked three bills in Parliament.
 
-## Oil prices continue to fall as Trump rules out immediate military action against Iran
-Markets faced competing signals as oil slipped: Trump’s rejection of military action against Iran eased immediate supply fears, but attacks on Saudi energy sites and three tankers near Iraq’s Basra port kept regional risks in focus. Brent and WTI had already dropped over 3% Wednesday. Libya restarte
+## Delhi court dismisses plea seeking FIR against Assam CM Sarma over alleged hate speech
+A Delhi court dismissed a plea seeking an FIR against Assam CM Himanta Sarma over a February 2025 Babarpur rally speech, finding no cognisable offence.
 
-## In a first, private sector executive to helm BSNL
+## ‘Total opacity, arbitrariness’: Delhi HC judge slams collegium system in farewell note, recalls being superseded twice
+Justice Girish Kathpalia said he became a high court judge "despite the collegium system", not because of it.
 
+## Supreme Court restores Telangana HC order allowing Bishop A Simeon to resume episcopal duties
+Suspension followed objections over his affidavit on caste and religion; the single judge found breaches of natural justice and the church's disciplinary code.
 
-## Educator Khan Sir visits Hanuman temple, dargah in Patna days after major road accident
-Khan Sir and his driver sustained injuries in a road accident near the Sakaddi toll plaza in Bihar's Bhojpur district in early December.
+## NTCA approves translocation of five more tigers from Corbett to Rajaji in Uttarakhand
+The second phase of the programme will involve four tigresses and one male tiger from Corbett, with the translocation planned after the Kumbh Mela in Haridwar.
 
-## 50 students injured after school bus overturns in 15-foot-deep gorge in Andhra Pradesh
-The bus carrying students from Andhra Pradesh’s Sri Sathya Sai district to Tamil Nadu plunged into a 15-foot-deep gorge near Madanapalle around 1am.
+## New CCTV captures moment DTC bus mowed down vehicles, dragged people in Delhi's Sangam Vihar
+The DTC bus accident took place on December 21 and claimed eight lives and left at least 30 people injured.
 
-## Prominent local BJP leader Ram Shankar Shukla burnt to death after car hits tree in UP’s Lakhimpur Kheri
-The driver, Harjinder, escaped by jumping out of the vehicle after it caught fire, while Shukla died at the spot, police said.
+## China’s central bank, securities watchdog vow coordination to stabilise stock market
+China’s central bank governor and top securities regulator have held formal talks on strengthening market-stabilisation measures, the latest push by Beijing to keep equities on an even keel amid flagging trading activity. Pan Gongsheng, governor of the People’s Bank of China (PBOC), and Wu Qing, cha
 
-## ‘We will never move away’: Kanimozhi assures minorities of DMK support
-At a Christmas celebration in New Delhi, the Thoothukudi MP says her party will keep fighting for minority rights and that the country “belongs to all of us”
-
-## Allahabad HC allows UPPSC appeals, sets aside order to redraw PCS, APO exam results
-A bench of justices Saumitra Dayal Singh and Swarupama Chaturvedi pronounced its decision to allow appeals filed by UPPSC
-
-## 'Not a mining expert', 'spent 2 mins': Row erupts over Rahul Gandhi's Asansol mine visit
-Addressing a press conference with the families of the deceased, Gandhi alleged that the blast at the Chinakuri mine was a result of "criminal negligence."
-
-## Govt has no immediate plans for comprehensive regulatory framework for AI, says IT ministry
-The information technology ministry said the current AI policy was based on the vision of democratising technology while creating economic opportunities.
-
-## NC moves J&K high court against Lt Gov's nomination of 5 MLAs, calls it 'colourable exercise of power'
-The National Conference has approached the Jammu and Kashmir and Ladakh HC, seeking to quash the Lieutenant Governor’s nominations of five Assembly members.
+## Hong Kong student housing investment boom set to continue in 2027 amid sustained demand
+Hong Kong’s student accommodation investment boom is expected to extend into 2027, with investors continuing to acquire hotels for conversion into dormitories, although rising property prices and refurbishment costs are likely to slow deal making after a year of aggressive buying. In one of the late
 
 ## HKMA warns lenders to stay alert over holidays amid wave of cyber incidents
 Hong Kong’s banking regulator has told lenders to stay on high alert and keep sufficient staff on duty over the holidays as the city deals with hacking incidents at local brokerages and a series of cyberattacks. The Hong Kong Monetary Authority (HKMA) reminded senior managers that “this heightened v
@@ -120,11 +132,14 @@ Californian coffee chain Peet’s Coffee has brought a line of burgers to easter
 ## Hong Kong's investment entrant scheme drives demand for wealth planning
 [The content of this article has been produced by our advertising partner.] Hong Kong's investment opportunities, straightforward tax regime and international connections are attracting growing interest from wealthy families seeking a base for their long-term financial plans, according to Bank of Ch
 
-## China’s luxury shoppers are pulling back – and European fashion houses are feeling it
-A decline in Chinese travel to Europe and weakening appetite for luxury spending are clouding the outlook for global luxury brands such as Prada, Zegna and Brunello Cucinelli, prompting investment bank Jefferies to lower its 2027 earnings forecasts for the three companies. Jefferies cut its earnings
+## The Books That Made FP Contributors Reflect This Year
+Our favorite reviews of 2026.
 
-## Buyers more cautious as higher interest rates hit Hong Kong’s residential property market
-Buyer caution has intensified across Hong Kong’s residential property market after the one-month Hong Kong interbank offered rate (Hibor) held above the 4 per cent threshold, at a near 20-month high, for a third consecutive day on Wednesday. Driven by year-end liquidity demand, a recent US interest 
+## Why Anger Boiled Over in Europe This Year
+Frustration over economic conditions drove unrest on the continent and beyond in 2026.
+
+## In 2026, Israel’s Ties With the United States Peaked—and Plummeted
+Whether a new government can restore relations with Washington remains unclear.
 
 ## How a Piece of Sandpaper Roughed Up Australia’s Self-Image
 The national cricket team was caught out eight years ago—so why won’t this scandal go away?
@@ -141,38 +156,29 @@ Five top stories that shaped the region in 2026.
 ## El Salvador Says Its Troops Are Turning the Tide in Haiti. Is That True?
 Haitians have largely welcomed Bukele’s forces to fight gangs—but they might be making the country more dangerous.
 
-## The Stories That Stood Out in South Asia This Year
-The year in review, from India’s protests to Nepal’s floods.
+## China’s ‘Upward Balance’ Leaves Asia’s Manufacturers Footing the Bill
+Beijing pledges to buy more from the world, yet holds back on spending at home and leans against a stronger yuan. Its neighbors’ factories are left to deal with the overflow.
 
-## The Best Conversations of the Year
-FP Live’s guests included the U.S. ambassador to the United Nations and an expert on Elon Musk.
+## The Pacific Money Blog: 2026 Year in Review
+Tariffs, trade wars and military adventurism were big stories in the first half of the year.
 
-## This Year’s U.S.-China Summitry Lacked Substance
-Amid a turbulent 2026, Trump and Xi met four times—with few tangible outcomes to show for it.
+## The Hollow Landslide: Sarawak and the Election Before the Election
+GPS took 77 of 82 seats with the votes of about a quarter of the electorate. By polling day, much of the contest had already played out within the coalition.
+
+## What Burkina Faso’s Chinese Missiles Say About Its Industrial Progress
+The acquisition of sophisticated air defense systems marks a milestone in Burkina Faso’s industrialization. But what does it reveal about China’s defense industrial reach?
+
+## What Japan’s Security Restructuring Means for Mongolia
+Japan’s December 2026 revisions rewrite its defense math, while leaving Mongolia mostly between the lines.
+
+## Southeast Asia’s Economic Diversification Dilemma
+As ASEAN turns 60, its members need an ambitious approach to economic statecraft to preserve their autonomy amid great power competition.
+
+## South Korea’s Foreign Policy Team Overhaul Signals a Reset With Washington
+Lee’s late November foreign policy and national security reshuffle appears to signal his commitment to shoring up the ROK-U.S. alliance.
 
 ## China’s Marriage Markets Are Selling a Future Young People Don’t Want
 In parks across the country, parents convene as informal matchmakers in a last-ditch attempt to reverse falling marriage rates.
-
-## Asia at a Demographic Crossroads: Preparing for an Aging Future
-For decades, Asia’s development story has been closely associated with its ability to leverage the demographic dividend. What comes next?
-
-## Malaysia’s Adulterous Political Alliances
-Unholy alliances, strange bedfellows and marriages of convenience have become the norm in Malaysian politics.
-
-## Chinese AI and Robots are Coming to Latin America
-Beijing’s advances in AI and robotics in Latin America are still at an early stage but have significant strategic implications.
-
-## Fear and Loathing in New Bangladesh
-Dr. Smruti S. Pattanaik and Dr. Mubashar Hasan join to discuss Bangladesh's democratic transition.
-
-## What Japan’s Updated National Security Strategy Means for Southeast Asia
-Japan's new strategy changes the language Tokyo uses for its partners, with the 2026 NSS explicitly referring to the "Global South.”
-
-## Australia, Timor-Leste Set Out Plan for Deeper Relations
-The agenda-setting agreement sets out practical pathways forward from the New Partnership for a New Era signed back in January.
-
-## Is Pakistan Rethinking its Financial Dependence on China?
-It recently declined a $300 million Chinese commercial loan. What does this mean for a crisis-ridden country that relies on Chinese support to stay afloat?
 
 ## All I Want for Christmas Is Fungible Counter Drone Systems
 As currently configured, the U.S. military would waste a $12 million dollar interceptor once the North American Aerospace Defense Command’s Santa Tracker configured Saint Nick was inbound with twelve reindeer showering one-way attack drones across the night sky.The reality of modern war is that prec
@@ -222,38 +228,44 @@ Statesmen's Forum: The Right Honourable Theresa May, MP, Home Secretary, United 
 ## Strategic Opportunities in the Indo-Asia-Pacific with Admiral Harry B. Harris
 Strategic Opportunities in the Indo-Asia-Pacific with Admiral Harry B. Harris Listing Summary Please join us for a discussion with Admiral Harry B. Harris, Commander, U.S. Pacific Command, on the Strategic Opportunities in the Indo-Asia-Pacific. Drupal Admin Tue, 01/26/2016 - 11:20 Featured Image Im
 
-## What’s an FP-7, Ukraine’s first indigenously produced ballistic missile?
-President Zelenskyy lauds Ukraine's FP-7 missile success as a pivotal advancement in the nation's defence capabilities.
+## Two Indian crew missing after tankers struck off Oman coast
+Iran's military officials say at least three tankers struck naval mines in the Strait of Hormuz on Thursday.
 
-## Church vandalised ahead of Christmas in Syria
-Church vandalised ahead of Christmas in Syria
+## Jerusalem Cardinal delivers peace message on Christmas Eve
+Jerusalem's Latin Patriarch Cardinal Pierbattista Pizzaballa called for peace ahead of Christmas celebrations.
 
-## South Korean students protest against chief justice’s impeachment
-The South Korean president's popularity ratings have fallen in the wake of the impeachment.
+## Three killed, seven injured in car explosion in Syria’s Damascus
+Syria's Internal Security Forces say blast took place 'in a taxi' in the Mezzeh district.
 
-## The Arab world must tame the panther of identity
-From Morocco to Iraq, the struggle for recognition exposes the need for a common civic identity.
+## Man City, Arsenal footballers top list of most matches and minutes in 2026
+2026 football wrapped: Players with the most minutes, matches sees Rayan Cherki and Gabri top the rankings.
 
-## Can India challenge China’s manufacturing dominance?
-India's trade deals with the US, EU and Canada open new markets but industrial bottlenecks and reliance on China remain.
+## Turkiye drops S-400s for F-35s: Is Russia losing the global arms market?
+Ankara edges closer to rejoining the F-35 programme, provided it relinquishes ownership of its Russian defence systems.
 
-## Bomb kills at least 13 people at funeral ceremony in northwestern Pakistan
-Dozens wounded in blast in Qambar Khel village in Khyber Pakhtunkhwa province, sources tell Al Jazeera.
+## Musk confirms Ukraine Starlink slowdown: Did Kyiv breach SpaceX contract?
+SpaceX defends Starlink limits in Ukraine, saying its use for military drone operations are against peaceful use policy.
 
-## ‘It wasn’t easy’: The Rohingya who went to ICJ to win rare genocide ruling
-Refugees collected testimonies of Myanmar's atrocities and travelled from Bangladeshi camps to The Hague for the trial.
+## ‘Ebola hard to contain due to DRC fighting’, says Africa CDC
+‘Ebola hard to contain due to DRC fighting’, says Africa CDC
 
-## Malaysia king orders ministers who resigned to stay on amid political row
-The Barisian Nasional faction's exit is PM Anwar’s greatest test of power since he took office in 2022.
+## From ‘shareholder’ to mere neighbour? Why Iran is lashing out at Iraq
+Experts say al-Zaidi’s push to curb Iran’s influence and deepen US ties risks turning Iraq into a direct battleground.
 
-## Mafatal aims to scale up uniform biz, eyes Rs 10,000 crore in revenue by FY30: CFO Smita Jhanwar
+## Mafatlal aims to scale up uniform biz, eyes Rs 10,000 crore in revenue by FY30: CFO Smita Jhanwar
 Mafatlal Industries plans to expand textiles and digital infrastructure while reassessing its consumer durables business. CFO Smita Jhanwar said Mafatlal targets Rs 10,000 crore revenue by FY30 despite recent declines. Textiles and digital infrastructure grew over 20% on average, while consumer dura
+
+## Lok Sabha passes three GST amendment bills; seeks to remove arrest powers of tax officers, raise prosecution threshold to Rs 5 crore
+The Lok Sabha on Thursday passed three Goods and Services Tax (GST) amendment bills seeking to remove the powers of tax officers to make arrests, decriminalise certain offences, simplify compliance and reduce litigation for businesses and taxpayers.
+
+## Top 10 IPOs of 2026: Jio Platforms, NSE dominate India's primary market
+Companies raised a total of Rs 1,96,628 crore through 138 issues during 2026, according to Prime Database
 
 ## Indian CEOs upbeat on growth despite rising cyber, geopolitical and economic risks: KPMG survey
 The survey found that 69 per cent of Indian CEOs expect annual earnings growth of more than 2.5 per cent over the next three years, while 92 per cent expect to increase headcount over the same period.
 
-## Top 10 IPOs of 2026: Jio Platforms, NSE dominate India's primary market
-Companies raised a total of Rs 1,96,628 crore through 138 issues during 2026, according to Prime Database
+## Bharat Biotech names Rajesh Sharma as chief financial officer
+Bharat Biotech appointed Rajesh Sharma's appointment as CFO, Sai D Prasad's elevated as CEO and Dr Thomas Breuer's induction as a non-executive director
 
 ## Corporate financial statements need stronger audit evidence of assets, liabilities as recovery risks mount: Industry veterans
 Unverified receivables, uncertain funding commitments and unconfirmed liabilities can weaken confidence in financial statements, with experts calling for stronger verification and disclosure practices.
@@ -264,11 +276,8 @@ From Prime Minister Narendra Modi questioning corporate India's contribution to 
 ## GST 2026: GSTAT, export tax relief and enforcement reset among five big developments for India Inc
 From the operationalisation of the GST Appellate Tribunal to wider input tax credit, changes in export taxation and a proposed overhaul of enforcement, five developments that shaped India's indirect tax landscape in 2026.
 
-## Explained: What Parliament’s three GST Bills seek to change on arrests, prosecution, penalties and input tax credit
-The Bills propose removing the GST arrest provision, raising the prosecution threshold from Rs 1 crore to Rs 5 crore, rationalising penalties and easing certain input tax credit, refund and compliance provisions.
-
-## Winter Session of Parliament to commence today; GST Bills, trade pacts likely to dominate proceedings
-The Winter Session of Parliament will commence on Monday and continue until December 30, with the government and Opposition set for a potentially stormy 10-day session amid demands for discussions on key political and economic issues.
+## Banking reforms bill proposing 49% FDI in PSBs introduced in Lok Sabha, sent to standing committee
+Finance Minister Nirmala Sitharaman on Thursday introduced the Banking Corporate Governance Reforms Bill, 2026. The bill proposes to raise the foreign investment limit in public sector banks from 20 per cent to 49 per cent.
 
 ## Fintech stocks decline as govt says proposed UPI MDR rollout remains deferred
 Shares of fintech companies declined on Thursday after the Finance Ministry informed the Rajya Sabha that the proposed implementation of the Merchant Discount Rate (MDR) framework on select Unified Payments Interface (UPI) transactions remains deferred, without announcing a fresh timeline.
@@ -290,7 +299,4 @@ RBI Governor Sanjay Malhotra chaired a meeting in Mumbai to assess trends and ri
 
 ## India's 3 historic trade deals reflect flexible approach to access global markets
 India made trade history last week, with the signing of three separate trade deals with Canada, European Union (EU) and the United States (US), which have opened markets worth roughly $60 trillion in combined GDP. The deals cover roughly half of global GDP and nearly 30 per cent of the entire global
-
-## Zero duties, fresh investments: How India-EU FTA could reshape trade for Indian exporters
-Effective in 2027, the India-EU agreement could open overseas markets wider to Indian manufacturers. Tariff cuts may strengthen exports of textiles, footwear, marine products, jewellery, toys and sports goods. Businesses will need to meet quality, sustainability, certification, traceability and orig
 
