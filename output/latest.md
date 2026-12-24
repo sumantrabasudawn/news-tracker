@@ -1,5 +1,11 @@
 # AION Intelligence
 
+## KPMG global bosses approve bailout of scandal-hit Australia business
+Funding is designed to stem a partner exodus after revelations about misuse of confidential audit information
+
+## Democrats say they will oppose any US military action in Cuba
+Donald Trump has escalated the rhetoric against the communist island and weighed launching strikes
+
 ## Russia and Ukraine largely observe holiday ceasefire
 Conflict slows but both sides report violations of truce brokered by US President Donald Trump
 
@@ -18,11 +24,8 @@ Mark Zuckerberg becomes latest billionaire to snap up a country pile in a nation
 ## Carlsberg and Pernod chase growth in India with stock market listings
 Shares in Danish brewer’s local unit soar on their debut in Mumbai after near-$400mn IPO
 
-## US and China agree 6-month extension to trade truce
-Treasury secretary Scott Bessent says two nations agree to move Busan Agreement expiration to July
-
-## The SpaceX moonshot | FT Film
-SpaceX’s $1.8tn IPO: can Musk deliver?
+## Former BP boss lined up as chair of trading house Mercuria
+Murray Auchincloss was replaced as CEO of oil major in December 2025
 
 ## Embattled asset managers notch up record dealmaking streak
 Value of industry consolidation hits all-time high as groups seek to diversify in face of pressure on profits
@@ -30,35 +33,32 @@ Value of industry consolidation hits all-time high as groups seek to diversify i
 ## Imperial Brands board ‘minded’ to back £30bn takeover bid
 Company says it is inclined to recommend latest offer of £40 per share from Altria and Japan Tobacco
 
-## Pimco weighs $300mn football transfer rights deal with Apollo
-Package includes rights to payments owed to Premier League clubs for player purchases
+## The SpaceX moonshot | FT Film
+SpaceX’s $1.8tn IPO: can Musk deliver?
 
-## US eyes $45bn windfall from EU ban on Russian LNG
-US ambassador to Belgium Bill White tells the FT that there is a ‘huge gap’ that America is going to fill
+## Centre proposes risk-based approach to AI regulation
+Sticks to techno-neutral innovation, rather than imposing blanket regulations
+
+## Govt seeks to make internet safer, hold platforms accountable
+Citzens’ safety is more important than profits of the big tech companies: Ashwini Vaishnaw
+
+## Panel seeks grade-wise MSP, national strategy to boost wool production
+Calls for periodic assessment of India-Australia FTA to monitor impact on domestic wool industry
+
+## SC orders no coercive steps against Kolathur residents
+On December 18, the Madras HC had ordered the execution of a civil court decree for possession of the land in question in Kolathur after removing the structures by January 4, 2027
+
+## J&K records a 13-fold rise in annual industrial investment under NCSS
+The rush includes a record ₹5,824 crore realisation in 2025-26 and marks the first-time establishment of several units with investments over ₹500 crore
+
+## 2026 tested India’s energy security; 2027 will be about rebalancing
+Geopolitical risk and strong domestic demand are expected to drive a cautious rebalancing in 2027, with a continuing push toward energy diversification and domestic alternatives to bolster long-term resilience
+
+## Editorial. Going overboard
+Lowering curbs on trading in SME stocks undesirable
 
 ## India’s southern region heads for trouble as storage in reservoirs drops to 37%
 Level in India’s 178 major reservoirs declines to 54% of the capacity; situation grim in Telangana, Andhra
-
-## RBI sells $23.8 billion net in spot forex market in October
-The central bank’s latest data also showed a decline in its outstanding net forward short position during the month.
-
-## South India tea output set for a sharper decline in Q1 2027 amid dry spell
-With both monsoons delivering deficit rains, poor groundwater recharge will impact output in coming months, stakeholders said
-
-## Shapoorji Pallonji repays ₹1,800 crore debt using fresh bond proceeds
-Group raises ₹3,600 crore through Eqyizen bond issue as talks over monetising its Tata Sons stake gather momentum
-
-## Sarvam AI’s FY26 net loss widens to ₹366 crore as GPU expenses surge 550%
-Revenue from operations stood at ₹45.1 crore in FY26, up from ₹1.5 crore in FY25
-
-## India’s GCC boom could face uncertainty as US reviews corporate offshoring
-Trump orders 45-day economic assessment and 90-day procurement review; nearly 1,800 overseas GCCs employ two million people
-
-## Centre floats consulation paper on “Online Safety”
-Citzens’ safety is more important than profits of the big tech companies: Ashwini Vaishnaw
-
-## Shoffr halts operations in Delhi, Bengaluru amid cash crunch, founder dispute
-The company has cancelled all future bookings and processed customer refunds
 
 ## GST amendments: Lok Sabha clears three bills, how businesses benefit - explained in 10 points
 GST amendments: The steps assume significance at a time when India is signing new trade deals with an aim to push exports and enhance ability to do business. The amendments are expected to benefit small businesses, traders, manufacturers and exporters in several ways. While India’s free trade agreem
@@ -84,29 +84,29 @@ After obtaining approval from the Additional Commissioner of Income Tax, Range 1
 ## Cash is still king? Currency in circulation jumps 142% in 10 years despite digital boom
 India's cash stock reached Rs 43.46 lakh crore by October 2026, while officials said demand reflects economic needs and growth remains below pre-demonetisation levels. Digital payment volumes grew 33-fold between 2016 and 2025 as smartphones and UPI spread. Defending demonetisation, the government c
 
-## Headless body of 24-year-old IT employee found in Coimbatore; police form teams to trace missing head
-Coimbatore police have formed four special teams to trace the missing head of the 24-year-old woman, whose headless body was found near a burial ground.
+## 4.8 magnitude earthquake hits Himachal's Kangra, tremors felt in Chandigarh: ‘Lasted for several seconds’
+Tremors lasting several seconds sent residents of Palampur, Dharamshala and nearby areas rushing out of homes; Chandigarh, Punjab and Haryana felt them too.
 
-## Amit Shah attacks Congress over 2G scam, targets Rahul Gandhi on women’s reservation
-Amit Shah accused the Congress-led UPA of tarnishing India’s telecom sector through the 2G controversy and praised the Vajpayee government’s telecom reforms.
+## Corporate policies not above Constitution: Govt says Big Tech must comply with law of land
+IT minister Ashwini Vaishnaw said Big Tech must follow Indian law as the Centre released an online safety consultation paper; comments are open till January 31.
 
-## Akhilesh Yadav’s reply to Rahul Gandhi’s traitor remark: ‘No villain greater than circumstances’
-Rahul Gandhi on Thursday defended using the word traitor to target some Opposition parties and MPs who backed the delimitation-linked three bills in Parliament.
+## Anupam Kher targets Rahul Gandhi after Youth Congress defaces his school: ‘Did you allow them?’
+Anupam Kher reacted to the defacement of his office and acting school walls by Youth Congress workers and said that the incident “would not change his views”.
 
-## Delhi court dismisses plea seeking FIR against Assam CM Sarma over alleged hate speech
-A Delhi court dismissed a plea seeking an FIR against Assam CM Himanta Sarma over a February 2025 Babarpur rally speech, finding no cognisable offence.
+## Over 200 people evacuated by IAF jets after heavy snowfall along Zojila Pass
+The IAF said it evacuated over 200 stranded people in two days using C-130J, C-17 and AN-32 aircraft after snow and avalanches closed the Srinagar-Leh road.
 
-## ‘Total opacity, arbitrariness’: Delhi HC judge slams collegium system in farewell note, recalls being superseded twice
-Justice Girish Kathpalia said he became a high court judge "despite the collegium system", not because of it.
+## Sabarimala Temple to stop spot bookings from December 25 amid heavy pilgrim rush
+The Kerala High Court directed that entry be restricted to those holding valid online virtual queue bookings amid a large influx of pilgrims.
 
-## Supreme Court restores Telangana HC order allowing Bishop A Simeon to resume episcopal duties
-Suspension followed objections over his affidavit on caste and religion; the single judge found breaches of natural justice and the church's disciplinary code.
+## Delhi CM unveils 15-ft statue of former PM Vajpayee, renames Azadpur roundabout to ‘Atal Chowk’
+Delhi CM Rekha Gupta on Thursday unveiled a 15-ft bronze statue of Atal Bihari Vajpayee in Azadpur and renamed a roundabout 'Atal Chowk'.
 
-## NTCA approves translocation of five more tigers from Corbett to Rajaji in Uttarakhand
-The second phase of the programme will involve four tigresses and one male tiger from Corbett, with the translocation planned after the Kumbh Mela in Haridwar.
+## ‘Matter of grave concern’: India condemns attack on Oman-bound tanker carrying 13 Indians; 2 missing
+MEA added that eight seafarers had been safely evacuated and that the three injured were undergoing treatment.
 
-## New CCTV captures moment DTC bus mowed down vehicles, dragged people in Delhi's Sangam Vihar
-The DTC bus accident took place on December 21 and claimed eight lives and left at least 30 people injured.
+## Elderly man killed by tiger in Karnataka’s Kodagu; efforts underway to capture the big cat
+The incident occurred in Begur village and the body of Kolera Ganapathi, reportedly in his eighties, was found subsequently on Thursday.
 
 ## China’s central bank, securities watchdog vow coordination to stabilise stock market
 China’s central bank governor and top securities regulator have held formal talks on strengthening market-stabilisation measures, the latest push by Beijing to keep equities on an even keel amid flagging trading activity. Pan Gongsheng, governor of the People’s Bank of China (PBOC), and Wu Qing, cha
@@ -156,6 +156,21 @@ Five top stories that shaped the region in 2026.
 ## El Salvador Says Its Troops Are Turning the Tide in Haiti. Is That True?
 Haitians have largely welcomed Bukele’s forces to fight gangs—but they might be making the country more dangerous.
 
+## How Closely Will President Dissanayake Tie Sri Lanka’s Economy to India’s?
+He has been invited as chief guest at India’s Republic Day Parade. Will the two sides sign a free trade agreement with far-reaching implications for India during that visit?
+
+## India in 2026: Despite Sparks of Popular Discontent, Modi’s BJP Expanded Power
+Even as economic insecurity and poor employment prospects fueled one of the most remarkable youth uprisings of Narendra Modi’s tenure, his BJP conquered new territories.
+
+## Where Will the Seized Billions from the Mekong Scam Compounds Go?
+Restitution for the victims of organized crime is seen as a legal issue heading into 2027.
+
+## $2.5 Billion Data Center Proposal in Nepal’s Mountains Invites Scrutiny
+The data centers – to be built by an American company – would sit right next door to China.
+
+## Central Asian Diplomatic Style in 2026: As Many Vectors as Necessary
+The pace at which Central Asian elites have been trotting around the globe and hosting foreign delegations highlights the region’s growing role in world affairs.
+
 ## China’s ‘Upward Balance’ Leaves Asia’s Manufacturers Footing the Bill
 Beijing pledges to buy more from the world, yet holds back on spending at home and leans against a stronger yuan. Its neighbors’ factories are left to deal with the overflow.
 
@@ -164,21 +179,6 @@ Tariffs, trade wars and military adventurism were big stories in the first half 
 
 ## The Hollow Landslide: Sarawak and the Election Before the Election
 GPS took 77 of 82 seats with the votes of about a quarter of the electorate. By polling day, much of the contest had already played out within the coalition.
-
-## What Burkina Faso’s Chinese Missiles Say About Its Industrial Progress
-The acquisition of sophisticated air defense systems marks a milestone in Burkina Faso’s industrialization. But what does it reveal about China’s defense industrial reach?
-
-## What Japan’s Security Restructuring Means for Mongolia
-Japan’s December 2026 revisions rewrite its defense math, while leaving Mongolia mostly between the lines.
-
-## Southeast Asia’s Economic Diversification Dilemma
-As ASEAN turns 60, its members need an ambitious approach to economic statecraft to preserve their autonomy amid great power competition.
-
-## South Korea’s Foreign Policy Team Overhaul Signals a Reset With Washington
-Lee’s late November foreign policy and national security reshuffle appears to signal his commitment to shoring up the ROK-U.S. alliance.
-
-## China’s Marriage Markets Are Selling a Future Young People Don’t Want
-In parks across the country, parents convene as informal matchmakers in a last-ditch attempt to reverse falling marriage rates.
 
 ## All I Want for Christmas Is Fungible Counter Drone Systems
 As currently configured, the U.S. military would waste a $12 million dollar interceptor once the North American Aerospace Defense Command’s Santa Tracker configured Saint Nick was inbound with twelve reindeer showering one-way attack drones across the night sky.The reality of modern war is that prec
@@ -228,29 +228,29 @@ Statesmen's Forum: The Right Honourable Theresa May, MP, Home Secretary, United 
 ## Strategic Opportunities in the Indo-Asia-Pacific with Admiral Harry B. Harris
 Strategic Opportunities in the Indo-Asia-Pacific with Admiral Harry B. Harris Listing Summary Please join us for a discussion with Admiral Harry B. Harris, Commander, U.S. Pacific Command, on the Strategic Opportunities in the Indo-Asia-Pacific. Drupal Admin Tue, 01/26/2016 - 11:20 Featured Image Im
 
-## Two Indian crew missing after tankers struck off Oman coast
-Iran's military officials say at least three tankers struck naval mines in the Strait of Hormuz on Thursday.
+## The UN’s blue helmets: Who risks their lives to keep the peace?
+The top ten contributors to UN peacekeeping missions are all countries from the Global South.
 
-## Jerusalem Cardinal delivers peace message on Christmas Eve
-Jerusalem's Latin Patriarch Cardinal Pierbattista Pizzaballa called for peace ahead of Christmas celebrations.
+## Jerusalem Daily: Palestinians mark a muted Christmas Eve
+Palestinians mark a muted Christmas Eve under occupation.
 
-## Three killed, seven injured in car explosion in Syria’s Damascus
-Syria's Internal Security Forces say blast took place 'in a taxi' in the Mezzeh district.
+## Raging storm leaves more than 250,000 US homes powerless before Christmas
+Massive cross-country winter storm has hammered US power grid, grounding flights and snarling holiday travel nationwide.
 
-## Man City, Arsenal footballers top list of most matches and minutes in 2026
-2026 football wrapped: Players with the most minutes, matches sees Rayan Cherki and Gabri top the rankings.
+## Could temporary ceasefires lead to lasting peace in Ukraine?
+Zelenskyy and EU call for short pauses to become long-term peace.
 
-## Turkiye drops S-400s for F-35s: Is Russia losing the global arms market?
-Ankara edges closer to rejoining the F-35 programme, provided it relinquishes ownership of its Russian defence systems.
+## Al Jazeera reporter shares Christmas Eve in her hometown Bethlehem
+Al Jazeera’s Nida Ibrahim reflects on Christmas Eve in her hometown of Bethlehem, in the occupied West Bank.
 
-## Musk confirms Ukraine Starlink slowdown: Did Kyiv breach SpaceX contract?
-SpaceX defends Starlink limits in Ukraine, saying its use for military drone operations are against peaceful use policy.
+## Explosion hits vehicles in former Kataib Hezbollah stronghold in Iraq
+Iraqi army reports 'explosion' in Jurf al-Sakhar while security sources say Kataib Hezbollah members killed.
 
-## ‘Ebola hard to contain due to DRC fighting’, says Africa CDC
-‘Ebola hard to contain due to DRC fighting’, says Africa CDC
+## Three killed, several injured in Damascus taxi explosion
+At least three people were killed and seven others injured when a taxi exploded near a security checkpoint.
 
-## From ‘shareholder’ to mere neighbour? Why Iran is lashing out at Iraq
-Experts say al-Zaidi’s push to curb Iran’s influence and deepen US ties risks turning Iraq into a direct battleground.
+## UFO transparency or political distraction? Critics doubt Trump’s disclosure
+Critics say the Trump administration has dropped important standards on how to sift through reports of UFO sightings.
 
 ## Mafatlal aims to scale up uniform biz, eyes Rs 10,000 crore in revenue by FY30: CFO Smita Jhanwar
 Mafatlal Industries plans to expand textiles and digital infrastructure while reassessing its consumer durables business. CFO Smita Jhanwar said Mafatlal targets Rs 10,000 crore revenue by FY30 despite recent declines. Textiles and digital infrastructure grew over 20% on average, while consumer dura
