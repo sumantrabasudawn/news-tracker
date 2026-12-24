@@ -1,7 +1,22 @@
 # AION Intelligence
 
+## Nissan turns to rivals Toyota and Honda in fight for survival
+Carmaker explores technology alliance with Toyota while reviving merger talks with Honda as large debt repayments loom
+
+## Anime goes from local hit to global licensing machine
+A successful franchise can become a commercial asset monetised across games, toys, merchandise, music and film
+
+## SpaceX confirms it slowed satellite communication system in Ukraine
+Elon Musk’s group acknowledges for the first time that it restricted the war-torn country’s use of its Starshield system
+
 ## US and China agree 6-month extension to trade truce
-Treasury secretary Scott Bessent says the two nations agree to move Busan Agreement expiration to July
+Treasury secretary Scott Bessent says two nations agree to move Busan Agreement expiration to July
+
+## Brazil police foil group alleged to be plotting violence before Lula’s inauguration
+Intercepted communications suggest network was planning to attack public institutions and transport hubs prior to a ceremony set to be attended by dozens of heads of state
+
+## Nigerian judges uphold ruling that voids opposition leader’s presidential bid
+Appeal court backs decision that Atiku Abubakar’s party had been improperly constituted, throwing election campaign into further disarray
 
 ## India’s Christians complain of rising threats
 Number of reported attacks on the increase despite constitutional guarantees of religious freedom
@@ -12,20 +27,11 @@ Abu Dhabi braces for greater scrutiny over deals with US president and his affil
 ## US new home sales fall to four-year low
 Declining purchases are the latest sign that high mortgage rates are hitting the housing market
 
-## Nissan turns to rivals Toyota and Honda in fight for survival
-Carmaker explores technology alliance with Toyota while reviving merger talks with Honda, as it faces large debt repayments next year
-
-## High PCE inflation reinforces hawkish Fed stance
-Headline inflation was stronger than expected in November
-
-## Russian strikes pummel Ukraine ahead of Trump’s Christmas truce
-Local authorities said at least 16 people killed shortly before start of two-day ceasefire on Christmas Eve
+## The new AI hacking tools that are accelerating cyber attacks
+Artex, Hermes and others are powered mostly by Chinese open-weight models and are enabling even novice criminals to launch multiple raids
 
 ## In tomorrow’s markets, what will abide?
 The leaders of digital monopolies see their golden age slipping away
-
-## The new AI hacking tools that are accelerating cyber attacks
-Artex, Hermes and others are powered mostly by Chinese open-weight models and are enabling even novice criminals to launch multiple raids
 
 ## Altria and Japan Tobacco make final bid to buy Imperial Brands
 Takeover proposal of £40 a share for London-listed company comes after four previous proposals were rebuffed
@@ -33,11 +39,23 @@ Takeover proposal of £40 a share for London-listed company comes after four pre
 ## The art of being the right kind of horrible boss
 Bluntness can be a virtue, but only when delivered with civility
 
-## Oil prices to fall in 2027 as Middle East exports return, Wall Street banks forecast
-Analysts expect greater supplies of crude but a continuing shortage of refining capacity
+## Sensex today | Stock Market Live: Stocks to watch today: NHPC, Eicher Motors, Horizon Industrial, TVS Supply Chain, Eicher Motors, Gujarat Alkalies, Clean Max in focus
+Sensex, Nifty, Share Prices LIVE: A roundup of portfolio expansions, strategic stakes, and new manufacturing and alliance ventures across energy, real estate, logistics, and mobility as markets digest a flurry of deal activity and capacity additions ahead of year-end.
 
-## The ‘insane’ rules holding back Aston Villa’s rise
-Financial regulations are enshrining power of rivals that the club regularly outshines on the pitch, say executives
+## Weak opening seen for Indian stocks ahead of holidays
+Global markets remain firm
+
+## Stocks to watch, Dec 24: NHPC, Horizon Industrial, Nephrocare, Binny, Keystone Realtors, TVS Supply Chain, Eicher Motors, Xtranet, Central Mine Planning, Fujiyama, Gujarat Alkalies, Clean Max
+A roundup of portfolio expansions, strategic stakes, and new manufacturing and alliance ventures across energy, real estate, logistics, and mobility as markets digest a flurry of deal activity and capacity additions ahead of year-end.
+
+## Bank of Maharashtra fraud: ₹51 crore withdrawn through mule accounts across 14 States
+Pune Police are tracing a multi-State network of cash withdrawals, with investigators examining account holders and suspected links to the perpetrators
+
+## US, China extend trade truce by six months to July 10, 2027
+The decision follows recent talks between Donald Trump and Xi Jinping, offering both economies additional time to manage trade and technology disputes
+
+## Financial Services brands take the fun route to win consumer mindspace
+The CheQAU Credit Card campaign featuring Vishy and Shastri is the latest example of bold and memorable advertising by the sector
 
 ## SEBI chief calls for evidence-led regulation, stronger AI safeguards in financial markets
 Addressing the India Finance Conference, Pandey highlighted regulatory reforms, expanding investor participation and emerging priorities for India’s financial markets
@@ -45,47 +63,38 @@ Addressing the India Finance Conference, Pandey highlighted regulatory reforms, 
 ## CBI books Laxmipathi Balaji Sugar for cheating Union Bank of ₹267.15 crore
 A complaint alleges the accused conspired to obtain credit facilities, including cash credit and a term loan, totaling ₹265.84 crore from Union Bank of India, Nariman Point (MMO) Branch, Mumbai
 
-## Norton Motorcycles names former Ducati executive Jason Chinnock as the new CEO
-Chinnock’s appointment is part of a planned leadership transition as Richard Arnold concludes his tenure as Executive Director and Head of Downstream Business after his contract ends
+## In a first, private sector executive to helm BSNL
 
-## RBI’s control function overhaul may be costly for small banks
-The RBI merged risk management, internal audit, and compliance into a single control function to strengthen the independence of its leaders from business activities
 
-## NaBFID raises $1 billion loan led by Citi to fund India’s clean energy projects
-The financing, backed by a World Bank Group agency guarantee, will help mobilise international private capital for energy-transition investments
+## Net banking hit by malicious traffic, says Indian Bank
 
-## Dense fog disrupts flight operations at Delhi airport; over 150 flights delayed
-More than 20 flights cancelled as visibility drops to 50 metres at Palam
 
-## Housing affordability has worsened in Delhi, Mumbai, Bengaluru : Knight Frank report
-Housing affordability index of Delhi-NCR, MMR, and Bengaluru worsened this year but remained stable in Chennai, Hyderabad, Pune, Kolkata, and Ahmedabad
+## GST law tweaks to ensure ease of doing business: Finance minister
 
-## IPO not the only option to raise funds: Samsung’s JB Park
-OFFBEAT TRACK: Says the company will continue to invest in India; most of its sales now comes from AI products
+
+## Young hires decline as IT workforce gets older
+
+
+## Samsung weighs expanding exports amid FTA boost
+
+
+## Svatantra lists at 2% premium, microfin co valued at Rs 10.4k cr
+
+
+## Customer loyalty cannot be taken for granted: Tata chairman Chandrasekaran
+
 
 ## Gold vs silver: Which precious metal should you buy in 2027?
 Gold is traditionally seen as a safe haven during turbulent times, while silver has a dual identity: it is both an investment asset and an industrial metal. But this year saw safe haven bets also hitting a new low for gold. As we end 2026 and look to 2027, which metal should form part of your portfo
 
-## IndusInd bank to diversify nature of loans sold through mfi arm
-IndusInd Bank plans to expand rural lending through BFIL, adding merchant loans, gold loans, small mortgages and farm finance. BFIL will originate loans, while the bank retains underwriting and risk management, building on its distribution role. Merchant loans total Rs 9,000 crore, with the bank tar
+## Gurugram fire: Water lines for fire-extinguishing system in society were diverted to taps, overhead tanks
+Parveen Kumar, the society’s technical engineer, said one of the firefighting pumps was rigged to send water to the Tower C tank.
 
-## Planning to buy a house in Delhi-NCR or Mumbai? Your home loan EMI could take up nearly 70% of your monthly income
-Home-loan EMIs take 70% of income in Mumbai and 69% in Delhi-NCR, above the 50% affordability threshold. Six cities stayed below the limit, while Bengaluru’s ratio climbed to 38% from 34% last year. Ahmedabad stood at 23%; Kolkata, Pune, Chennai and Hyderabad recorded 25%, 28%, 29% and 41%. Knight F
+## Red alert for fog in Delhi; IGI airport, airlines issue advisories over flight disruptions
+The IMD has forecast dense to very dense fog across Delhi-NCR during the morning hours, while a red alert remains in place for parts of the national capital.
 
-## Former Nokia India head Tarun Chhabra appointed BSNL chairman and managing director
-The government has appointed former Nokia India executive Tarun Chhabra as chairman and managing director of state-owned BSNL. In an order dated December 22, the Department of Telecommunications announced the decision. Chhabra previously led MN Market India at Nokia Solutions and Networks India. He 
-
-## Stock market today: Sensex plunges 250 points, Nifty50 opens below 25,400
-
-
-## SME IPOs: Application value halved
-
-
-## What are the top stocks to buy on December 23, 2026?
-Stock market recommendations: Titan Company, Infosys, and Avanti Feeds are the top stocks identified by Mehul Kothari, DVP of Technical Research at Anand Rathi Shares as buy calls for today, December 23, 2026.
-
-## Gold loan auction notices rise as gold crashes 35%; govt urges lenders not to rush
-The gold price rally allowed borrowers to take larger loans against their jewellery, but the subsequent correction has weakened the security backing those borrowings. Gold prices have dropped 35% from their January peak and are heading towards their steepest annual decline since 2013. With the value
+## Director of firm operating Asansol coal mine arrested, West Bengal CMO says all 10 accused in blast case held
+The Chinakuri mine blast near Asansol initially trapped around 60 workers. So far, 42 bodies have been located, with 36 brought to the surface.
 
 ## Probe in Dwarapalaka idols gold loss case completed; draft chargesheet ready: SIT to Kerala HC
 Probe in Dwarapalaka idols gold loss case completed; draft chargesheet ready: SIT to Kerala HC
@@ -93,23 +102,26 @@ Probe in Dwarapalaka idols gold loss case completed; draft chargesheet ready: SI
 ## Ayush sector supports 17.6 lakh livelihoods, womem accpunt for 43 pc: Jadhav
 Ayush sector supports 17.6 lakh livelihoods, womem accpunt for 43 pc: Jadhav
 
+## Four of Delhi family returning from Shimla, killed in Ambala pile-up
+The victims were travelling back to Delhi after a holiday in Shimla when their Maruti Suzuki XL6 was caught in the pileup.
+
 ## Anti-doping bill passed in Rajya Sabha; Union minister Mansukh Mandaviya says no criminal action against athletes
 The bill proposes jail terms ranging from five to 10 years, with the maximum punishment for those found guilty of smuggling prohibited substances to minors.
 
 ## ‘Grateful for your warmth’: Mohammed Shami's Insta post after meeting PM Modi
 Cricketer Mohammed Shami called it an 'honour' to meet PM Narendra Modi at a Hapur event on National Farmers' Day, where the PM hugged him.
 
-## ‘Don't try to become my mother-in-law’: Delhi CM Rekha Gupta slams AAP over saree jibe during building collapse visit
-The Delhi CM alleged that AAP leaders were more interested in commenting on her clothes than focusing on rescue operations.
+## Peet’s Coffee expands burger line in China to make a splash in tough market
+Californian coffee chain Peet’s Coffee has brought a line of burgers to eastern China this month at a branch in Hangzhou, as foreign brands seek new ways to stand out in the country’s fiercely competitive coffee market. Peet’s Coffee has renovated its store at a high-end mall in the Zhejiang provinc
 
-## ‘Unprecedented rush’: Kerala CM defends Sabarimala arrangements; pitches Tirupati-like entry
-The CM's remarks came amid Opposition criticism of the overcrowding at Sabarimala, with reports claiming g long delays in darshan and crowd management issues.
+## Hong Kong's investment entrant scheme drives demand for wealth planning
+[The content of this article has been produced by our advertising partner.] Hong Kong's investment opportunities, straightforward tax regime and international connections are attracting growing interest from wealthy families seeking a base for their long-term financial plans, according to Bank of Ch
 
-## ‘People are shivering in Delhi’: SP MP Iqra Hasan responds to Nishikant Dubey’s ‘symbols of slavery’ remark
-She was reacting to BJP MP Nishikant Dubey, who asked the Lok Sabha to remove Mughal- and British-era 'symbols of slavery' dating from 1526 by January 26.
+## China’s luxury shoppers are pulling back – and European fashion houses are feeling it
+A decline in Chinese travel to Europe and weakening appetite for luxury spending are clouding the outlook for global luxury brands such as Prada, Zegna and Brunello Cucinelli, prompting investment bank Jefferies to lower its 2027 earnings forecasts for the three companies. Jefferies cut its earnings
 
-## India condemns Pakistan's airstrikes on Afghanistan: ‘Persistent series of heinous acts of aggression’
-This is yet another attack in the persistent series of heinous acts of aggression by Pakistan, the ministry of external affairs (MEA) said.
+## Buyers more cautious as higher interest rates hit Hong Kong’s residential property market
+Buyer caution has intensified across Hong Kong’s residential property market after the one-month Hong Kong interbank offered rate (Hibor) held above the 4 per cent threshold, at a near 20-month high, for a third consecutive day on Wednesday. Driven by year-end liquidity demand, a recent US interest 
 
 ## HashKey and HKUST Unveil 2027 Digital Asset Outlook Using 480 AI Agents
 [The content of this article has been produced by our advertising partner.] HONG KONG, December 21, 2026 — HashKey Holdings Limited ("HashKey" or the "Company", Stock Code: 3887.HK) , an established comprehensive digital asset company in Asia with a global footprint, has partnered with a research te
@@ -123,17 +135,14 @@ Henderson Land Development’s plan to transform Hong Kong’s largest transitio
 ## Hong Kong, Macau link cross-border data platforms to boost Greater Bay Area lending
 Hong Kong and Macau have officially linked their separate cross-border data validation platforms with mainland cities, a landmark move that will help banks in the Greater Bay Area cities issue credit cards and loans, according to the Hong Kong Monetary Authority (HKMA). The official linking of the t
 
-## Beijing tax authorities publicly name property tycoon Pan Shiyi’s wife over offshore trust
-Beijing tax authorities issued notices on their website on Wednesday, publicly reminding five individuals, including Pan Zhang Xin Marita – property tycoon Pan Shiyi’s wife – to file personal income tax returns related to offshore trusts in a timely manner. The specific amount was not disclosed. Aut
+## Trump’s Cryptic Cuba Threats
+Concern is rising in both parties about a possible U.S. military operation in Cuba.
 
-## SFC holds urgent meetings with brokers after losses of US$12.8m in cyberattacks this year
-Hong Kong’s market regulator has met four major stockbroker associations this week to urge the industry to boost cybersecurity measures after hacker attacks resulted in about 100 investors losing a total of HK$100 million (US$12.8 million) this year. The Securities and Futures Commission (SFC) may p
+## Is the Juice Worth the Squeeze With Export Controls?
+More aggressive measures on chips risk retaliation from Beijing and alienation from allies.
 
-## Ex-Volkswagen CEO’s warning; Nio, Xpeng and Li Auto move to calm fears: 7 EV reads
-We have put together stories from our coverage on electric and new energy vehicles from the past two weeks to help you stay informed. If you would like to see more of our reporting, please consider subscribing. 1. Sour grapes or hard truths? EV warning strikes a nerve in China A warning by former Vo
-
-## Beijing encourages private firms to spearhead major tech breakthrough projects
-Beijing is following through on its pledge to widen market access in strategic industries, allowing private capital to take a larger role. Under a National Development and Reform Commission (NDRC) action plan issued Tuesday, Beijing singled out several emerging sectors and frontier technologies – in
+## Africa’s Tumultuous Year
+Five top stories that shaped the region in 2026.
 
 ## El Salvador Says Its Troops Are Turning the Tide in Haiti. Is That True?
 Haitians have largely welcomed Bukele’s forces to fight gangs—but they might be making the country more dangerous.
@@ -149,15 +158,6 @@ Amid a turbulent 2026, Trump and Xi met four times—with few tangible outcomes 
 
 ## The Through Lines of an Eventful Year in Southeast Asia
 2026 in four big stories.
-
-## China’s Year on Edge
-Facing struggles on the home front, Beijing has done well for itself on the world stage.
-
-## Eisenkot Heads to Mar-a-Lago
-The Israeli prime minister is meeting with Trump to discuss Iran, Gaza, and the future of the U.S.-Israel relationship.
-
-## 2026 Was an Annus Horribilis. Will 2027 Turn Out Better?
-Assessing the opportunities that a new year might offer.
 
 ## China’s Marriage Markets Are Selling a Future Young People Don’t Want
 In parks across the country, parents convene as informal matchmakers in a last-ditch attempt to reverse falling marriage rates.
@@ -231,29 +231,29 @@ Statesmen's Forum: The Right Honourable Theresa May, MP, Home Secretary, United 
 ## Strategic Opportunities in the Indo-Asia-Pacific with Admiral Harry B. Harris
 Strategic Opportunities in the Indo-Asia-Pacific with Admiral Harry B. Harris Listing Summary Please join us for a discussion with Admiral Harry B. Harris, Commander, U.S. Pacific Command, on the Strategic Opportunities in the Indo-Asia-Pacific. Drupal Admin Tue, 01/26/2016 - 11:20 Featured Image Im
 
-## South Korean students protest ousting of Supreme Court chief justice
-Thousands of South Korean students protest the government's push to oust the Supreme Court chief justice.
+## US judge halts Trump administration’s bid to expel Somali refugees
+Campaigners welcome stay order, describing the administration's bid to expel Somali refugees as a 'baseless attack'.
 
-## International force to deploy to Gaza by February: Board of Peace official
-Board of Peace senior adviser Grunbaum says Hamas must demilitarise, diplomatic pathway has 'concrete timeline'.
+## Catherine Pollard becomes first woman to lead UN on interim basis
+The United Nations has appointed Catherine Pollard of Guyana as caretaker secretary-general.
 
-## Borrowing to eat: How Yemeni families are surviving on credit
-Grocery shop owners in Yemen grapple with unpaid debts, forcing tough choices between helping others and staying afloat.
+## US and China extend trade truce by 6 months, Trump administration says
+US Treasury Secretary Scott Bessent and US Trade Representative Jamieson Greer say pause will extend to July 10, 2027.
 
-## Beirut port blast: Are victims’ families closer to justice?
-A Lebanese judge has indicted more than 50 people, but the families could still wait years for a verdict.
+## Malaysia’s Anwar survives Barisan Nasional exit, but tough tests lie ahead
+Anwar Ibrahim clings on to power after Barisan Nasional quits, but faces turbulent months and a tough election by 2028.
 
-## Is Trump planning to invade Cuba? What we know
-US military drills near Guantanamo Bay raise tensions as Cuba's top envoy in Washington says Havana is 'not a threat'.
+## Iran war live: Houthi drones target Riyadh; 4 tankers ablaze in Hormuz
+Saudi-led coalition downs four Houthi drones launched at Riyadh as Iran says four oil tankers hit sea mines in Hormuz.
 
-## Record El Nino unleashes deadly South American floods ahead of holidays
-Torrential rain inundates the region, leaving 34 Bolivian miners trapped, thousands displaced across Paraguay and Peru.
+## Myanmar to pause offensives over Christmas as air strikes continue
+President Min Aung Hlaing says offensives will stop from December 24 to 26. The opposition calls the move untrustworthy.
 
-## Russia refuses to compromise ahead of Ukraine Christmas ceasefire
-Russia launched a series of ballistic missiles into Ukraine ahead of the 48-hour Christmas ceasefire
+## Catherine Pollard sworn in as interim UN chief amid leadership deadlock
+General Assembly unanimously approves Pollard as caretaker UN chief while Security Council remains split on successor.
 
-## Russian strikes kill at least 7 in Kyiv hours before Christmas ceasefire
-Canada summons Moscow's ambassador to Ottawa after Russian drone hit a Canadian diplomatic residential building.
+## Zelenskyy condemns Russian strikes ahead of Christmas ceasefire
+Ukrainian President Volodymyr Zelenskyy condemned Russian missile and drone strikes ahead of the agreed upon ceasefire.
 
 ## Corporate financial statements need stronger audit evidence of assets, liabilities as recovery risks mount: Industry veterans
 Unverified receivables, uncertain funding commitments and unconfirmed liabilities can weaken confidence in financial statements, with experts calling for stronger verification and disclosure practices.
