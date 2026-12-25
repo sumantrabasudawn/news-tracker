@@ -1,112 +1,121 @@
 # AION Intelligence
 
-## Trump set to impose export controls on AI chips to China
-President says he will not veto the legislation even though it will ‘cause lots of problems’ amid fragile trade truce
+## ‘Hacking has been democratised’: banks face onslaught of AI-assisted attacks
+Financial institutions are under particularly intense fire amid soaring corporate cyber breaches because of the money they hold
 
-## KPMG global bosses approve bailout of scandal-hit Australia business
-Funding is designed to stem a partner exodus after revelations about misuse of confidential audit information
+## There’s a reason we return to old films at Christmas
+This is the season for temporarily liberating ourselves from the tyranny of the new
 
-## Democrats say they will oppose any US military action in Cuba
-Donald Trump has escalated the rhetoric against the communist island and weighed launching strikes
+## Sheep, takeaway chicken and boxes of rubbish: a year of quirky tax disputes
+England’s tax judges have had to grapple with difficult questions in 2026, from BBQ sauce to teeth aligners
 
-## Russia and Ukraine largely observe holiday ceasefire
-Conflict slows but both sides report violations of truce brokered by US President Donald Trump
+## Energy-importing countries paid $680bn extra for fuel in 2026
+Iran war and Ukrainian attacks on Russian oil infrastructure pushed up costs
 
-## Ben Wallace charged with terrorism by Russian military court
-Former UK defence secretary is accused in absentia of ‘assisting terrorist activity’
+## Spectacular Northern Lights draw tourists during dark Nordic winter
+Norway and Iceland are among the countries experiencing a boom in visitors hoping to see the aurora borealis
 
-## London’s legal poaching slows in sign of market peak
-Partner hires fell in 2026 for the first time since 2020 despite the collapse of Weil, Gotshal & Manges
+## Swiss Army knife regears for mushrooms and 3D printing after Trump tariff hit
+Manufacturer Victorinox is struggling with US import tariffs of almost 30% on its Swiss-made knives
 
-## Winemaker Dermot Sugrue: ‘We need to get better at selling English wine’
-The vineyard owner on making Sussex fizz to rival the best champagne — and what he thinks about ‘newbies’ piling into the industry
+## In Turkey, insults are no laughing matter
+Verbal abuse has become a thriving legal industry — and a tool of political suppression
 
-## Buying a castle — the ultimate ‘Irish dream’
-Mark Zuckerberg becomes latest billionaire to snap up a country pile in a nation with a severe housing crisis
+## How the Gulf conflict reshaped the global airline map
+Airspace closures and rerouted flights have led to carriers adding millions of extra miles and billions to their costs
 
-## Former BP boss lined up as chair of trading house Mercuria
-Murray Auchincloss was replaced as CEO of oil major in December 2025
+## Small businesses fuel rise in AI slop on the high street
+Surveys show more are using generative AI tools for promotional materials — but customers increasingly do not like it
 
-## Embattled asset managers notch up record dealmaking streak
-Value of industry consolidation hits all-time high as groups seek to diversify in face of pressure on profits
+## Wine investors toast gains after three years in the red
+Michael Burry’s endorsement helps restore confidence in market for vintage champagne and burgundy
 
-## Imperial Brands board ‘minded’ to back £30bn takeover bid
-Company says it is inclined to recommend latest offer of £40 per share from Altria and Japan Tobacco
+## Can the Bible teach AI right from wrong?
+Religious AI researchers believe instilling models with a Christian ethos will help prevent harmful actions
 
-## Carlsberg and Pernod chase growth in India with stock market listings
-Shares in Danish brewer’s local unit soar on their debut in Mumbai after near-$400mn IPO
+## Suite spot: how 5-star hotels are bucking luxury downturn
+Prices at world’s most opulent destinations soar even as high-end fashion labels struggle with weaker demand
 
-## Trump announces 100% tariff on anthracite coal imports
-The new duties will take effect in January, adding to existing tariffs as Washington continues to reshape its international trade policy.
+## Average loan size covered by CGTMSE jumps 44% to ₹16.16 lakh in FY26
+Meanwhile, claims settled by CGTMSE on loans in default was up about 44% at ₹4,461 crore in FY26 (₹3,101 crore in FY25)
 
-## Bank of India suspends digital banking services amid cyberattack attempts
-The precautionary move follows repeated attempts to target the lender’s systems, while other banks have also reported digital security incidents
+## Digital transformation helped to bridge gender gap in financial inclusion, says CEA Nageswaran
+Jan Dhan raised women’s account ownership from 1 in 4 to nearly 9 in 10; idle scheme funds of ₹4 lakh crore in 2019-20 now better managed
 
-## Centre proposes risk-based approach to AI regulation
-Sticks to techno-neutral innovation, rather than imposing blanket regulations
+## PM Surya Ghar registrations to reopen on January 4
+Fresh registrations will reopen at 4 pm on January 4, 2027, once inactive applications have been archived and application slots rationalised
 
-## Govt seeks to make internet safer, hold platforms accountable
-Citzens’ safety is more important than profits of the big tech companies: Ashwini Vaishnaw
-
-## Panel seeks grade-wise MSP, national strategy to boost wool production
-Calls for periodic assessment of India-Australia FTA to monitor impact on domestic wool industry
-
-## SC orders no coercive steps against Kolathur residents
-On December 18, the Madras HC had ordered the execution of a civil court decree for possession of the land in question in Kolathur after removing the structures by January 4, 2027
-
-## J&K records a 13-fold rise in annual industrial investment under NCSS
-The rush includes a record ₹5,824 crore realisation in 2025-26 and marks the first-time establishment of several units with investments over ₹500 crore
-
-## 2026 tested India’s energy security; 2027 will be about rebalancing
-Geopolitical risk and strong domestic demand are expected to drive a cautious rebalancing in 2027, with a continuing push toward energy diversification and domestic alternatives to bolster long-term resilience
-
-## Key milestone: BHEL completes testing of Vande Bharat sleeper propulsion system
-Vande Bharat sleeper train project: The testing was carried out at BHEL’s Centre for Electric Transportation in Bhopal. With this milestone, the company joins a select group of Indian enterprises with the capability to develop, integrate and validate complete propulsion technology systems for semi-h
-
-## GST amendments: Lok Sabha clears three bills, how businesses benefit - explained in 10 points
-GST amendments: The steps assume significance at a time when India is signing new trade deals with an aim to push exports and enhance ability to do business. The amendments are expected to benefit small businesses, traders, manufacturers and exporters in several ways. While India’s free trade agreem
-
-## Accenture's IIT offer row: Is AI changing how students 'cheat' for jobs?
-A recent report by HirePro, a recruitment technology and hiring-services platform highlights the growing instances of AI-based cheating in interviews. The biggest takeaway is that remote hiring assessments are becoming more vulnerable to cheating. The share of assessments that were flagged for integ
-
-## Govt mulls easing pilot notice periods, relaxing international flying rules: Report
-India is considering aviation rule changes to attract airlines and reduce the dominance of IndiGo and Air India. Proposals include changes to pilot notices, rules for routes abroad and service beyond cities, and airport slots for entrants. The government is also weighing fuel tax changes as airlines
-
-## Bengaluru's gain, America's pain? Trump puts the hex on India's GCC gold rush
+## Christmas cheer, bigger bills: Malls bet on experiences to drive sales
 
 
-## Education Ministry seeks details from IITs after Accenture withdraws over 80 job offers
-The ministry has written to all IITs, asking them to report the number of placement offers withdrawn at respective campuses. The exercise is intended to establish the scale of the issue across the institutions. Although the ministry has no direct role in campus placements at the IITs, the government
+## AI to transform IT services, create bigger opportunities for India: Anand Mahindra
+The Mahindra Group chairman also highlighted the company’s electric mobility initiatives, vehicle technology innovations and sustainability efforts in his New Year message
 
-## Air India to double international flights from Mumbai on newly bought Boeing jets
-Air India plans to more than double its international services from Mumbai starting in April, boosting both long-haul and short-haul routes. To support the expansion, it expects to add 13 aircraft, including A350-1000s and Boeing 787s, with some potentially based in Mumbai. From January 9, 2027, Boe
+## Straive files draft papers for ₹3,000-cr IPO
+The proposed IPO is entirely an OFS by EQT, with no fresh issue component, according to the draft red herring prospectus filed with SEBI.
 
-## Son gives father Rs 31.44 lakh received as wedding sagan, gets tax notice; what ITAT ruled
-After obtaining approval from the Additional Commissioner of Income Tax, Range 1, Gurgaon, the officer issued a notice under Section 148 of the Income Tax Act, 1961 to reopen the assessment. The man filed his return in response on April 26, 2021, declaring the same income as before. The reassessment
+## Today’s Gold Rate in India December 25: Gold prices up in Delhi, Mumbai, Kolkata, Chennai, Bengaluru
+22, 24 carat Gold prices up across metro cities on December 25
 
-## Bank of India suspends digital services amid cyberattack attempts; SBI Life reports incident
-Bank of India suspended its retail and corporate internet banking services until further notice, without specifying a restoration timeline.
+## Today’s Gold Rate in India December 25: Gold prices up in Coimbatore, Nagpur, Visakhapatnam, Surat, Jaipur
+22, 24 carat Gold prices up across other cities on December 25
 
-## Centre calls for new law on online abuse, frauds
-The Centre advocated wide-ranging duties for technology companies, and suggested that some posts by unverified users be taken down immediately on a complaint.
+## Rent controller denies tenant eviction as landlord earns well, owns luxury car; Delhi HC reverses
+A man approached the rent controller seeking possession of his ground-floor commercial unit in Delhi, which was occupied by a tenant. The landlord maintained that he needed the shop to set up a business. The Additional Rent Controller (ARC) dismissed his eviction petition in November 2019, concludin
 
-## UP minister Sanjay Nishad renews pressure on reservation issue, threatens to reconsider alliance with BJP
-Sanjay Nishad says he will lead the riverine community’s march from Lucknow to 18 divisions of the state to highlight the party’s demand.
+## Woman’s Rs 2.25 crore property sale draws Rs 1.57 crore tax hit; ITAT grants relief
+A woman sold a property for Rs 2.25 crore in January 2022. She kept the capital gains in a bank account. She subsequently purchased another residential property for Rs 1.6 crore in December 2023. The woman had filed her income-tax return for assessment year 2022-23 in December 2022, declaring an inc
 
-## MeitY consultative paper: Does India need an AI law? Government seeks views
-The paper sets out options ranging from the use of existing laws to targeted amendments and “a comprehensive AI-specific law”, but does not recommend them.
+## Lok Sabha clears GST bills, officials to lose powers to arrest
+The Lok Sabha passed three GST bills to lower compliance costs and ease business burdens. They remove officers’ arrest powers, raise prosecution threshold to Rs 5 crore and waive notices below Rs 10,000. The Centre had already discouraged arrests, while asking states to consider similar directions. 
 
-## 4.8 magnitude earthquake hits Himachal's Kangra, tremors felt in Chandigarh: ‘Lasted for several seconds’
-Tremors lasting several seconds sent residents of Palampur, Dharamshala and nearby areas rushing out of homes; Chandigarh, Punjab and Haryana felt them too.
+## October forex spends at $2.5bn, down 20% from September
 
-## Corporate policies not above Constitution: Govt says Big Tech must comply with law of land
-IT minister Ashwini Vaishnaw said Big Tech must follow Indian law as the Centre released an online safety consultation paper; comments are open till January 31.
 
-## Anupam Kher targets Rahul Gandhi after Youth Congress defaces his school: ‘Did you allow them?’
-Anupam Kher reacted to the defacement of his office and acting school walls by Youth Congress workers and said that the incident “would not change his views”.
+## Sensex falls 786 pts on US inflation data
 
-## Over 200 people evacuated by IAF jets after heavy snowfall along Zojila Pass
-The IAF said it evacuated over 200 stranded people in two days using C-130J, C-17 and AN-32 aircraft after snow and avalanches closed the Srinagar-Leh road.
+
+## Sebi plans automated PAN blocking for all UPSI cases
+
+
+## BIT more predictable & efficient
+
+
+## Stock market today: Check if NSE, BSE are open or shut for Christmas
+A Christmas break will keep Indian stock exchanges shut on Friday, December 25, extending into the weekend. Markets reopen Monday, December 28, for their usual 9:15 a.m.–3:30 p.m. session. Before the closure, Thursday’s trading ended lower: the Sensex shed 786.13 points and the Nifty lost 245.60. De
+
+## Faulty gear, unlicensed trainer: Details in Indian woman's disappearance from Pattaya scuba dive
+Saranya Ravichandiran, 31, has been untraceable for five days despite an extensive multi-agency search operation involving divers, boats, and drones.
+
+## Opposition questions truck driver's encounter in Bengal; BJP says ‘bound to happen’
+The driver was arrested for allegedly ramming a truck into a school van. Chief minister Suvendu Adhikari had called him a “murderer” and vowed strict action.
+
+## Khandu describes Vajpayee as a visionary leader, statesman
+Khandu describes Vajpayee as a visionary leader, statesman
+
+## Prime Minister Narendra Modi to chair 6th National Conference of Chief Secretaries
+The conference seeks to evolve a common development agenda to deliberate on Viksit Rajya for Viksit Bharat 2047
+
+## Police continue search for Coimbatore woman techie’s head, ‘tracking suspect’ seen on CCTV
+As per the video, the man, after parking his vehicle and making purchases at the bakery, is seen riding pillion on the victim's scooter.
+
+## 'Few customers suspected to be compromised': What we know on Bank of India cyberattack threat
+The BOI said it detected a suspected cyberattack attempt on Thursday, prompting a temporary suspension of digital banking services.
+
+## ‘BJP-Akali will pay heavy price’: Arvind Kejriwal after HC pauses Punjab’s cash scheme for women
+Kejriwal also reassured the women of Punjab that “no one can take your rights away” after the suspension of the two cash schemes.
+
+## ‘Only the poor suffer’: High court moots full village consent for Uttarakhand stone crushers
+Citing Supreme Court rulings, the bench said the right to life under Article 21 of the Constitution included the right to a pollution-free environment.
+
+## Repair and insurance obstacles challenge Chinese EV makers overseas
+Chinese electric-vehicle (EV) makers face challenges in their overseas expansion, as limited repair networks and a lack of historical insurance claims data could erode their advantage in international markets, according to industry professionals. While competitive pricing and advanced technology had
+
+## From Citadel CEO’s donation to cyberattacks: 5 figures investors are watching this week
+This week, Citadel Securities CEO Peng Zhao joined prominent finance and technology titans of Chinese descent to back a US$25 million safety fund following the killing of Jacky Liang in New York City. Meanwhile, Hong Kong’s market regulator met four major stockbroker associations and called for stro
+
+## Hong Kong’s IPO wave spreads the wealth as donations to HKEX charity foundation surge
+Hong Kong’s strong initial public offering (IPO) market in 2026 has not only brought bigger bonuses for bankers but also generated more money for charity, according to stock exchange data. The charitable foundation of bourse operator Hong Kong Exchanges and Clearing (HKEX) raised HK$188.5 million (U
 
 ## Hong Kong’s strong IPO market driving investment bank hiring spree: Robert Walters
 Hong Kong’s investment banking sector is seeing robust hiring demand and rising year-end bonuses amid the city’s growing initial public offering (IPO) market, attracting talent from other financial service hubs, according to recruitment firm Robert Walters. “The strongest growth in terms of overall 
@@ -122,15 +131,6 @@ Hong Kong’s student accommodation investment boom is expected to extend into 2
 
 ## HKMA warns lenders to stay alert over holidays amid wave of cyber incidents
 Hong Kong’s banking regulator has told lenders to stay on high alert and keep sufficient staff on duty over the holidays as the city deals with hacking incidents at local brokerages and a series of cyberattacks. The Hong Kong Monetary Authority (HKMA) reminded senior managers that “this heightened v
-
-## Xiaomi invests nearly US$100 million in CALB as China’s EV battery makers challenge CATL
-Chinese electric vehicle (EV) battery maker CALB Group will raise HK$778.2 million (US$99.3 million) from Xiaomi through share issuance, deepening ties between the two companies as some domestic carmakers push to diversify beyond industry leader Contemporary Amperex Technology Limited (CATL). CALB s
-
-## Pure EVs cross 50% milestone as battery tech drives electrification on China’s roads
-Pure electric vehicle (EV) sales in China now account for more than half of total car deliveries, buoyed by mature battery technology and the country’s vast charging infrastructure network. The rising penetration of battery-powered vehicles, known as BEVs, reflects China’s leading position in the ra
-
-## Tencent leads Hong Kong’s US$19 billion buy-backs this year as share prices slump
-Tencent Holdings is leading stock buy-backs among Hong Kong-listed companies this year as total repurchases reach HK$149.2 billion (US$19 billion), with companies doubling down on efforts to defend their share prices amid a rout that has made the city’s market one of the worst performers across the 
 
 ## The Books That Made FP Contributors Reflect This Year
 Our favorite reviews of 2026.
@@ -180,6 +180,9 @@ Tariffs, trade wars and military adventurism were big stories in the first half 
 ## The Hollow Landslide: Sarawak and the Election Before the Election
 GPS took 77 of 82 seats with the votes of about a quarter of the electorate. By polling day, much of the contest had already played out within the coalition.
 
+## The Last Gasp of Peace: The Christmas Truce of 1914 and the Modern Profession of Arms
+Editor’s Note: This article was originally published in 2019.The story of the Christmas Truce of 1914 is often considered “played out,” especially in historical circles, but it is a compelling tale; its best and most impactful role is on the young minds of the military who have not yet heard it. It 
+
 ## All I Want for Christmas Is Fungible Counter Drone Systems
 As currently configured, the U.S. military would waste a $12 million dollar interceptor once the North American Aerospace Defense Command’s Santa Tracker configured Saint Nick was inbound with twelve reindeer showering one-way attack drones across the night sky.The reality of modern war is that prec
 
@@ -200,9 +203,6 @@ As 2027 approaches, we asked four experts to identify a major risk to U.S. natio
 
 ## At Year’s End, How Much Ukrainian Endurance Is Left?
 Welcome to The Ukraine Compass, a weekly digest of Ukrainian commentary and analysis from across the political spectrum, only for War on the Rocks members. Each week, we bring you a curated selection of articles from Ukrainian media offering insight into how Ukrainians themselves debate the issues s
-
-## A Conversation with Cameron Stanley on AI and the Next Generation of War
-As the Pentagon’s chief superintelligence officer (formerly the chief artificial intelligence and data officer), Cameron Stanley leads the Defense Department’s push to put AI tools in the hands of warfighters. He joins Ryan to explain why “artificial intelligence” got a new name, what his office is 
 
 ## The Bio-Pharma Industry and Society
 The Bio-Pharma Industry and Society Listing Summary Please join the CSIS Global Health Policy Center on March 17, from 10:00am – 11:30am, for an exploration of how private bio-pharmaceutical firms can better support the critically important societal goals of improved affordability, access, quality, 
@@ -228,38 +228,38 @@ Statesmen's Forum: The Right Honourable Theresa May, MP, Home Secretary, United 
 ## Strategic Opportunities in the Indo-Asia-Pacific with Admiral Harry B. Harris
 Strategic Opportunities in the Indo-Asia-Pacific with Admiral Harry B. Harris Listing Summary Please join us for a discussion with Admiral Harry B. Harris, Commander, U.S. Pacific Command, on the Strategic Opportunities in the Indo-Asia-Pacific. Drupal Admin Tue, 01/26/2016 - 11:20 Featured Image Im
 
-## Gaza’s Christians mark fourth Christmas amid genocide
-Palestinian Christians gathered for Christmas Eve Mass, praying for peace as the four year long genocide continues.
+## Syrians celebrate Christmas amid instability
+Christian Syrians celebrate Christmas in Damascus, hoping for peace and stability
 
-## Libya reopens Tripoli International Airport after 12 years of closure
-Prime Minister Dbeibah says Terminal 1 is ready for passengers, with construction to begin on a second terminal.
+## Trump set to sign bill seeking AI chip curbs on China: What we know
+The US president says he will sign into law a sweeping overhaul of export controls prompted by the Nvidia scandal.
 
-## A Christmas message from the International Space Station
-Crew members from Expedition 75 aboard the International Space Station shared their favourite Christmas traditions.
+## Pope Leo XIV calls for peace around the world at Christmas mass
+Pope Leo XIV delivered a message of hope and peace during Christmas Eve Mass
 
-## Trump says Rubio talks to Cuba ‘a lot’, calls island a ‘failed nation’
-US president does not rule out seeking regime change during remarks on Christmas Eve.
+## A Christmas of grief for Venezuela families six months after earthquake
+Six months after deadly earthquakes, Venezuelan families returned to the ruins on Christmas Eve to remember loved ones.
 
-## Iran war live: US says Iran ‘lying’ about tankers hitting mines in Hormuz
-Iran says 14 tankers have hit mines near the Strait of Hormuz in two days, but the US calls the reports false.
+## In Argentina and beyond, IMF surcharges are undermining democracy
+The IMF’s punitive lending fees deepen austerity, harm public services and fuel repression in indebted countries.
 
-## In call with Macron, Iranian president rejects cyberattack accusations
-French president urges Tehran to stop 'hostile actions' as Paris blames the IRGC for hacks on supermarket fridges.
+## Christmas is becoming a luxury for too many Africans
+Despite economic growth, African families are struggling to put food on the table and reunite with loved ones.
 
-## Libya’s eastern commander hands military command to son in succession move
-Eastern Libya's military commander Khalifa Haftar has handed control of the armed forces to his son, Saddam Haftar.
+## Japan boosts five-year spending on US troops to record $10.25bn
+Tokyo commits to hosting US troops amid rising regional tensions, raising its contribution by 51 percent.
 
-## What’s behind the $1 trillion US holiday shopping spree?
-US spending surges 5 percent this holiday season despite persistent concerns about affordability and inflation.
+## Russia launches blitz on Ukraine before ceasefire, insists it is winning
+Russia launches major air attacks on Ukraine before planned Christmas ceasefire, targeting Kyiv and other cities.
+
+## Top 10 IPOs of 2026: Jio Platforms, NSE dominate India's primary market
+Companies raised a total of Rs 1,96,628 crore through 138 issues during 2026, according to Prime Database
 
 ## Mafatlal aims to scale up uniform biz, eyes Rs 10,000 crore in revenue by FY30: CFO Smita Jhanwar
 Mafatlal Industries plans to expand textiles and digital infrastructure while reassessing its consumer durables business. CFO Smita Jhanwar said Mafatlal targets Rs 10,000 crore revenue by FY30 despite recent declines. Textiles and digital infrastructure grew over 20% on average, while consumer dura
 
 ## Lok Sabha passes three GST amendment bills; seeks to remove arrest powers of tax officers, raise prosecution threshold to Rs 5 crore
 The Lok Sabha on Thursday passed three Goods and Services Tax (GST) amendment bills seeking to remove the powers of tax officers to make arrests, decriminalise certain offences, simplify compliance and reduce litigation for businesses and taxpayers.
-
-## Top 10 IPOs of 2026: Jio Platforms, NSE dominate India's primary market
-Companies raised a total of Rs 1,96,628 crore through 138 issues during 2026, according to Prime Database
 
 ## Indian CEOs upbeat on growth despite rising cyber, geopolitical and economic risks: KPMG survey
 The survey found that 69 per cent of Indian CEOs expect annual earnings growth of more than 2.5 per cent over the next three years, while 92 per cent expect to increase headcount over the same period.
