@@ -1,5 +1,11 @@
 # AION Intelligence
 
+## Finland says downed object was probably a Russian cruise missile
+Incident this week is the latest in an escalating series of incursions by Moscow into Nato airspace
+
+## US chip controls would cause ‘massive shocks’ to supply chains, warns China
+Beijing’s commerce ministry responds to Donald Trump’s decision to sign curbs despite trade truce
+
 ## Amazon opens door to AI shopping assistants despite ad revenue threat
 The ecommerce giant is partnering with AI agent Instinct to recommend Amazon products, and discussing tie-ins with Meta and OpenAI
 
@@ -18,12 +24,6 @@ Iran war and Ukrainian attacks on Russian oil infrastructure pushed up costs
 ## Spectacular Northern Lights draw tourists during dark Nordic winter
 Norway and Iceland are among the countries experiencing a boom in visitors hoping to see the aurora borealis
 
-## Swiss Army knife regears for mushrooms and 3D printing after Trump tariff hit
-Manufacturer Victorinox is struggling with US import tariffs of almost 30% on its Swiss-made knives
-
-## How the Gulf conflict reshaped the global airline map
-Airspace closures and rerouted flights have led to carriers adding millions of extra miles and billions to their costs
-
 ## Small businesses fuel rise in AI slop on the high street
 Surveys show more are using generative AI tools for promotional materials — but customers increasingly do not like it
 
@@ -32,6 +32,18 @@ Michael Burry’s endorsement helps restore confidence in market for vintage cha
 
 ## Can the Bible teach AI right from wrong?
 Religious AI researchers believe instilling models with a Christian ethos will help prevent harmful actions
+
+## Swiss Army knife regears for mushrooms and 3D printing after Trump tariff hit
+Manufacturer Victorinox is struggling with US import tariffs of almost 30% on its Swiss-made knives
+
+## Nifty likely to end 2026 in the red, for the first time since 2015
+Global uncertainties, geopolitical tensions and foreign outflows weigh, while smallcaps outperform largecaps
+
+## India’s oil demand likely to grow by 410,000 barrels/day in 2027: OPEC
+Driven by diesel demand, private consumption and infrastructure growth
+
+## DRDO asks Bharat Forge-led consortium to form SPV for ₹15,000 cr AMCA prototype deal
+The first prototype of AMCA is expected to come out of the factory within 24 months of the contract signing
 
 ## Gujarat launches maiden CGD policy, targets LPG-free housing societies
 The policy rests on four pillars—households, transport, trade and industry, and infrastructure—to boost natural gas use across residential, commercial, and industrial sectors
@@ -47,15 +59,6 @@ It recorded a sharp increase from the 67 entities listed in the previous year
 
 ## Naidu inaugurates Red Balloon Aerospace’s Near-Space projects
 The two projects are designed to provide various services from the near-space region at an altitude of about 20 kilometres above the Earth
-
-## Corporate bond issuances may not be met with adequate demand
-The market is set for about ₹11.5 lakh crore in corporate bond issuance next fiscal, up 15% from ₹10 lakh crore, per Axis Mutual Fund
-
-## Tata Trusts seeks amendment to suits against Tata Sons
-Tata Trusts had sought a restraint on board approvals in case of split vote between trust-nominated directors
-
-## India's MSMEs face ₹29.2 lakh crore credit gap despite growing digital and technological capabilities: SIDBI
-The Annual MSME Report 2025-26 highlights market access, skilled workforce, and timely finance as key enablers for the sector’s next growth phase
 
 ## High-value transactions, foreign assets: 7 AIS checks taxpayers should make before filing ITR
 The legal framework for AIS was introduced in 2020, initially providing information relating to tax deducted or collected at source, specified financial transactions, tax payments, refunds, etc. However, with the introduction of the expanded AIS functionality in November 2021, its scope widened cons
@@ -81,53 +84,29 @@ The Lok Sabha passed three GST bills to lower compliance costs and ease business
 ## Sebi plans automated PAN blocking for all UPSI cases
 
 
-## 3 killed as passenger bus catches fire after car collision in Rajasthan’s Chomu
-The accident occurred near the Morija Road crossing on NH-52. One person was injured, while several bus passengers jumped out to safety.
+## BSF on high alert ahead of Sheikh Hasina’s proposed return to Bangladesh
+Hasina's party announced her potential return on the morning of December 28 through the Benapole land port on the India-Bangladesh border.
 
-## Congress announces first list of 51 candidates for Punjab Assembly election 2027
-Congress announces first list of 51 candidates for Punjab Assembly election 2027
+## Four held for stabbing 17-year-old boy to death in Delhi's Sonia Vihar
+The boy was stabbed on December 20 and died at GTB Hospital the next day. Police say the fight began with an exchange of abusive language.
 
-## Shots fired outside BJP leader Rajesh Pradhan's Rohtak office; 22-year-old injured
-The attackers allegedly targeted Pradhan, who reportedly saved himself by ducking when the firing started, while the youth was hit by a bullet in the face.
+## Govt proposes interoperability, portability in messaging apps, verification of online accounts
+Telecom operators have also been demanding compliance by online messaging and calling apps, as it is binding on them, but online platforms have opposed it.
 
-## Odisha govt warns forest staff on strike after colleague killed in elephant attack
-Odisha has told forest officers not to sanction mass leave and warned striking non-gazetted staff of disciplinary action, saying it amounts to a strike.
+## Delhi sees massive traffic congestion as Christmas revellers step out to celebrate
+South Delhi reportedly witnessed some of the worst traffic congestion, particularly around the Saket malls, where parking facilities were packed.
 
-## ‘My political inspiration and mentor’: Rajnath Singh presents Chaudhary Charan Singh Awards 2026
-At the Kisan Trust event with Jayant Chaudhary, Singh released two books on Charan Singh's legacy as year-long programmes run until December 23, 2027.
+## MNS workers attack BJP spokesperson’s office in Mumbai, war of words continues
+BJP workers retaliated by damaging a library maintained by the local MNS branch in Andheri.
 
-## Chhattisgarh tribal outfit in favour of probe, strict action over assembly vandalism: CM Vishnu Deo Sai
-Sai said tribal organisation Sarva Adivasi Samaj (SAS) intended to hold a peaceful demonstration and had no plans to enter the assembly complex.
+## NCP plans show of strength in Baramati on Ajit Pawar’s first death anniversary
+According to party insiders, a programme to pay tribute to Ajit Pawar will be held at the Vidya Pratishthan campus on January 28.
 
-## Coimbatore techie’s boyfriend detained day after woman’s headless body found
-A top official of Goa Police confirmed to HT that Sanjay has been detained by the special team from Tamil Nadu in association with the Goa Police team.
+## Bail denied to IAF officer accused of disobeying orders, feigning headache during Op Sindoor
+The relocation had been ordered in response to enemy bombing of the squadron’s previous location near the Pakistan border.
 
-## ‘Modi ji, why are you silent?’ Rahul Gandhi targets BJP as former Uttar Pradesh MLA seeks ‘reservation-free’ India
-Gandhi shared a video in which former UP MLA and BJP leader Uday Bhan Karwariya can purportedly be heard advocating the removal of reservation system.
-
-## No Gukesh, no problem! Arjun, Pragg and Nihal lead 22-strong Indian challenge to Magnus Carlsen
-
-
-## 5 snow-covered villages in Kashmir and Himachal Pradesh for a quiet winter escape
-
-
-## SC invokes Article 142 to direct appointment of woman as District Judge despite being ineligible
-
-
-## Trump to sign bill restricting China’s access to AI chips; Beijing warns of retaliation
-
-
-## Rain likely over weekend, Delhi to get brief relief from ‘Very Poor’ air
-
-
-## 5 then Valsad councillors get 1 year in jail for illegal assembly outside BJP councilor’s house
-
-
-## Pune slum rehabilitation: Poor living conditions, struggle for water, power, clean premises
-
-
-## ‘No re-takes’: Nita Ambani’s hairstylist shares behind-the-scenes moments from her NMACC performance
-
+## 4 killed as Roadways bus catches fire after car collision in Rajasthan’s Chomu
+Local residents also helped rescue passengers from the bus amid fears that an electric current could spread following the damage to the transformer.
 
 ## Repair and insurance obstacles challenge Chinese EV makers overseas
 Chinese electric-vehicle (EV) makers face challenges in their overseas expansion, as limited repair networks and a lack of historical insurance claims data could erode their advantage in international markets, according to industry professionals. While competitive pricing and advanced technology had
@@ -177,6 +156,9 @@ Frustration over economic conditions drove unrest on the continent and beyond in
 ## In 2026, Israel’s Ties With the United States Peaked—and Plummeted
 Whether a new government can restore relations with Washington remains unclear.
 
+## What Did Thailand’s War on Cambodian Scams Achieve?
+Thailand’s brief 2025 war and continued occupation of Cambodian border scam compounds have failed to curtail cyberscams as the industry adapts.
+
 ## Kazakhstan’s Critical Raw Materials: Kazakh-owned, Chinese-built, but Where is the EU?
 Although the EU is Kazakhstan’s largest buyer of CRM exports, excluding copper, EU companies are entering a market where China already has broad structural weight.
 
@@ -197,9 +179,6 @@ The pace at which Central Asian elites have been trotting around the globe and h
 
 ## China’s ‘Upward Balance’ Leaves Asia’s Manufacturers Footing the Bill
 Beijing pledges to buy more from the world, yet holds back on spending at home and leans against a stronger yuan. Its neighbors’ factories are left to deal with the overflow.
-
-## The Pacific Money Blog: 2026 Year in Review
-Tariffs, trade wars and military adventurism were big stories in the first half of the year.
 
 ## The Last Gasp of Peace: The Christmas Truce of 1914 and the Modern Profession of Arms
 Editor’s Note: This article was originally published in 2019.The story of the Christmas Truce of 1914 is often considered “played out,” especially in historical circles, but it is a compelling tale; its best and most impactful role is on the young minds of the military who have not yet heard it. It 
@@ -249,29 +228,29 @@ Statesmen's Forum: The Right Honourable Theresa May, MP, Home Secretary, United 
 ## Strategic Opportunities in the Indo-Asia-Pacific with Admiral Harry B. Harris
 Strategic Opportunities in the Indo-Asia-Pacific with Admiral Harry B. Harris Listing Summary Please join us for a discussion with Admiral Harry B. Harris, Commander, U.S. Pacific Command, on the Strategic Opportunities in the Indo-Asia-Pacific. Drupal Admin Tue, 01/26/2016 - 11:20 Featured Image Im
 
-## Suspected AI hack compromises data of 860,000 travellers to South Korea
-Authorities investigate large data breach affecting names, birth dates, and passport details of travellers.
+## UK homeless remain on streets despite PM’s festive pledge
+People sleeping rough remain in the UK despite Andy Burnham’s pledge to offer a route off the streets by Christmas Day.
 
-## Europe’s far right says it is saving Christmas; but from whom?
-From carols to nativity scenes, Christian symbols are being turned into a political badge, analysts say.
+## Christmas gifts bring cheer to children with Ebola in DR Congo
+Christmas gifts brought joy to children receiving Ebola treatment in eastern DR Congo.
 
-## Finland says it likely shot down an armed Russian cruise missile
-Finland summons Russia’s ambassador as its president says there is no evidence the country was deliberately targeted.
+## Ukrainians fear renewed attacks as Christmas ceasefire ends
+Christmas brought a brief US-brokered pause in fighting in Ukraine’s major cities.
 
-## Supply chain ‘chaos’: China warns US against signing export bill
-Beijing says the US export control bill risks creating chaos in international industrial and supply chains.
+## As Trump again threatens Iran, what are the war’s prospects in 2027?
+A likely breakthrough in diplomacy and more negative impacts on global energy trade are some of the predictions.
 
-## Pope Leo laments suffering in Gaza, Sudan, Ukraine in Christmas blessing
-The pope also decries the threat of AI and people's 'thirst for profit and success' instead of building together.
+## Pakistan shuts Al Jazeera bureau in Islamabad
+CCTV captures security officials taking part in the closure of Al Jazeera’s Islamabad bureau.
 
-## China launches remote-sensing satellites
-China launches remote-sensing satellites
+## Israeli strikes leave widespread destruction across Gaza
+Israeli strikes leave widespread destruction across Gaza
 
-## Where is Santa: How a wrong phone call started a Christmas tradition
-A wrong phone call in 1955 sparked NORAD’s Christmas tradition of tracking Santa that continues to this day.
+## Trump says ‘MERRY CHRISTMAS’ while railing against criminals, immigration
+US president touted his administration’s record on crime and deportations while downplaying Republicans’ midterm losses.
 
-## Russia says ceasefire holding as both sides report thousands of violations
-Ukraine reports 4,000 kamikaze drones in 24 hours as Russia accuses Kyiv of over 3,000 Christmas truce violations.
+## Jerusalem Daily: 74-year-old Palestinian woman assaulted at Israeli base
+Jerusalem Daily: 74-year-old Palestinian woman assaulted at Israeli base
 
 ## Top 10 IPOs of 2026: Jio Platforms, NSE dominate India's primary market
 Companies raised a total of Rs 1,96,628 crore through 138 issues during 2026, according to Prime Database
