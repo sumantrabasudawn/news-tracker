@@ -1,5 +1,8 @@
 # AION Intelligence
 
+## Trump set to impose export controls on AI chips to China
+President says he will not veto the legislation even though it will ‘cause lots of problems’ amid fragile trade truce
+
 ## KPMG global bosses approve bailout of scandal-hit Australia business
 Funding is designed to stem a partner exodus after revelations about misuse of confidential audit information
 
@@ -21,9 +24,6 @@ The vineyard owner on making Sussex fizz to rival the best champagne — and wha
 ## Buying a castle — the ultimate ‘Irish dream’
 Mark Zuckerberg becomes latest billionaire to snap up a country pile in a nation with a severe housing crisis
 
-## Carlsberg and Pernod chase growth in India with stock market listings
-Shares in Danish brewer’s local unit soar on their debut in Mumbai after near-$400mn IPO
-
 ## Former BP boss lined up as chair of trading house Mercuria
 Murray Auchincloss was replaced as CEO of oil major in December 2025
 
@@ -33,8 +33,14 @@ Value of industry consolidation hits all-time high as groups seek to diversify i
 ## Imperial Brands board ‘minded’ to back £30bn takeover bid
 Company says it is inclined to recommend latest offer of £40 per share from Altria and Japan Tobacco
 
-## The SpaceX moonshot | FT Film
-SpaceX’s $1.8tn IPO: can Musk deliver?
+## Carlsberg and Pernod chase growth in India with stock market listings
+Shares in Danish brewer’s local unit soar on their debut in Mumbai after near-$400mn IPO
+
+## Trump announces 100% tariff on anthracite coal imports
+The new duties will take effect in January, adding to existing tariffs as Washington continues to reshape its international trade policy.
+
+## Bank of India suspends digital banking services amid cyberattack attempts
+The precautionary move follows repeated attempts to target the lender’s systems, while other banks have also reported digital security incidents
 
 ## Centre proposes risk-based approach to AI regulation
 Sticks to techno-neutral innovation, rather than imposing blanket regulations
@@ -54,11 +60,8 @@ The rush includes a record ₹5,824 crore realisation in 2025-26 and marks the f
 ## 2026 tested India’s energy security; 2027 will be about rebalancing
 Geopolitical risk and strong domestic demand are expected to drive a cautious rebalancing in 2027, with a continuing push toward energy diversification and domestic alternatives to bolster long-term resilience
 
-## Editorial. Going overboard
-Lowering curbs on trading in SME stocks undesirable
-
-## India’s southern region heads for trouble as storage in reservoirs drops to 37%
-Level in India’s 178 major reservoirs declines to 54% of the capacity; situation grim in Telangana, Andhra
+## Key milestone: BHEL completes testing of Vande Bharat sleeper propulsion system
+Vande Bharat sleeper train project: The testing was carried out at BHEL’s Centre for Electric Transportation in Bhopal. With this milestone, the company joins a select group of Indian enterprises with the capability to develop, integrate and validate complete propulsion technology systems for semi-h
 
 ## GST amendments: Lok Sabha clears three bills, how businesses benefit - explained in 10 points
 GST amendments: The steps assume significance at a time when India is signing new trade deals with an aim to push exports and enhance ability to do business. The amendments are expected to benefit small businesses, traders, manufacturers and exporters in several ways. While India’s free trade agreem
@@ -81,8 +84,17 @@ Air India plans to more than double its international services from Mumbai start
 ## Son gives father Rs 31.44 lakh received as wedding sagan, gets tax notice; what ITAT ruled
 After obtaining approval from the Additional Commissioner of Income Tax, Range 1, Gurgaon, the officer issued a notice under Section 148 of the Income Tax Act, 1961 to reopen the assessment. The man filed his return in response on April 26, 2021, declaring the same income as before. The reassessment
 
-## Cash is still king? Currency in circulation jumps 142% in 10 years despite digital boom
-India's cash stock reached Rs 43.46 lakh crore by October 2026, while officials said demand reflects economic needs and growth remains below pre-demonetisation levels. Digital payment volumes grew 33-fold between 2016 and 2025 as smartphones and UPI spread. Defending demonetisation, the government c
+## Bank of India suspends digital services amid cyberattack attempts; SBI Life reports incident
+Bank of India suspended its retail and corporate internet banking services until further notice, without specifying a restoration timeline.
+
+## Centre calls for new law on online abuse, frauds
+The Centre advocated wide-ranging duties for technology companies, and suggested that some posts by unverified users be taken down immediately on a complaint.
+
+## UP minister Sanjay Nishad renews pressure on reservation issue, threatens to reconsider alliance with BJP
+Sanjay Nishad says he will lead the riverine community’s march from Lucknow to 18 divisions of the state to highlight the party’s demand.
+
+## MeitY consultative paper: Does India need an AI law? Government seeks views
+The paper sets out options ranging from the use of existing laws to targeted amendments and “a comprehensive AI-specific law”, but does not recommend them.
 
 ## 4.8 magnitude earthquake hits Himachal's Kangra, tremors felt in Chandigarh: ‘Lasted for several seconds’
 Tremors lasting several seconds sent residents of Palampur, Dharamshala and nearby areas rushing out of homes; Chandigarh, Punjab and Haryana felt them too.
@@ -96,17 +108,11 @@ Anupam Kher reacted to the defacement of his office and acting school walls by Y
 ## Over 200 people evacuated by IAF jets after heavy snowfall along Zojila Pass
 The IAF said it evacuated over 200 stranded people in two days using C-130J, C-17 and AN-32 aircraft after snow and avalanches closed the Srinagar-Leh road.
 
-## Sabarimala Temple to stop spot bookings from December 25 amid heavy pilgrim rush
-The Kerala High Court directed that entry be restricted to those holding valid online virtual queue bookings amid a large influx of pilgrims.
+## Hong Kong’s strong IPO market driving investment bank hiring spree: Robert Walters
+Hong Kong’s investment banking sector is seeing robust hiring demand and rising year-end bonuses amid the city’s growing initial public offering (IPO) market, attracting talent from other financial service hubs, according to recruitment firm Robert Walters. “The strongest growth in terms of overall 
 
-## Delhi CM unveils 15-ft statue of former PM Vajpayee, renames Azadpur roundabout to ‘Atal Chowk’
-Delhi CM Rekha Gupta on Thursday unveiled a 15-ft bronze statue of Atal Bihari Vajpayee in Azadpur and renamed a roundabout 'Atal Chowk'.
-
-## ‘Matter of grave concern’: India condemns attack on Oman-bound tanker carrying 13 Indians; 2 missing
-MEA added that eight seafarers had been safely evacuated and that the three injured were undergoing treatment.
-
-## Elderly man killed by tiger in Karnataka’s Kodagu; efforts underway to capture the big cat
-The incident occurred in Begur village and the body of Kolera Ganapathi, reportedly in his eighties, was found subsequently on Thursday.
+## Evergrande’s downfall to HSBC expansion: our most read business stories in 2026
+While Hong Kong is celebrating another fruitful year of initial public offerings, the mainland Chinese economy faces questions about its property market struggles and consumption appetite. Below are some of the most read business stories about mainland China and Hong Kong in 2026. Chinese tea chain 
 
 ## China’s central bank, securities watchdog vow coordination to stabilise stock market
 China’s central bank governor and top securities regulator have held formal talks on strengthening market-stabilisation measures, the latest push by Beijing to keep equities on an even keel amid flagging trading activity. Pan Gongsheng, governor of the People’s Bank of China (PBOC), and Wu Qing, cha
@@ -125,12 +131,6 @@ Pure electric vehicle (EV) sales in China now account for more than half of tota
 
 ## Tencent leads Hong Kong’s US$19 billion buy-backs this year as share prices slump
 Tencent Holdings is leading stock buy-backs among Hong Kong-listed companies this year as total repurchases reach HK$149.2 billion (US$19 billion), with companies doubling down on efforts to defend their share prices amid a rout that has made the city’s market one of the worst performers across the 
-
-## Peet’s Coffee expands burger line in China to make a splash in tough market
-Californian coffee chain Peet’s Coffee has brought a line of burgers to eastern China this month at a branch in Hangzhou, as foreign brands seek new ways to stand out in the country’s fiercely competitive coffee market. Peet’s Coffee has renovated its store at a high-end mall in the Zhejiang provinc
-
-## Hong Kong's investment entrant scheme drives demand for wealth planning
-[The content of this article has been produced by our advertising partner.] Hong Kong's investment opportunities, straightforward tax regime and international connections are attracting growing interest from wealthy families seeking a base for their long-term financial plans, according to Bank of Ch
 
 ## The Books That Made FP Contributors Reflect This Year
 Our favorite reviews of 2026.
@@ -228,29 +228,29 @@ Statesmen's Forum: The Right Honourable Theresa May, MP, Home Secretary, United 
 ## Strategic Opportunities in the Indo-Asia-Pacific with Admiral Harry B. Harris
 Strategic Opportunities in the Indo-Asia-Pacific with Admiral Harry B. Harris Listing Summary Please join us for a discussion with Admiral Harry B. Harris, Commander, U.S. Pacific Command, on the Strategic Opportunities in the Indo-Asia-Pacific. Drupal Admin Tue, 01/26/2016 - 11:20 Featured Image Im
 
-## The UN’s blue helmets: Who risks their lives to keep the peace?
-The top ten contributors to UN peacekeeping missions are all countries from the Global South.
+## Gaza’s Christians mark fourth Christmas amid genocide
+Palestinian Christians gathered for Christmas Eve Mass, praying for peace as the four year long genocide continues.
 
-## Jerusalem Daily: Palestinians mark a muted Christmas Eve
-Palestinians mark a muted Christmas Eve under occupation.
+## Libya reopens Tripoli International Airport after 12 years of closure
+Prime Minister Dbeibah says Terminal 1 is ready for passengers, with construction to begin on a second terminal.
 
-## Raging storm leaves more than 250,000 US homes powerless before Christmas
-Massive cross-country winter storm has hammered US power grid, grounding flights and snarling holiday travel nationwide.
+## A Christmas message from the International Space Station
+Crew members from Expedition 75 aboard the International Space Station shared their favourite Christmas traditions.
 
-## Could temporary ceasefires lead to lasting peace in Ukraine?
-Zelenskyy and EU call for short pauses to become long-term peace.
+## Trump says Rubio talks to Cuba ‘a lot’, calls island a ‘failed nation’
+US president does not rule out seeking regime change during remarks on Christmas Eve.
 
-## Al Jazeera reporter shares Christmas Eve in her hometown Bethlehem
-Al Jazeera’s Nida Ibrahim reflects on Christmas Eve in her hometown of Bethlehem, in the occupied West Bank.
+## Iran war live: US says Iran ‘lying’ about tankers hitting mines in Hormuz
+Iran says 14 tankers have hit mines near the Strait of Hormuz in two days, but the US calls the reports false.
 
-## Explosion hits vehicles in former Kataib Hezbollah stronghold in Iraq
-Iraqi army reports 'explosion' in Jurf al-Sakhar while security sources say Kataib Hezbollah members killed.
+## In call with Macron, Iranian president rejects cyberattack accusations
+French president urges Tehran to stop 'hostile actions' as Paris blames the IRGC for hacks on supermarket fridges.
 
-## Three killed, several injured in Damascus taxi explosion
-At least three people were killed and seven others injured when a taxi exploded near a security checkpoint.
+## Libya’s eastern commander hands military command to son in succession move
+Eastern Libya's military commander Khalifa Haftar has handed control of the armed forces to his son, Saddam Haftar.
 
-## UFO transparency or political distraction? Critics doubt Trump’s disclosure
-Critics say the Trump administration has dropped important standards on how to sift through reports of UFO sightings.
+## What’s behind the $1 trillion US holiday shopping spree?
+US spending surges 5 percent this holiday season despite persistent concerns about affordability and inflation.
 
 ## Mafatlal aims to scale up uniform biz, eyes Rs 10,000 crore in revenue by FY30: CFO Smita Jhanwar
 Mafatlal Industries plans to expand textiles and digital infrastructure while reassessing its consumer durables business. CFO Smita Jhanwar said Mafatlal targets Rs 10,000 crore revenue by FY30 despite recent declines. Textiles and digital infrastructure grew over 20% on average, while consumer dura
