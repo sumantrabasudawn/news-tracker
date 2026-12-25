@@ -1,5 +1,8 @@
 # AION Intelligence
 
+## Amazon opens door to AI shopping assistants despite ad revenue threat
+The ecommerce giant is partnering with AI agent Instinct to recommend Amazon products, and discussing tie-ins with Meta and OpenAI
+
 ## ‘Hacking has been democratised’: banks face onslaught of AI-assisted attacks
 Financial institutions are under particularly intense fire amid soaring corporate cyber breaches because of the money they hold
 
@@ -18,9 +21,6 @@ Norway and Iceland are among the countries experiencing a boom in visitors hopin
 ## Swiss Army knife regears for mushrooms and 3D printing after Trump tariff hit
 Manufacturer Victorinox is struggling with US import tariffs of almost 30% on its Swiss-made knives
 
-## In Turkey, insults are no laughing matter
-Verbal abuse has become a thriving legal industry — and a tool of political suppression
-
 ## How the Gulf conflict reshaped the global airline map
 Airspace closures and rerouted flights have led to carriers adding millions of extra miles and billions to their costs
 
@@ -33,32 +33,35 @@ Michael Burry’s endorsement helps restore confidence in market for vintage cha
 ## Can the Bible teach AI right from wrong?
 Religious AI researchers believe instilling models with a Christian ethos will help prevent harmful actions
 
-## Suite spot: how 5-star hotels are bucking luxury downturn
-Prices at world’s most opulent destinations soar even as high-end fashion labels struggle with weaker demand
+## Gujarat launches maiden CGD policy, targets LPG-free housing societies
+The policy rests on four pillars—households, transport, trade and industry, and infrastructure—to boost natural gas use across residential, commercial, and industrial sectors
 
-## Average loan size covered by CGTMSE jumps 44% to ₹16.16 lakh in FY26
-Meanwhile, claims settled by CGTMSE on loans in default was up about 44% at ₹4,461 crore in FY26 (₹3,101 crore in FY25)
+## Editorial. Threat intelligence
+AI needs ex ante, comprehensive regulation
 
-## Digital transformation helped to bridge gender gap in financial inclusion, says CEA Nageswaran
-Jan Dhan raised women’s account ownership from 1 in 4 to nearly 9 in 10; idle scheme funds of ₹4 lakh crore in 2019-20 now better managed
+## AAI asks crisis-hit SpiceJet to vacate office space at various airports
+The vacate directive applies only to some AAI-operated airports, not to PPP airports like Delhi and Mumbai
 
-## PM Surya Ghar registrations to reopen on January 4
-Fresh registrations will reopen at 4 pm on January 4, 2027, once inactive applications have been archived and application slots rationalised
+## Over half of ransomware-hit Indian entities forced to pay $50,000 to $100,000 in recent years
+It recorded a sharp increase from the 67 entities listed in the previous year
 
-## Christmas cheer, bigger bills: Malls bet on experiences to drive sales
+## Naidu inaugurates Red Balloon Aerospace’s Near-Space projects
+The two projects are designed to provide various services from the near-space region at an altitude of about 20 kilometres above the Earth
 
+## Corporate bond issuances may not be met with adequate demand
+The market is set for about ₹11.5 lakh crore in corporate bond issuance next fiscal, up 15% from ₹10 lakh crore, per Axis Mutual Fund
 
-## AI to transform IT services, create bigger opportunities for India: Anand Mahindra
-The Mahindra Group chairman also highlighted the company’s electric mobility initiatives, vehicle technology innovations and sustainability efforts in his New Year message
+## Tata Trusts seeks amendment to suits against Tata Sons
+Tata Trusts had sought a restraint on board approvals in case of split vote between trust-nominated directors
 
-## Straive files draft papers for ₹3,000-cr IPO
-The proposed IPO is entirely an OFS by EQT, with no fresh issue component, according to the draft red herring prospectus filed with SEBI.
+## India's MSMEs face ₹29.2 lakh crore credit gap despite growing digital and technological capabilities: SIDBI
+The Annual MSME Report 2025-26 highlights market access, skilled workforce, and timely finance as key enablers for the sector’s next growth phase
 
-## Today’s Gold Rate in India December 25: Gold prices up in Delhi, Mumbai, Kolkata, Chennai, Bengaluru
-22, 24 carat Gold prices up across metro cities on December 25
+## High-value transactions, foreign assets: 7 AIS checks taxpayers should make before filing ITR
+The legal framework for AIS was introduced in 2020, initially providing information relating to tax deducted or collected at source, specified financial transactions, tax payments, refunds, etc. However, with the introduction of the expanded AIS functionality in November 2021, its scope widened cons
 
-## Today’s Gold Rate in India December 25: Gold prices up in Coimbatore, Nagpur, Visakhapatnam, Surat, Jaipur
-22, 24 carat Gold prices up across other cities on December 25
+## 8th Pay Commission: What will Rs 35,000 basic pay hit at different fitment factors?
+8th Pay Commission news: According to a recent report by Motilal Oswal, first-year fiscal burden for 8th Pay Commission hike is projected at Rs 2.4 trillion to Rs 2.8 trillion. This is equivalent to 0.5-0.6% of GDP, and will cover salary increases for serving government employees as well as pension 
 
 ## Rent controller denies tenant eviction as landlord earns well, owns luxury car; Delhi HC reverses
 A man approached the rent controller seeking possession of his ground-floor commercial unit in Delhi, which was occupied by a tenant. The landlord maintained that he needed the shop to set up a business. The Additional Rent Controller (ARC) dismissed his eviction petition in November 2019, concludin
@@ -78,35 +81,53 @@ The Lok Sabha passed three GST bills to lower compliance costs and ease business
 ## Sebi plans automated PAN blocking for all UPSI cases
 
 
-## BIT more predictable & efficient
+## 3 killed as passenger bus catches fire after car collision in Rajasthan’s Chomu
+The accident occurred near the Morija Road crossing on NH-52. One person was injured, while several bus passengers jumped out to safety.
+
+## Congress announces first list of 51 candidates for Punjab Assembly election 2027
+Congress announces first list of 51 candidates for Punjab Assembly election 2027
+
+## Shots fired outside BJP leader Rajesh Pradhan's Rohtak office; 22-year-old injured
+The attackers allegedly targeted Pradhan, who reportedly saved himself by ducking when the firing started, while the youth was hit by a bullet in the face.
+
+## Odisha govt warns forest staff on strike after colleague killed in elephant attack
+Odisha has told forest officers not to sanction mass leave and warned striking non-gazetted staff of disciplinary action, saying it amounts to a strike.
+
+## ‘My political inspiration and mentor’: Rajnath Singh presents Chaudhary Charan Singh Awards 2026
+At the Kisan Trust event with Jayant Chaudhary, Singh released two books on Charan Singh's legacy as year-long programmes run until December 23, 2027.
+
+## Chhattisgarh tribal outfit in favour of probe, strict action over assembly vandalism: CM Vishnu Deo Sai
+Sai said tribal organisation Sarva Adivasi Samaj (SAS) intended to hold a peaceful demonstration and had no plans to enter the assembly complex.
+
+## Coimbatore techie’s boyfriend detained day after woman’s headless body found
+A top official of Goa Police confirmed to HT that Sanjay has been detained by the special team from Tamil Nadu in association with the Goa Police team.
+
+## ‘Modi ji, why are you silent?’ Rahul Gandhi targets BJP as former Uttar Pradesh MLA seeks ‘reservation-free’ India
+Gandhi shared a video in which former UP MLA and BJP leader Uday Bhan Karwariya can purportedly be heard advocating the removal of reservation system.
+
+## No Gukesh, no problem! Arjun, Pragg and Nihal lead 22-strong Indian challenge to Magnus Carlsen
 
 
-## Stock market today: Check if NSE, BSE are open or shut for Christmas
-A Christmas break will keep Indian stock exchanges shut on Friday, December 25, extending into the weekend. Markets reopen Monday, December 28, for their usual 9:15 a.m.–3:30 p.m. session. Before the closure, Thursday’s trading ended lower: the Sensex shed 786.13 points and the Nifty lost 245.60. De
+## 5 snow-covered villages in Kashmir and Himachal Pradesh for a quiet winter escape
 
-## Faulty gear, unlicensed trainer: Details in Indian woman's disappearance from Pattaya scuba dive
-Saranya Ravichandiran, 31, has been untraceable for five days despite an extensive multi-agency search operation involving divers, boats, and drones.
 
-## Opposition questions truck driver's encounter in Bengal; BJP says ‘bound to happen’
-The driver was arrested for allegedly ramming a truck into a school van. Chief minister Suvendu Adhikari had called him a “murderer” and vowed strict action.
+## SC invokes Article 142 to direct appointment of woman as District Judge despite being ineligible
 
-## Khandu describes Vajpayee as a visionary leader, statesman
-Khandu describes Vajpayee as a visionary leader, statesman
 
-## Prime Minister Narendra Modi to chair 6th National Conference of Chief Secretaries
-The conference seeks to evolve a common development agenda to deliberate on Viksit Rajya for Viksit Bharat 2047
+## Trump to sign bill restricting China’s access to AI chips; Beijing warns of retaliation
 
-## Police continue search for Coimbatore woman techie’s head, ‘tracking suspect’ seen on CCTV
-As per the video, the man, after parking his vehicle and making purchases at the bakery, is seen riding pillion on the victim's scooter.
 
-## 'Few customers suspected to be compromised': What we know on Bank of India cyberattack threat
-The BOI said it detected a suspected cyberattack attempt on Thursday, prompting a temporary suspension of digital banking services.
+## Rain likely over weekend, Delhi to get brief relief from ‘Very Poor’ air
 
-## ‘BJP-Akali will pay heavy price’: Arvind Kejriwal after HC pauses Punjab’s cash scheme for women
-Kejriwal also reassured the women of Punjab that “no one can take your rights away” after the suspension of the two cash schemes.
 
-## ‘Only the poor suffer’: High court moots full village consent for Uttarakhand stone crushers
-Citing Supreme Court rulings, the bench said the right to life under Article 21 of the Constitution included the right to a pollution-free environment.
+## 5 then Valsad councillors get 1 year in jail for illegal assembly outside BJP councilor’s house
+
+
+## Pune slum rehabilitation: Poor living conditions, struggle for water, power, clean premises
+
+
+## ‘No re-takes’: Nita Ambani’s hairstylist shares behind-the-scenes moments from her NMACC performance
+
 
 ## Repair and insurance obstacles challenge Chinese EV makers overseas
 Chinese electric-vehicle (EV) makers face challenges in their overseas expansion, as limited repair networks and a lack of historical insurance claims data could erode their advantage in international markets, according to industry professionals. While competitive pricing and advanced technology had
@@ -132,6 +153,21 @@ Hong Kong’s student accommodation investment boom is expected to extend into 2
 ## HKMA warns lenders to stay alert over holidays amid wave of cyber incidents
 Hong Kong’s banking regulator has told lenders to stay on high alert and keep sufficient staff on duty over the holidays as the city deals with hacking incidents at local brokerages and a series of cyberattacks. The Hong Kong Monetary Authority (HKMA) reminded senior managers that “this heightened v
 
+## Our Best Profiles of 2026
+The personalities who captivated our writers this year.
+
+## Latin America’s Turbulent 2026
+The U.S. experienced hard-power victory and soft-power defeat in the region.
+
+## The Political Aftermath of This Year’s Energy Shock
+There is no going back to the way things were before the U.S.-Israeli war on Iran.
+
+## How Countries Navigated Washington’s Absence in 2026
+Middle powers banded together—but they have also unintentionally driven disorder.
+
+## What Has Trump’s Trade War Ever Done For Us?
+Two years of ever-expanding tariffs haven't achieved the administration's goals.
+
 ## The Books That Made FP Contributors Reflect This Year
 Our favorite reviews of 2026.
 
@@ -141,20 +177,8 @@ Frustration over economic conditions drove unrest on the continent and beyond in
 ## In 2026, Israel’s Ties With the United States Peaked—and Plummeted
 Whether a new government can restore relations with Washington remains unclear.
 
-## How a Piece of Sandpaper Roughed Up Australia’s Self-Image
-The national cricket team was caught out eight years ago—so why won’t this scandal go away?
-
-## Trump’s Cryptic Cuba Threats
-Concern is rising in both parties about a possible U.S. military operation in Cuba.
-
-## Is the Juice Worth the Squeeze With Export Controls?
-More aggressive measures on chips risk retaliation from Beijing and alienation from allies.
-
-## Africa’s Tumultuous Year
-Five top stories that shaped the region in 2026.
-
-## El Salvador Says Its Troops Are Turning the Tide in Haiti. Is That True?
-Haitians have largely welcomed Bukele’s forces to fight gangs—but they might be making the country more dangerous.
+## Kazakhstan’s Critical Raw Materials: Kazakh-owned, Chinese-built, but Where is the EU?
+Although the EU is Kazakhstan’s largest buyer of CRM exports, excluding copper, EU companies are entering a market where China already has broad structural weight.
 
 ## How Closely Will President Dissanayake Tie Sri Lanka’s Economy to India’s?
 He has been invited as chief guest at India’s Republic Day Parade. Will the two sides sign a free trade agreement with far-reaching implications for India during that visit?
@@ -176,9 +200,6 @@ Beijing pledges to buy more from the world, yet holds back on spending at home a
 
 ## The Pacific Money Blog: 2026 Year in Review
 Tariffs, trade wars and military adventurism were big stories in the first half of the year.
-
-## The Hollow Landslide: Sarawak and the Election Before the Election
-GPS took 77 of 82 seats with the votes of about a quarter of the electorate. By polling day, much of the contest had already played out within the coalition.
 
 ## The Last Gasp of Peace: The Christmas Truce of 1914 and the Modern Profession of Arms
 Editor’s Note: This article was originally published in 2019.The story of the Christmas Truce of 1914 is often considered “played out,” especially in historical circles, but it is a compelling tale; its best and most impactful role is on the young minds of the military who have not yet heard it. It 
@@ -228,29 +249,29 @@ Statesmen's Forum: The Right Honourable Theresa May, MP, Home Secretary, United 
 ## Strategic Opportunities in the Indo-Asia-Pacific with Admiral Harry B. Harris
 Strategic Opportunities in the Indo-Asia-Pacific with Admiral Harry B. Harris Listing Summary Please join us for a discussion with Admiral Harry B. Harris, Commander, U.S. Pacific Command, on the Strategic Opportunities in the Indo-Asia-Pacific. Drupal Admin Tue, 01/26/2016 - 11:20 Featured Image Im
 
-## Syrians celebrate Christmas amid instability
-Christian Syrians celebrate Christmas in Damascus, hoping for peace and stability
+## Suspected AI hack compromises data of 860,000 travellers to South Korea
+Authorities investigate large data breach affecting names, birth dates, and passport details of travellers.
 
-## Trump set to sign bill seeking AI chip curbs on China: What we know
-The US president says he will sign into law a sweeping overhaul of export controls prompted by the Nvidia scandal.
+## Europe’s far right says it is saving Christmas; but from whom?
+From carols to nativity scenes, Christian symbols are being turned into a political badge, analysts say.
 
-## Pope Leo XIV calls for peace around the world at Christmas mass
-Pope Leo XIV delivered a message of hope and peace during Christmas Eve Mass
+## Finland says it likely shot down an armed Russian cruise missile
+Finland summons Russia’s ambassador as its president says there is no evidence the country was deliberately targeted.
 
-## A Christmas of grief for Venezuela families six months after earthquake
-Six months after deadly earthquakes, Venezuelan families returned to the ruins on Christmas Eve to remember loved ones.
+## Supply chain ‘chaos’: China warns US against signing export bill
+Beijing says the US export control bill risks creating chaos in international industrial and supply chains.
 
-## In Argentina and beyond, IMF surcharges are undermining democracy
-The IMF’s punitive lending fees deepen austerity, harm public services and fuel repression in indebted countries.
+## Pope Leo laments suffering in Gaza, Sudan, Ukraine in Christmas blessing
+The pope also decries the threat of AI and people's 'thirst for profit and success' instead of building together.
 
-## Christmas is becoming a luxury for too many Africans
-Despite economic growth, African families are struggling to put food on the table and reunite with loved ones.
+## China launches remote-sensing satellites
+China launches remote-sensing satellites
 
-## Japan boosts five-year spending on US troops to record $10.25bn
-Tokyo commits to hosting US troops amid rising regional tensions, raising its contribution by 51 percent.
+## Where is Santa: How a wrong phone call started a Christmas tradition
+A wrong phone call in 1955 sparked NORAD’s Christmas tradition of tracking Santa that continues to this day.
 
-## Russia launches blitz on Ukraine before ceasefire, insists it is winning
-Russia launches major air attacks on Ukraine before planned Christmas ceasefire, targeting Kyiv and other cities.
+## Russia says ceasefire holding as both sides report thousands of violations
+Ukraine reports 4,000 kamikaze drones in 24 hours as Russia accuses Kyiv of over 3,000 Christmas truce violations.
 
 ## Top 10 IPOs of 2026: Jio Platforms, NSE dominate India's primary market
 Companies raised a total of Rs 1,96,628 crore through 138 issues during 2026, according to Prime Database
