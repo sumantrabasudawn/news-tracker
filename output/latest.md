@@ -1,5 +1,8 @@
 # AION Intelligence
 
+## Shia militia threatens US embassy in Baghdad and Iraqi PM’s businesses
+Kataib Hizbollah escalates tensions with Ali al-Zaidi as he tries to bring the country’s armed groups under government control
+
 ## Global real house prices suffer longest losing streak since 2008
 Rises in interest rates and strains on household budgets have put pressure on property markets in many economies
 
@@ -228,29 +231,29 @@ Statesmen's Forum: The Right Honourable Theresa May, MP, Home Secretary, United 
 ## Strategic Opportunities in the Indo-Asia-Pacific with Admiral Harry B. Harris
 Strategic Opportunities in the Indo-Asia-Pacific with Admiral Harry B. Harris Listing Summary Please join us for a discussion with Admiral Harry B. Harris, Commander, U.S. Pacific Command, on the Strategic Opportunities in the Indo-Asia-Pacific. Drupal Admin Tue, 01/26/2016 - 11:20 Featured Image Im
 
-## Paraguay announces evacuation of town before anticipated El Nino flooding
-Voluntary evacuation comes as powerful El Nino continues to fuel extreme weather and flooding across Latin America.
+## How Europe’s security organisation narrowly avoided a breakdown
+An eleventh-hour diplomatic compromise in Vienna has pulled the OSCE back from the brink of institutional paralysis.
 
-## Can the US block China’s access to AI chips?
-Trump says he will sign a bill tightening export controls.
+## Who are Manchester United’s top five January transfer window targets?
+Man Utd are being heavily linked with Jean-Philippe Matata and Ivan Toney, while Lewis Hall is a long-term target.
 
-## Ukraine accuses Russia of firing North Korean missiles at Kyiv power plant
-Zelenskyy warns that Moscow is stockpiling missiles for a new 'massive' strike before the end of the year.
+## Halal butchery in France faces online Islamophobic attacks
+A halal butchery in Bordeaux, France, has been the target of online anti-Muslim attacks.
 
-## Missile debris kills two women in Riyadh as Yemen fighting intensifies
-First conflict-related deaths in Riyadh since October come as renewed fighting deepens Yemen’s humanitarian crisis.
+## Israel says it targeted Hezbollah’s chief of staff ‌in Lebanon
+Israel says it targeted Hezbollah’s chief of staff ‌in Lebanon
 
-## Peruvians fight on Christmas Day to settle disputes
-Members of Peru’s Chumbivilcas community celebrated Takanakuy on Christmas Day with voluntary fights to settle disputes.
+## Poland and Finland report new Russian military airspace violations
+The latest incidents raise more concerns that Russia’s war in Ukraine could spread to NATO countries
 
-## Moment landslide crashes down an Indonesian hillside on Christmas Day
-Moment landslide crashes down an Indonesian hillside on Christmas Day
+## Hand signal saves pregnant domestic abuse victim in the UK
+A pregnant domestic abuse victim in Slough, UK, escaped her abuser after discreetly flashing a hand signal to a stranger
 
-## Iran says oil tanker ablaze after sea mine collision in Hormuz
-An oil tanker caught fire after hitting a naval mine in the Strait of Hormuz, Iran’s navy said.
+## Mexico announces seizure of 1.2 tonnes of cocaine off Pacific coast
+Mexican government has stepped up drug enforcement operations as Trump administration pushes for militarised approach.
 
-## US lawmakers increasingly warn Trump against taking military action in Cuba
-President Trump's escalating pressure on Havana has raised fears of another US military intervention in Latin America.
+## Iraq on high alert after Kataib Hezbollah threatens US embassy
+Iraq on high alert after Kataib Hezbollah threatens US embassy
 
 ## India's path to Viksit Bharat 2047 rests on five key pillars: FM Sitharaman
 Union Finance Minister Nirmala Sitharaman has highlighted five key pillars for making India a developed nation by 2047, saying inclusive growth, self-reliance, financial strength, continuous skill development and preservation of the country's civilisational values.
