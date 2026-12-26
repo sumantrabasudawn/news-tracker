@@ -36,29 +36,32 @@ A year after a deal was reached by Trump, America has made scant progress in sec
 ## The noisiest London Underground journeys, measured
 Experts say that regular trips on some Tube lines pose a danger to passengers’ hearing
 
-## Samudra Manthan: Contracts for 40,000 sq km 3D seismic data likely in Jan 2027
-The National Offshore Exploration Scheme was approved by the Cabinet in July 2026 with an outlay of ₹84,084 crore up to FY31
+## HDFC Conservative Hybrid Fund: Blending blue chips with active duration
+HDFC Conservative Hybrid Fund combines a predominantly high-quality debt portfolio with measured equity exposure for medium-term investors
 
-## Interoperability could level messaging app competition, say global industry players
-Achieving technical compatibility, standardisation, and robust encryption while protecting privacy, however, remains a major challenge for MeitY to finalise
+## The changing face of long-term returns
+Equity-heavy portfolios retain their edge, but the margin of outperformance has shrunk
 
-## Akshayakalpa targets ₹850 crore revenue in FY27; high-protein milk crosses ₹100-crore ARR
-The company’s high-protein milk business has crossed an annualised revenue run rate (ARR) of ₹100 crore within a year of launch, generating around ₹9 crore in monthly revenue
+## What should investors do after CSB Bank’s 50-per cent slide?
+While softer gold prices and tighter RBI norms have weighed on the stock, valuation is attractive for long-term investorsGold’s fall and RBI’s rules may have hit the stock, but valuation is still attractive for long-term investors
 
-## AP govt to implement Sanjeevani programme across state from Jan 23: CM Naidu
-The initiative will involve 41 medical tests, online access to records for authorised doctors and a mobile app for individuals, with improved primary health centre infrastructure aimed at delivering quality care even in remote areas
+## Active equity funds make a comeback in 2026
+Nearly 74% beat benchmarks, up from 31% in 2025, led by large- and mid-cap funds
 
-## Winter gridlock in Kashmir turns police into first responders
-From pushing stalled cabs in Pahalgam to evacuating patients, officers handle emergency calls amid sub-zero weather
+## Santa and stock markets: What’s the nexus?
+Nifty has risen in 18 of the last 20 Santa rallies, but should you count on it?
 
-## How the new US Farm Act will impact India’s over $6 billion worth global basmati market share
-Washington’s strategies are to deny GI status for the Indian aromatic rice through the law and to bind its trading partners from New Delhi claiming exclusivity of the aromatic rice
+## bl.portfolio in 2026: The year it paid to be contrarian
+From flagging stretched valuations to questioning the AI frenzy, we at bl.portfolio spent more of 2026 sharpening the axe than swinging it
 
-## Think. Over the week
+## RK, his Nvidia shares and the tax bill he nearly missed
+A resident investor finds out, just before selling, that his US shares come with two calendars, two tax rates and one schedule he cannot afford to skip.
 
+## F&O Tracker: Correction gathers pace
+Fresh short build-up and weakening price action point to further downside
 
-## EU trade pact opens doors for Indian exporters, but tough standards pose challenge
-Exporters must remain focused on meeting strict residue limits, traceability requirements and chemical safety norms, says industry body TPCI
+## West Asia crisis, fuel diversification shape India's petroleum sector in 2026
+India's petroleum sector diversified fuel imports and expanded domestic production after West Asia disruptions affected supplies in 2026. The government delivered over 56 crore LPG cylinders, while increasing sourcing countries and arranging more United States supplies. It approved Samudra Manthan f
 
 ## Train-wrecking offences to be brought under NIA Act through proposed Railways Bill
 The Railways (Amendment) Bill, 2026, is set for introduction in Rajya Sabha and proposes safety measures. It would establish rules for operating and maintaining high-speed railways, while accommodating technologies such as maglev and hyperloop. Proposed penalties include Rs 3,000 for stone-pelting o
@@ -81,32 +84,29 @@ The Economic Survey 2026-27 will explore AI safety, regulation and human oversig
 ## CD sales jump 16% in US: How Taylor Swift, BTS and others are reviving the charm of compact discs
 CDs regained momentum in the United States in 2026, drawing younger listeners who wanted music they could own. Affordable prices, compact formats and collectible sleeves helped the format compete with vinyl and streaming. K-pop made up 16.9% of US CD sales, and BTS’ Arirang sold 643,000 copies to le
 
-## Ahead of budget, finance minister calls for self reliance
+## HT Interview | Congress poll promises will have legal backing, AAP's Punjab rule to be probed: Pargat Singh
+Pargat Singh, 61, outlined his party’s vision for Punjab and took aim at both the ruling Aam Aadmi Party and Shiromani Akali Dal-BJP alliance. Read excerpts
 
+## 3 university students among 4 killed in Bhopal after SUV hits divider, overturns
+The incident took place early on Saturday morning, at around 4 am near Minar Kanta in the Kabadkhana area.
 
-## Delhi HC declines to order takedown of Netflix documentary on Sukesh Chandrashekhar
-The documentary, Love, Scam aur Dhokha: The Sukesh Chandrashekhar Story, was released on Netflix on December 18
+## Congress says decision on RJD alliance will be taken at INDIA bloc meeting
+When pressed further on the future of the Congress-RJD partnership, Pawan Khera refused to be drawn into a definitive statement.
 
-## Seat-sharing talks with SP ‘moving in right direction’, picture to become clear next week: Congress's UP in-charge
-The statement appeared aimed at de-escalating tensions between the two INDIA bloc partners following the “traitor” remark controversy.
+## Amritsar court allows jailed MP Amritpal to attend Parliament from Dec 28-30
+The expenses for his travel and other arrangements shall be borne by the applicant, it said.
 
-## MP man angry at being booked for drunk driving sets himself on fire near SP office; hospitalised
-The official said Kushwaha poured petrol on himself and set himself ablaze in front of the SP office after arriving there with his three children.
+## US couple detained in Jaipur for sexual exploitation of children; cops seize objectionable videos
+The cops, who were acting on intelligence inputs, raided a rented house in the Karbala area under the jurisdiction of Brahmpuri police station.
 
-## Congress names 11 candidates for Goa polls; retains 3 sitting MLAs
-Goa has 40 assembly seats while a Union government law mandating seats be reserved for scheduled tribes communities remains contested before the High Court
+## 1 killed as SUV chases, repeatedly rams into another car in south Delhi road-rage incident; 2 held
+The front-seat passenger in the Kia Sonet sustained serious head injuries and subsequently, died during treatment.
 
-## CM Omar Abdullah urges people to avoid unnecessary travel amid heavy snowfall, rain in J&K
-Flight operations at Srinagar Airport have also been affected, leaving hundreds of passengers stranded.
+## Kumbh Mela viral girl’s husband held in Keralam after parents allege forced marriage
+Mohammed Farman Khan allegedly jumped out of an apartment window while trying to escape the police, suffering injuries in the fall.
 
-## Two injured after car runs over students following clash during exam at Gorakhpur University
-According to students, an argument broke out between two groups, one of which had arrived in an SUV.
-
-## Two Sabarimala pilgrims rescued after falling into steep gorge in forest
-Three members of the group strayed nearly 500 metres from the main path and slipped into a steep gorge at around 4 am, police said.
-
-## Naidu suspends ambulance driver after he leaves mother, newborn 2km from home
-The incident occurred on Friday under the jurisdiction of the Pinakota Primary Health Centre (PHC) in Ananthagiri mandal
+## Rajasthan govt's digital services returning to normal: Officials on websites shutdown amid cyber threat
+An attempt was made to target Rajasthan government's official websites through a ransomware attack on Thursday.
 
 ## Foreign marques are gaining ground in China’s EV war. Can the costly comeback last?
 Foreign carmakers such as Toyota and BMW face a costly battle to regain lost ground in mainland China’s cutthroat electric vehicle (EV) market, where they are pouring billions into new technologies as they struggle to keep pace with their local rivals. Despite signs that some of their battery-powere
@@ -228,29 +228,29 @@ Statesmen's Forum: The Right Honourable Theresa May, MP, Home Secretary, United 
 ## Strategic Opportunities in the Indo-Asia-Pacific with Admiral Harry B. Harris
 Strategic Opportunities in the Indo-Asia-Pacific with Admiral Harry B. Harris Listing Summary Please join us for a discussion with Admiral Harry B. Harris, Commander, U.S. Pacific Command, on the Strategic Opportunities in the Indo-Asia-Pacific. Drupal Admin Tue, 01/26/2016 - 11:20 Featured Image Im
 
-## Jerusalem Daily: Israeli officer tells class to shoot Palestinian children
-An Israeli reservist is filmed telling trainees they must be willing to shoot Palestinian children as young as four.
+## Paraguay announces evacuation of town before anticipated El Nino flooding
+Voluntary evacuation comes as powerful El Nino continues to fuel extreme weather and flooding across Latin America.
 
-## South Sudanese refugee honoured as ‘Poet of the Year’ in Kenya
-A South Sudanese poet living in one of the world’s largest refugee camps has been recognised as ‘Poet of the Year'.
+## Can the US block China’s access to AI chips?
+Trump says he will sign a bill tightening export controls.
 
-## Kim Jong Un opens new ski resort aimed at boosting North Korea tourism
-North Korea’s Kim Jong Un unveiled a new ski resort near the Chinese border.
+## Ukraine accuses Russia of firing North Korean missiles at Kyiv power plant
+Zelenskyy warns that Moscow is stockpiling missiles for a new 'massive' strike before the end of the year.
 
-## South African fitness influencer Sbahle Mpisane found stabbed to death
-South African fitness influencer Sbahle Mpisane, known as ‘FitnessBunnie’ on social media, was found stabbed to death.
+## Missile debris kills two women in Riyadh as Yemen fighting intensifies
+First conflict-related deaths in Riyadh since October come as renewed fighting deepens Yemen’s humanitarian crisis.
 
-## Israeli attacks on Gaza kill at least four Palestinians, wound girl
-The number of people killed in Israeli attacks across Gaza since last year's 'ceasefire' has exceeded 1,830.
+## Peruvians fight on Christmas Day to settle disputes
+Members of Peru’s Chumbivilcas community celebrated Takanakuy on Christmas Day with voluntary fights to settle disputes.
 
-## What to expect as Serbia heads to key presidential election?
-A new student-led coalition won a parliament majority in October, ending the dominance of the governing party.
+## Moment landslide crashes down an Indonesian hillside on Christmas Day
+Moment landslide crashes down an Indonesian hillside on Christmas Day
 
-## Iraq tightens security across Baghdad as Iran-backed fighters issue threats
-Interior minister orders security units to deploy after Kataib Hezbollah threatened United States embassy.
+## Iran says oil tanker ablaze after sea mine collision in Hormuz
+An oil tanker caught fire after hitting a naval mine in the Strait of Hormuz, Iran’s navy said.
 
-## As the US threatens Cuba, what are the possible scenarios?
-Analysts say the possibility of US military action against the communist-led country in the near future is 'very real'.
+## US lawmakers increasingly warn Trump against taking military action in Cuba
+President Trump's escalating pressure on Havana has raised fears of another US military intervention in Latin America.
 
 ## India's path to Viksit Bharat 2047 rests on five key pillars: FM Sitharaman
 Union Finance Minister Nirmala Sitharaman has highlighted five key pillars for making India a developed nation by 2047, saying inclusive growth, self-reliance, financial strength, continuous skill development and preservation of the country's civilisational values.
