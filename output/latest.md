@@ -1,7 +1,7 @@
 # AION Intelligence
 
 ## Finland says downed object was probably a Russian cruise missile
-Incident this week is the latest in an escalating series of incursions by Moscow into Nato airspace
+Incursions into Nato airspace come as Moscow marks end of Ukraine Christmas ceasefire with missile attack on Kyiv
 
 ## US chip controls would cause ‘massive shocks’ to supply chains, warns China
 Beijing’s commerce ministry responds to Donald Trump’s decision to sign curbs despite trade truce
@@ -60,6 +60,9 @@ It recorded a sharp increase from the 67 entities listed in the previous year
 ## Naidu inaugurates Red Balloon Aerospace’s Near-Space projects
 The two projects are designed to provide various services from the near-space region at an altitude of about 20 kilometres above the Earth
 
+## Banks’ credit-deposit ratio hits all-time high of 84%
+
+
 ## High-value transactions, foreign assets: 7 AIS checks taxpayers should make before filing ITR
 The legal framework for AIS was introduced in 2020, initially providing information relating to tax deducted or collected at source, specified financial transactions, tax payments, refunds, etc. However, with the introduction of the expanded AIS functionality in November 2021, its scope widened cons
 
@@ -81,8 +84,14 @@ The Lok Sabha passed three GST bills to lower compliance costs and ease business
 ## Sensex falls 786 pts on US inflation data
 
 
-## Sebi plans automated PAN blocking for all UPSI cases
+## Accused in fatal West Bengal van crash shot dead by cops
+This was the seventh such death in retaliatory police firing in the eastern state since the Bharatiya Janata Party came to power in May.
 
+## 4 tourists killed as boulder crushes cab on Jammu-Srinagar highway
+The traffic on the highway was suspended following snowfall and incessant rains but efforts continued throughout the day to clear the stranded vehicles.
+
+## HT Interview | ‘We can’t have digital republics': Ashwini Vaishnaw says online platforms must abide by India's laws
+In an interview a day after his ministry released a consultation paper on online safety, Ashwini Vaishnaw gives his take on ‘digital republics’.
 
 ## BSF on high alert ahead of Sheikh Hasina’s proposed return to Bangladesh
 Hasina's party announced her potential return on the morning of December 28 through the Benapole land port on the India-Bangladesh border.
@@ -99,14 +108,11 @@ South Delhi reportedly witnessed some of the worst traffic congestion, particula
 ## MNS workers attack BJP spokesperson’s office in Mumbai, war of words continues
 BJP workers retaliated by damaging a library maintained by the local MNS branch in Andheri.
 
-## NCP plans show of strength in Baramati on Ajit Pawar’s first death anniversary
-According to party insiders, a programme to pay tribute to Ajit Pawar will be held at the Vidya Pratishthan campus on January 28.
+## Why Hong Kong-based expats are looking to build up overseas property portfolios
+Welsh teacher Huw Alexander has invested in stocks in Hong Kong, his adopted home of seven years, but said he always felt the pull of adding “some bricks and mortar” to his assets. In October, the 30-year-old took the plunge and paid about £250,000 (US$319,250) for a 456-square-foot flat at the Prio
 
-## Bail denied to IAF officer accused of disobeying orders, feigning headache during Op Sindoor
-The relocation had been ordered in response to enemy bombing of the squadron’s previous location near the Pakistan border.
-
-## 4 killed as Roadways bus catches fire after car collision in Rajasthan’s Chomu
-Local residents also helped rescue passengers from the bus amid fears that an electric current could spread following the damage to the transformer.
+## Wall St and European financial CEOs adopt Chinese names to build trust with Beijing
+As Wall Street and European financial giants knock on the door of China’s vast capital markets, many executives use Chinese names – and fluency in the language, in some cases – to draw closer personal ties with Beijing’s regulatory officials, industry experts said. Those names were also frequently c
 
 ## Repair and insurance obstacles challenge Chinese EV makers overseas
 Chinese electric-vehicle (EV) makers face challenges in their overseas expansion, as limited repair networks and a lack of historical insurance claims data could erode their advantage in international markets, according to industry professionals. While competitive pricing and advanced technology had
@@ -125,12 +131,6 @@ While Hong Kong is celebrating another fruitful year of initial public offerings
 
 ## China’s central bank, securities watchdog vow coordination to stabilise stock market
 China’s central bank governor and top securities regulator have held formal talks on strengthening market-stabilisation measures, the latest push by Beijing to keep equities on an even keel amid flagging trading activity. Pan Gongsheng, governor of the People’s Bank of China (PBOC), and Wu Qing, cha
-
-## Hong Kong student housing investment boom set to continue in 2027 amid sustained demand
-Hong Kong’s student accommodation investment boom is expected to extend into 2027, with investors continuing to acquire hotels for conversion into dormitories, although rising property prices and refurbishment costs are likely to slow deal making after a year of aggressive buying. In one of the late
-
-## HKMA warns lenders to stay alert over holidays amid wave of cyber incidents
-Hong Kong’s banking regulator has told lenders to stay on high alert and keep sufficient staff on duty over the holidays as the city deals with hacking incidents at local brokerages and a series of cyberattacks. The Hong Kong Monetary Authority (HKMA) reminded senior managers that “this heightened v
 
 ## Our Best Profiles of 2026
 The personalities who captivated our writers this year.
@@ -228,29 +228,29 @@ Statesmen's Forum: The Right Honourable Theresa May, MP, Home Secretary, United 
 ## Strategic Opportunities in the Indo-Asia-Pacific with Admiral Harry B. Harris
 Strategic Opportunities in the Indo-Asia-Pacific with Admiral Harry B. Harris Listing Summary Please join us for a discussion with Admiral Harry B. Harris, Commander, U.S. Pacific Command, on the Strategic Opportunities in the Indo-Asia-Pacific. Drupal Admin Tue, 01/26/2016 - 11:20 Featured Image Im
 
-## UK homeless remain on streets despite PM’s festive pledge
-People sleeping rough remain in the UK despite Andy Burnham’s pledge to offer a route off the streets by Christmas Day.
+## Russian missile attack hits Kyiv after Christmas truce ends, says mayor
+Ballistic missile attack hits infrastructure facility, Mayor Vitali Klitschko says after 48-hour ceasefire expires.
 
-## Christmas gifts bring cheer to children with Ebola in DR Congo
-Christmas gifts brought joy to children receiving Ebola treatment in eastern DR Congo.
+## Israeli military officer tells class to shoot four-year-old children
+An Israeli military reserve officer was filmed telling a class they must be prepared to shoot children as young as four.
 
-## Ukrainians fear renewed attacks as Christmas ceasefire ends
-Christmas brought a brief US-brokered pause in fighting in Ukraine’s major cities.
+## Iranians mark Christmas amid war and economic hardship
+Iranians mark the Christmas season in Tehran, expressing hopes for peace and a better year ahead.
 
-## As Trump again threatens Iran, what are the war’s prospects in 2027?
-A likely breakthrough in diplomacy and more negative impacts on global energy trade are some of the predictions.
+## Iraqi Christians mark Christmas in Qaraqosh a decade after ISIL
+Christians gathered in Qaraqosh, Iraq, for Christmas Eve Mass and the lighting of the Christmas Flame.
 
-## Pakistan shuts Al Jazeera bureau in Islamabad
-CCTV captures security officials taking part in the closure of Al Jazeera’s Islamabad bureau.
+## King Charles warns of technology’s potential for harm in Christmas message
+Britain’s King Charles III used his annual Christmas address to reflect on the potential harm that can be caused by tech
 
-## Israeli strikes leave widespread destruction across Gaza
-Israeli strikes leave widespread destruction across Gaza
+## Iran war live: Air strike hits vessel at Yemen’s Houthi-run Ras Isa port
+An air attack hits a Houthi-run Yemen fuel port as Iran's navy says mines set two tankers ablaze near Hormuz.
 
-## Trump says ‘MERRY CHRISTMAS’ while railing against criminals, immigration
-US president touted his administration’s record on crime and deportations while downplaying Republicans’ midterm losses.
+## Pro-unification parties agree to form Northern Cyprus government
+This is the first time since 2019 that the Turkish enclave's president and prime minister are aligned on reunification.
 
-## Jerusalem Daily: 74-year-old Palestinian woman assaulted at Israeli base
-Jerusalem Daily: 74-year-old Palestinian woman assaulted at Israeli base
+## AI Disaster Deadlines
+Four powerful people put a date on an AI disaster, all within two weeks.
 
 ## Top 10 IPOs of 2026: Jio Platforms, NSE dominate India's primary market
 Companies raised a total of Rs 1,96,628 crore through 138 issues during 2026, according to Prime Database
