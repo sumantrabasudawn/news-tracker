@@ -1,5 +1,17 @@
 # AION Intelligence
 
+## Global real house prices suffer longest losing streak since 2008
+Rises in interest rates and strains on household budgets have put pressure on property markets in many economies
+
+## Russia launches missile strikes on Ukraine as ceasefire ends
+At least one person killed and 13 injured as parts of Kyiv were left without power and water
+
+## The evolution of music mogul Lyor Cohen
+Former Def Jam boss says proliferation of AI-generated content could make musician-fan relationship more valuable
+
+## Exclusive: The secret lives of MI6’s top female spies
+SIS officers reveal why women often make the best spies for our times. First published in 2022
+
 ## The Iranian women defying singing ban
 A new generation of female singers is challenging restrictions on artistic freedom
 
@@ -18,47 +30,44 @@ The Gripen jet has made Sweden the envy of Europe as fellow Nato members try to 
 ## Revolut and Monzo account for a quarter of UK bank fraud complaints
 Fintechs have been battling to combat financial crime after winning millions of customers
 
-## China on course for $300bn tax record after crackdown on wealthy
-Beijing has stepped up enforcement in 2026 to boost central government revenues
-
-## Stop checking your phone and embrace Twixtmas
-We must protect these soft-bellied days as the last refuge of the value of doing as little as possible
-
 ## China dominates DR Congo mining despite US drive for share of spoils
 A year after a deal was reached by Trump, America has made scant progress in securing minerals from central Africa
 
 ## The noisiest London Underground journeys, measured
 Experts say that regular trips on some Tube lines pose a danger to passengers’ hearing
 
-## Mexico’s drive to build a chip sector on back of AI boom
-US infrastructure spending is fuelling a surge in Mexican tech exports, but the country wants a bigger share of the rewards
+## Samudra Manthan: Contracts for 40,000 sq km 3D seismic data likely in Jan 2027
+The National Offshore Exploration Scheme was approved by the Cabinet in July 2026 with an outlay of ₹84,084 crore up to FY31
 
-## The designer bags reimagined for the rodeo
-Texas-based Leatherandvodka has built a cult following for its Western-style makeovers of Louis Vuitton and Chanel designs, but the upcycling trend has put lawyers on alert
+## Interoperability could level messaging app competition, say global industry players
+Achieving technical compatibility, standardisation, and robust encryption while protecting privacy, however, remains a major challenge for MeitY to finalise
 
-## MapMyIndia accuses WhatsApp of preference to Google, Apple maps
-Alleging unfair treatment by WhatsApp, Verma has asked the Indian goverment and the larger ecosystem to come together to address this issue
+## Akshayakalpa targets ₹850 crore revenue in FY27; high-protein milk crosses ₹100-crore ARR
+The company’s high-protein milk business has crossed an annualised revenue run rate (ARR) of ₹100 crore within a year of launch, generating around ₹9 crore in monthly revenue
 
-## India-UK free trade deal implementation propels ties in 2026
-India-UK trade pact takes effect, broadening access and cooperation in AI, defence, and tech, amid visa and tariff disputes
+## AP govt to implement Sanjeevani programme across state from Jan 23: CM Naidu
+The initiative will involve 41 medical tests, online access to records for authorised doctors and a mobile app for individuals, with improved primary health centre infrastructure aimed at delivering quality care even in remote areas
 
-## Infosys, TCS new H-1B approvals jump in FY26, but registrations plunge over 90%
-Infosys secured 2,108 approvals for initial employment in FY26 (October 2025-September 2026), up from 263 in the previous fiscal year, while Tata Consultancy Services (TCS) received 1,557, as against 846 a year ago
+## Winter gridlock in Kashmir turns police into first responders
+From pushing stalled cabs in Pahalgam to evacuating patients, officers handle emergency calls amid sub-zero weather
 
-## WeWork leases 3.14 lakh sq ft office space in Hyderabad to Amgen Technology; eyes ₹464 cr rent for 31 months
-On November 12, the company had informed about a capacity addition in Hyderabad admeasuring 3,13,633 square feet
+## How the new US Farm Act will impact India’s over $6 billion worth global basmati market share
+Washington’s strategies are to deny GI status for the Indian aromatic rice through the law and to bind its trading partners from New Delhi claiming exclusivity of the aromatic rice
 
-## Govt proposes interoperability, portability in messaging apps, verification of online accounts
-The consultation paper proposed that online communication service providers (OCSPs) or apps verify users and remove fake accounts
+## Think. Over the week
 
-## Several Rajasthan govt websites remain inaccessible amid suspected ransomware threat
-Official websites of several district administrations, including Jaipur, Jodhpur, Ajmer, Udaipur, Kota, Bikaner, Alwar, Bhilwara and Sikar
 
-## Bangladesh tightens security ahead of ousted PM Hasina's new return date
-Hasina has revised her proposed return timeline several times
+## EU trade pact opens doors for Indian exporters, but tough standards pose challenge
+Exporters must remain focused on meeting strict residue limits, traceability requirements and chemical safety norms, says industry body TPCI
 
-## Kavach, signalling upgrades help cut consequential train accidents by 95% in a decade
-Accidents decline from 135 in 2014-15 to seven in 2026-27 so far; Kavach 4.0 commissioned across 3,085 route km, with cumulative coverage reaching 4,309 route km
+## Train-wrecking offences to be brought under NIA Act through proposed Railways Bill
+The Railways (Amendment) Bill, 2026, is set for introduction in Rajya Sabha and proposes safety measures. It would establish rules for operating and maintaining high-speed railways, while accommodating technologies such as maglev and hyperloop. Proposed penalties include Rs 3,000 for stone-pelting o
+
+## H-1B visas: Infosys, TCS approvals jump in FY26, but registrations plunge over 90%
+Infosys and TCS received more initial H-1B approvals in FY26, mostly from applications filed in FY25. After new US fees, FY27 registrations fell 91% at Infosys and 95% at TCS. Amazon led initial-employment approvals with 6,035, followed by Google at 2,204. Continuing approvals declined at five India
+
+## Got gift money, loans from family and relatives? Beware of tax notices and 84% tax
+Section 68 of the Income Tax Act allows an amount credited in a taxpayer’s books to be treated as income if the taxpayer cannot satisfactorily explain its nature and source, or if the assessing officer is not convinced by the explanation offered. Such additions attract a steep tax rate of 84%. Under
 
 ## India's debt ratio may drop to 53.6% by FY28, but higher spending could pose a challenge
 India's debt-to-GDP ratio could fall to 53.6 per cent by 2027-28 if fiscal consolidation continues. The Centre's fiscal deficit is projected to decline to 4 per cent of GDP by 2027-28. EY says Eighth Central Pay Commission costs and higher energy subsidies could pressure spending and debt-reduction 
@@ -75,38 +84,29 @@ CDs regained momentum in the United States in 2026, drawing younger listeners wh
 ## Ahead of budget, finance minister calls for self reliance
 
 
-## FIIs return to Dalal Street after a sell-off, but will the buying streak last in 2027?
-Foreign portfolio investors (FPIs) pulled Rs 2.95 lakh crore from equities in the first ten months of 2026, before returning with Rs 1.35 lakh crore in inflows from mid-October to mid-December. Analysts cite rates, geopolitics, oil, currencies, earnings and valuations as key factors. Domestic instit
+## Delhi HC declines to order takedown of Netflix documentary on Sukesh Chandrashekhar
+The documentary, Love, Scam aur Dhokha: The Sukesh Chandrashekhar Story, was released on Netflix on December 18
 
-## Need stronger safeguards against digital fraud: CEA
+## Seat-sharing talks with SP ‘moving in right direction’, picture to become clear next week: Congress's UP in-charge
+The statement appeared aimed at de-escalating tensions between the two INDIA bloc partners following the “traitor” remark controversy.
 
+## MP man angry at being booked for drunk driving sets himself on fire near SP office; hospitalised
+The official said Kushwaha poured petrol on himself and set himself ablaze in front of the SP office after arriving there with his three children.
 
-## AI will change the way IT companies do business: Mahindra
+## Congress names 11 candidates for Goa polls; retains 3 sitting MLAs
+Goa has 40 assembly seats while a Union government law mandating seats be reserved for scheduled tribes communities remains contested before the High Court
 
+## CM Omar Abdullah urges people to avoid unnecessary travel amid heavy snowfall, rain in J&K
+Flight operations at Srinagar Airport have also been affected, leaving hundreds of passengers stranded.
 
-## Phone call to family from Goa helped cops track Coimbatore techie’s murder accused
-According to the latest probe details, Sanjay allegedly threw Swathi's severed head into Valankulam Lake after the murder on December 23.
+## Two injured after car runs over students following clash during exam at Gorakhpur University
+According to students, an argument broke out between two groups, one of which had arrived in an SUV.
 
-## Bangladesh's J-10CE deal with China puts renewed focus on India's eastern border
-Dhaka signed the contract for 20 fighters on December 24; Pakistan already flies the same Chinese-made jet.
+## Two Sabarimala pilgrims rescued after falling into steep gorge in forest
+Three members of the group strayed nearly 500 metres from the main path and slipped into a steep gorge at around 4 am, police said.
 
-## Rohit Pawar calls meeting of NCP (SP) leaders who quit party over delimitation bill
-Rohit Pawar quit as NCP (SP) state general secretary and frontal cells in-charge after the party backed the delimitation bill in Lok Sabha.
-
-## Rajasthan govt websites hit by suspected ransomware threat: CMO, state assembly sites inaccessible
-Rajasthan's IT department said government websites and apps were being restored in phases amid cyberattacks targeting Microsoft-based platforms globally.
-
-## Akhilesh Yadav's 'Ahir PM' pitch sparks row ahead of UP polls; BJP calls it ‘poison of casteism’
-Keshav Prasad Maurya said the Yadav community was more committed to nationalism and the Hindu cause than caste considerations.
-
-## 7 dead in J&K, 2 in Ladakh in 24 hours amid severe weather chaos; flights cancelled, more rain, snow forecast
-The India Meteorological Department (IMD) has forecast further heavy to very heavy rain and snowfall in parts of Jammu and Kashmir until December 27.
-
-## Fifth accused in Milan Dhaba firing incident shot dead by cops in Haryana's Rohtak
-Investigating Officer Jitendar said the police received information about the accused at around 5 am and attempted to intercept his vehicle.
-
-## Farmer dies by suicide in Karnataka's Belagavi, kin allege bank pressure to recover loan of over ₹10 lakh
-The farmer, who owned five acres of agricultural land, had borrowed more than ₹10 lakh from multiple financial institutions.
+## Naidu suspends ambulance driver after he leaves mother, newborn 2km from home
+The incident occurred on Friday under the jurisdiction of the Pinakota Primary Health Centre (PHC) in Ananthagiri mandal
 
 ## Foreign marques are gaining ground in China’s EV war. Can the costly comeback last?
 Foreign carmakers such as Toyota and BMW face a costly battle to regain lost ground in mainland China’s cutthroat electric vehicle (EV) market, where they are pouring billions into new technologies as they struggle to keep pace with their local rivals. Despite signs that some of their battery-powere
@@ -228,29 +228,29 @@ Statesmen's Forum: The Right Honourable Theresa May, MP, Home Secretary, United 
 ## Strategic Opportunities in the Indo-Asia-Pacific with Admiral Harry B. Harris
 Strategic Opportunities in the Indo-Asia-Pacific with Admiral Harry B. Harris Listing Summary Please join us for a discussion with Admiral Harry B. Harris, Commander, U.S. Pacific Command, on the Strategic Opportunities in the Indo-Asia-Pacific. Drupal Admin Tue, 01/26/2016 - 11:20 Featured Image Im
 
-## Sudan says Ethiopian ‘aggression’ through RSF is a ‘declaration of war’
-Sudan's foreign minister calls for immediate international intervention to prevent further escalation.
+## Jerusalem Daily: Israeli officer tells class to shoot Palestinian children
+An Israeli reservist is filmed telling trainees they must be willing to shoot Palestinian children as young as four.
 
-## At least 14 people killed in retirement home fire in southern Brazil
-At least eight others were injured and brought to different hospitals in the state of Santa Catarina to recover.
+## South Sudanese refugee honoured as ‘Poet of the Year’ in Kenya
+A South Sudanese poet living in one of the world’s largest refugee camps has been recognised as ‘Poet of the Year'.
 
-## Hezbollah supporters clash with security forces in Beirut after Christmas
-Hezbollah supporters clashed with Lebanese security forces near government headquarters in Beirut.
+## Kim Jong Un opens new ski resort aimed at boosting North Korea tourism
+North Korea’s Kim Jong Un unveiled a new ski resort near the Chinese border.
 
-## What the Middle East needs in 2027
-The region needs states that protect their people, not governments that prioritise their own survival.
+## South African fitness influencer Sbahle Mpisane found stabbed to death
+South African fitness influencer Sbahle Mpisane, known as ‘FitnessBunnie’ on social media, was found stabbed to death.
 
-## Wembanyama inspires Spurs win as LeBron and son Bronny make NBA history
-Wembanyama scores 41 of San Antonio's 93 points as the Jameses become first father and son to face off in NBA.
+## Israeli attacks on Gaza kill at least four Palestinians, wound girl
+The number of people killed in Israeli attacks across Gaza since last year's 'ceasefire' has exceeded 1,830.
 
-## Humiliation is a pillar of Zionism
-The rewards for degrading Palestinians help sustain Israel’s colonial system and entrench its racial hierarchies.
+## What to expect as Serbia heads to key presidential election?
+A new student-led coalition won a parliament majority in October, ending the dominance of the governing party.
 
-## Manchester United vs Nottingham Forest: Premier League – teams, prediction
-Manchester United face the latest monumental match in their shock Premier League relegation battle as Forest visit.
+## Iraq tightens security across Baghdad as Iran-backed fighters issue threats
+Interior minister orders security units to deploy after Kataib Hezbollah threatened United States embassy.
 
-## War and inflation define uncertain future prospects for Iranians
-Job losses, energy crises, and food shortages amplify hardships for Iranians caught in a cycle of economic instability.
+## As the US threatens Cuba, what are the possible scenarios?
+Analysts say the possibility of US military action against the communist-led country in the near future is 'very real'.
 
 ## India's path to Viksit Bharat 2047 rests on five key pillars: FM Sitharaman
 Union Finance Minister Nirmala Sitharaman has highlighted five key pillars for making India a developed nation by 2047, saying inclusive growth, self-reliance, financial strength, continuous skill development and preservation of the country's civilisational values.
