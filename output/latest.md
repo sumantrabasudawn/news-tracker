@@ -1,112 +1,118 @@
 # AION Intelligence
 
-## Finland says downed object was probably a Russian cruise missile
-Incursions into Nato airspace come as Moscow marks end of Ukraine Christmas ceasefire with missile attack on Kyiv
+## The Iranian women defying singing ban
+A new generation of female singers is challenging restrictions on artistic freedom
 
-## US chip controls would cause ‘massive shocks’ to supply chains, warns China
-Beijing’s commerce ministry responds to Donald Trump’s decision to sign curbs despite trade truce
+## Long waits for UK travellers at German airports spark claims of treaty breach
+Maximum time spent waiting in line in Frankfurt reached 120 minutes in the summer travel rush, up from 60 minutes the year before
 
-## Amazon opens door to AI shopping assistants despite ad revenue threat
-The ecommerce giant is partnering with AI agent Instinct to recommend Amazon products, and discussing tie-ins with Meta and OpenAI
+## Anti-fox hunting MP attacked by fox
+Lib Dem Andrew George was prominent in successful campaign to ban hunting with dogs in 2004
 
-## ‘Hacking has been democratised’: banks face onslaught of AI-assisted attacks
-Financial institutions are under particularly intense fire amid soaring corporate cyber breaches because of the money they hold
+## German winemakers go teetotal as drinkers shy away from alcohol
+Alcohol-free wine is a rare success story in a centuries-old industry hit by surging costs and falling demand
 
-## There’s a reason we return to old films at Christmas
-This is the season for temporarily liberating ourselves from the tyranny of the new
+## Saab: the Swedish defence champion riding Europe’s rearmament wave
+The Gripen jet has made Sweden the envy of Europe as fellow Nato members try to build next-generation fighters
 
-## Sheep, takeaway chicken and boxes of rubbish: a year of quirky tax disputes
-England’s tax judges have had to grapple with difficult questions in 2026, from BBQ sauce to teeth aligners
+## Revolut and Monzo account for a quarter of UK bank fraud complaints
+Fintechs have been battling to combat financial crime after winning millions of customers
 
-## Energy-importing countries paid $680bn extra for fuel in 2026
-Iran war and Ukrainian attacks on Russian oil infrastructure pushed up costs
+## China on course for $300bn tax record after crackdown on wealthy
+Beijing has stepped up enforcement in 2026 to boost central government revenues
 
-## Spectacular Northern Lights draw tourists during dark Nordic winter
-Norway and Iceland are among the countries experiencing a boom in visitors hoping to see the aurora borealis
+## Stop checking your phone and embrace Twixtmas
+We must protect these soft-bellied days as the last refuge of the value of doing as little as possible
 
-## Small businesses fuel rise in AI slop on the high street
-Surveys show more are using generative AI tools for promotional materials — but customers increasingly do not like it
+## China dominates DR Congo mining despite US drive for share of spoils
+A year after a deal was reached by Trump, America has made scant progress in securing minerals from central Africa
 
-## Wine investors toast gains after three years in the red
-Michael Burry’s endorsement helps restore confidence in market for vintage champagne and burgundy
+## The noisiest London Underground journeys, measured
+Experts say that regular trips on some Tube lines pose a danger to passengers’ hearing
 
-## Can the Bible teach AI right from wrong?
-Religious AI researchers believe instilling models with a Christian ethos will help prevent harmful actions
+## Mexico’s drive to build a chip sector on back of AI boom
+US infrastructure spending is fuelling a surge in Mexican tech exports, but the country wants a bigger share of the rewards
 
-## Swiss Army knife regears for mushrooms and 3D printing after Trump tariff hit
-Manufacturer Victorinox is struggling with US import tariffs of almost 30% on its Swiss-made knives
+## The designer bags reimagined for the rodeo
+Texas-based Leatherandvodka has built a cult following for its Western-style makeovers of Louis Vuitton and Chanel designs, but the upcycling trend has put lawyers on alert
 
-## Nifty likely to end 2026 in the red, for the first time since 2015
-Global uncertainties, geopolitical tensions and foreign outflows weigh, while smallcaps outperform largecaps
+## MapMyIndia accuses WhatsApp of preference to Google, Apple maps
+Alleging unfair treatment by WhatsApp, Verma has asked the Indian goverment and the larger ecosystem to come together to address this issue
 
-## India’s oil demand likely to grow by 410,000 barrels/day in 2027: OPEC
-Driven by diesel demand, private consumption and infrastructure growth
+## India-UK free trade deal implementation propels ties in 2026
+India-UK trade pact takes effect, broadening access and cooperation in AI, defence, and tech, amid visa and tariff disputes
 
-## DRDO asks Bharat Forge-led consortium to form SPV for ₹15,000 cr AMCA prototype deal
-The first prototype of AMCA is expected to come out of the factory within 24 months of the contract signing
+## Infosys, TCS new H-1B approvals jump in FY26, but registrations plunge over 90%
+Infosys secured 2,108 approvals for initial employment in FY26 (October 2025-September 2026), up from 263 in the previous fiscal year, while Tata Consultancy Services (TCS) received 1,557, as against 846 a year ago
 
-## Gujarat launches maiden CGD policy, targets LPG-free housing societies
-The policy rests on four pillars—households, transport, trade and industry, and infrastructure—to boost natural gas use across residential, commercial, and industrial sectors
-
-## Editorial. Threat intelligence
-AI needs ex ante, comprehensive regulation
-
-## AAI asks crisis-hit SpiceJet to vacate office space at various airports
-The vacate directive applies only to some AAI-operated airports, not to PPP airports like Delhi and Mumbai
-
-## Over half of ransomware-hit Indian entities forced to pay $50,000 to $100,000 in recent years
-It recorded a sharp increase from the 67 entities listed in the previous year
-
-## Naidu inaugurates Red Balloon Aerospace’s Near-Space projects
-The two projects are designed to provide various services from the near-space region at an altitude of about 20 kilometres above the Earth
-
-## Banks’ credit-deposit ratio hits all-time high of 84%
-
-
-## High-value transactions, foreign assets: 7 AIS checks taxpayers should make before filing ITR
-The legal framework for AIS was introduced in 2020, initially providing information relating to tax deducted or collected at source, specified financial transactions, tax payments, refunds, etc. However, with the introduction of the expanded AIS functionality in November 2021, its scope widened cons
-
-## 8th Pay Commission: What will Rs 35,000 basic pay hit at different fitment factors?
-8th Pay Commission news: According to a recent report by Motilal Oswal, first-year fiscal burden for 8th Pay Commission hike is projected at Rs 2.4 trillion to Rs 2.8 trillion. This is equivalent to 0.5-0.6% of GDP, and will cover salary increases for serving government employees as well as pension 
-
-## Rent controller denies tenant eviction as landlord earns well, owns luxury car; Delhi HC reverses
-A man approached the rent controller seeking possession of his ground-floor commercial unit in Delhi, which was occupied by a tenant. The landlord maintained that he needed the shop to set up a business. The Additional Rent Controller (ARC) dismissed his eviction petition in November 2019, concludin
-
-## Woman’s Rs 2.25 crore property sale draws Rs 1.57 crore tax hit; ITAT grants relief
-A woman sold a property for Rs 2.25 crore in January 2022. She kept the capital gains in a bank account. She subsequently purchased another residential property for Rs 1.6 crore in December 2023. The woman had filed her income-tax return for assessment year 2022-23 in December 2022, declaring an inc
-
-## Lok Sabha clears GST bills, officials to lose powers to arrest
-The Lok Sabha passed three GST bills to lower compliance costs and ease business burdens. They remove officers’ arrest powers, raise prosecution threshold to Rs 5 crore and waive notices below Rs 10,000. The Centre had already discouraged arrests, while asking states to consider similar directions. 
-
-## October forex spends at $2.5bn, down 20% from September
-
-
-## Sensex falls 786 pts on US inflation data
-
-
-## Accused in fatal West Bengal van crash shot dead by cops
-This was the seventh such death in retaliatory police firing in the eastern state since the Bharatiya Janata Party came to power in May.
-
-## 4 tourists killed as boulder crushes cab on Jammu-Srinagar highway
-The traffic on the highway was suspended following snowfall and incessant rains but efforts continued throughout the day to clear the stranded vehicles.
-
-## HT Interview | ‘We can’t have digital republics': Ashwini Vaishnaw says online platforms must abide by India's laws
-In an interview a day after his ministry released a consultation paper on online safety, Ashwini Vaishnaw gives his take on ‘digital republics’.
-
-## BSF on high alert ahead of Sheikh Hasina’s proposed return to Bangladesh
-Hasina's party announced her potential return on the morning of December 28 through the Benapole land port on the India-Bangladesh border.
-
-## Four held for stabbing 17-year-old boy to death in Delhi's Sonia Vihar
-The boy was stabbed on December 20 and died at GTB Hospital the next day. Police say the fight began with an exchange of abusive language.
+## WeWork leases 3.14 lakh sq ft office space in Hyderabad to Amgen Technology; eyes ₹464 cr rent for 31 months
+On November 12, the company had informed about a capacity addition in Hyderabad admeasuring 3,13,633 square feet
 
 ## Govt proposes interoperability, portability in messaging apps, verification of online accounts
-Telecom operators have also been demanding compliance by online messaging and calling apps, as it is binding on them, but online platforms have opposed it.
+The consultation paper proposed that online communication service providers (OCSPs) or apps verify users and remove fake accounts
 
-## Delhi sees massive traffic congestion as Christmas revellers step out to celebrate
-South Delhi reportedly witnessed some of the worst traffic congestion, particularly around the Saket malls, where parking facilities were packed.
+## Several Rajasthan govt websites remain inaccessible amid suspected ransomware threat
+Official websites of several district administrations, including Jaipur, Jodhpur, Ajmer, Udaipur, Kota, Bikaner, Alwar, Bhilwara and Sikar
 
-## MNS workers attack BJP spokesperson’s office in Mumbai, war of words continues
-BJP workers retaliated by damaging a library maintained by the local MNS branch in Andheri.
+## Bangladesh tightens security ahead of ousted PM Hasina's new return date
+Hasina has revised her proposed return timeline several times
+
+## Kavach, signalling upgrades help cut consequential train accidents by 95% in a decade
+Accidents decline from 135 in 2014-15 to seven in 2026-27 so far; Kavach 4.0 commissioned across 3,085 route km, with cumulative coverage reaching 4,309 route km
+
+## India's debt ratio may drop to 53.6% by FY28, but higher spending could pose a challenge
+India's debt-to-GDP ratio could fall to 53.6 per cent by 2027-28 if fiscal consolidation continues. The Centre's fiscal deficit is projected to decline to 4 per cent of GDP by 2027-28. EY says Eighth Central Pay Commission costs and higher energy subsidies could pressure spending and debt-reduction 
+
+## India becomes world's third-largest renewable energy producer as capacity crosses 309 GW
+India added 51.69 GW of renewable capacity through November, bringing total installations to 309.70 GW. Additions were up 22% year-on-year and exceeded the same period in 2025. Non-fossil sources reached 318.48 GW, or 55.9% of national electricity capacity. Solar contributed 44.73 GW, wind reached 5
+
+## AI decisions vs human authority: Economic Survey 2026-27 to focus on safety and oversight, says CEA
+The Economic Survey 2026-27 will explore AI safety, regulation and human oversight nationwide. Chief Economic Adviser V Anantha Nageswaran said rules should balance AI autonomy with human judgement, favouring comprehensive safeguards over sector-specific laws. He stressed that people must review dec
+
+## CD sales jump 16% in US: How Taylor Swift, BTS and others are reviving the charm of compact discs
+CDs regained momentum in the United States in 2026, drawing younger listeners who wanted music they could own. Affordable prices, compact formats and collectible sleeves helped the format compete with vinyl and streaming. K-pop made up 16.9% of US CD sales, and BTS’ Arirang sold 643,000 copies to le
+
+## Ahead of budget, finance minister calls for self reliance
+
+
+## FIIs return to Dalal Street after a sell-off, but will the buying streak last in 2027?
+Foreign portfolio investors (FPIs) pulled Rs 2.95 lakh crore from equities in the first ten months of 2026, before returning with Rs 1.35 lakh crore in inflows from mid-October to mid-December. Analysts cite rates, geopolitics, oil, currencies, earnings and valuations as key factors. Domestic instit
+
+## Need stronger safeguards against digital fraud: CEA
+
+
+## AI will change the way IT companies do business: Mahindra
+
+
+## Phone call to family from Goa helped cops track Coimbatore techie’s murder accused
+According to the latest probe details, Sanjay allegedly threw Swathi's severed head into Valankulam Lake after the murder on December 23.
+
+## Bangladesh's J-10CE deal with China puts renewed focus on India's eastern border
+Dhaka signed the contract for 20 fighters on December 24; Pakistan already flies the same Chinese-made jet.
+
+## Rohit Pawar calls meeting of NCP (SP) leaders who quit party over delimitation bill
+Rohit Pawar quit as NCP (SP) state general secretary and frontal cells in-charge after the party backed the delimitation bill in Lok Sabha.
+
+## Rajasthan govt websites hit by suspected ransomware threat: CMO, state assembly sites inaccessible
+Rajasthan's IT department said government websites and apps were being restored in phases amid cyberattacks targeting Microsoft-based platforms globally.
+
+## Akhilesh Yadav's 'Ahir PM' pitch sparks row ahead of UP polls; BJP calls it ‘poison of casteism’
+Keshav Prasad Maurya said the Yadav community was more committed to nationalism and the Hindu cause than caste considerations.
+
+## 7 dead in J&K, 2 in Ladakh in 24 hours amid severe weather chaos; flights cancelled, more rain, snow forecast
+The India Meteorological Department (IMD) has forecast further heavy to very heavy rain and snowfall in parts of Jammu and Kashmir until December 27.
+
+## Fifth accused in Milan Dhaba firing incident shot dead by cops in Haryana's Rohtak
+Investigating Officer Jitendar said the police received information about the accused at around 5 am and attempted to intercept his vehicle.
+
+## Farmer dies by suicide in Karnataka's Belagavi, kin allege bank pressure to recover loan of over ₹10 lakh
+The farmer, who owned five acres of agricultural land, had borrowed more than ₹10 lakh from multiple financial institutions.
+
+## Foreign marques are gaining ground in China’s EV war. Can the costly comeback last?
+Foreign carmakers such as Toyota and BMW face a costly battle to regain lost ground in mainland China’s cutthroat electric vehicle (EV) market, where they are pouring billions into new technologies as they struggle to keep pace with their local rivals. Despite signs that some of their battery-powere
+
+## Global competition for share of China’s GLP-1 market set to heat up in 2027, report says
+Global pharmaceutical giants are doubling down on their efforts to grab a bigger share of China’s diabetes and obesity drug market, with fiercer competition expected among Eli Lilly, Novo Nordisk and leading Chinese drug makers. The rivalry over GLP-1 was set to grow even fiercer next year, said Jia
 
 ## Why Hong Kong-based expats are looking to build up overseas property portfolios
 Welsh teacher Huw Alexander has invested in stocks in Hong Kong, his adopted home of seven years, but said he always felt the pull of adding “some bricks and mortar” to his assets. In October, the 30-year-old took the plunge and paid about £250,000 (US$319,250) for a 456-square-foot flat at the Prio
@@ -125,12 +131,6 @@ Hong Kong’s strong initial public offering (IPO) market in 2026 has not only b
 
 ## Hong Kong’s strong IPO market driving investment bank hiring spree: Robert Walters
 Hong Kong’s investment banking sector is seeing robust hiring demand and rising year-end bonuses amid the city’s growing initial public offering (IPO) market, attracting talent from other financial service hubs, according to recruitment firm Robert Walters. “The strongest growth in terms of overall 
-
-## Evergrande’s downfall to HSBC expansion: our most read business stories in 2026
-While Hong Kong is celebrating another fruitful year of initial public offerings, the mainland Chinese economy faces questions about its property market struggles and consumption appetite. Below are some of the most read business stories about mainland China and Hong Kong in 2026. Chinese tea chain 
-
-## China’s central bank, securities watchdog vow coordination to stabilise stock market
-China’s central bank governor and top securities regulator have held formal talks on strengthening market-stabilisation measures, the latest push by Beijing to keep equities on an even keel amid flagging trading activity. Pan Gongsheng, governor of the People’s Bank of China (PBOC), and Wu Qing, cha
 
 ## Our Best Profiles of 2026
 The personalities who captivated our writers this year.
@@ -228,29 +228,32 @@ Statesmen's Forum: The Right Honourable Theresa May, MP, Home Secretary, United 
 ## Strategic Opportunities in the Indo-Asia-Pacific with Admiral Harry B. Harris
 Strategic Opportunities in the Indo-Asia-Pacific with Admiral Harry B. Harris Listing Summary Please join us for a discussion with Admiral Harry B. Harris, Commander, U.S. Pacific Command, on the Strategic Opportunities in the Indo-Asia-Pacific. Drupal Admin Tue, 01/26/2016 - 11:20 Featured Image Im
 
-## Russian missile attack hits Kyiv after Christmas truce ends, says mayor
-Ballistic missile attack hits infrastructure facility, Mayor Vitali Klitschko says after 48-hour ceasefire expires.
+## Sudan says Ethiopian ‘aggression’ through RSF is a ‘declaration of war’
+Sudan's foreign minister calls for immediate international intervention to prevent further escalation.
 
-## Israeli military officer tells class to shoot four-year-old children
-An Israeli military reserve officer was filmed telling a class they must be prepared to shoot children as young as four.
+## At least 14 people killed in retirement home fire in southern Brazil
+At least eight others were injured and brought to different hospitals in the state of Santa Catarina to recover.
 
-## Iranians mark Christmas amid war and economic hardship
-Iranians mark the Christmas season in Tehran, expressing hopes for peace and a better year ahead.
+## Hezbollah supporters clash with security forces in Beirut after Christmas
+Hezbollah supporters clashed with Lebanese security forces near government headquarters in Beirut.
 
-## Iraqi Christians mark Christmas in Qaraqosh a decade after ISIL
-Christians gathered in Qaraqosh, Iraq, for Christmas Eve Mass and the lighting of the Christmas Flame.
+## What the Middle East needs in 2027
+The region needs states that protect their people, not governments that prioritise their own survival.
 
-## King Charles warns of technology’s potential for harm in Christmas message
-Britain’s King Charles III used his annual Christmas address to reflect on the potential harm that can be caused by tech
+## Wembanyama inspires Spurs win as LeBron and son Bronny make NBA history
+Wembanyama scores 41 of San Antonio's 93 points as the Jameses become first father and son to face off in NBA.
 
-## Iran war live: Air strike hits vessel at Yemen’s Houthi-run Ras Isa port
-An air attack hits a Houthi-run Yemen fuel port as Iran's navy says mines set two tankers ablaze near Hormuz.
+## Humiliation is a pillar of Zionism
+The rewards for degrading Palestinians help sustain Israel’s colonial system and entrench its racial hierarchies.
 
-## Pro-unification parties agree to form Northern Cyprus government
-This is the first time since 2019 that the Turkish enclave's president and prime minister are aligned on reunification.
+## Manchester United vs Nottingham Forest: Premier League – teams, prediction
+Manchester United face the latest monumental match in their shock Premier League relegation battle as Forest visit.
 
-## AI Disaster Deadlines
-Four powerful people put a date on an AI disaster, all within two weeks.
+## War and inflation define uncertain future prospects for Iranians
+Job losses, energy crises, and food shortages amplify hardships for Iranians caught in a cycle of economic instability.
+
+## India's path to Viksit Bharat 2047 rests on five key pillars: FM Sitharaman
+Union Finance Minister Nirmala Sitharaman has highlighted five key pillars for making India a developed nation by 2047, saying inclusive growth, self-reliance, financial strength, continuous skill development and preservation of the country's civilisational values.
 
 ## Top 10 IPOs of 2026: Jio Platforms, NSE dominate India's primary market
 Companies raised a total of Rs 1,96,628 crore through 138 issues during 2026, according to Prime Database
@@ -272,9 +275,6 @@ Unverified receivables, uncertain funding commitments and unconfirmed liabilitie
 
 ## Wrap 2026: Who benefits from India's growth? 5 political messages that put corporate India under the scanner
 From Prime Minister Narendra Modi questioning corporate India's contribution to jobs and wages to Rahul Gandhi's criticism of monopolies, five sharp interventions by political leaders in 2026 put employee compensation, private investment, corporate accountability and market concentration under scrut
-
-## GST 2026: GSTAT, export tax relief and enforcement reset among five big developments for India Inc
-From the operationalisation of the GST Appellate Tribunal to wider input tax credit, changes in export taxation and a proposed overhaul of enforcement, five developments that shaped India's indirect tax landscape in 2026.
 
 ## Banking reforms bill proposing 49% FDI in PSBs introduced in Lok Sabha, sent to standing committee
 Finance Minister Nirmala Sitharaman on Thursday introduced the Banking Corporate Governance Reforms Bill, 2026. The bill proposes to raise the foreign investment limit in public sector banks from 20 per cent to 49 per cent.
