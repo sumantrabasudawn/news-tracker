@@ -1,10 +1,16 @@
 # AION Intelligence
 
+## US builds up military presence near Cuba as speculation of strike mounts
+Trump administration escalates rhetoric against island’s communist regime but says deployments are for training exercises
+
+## Planning for united Ireland to be stepped up, says deputy Irish PM
+Proposals for ‘next natural step’ towards reunification likely to be presented next year, Simon Harris insists, but UK government dismisses possibility of a border poll
+
+## Kremlin’s war against Ukraine spills across borders
+Poland and Moldova report drone crashes in their territory after Finland shoots down suspected Russian cruise missile
+
 ## Israel kills Hizbollah commander as protests flare against Eisenkot’s government
 Bilal Abu Issa targeted in air strike near Beirut while more than 120 are injured in clashes in Tel Aviv
-
-## Kremlin’s war against Ukraine spills across Nato borders
-Poland says suspected Russian drone crashed on its territory after Finland shoots down cruise missile
 
 ## How many manifesto pledges has Labour met?
 Governing party promised ‘national renewal’ in 2024 but is not on track to meet promises in key areas such as the NHS and housebuilding
@@ -18,11 +24,11 @@ Stocks seen as protection against downturns have soared as AI rally has unwound
 ## New ECB president faces ‘baptism of fire’ over public debt and inflation
 Economists polled by the FT cite a potential sovereign debt crisis among Pablo Hernández de Cos’s biggest challenges when he takes the helm in February
 
-## ‘Rome did not want this’: how Italy’s banking plan backfired
-The Italian government tried to create a new national banking champion but instead unleashed a dealmaking frenzy
+## Top US litigation boutiques hand rank-and-file lawyers $320,000 in bonuses
+Basic salaries for senior associates and counsel to rise as high as $455,000 in 2027 as private credit woes drive demand
 
-## Inside Ukraine’s $12bn scam call centre industry
-In a country at war, Dmytro found work in an ‘office’ with all the trappings of an ordinary corporate job. But he had walked into a criminal underworld
+## AI debt insurance cost surges to record level
+The cost of credit default swaps has risen throughout the year, reaching new highs in recent weeks
 
 ## Hydropower crunch opens new faultline in US-Canada relations
 New England utilities cry foul after prolonged drought and extreme cold hit Canadian supplies of electricity
@@ -36,11 +42,11 @@ Businesses spent the year boasting about their use of the technology, from happi
 ## Puddles, pucks and a probe at Britain’s biggest ice rink chain
 Planet Ice’s facilities are used by children and professionals. Behind them is a tax-efficient network of charities and related companies
 
-## Private equity deal with corporate climate data group causes investor disquiet
-Critics say Permira’s agreement with CDP introduces a profit-driven business structure that will affect the flow of information
+## ‘Rome did not want this’: how Italy’s banking plan backfired
+The Italian government tried to create a new national banking champion but instead unleashed a dealmaking frenzy
 
-## Gazans repay loans for destroyed homes
-Palestinian banks are deducting payments for assets that often no longer exist
+## Ex-Citi banker Pramit Jhaveri onboards Akasa Air as minority investor
+This is the second such capital infusion in two months, taking the total amount raised by Akasa Air to Rs ₹900 crore through compulsorily convertible preference shares
 
 ## PM Modi urges states to adopt district-level strategies to leverage FTAs
 PM Modi highlights the need to overcome the fear of unfamiliar markets among entrepreneurs and explore opportunities for products manufactured by women’s SHGs to reach global consumers
@@ -54,17 +60,17 @@ According to reports, SMBC is planning to up its stake in YBL from 24.9 per cent
 ## Editorial. Ease of insurance
 Bima Sugam is a good idea but it is up against a strong lobby
 
+## In about turn, Singur landowners line up to sell land for JSW’s ₹45,000-cr EV hub
+Two decades after fierce protests drove Tata Motors out, former agitators are distributing consent forms as the Bengal government offers market rates for nearly 1,000 acres
+
 ## Design for global change
 A book that encourages you to think differently about innovation, scale, and growth
 
 ## Inflation, forex reserve pressures to test RBI in 2027, say experts
 A key challenge will be preventing rising food prices from spilling over into broader inflation without unduly constraining economic growth
 
-## A chronicle of power and plunder
-A meticulously researched account of the rivalries that reshaped 18th century South India
+## Kirana overtakes phones in online retail purchases; quick commerce sales hit $20bn
 
-## Modi highlights nearly 8% economic growth and 4.5% agriculture growth in 141st ‘Mann Ki Baat’
-The PM says that the annual export of agricultural and allied products has reached nearly ₹5 lakh crore
 
 ## PM Modi asks states to frame district-level strategies to tap FTA opportunities
 Modi urged states to develop district-level export strategies, pursue new markets and target one trillion dollars. He also asked each state to raise one tourism destination to international standards, using India's global profile. Export facilitation desks and product diversification were encouraged
@@ -87,8 +93,20 @@ Despite global headwinds, Prime Minister Narendra Modi said India’s economy gr
 ## Gold, silver prices likely to remain volatile this week amid thin holiday trading
 Gold and silver may see changes this week as traders reduce activity around New Year. Investors will track events in West Asia, Fed minutes, US data, and Chinese factory and services reports. MCX gold and silver futures recorded declines during the week, while Comex gold and silver also fell. Dollar
 
-## India expects export growth to continue in FY27 as trade deals widen market access
-India's total exports reached $645.07 billion during April-November FY27, rising 15.26% from the previous year. Merchandise shipments rose 20.47% to $350.85 billion, while services exports increased 9.60% to $294.21 billion. November exports reached $79.48 billion, as electronics and engineering goo
+## K Jayakumar's death a loss to Keralam's administrative and cultural fields: Leaders
+K Jayakumar's death a loss to Keralam's administrative and cultural fields: Leaders
+
+## Calcutta HC reserves order on plea seeking second autopsy of Nadia truck driver killed in police firing
+The truck driver was killed in a police encounter in Nadia district on December 25 hours after being arrested for an accident that killed three.
+
+## ‘Congress won’t return to power for 30 years’: Amit Shah attacks Rahul Gandhi over trade deals, women’s quota
+Amit Shah questioned the opposition party's objection to the delimitation and women's reservation-linked legislation
+
+## PM Modi chairs sixth national conference of chief secretaries, calls for collective push towards Viksit Bharat
+The two-day Conference brought together senior officials of the Centre, States and Union Territories to deliberate on national development priorities.
+
+## Rajasthan Police warns against cybercriminals impersonating senior officials, colleagues using AI-generated voices
+Additional director general of police (Cyber Crime) V.K. Singh said cybercriminals gather information from websites and social media to gain employees’ trust.
 
 ## BJP likely to field only tribal MPs for debate on Adivasi issues in both houses of Parliament, issues whip
 The Lok Sabha is scheduled to take up a discussion on Monday on ensuring dignity, opportunities and inclusive development of tribals.
@@ -98,21 +116,6 @@ Locals spotted a large number of dead fish floating on the river's surface, arou
 
 ## Highway shut, flights cancelled, tourists stranded as heavy snowfall blankets Jammu and Kashmir; Videos
 In Anantnag, the Jammu-Srinagar National Highway remained closed for vehicular movement due to heavy snowfall and inclement weather.
-
-## NDRF identifies 3 more interconnected mines at Meghalaya blast site
-Chief minister Conrad K Sangma also directed the district and police administrations to identify those responsible and take immediate stringent legal action
-
-## Truck movement at India-Bangladesh border in Petrapole halted day before Sheikh Hasina's proposed return
-Owing to the halt in cargo movement, a few hundred trucks were left stranded on the Indian side of the Benapole-Petrapole border.
-
-## US man held in Jaipur child abuse case in police remand, wife sent to judicial custody
-Assistant commissioner of police (ACP) Prateek Singh said investigators had found links between the couple and two NGOs
-
-## Main accused in Odisha hooch tragedy that killed 40, arrested in Ranchi: Police
-So far, the Crime Branch has arrested 27 people, including local suppliers, retailers and two drivers, in connection with the case
-
-## Sheikh Hasina in Bengal, to spend night at safe house before heading to Bangladesh: Awami League leader
-Hasina is likely to travel from Kolkata to Petrapole and cross into Bangladesh through the border crossing, the leader told HT.
 
 ## As new property taxes roll out in UK, Hong Kong and mainland investors face returns risks
 Overseas investors in UK residential property – including buyers from Hong Kong and mainland China – face a wave of tax and regulatory reforms in 2027 and 2028 that analysts warn could further erode returns, particularly in England. Starting April 6, 2027, rental profits in England, Wales and Northe
@@ -234,29 +237,29 @@ Statesmen's Forum: The Right Honourable Theresa May, MP, Home Secretary, United 
 ## Strategic Opportunities in the Indo-Asia-Pacific with Admiral Harry B. Harris
 Strategic Opportunities in the Indo-Asia-Pacific with Admiral Harry B. Harris Listing Summary Please join us for a discussion with Admiral Harry B. Harris, Commander, U.S. Pacific Command, on the Strategic Opportunities in the Indo-Asia-Pacific. Drupal Admin Tue, 01/26/2016 - 11:20 Featured Image Im
 
-## Hezbollah holds funeral for commander killed in Israeli strike
-Hezbollah supporters gathered for the funeral of the military chief of staff killed in an Israeli strike.
+## Serbia’s student-backed Saicic projected to win presidential election
+Victory would cement gains by Serbia’s student-led movement, which defeated Aleksandar Vucic’s party in October.
 
-## El Nino floods cause destruction across Paraguay, Brazil and Ecuador
-Families in Paraguay, Brazil and Ecuador have been evacuating their towns due to severe El Nino-linked floods.
+## Trump threatens US remittance ban to stop alleged Somali ‘scammers’
+The president claims Somali immigrants send stolen welfare funds to armed groups back home, without providing evidence.
 
-## ‘US pressure on Cuba is causing enormous mental health crisis’
-A correspondent for The Guardian says increasing US pressure is taking a toll on ordinary people in Havana.
+## Houthis launch 14 ballistic missiles, drones towards Yemen’s Taiz
+Fighting has continued to intensify in the besieged city, as officials call for stricter protection.
 
-## Crowd crush kills at least 21 before rapper Tiakola’s concert in Cameroon
-Authorities investigate the deaths a week after crowd disturbances cut short the rapper’s show in Ivory Coast.
+## Can Iraq’s PM bring armed factions under government control?
+He has pledged to end their activities within six months.
 
-## Sailors killed and oil spills mount as Iran war engulfs Hormuz
-Al Jazeera’s Malik Traina reports from a boat in the Strait of Hormuz as vessels come under attack.
+## Sudan declares Ethiopia an aggressor state over alleged attacks
+Sudan’s has declared Ethiopia an aggressor state, accusing it of launching attacks from its territory on December 25.
 
-## Jerusalem Daily: Israel kills a Hezbollah leader as protests in Tel Aviv in
-Israel has killed a Hezbollah commander in Lebanon and a Hamas official in Gaza
+## CARICOM offers to mediate between Cuba and the US amid rising tensions
+Caribbean leaders join other governments in calling for restraint as Trump weighs military action against the island.
 
-## ‘The first wish is to feel safe’: Gaza’s youth write their hopes for 2027
-After years of war and displacement, young Palestinians are slowly reclaiming routines and ambitions for the year ahead.
+## Manchester United beat Nottingham Forest 2-0 to move out of relegation zone
+Youri Tielemans and Marcus Rashford goals help United climb off the bottom of the Premier League; Chelsea beat Coventry.
 
-## Stampede kills concertgoers at french rapper Tiakola’s Cameroon show
-A crowd crush has killed at least nine concertgoers in Cameroon.
+## Rival protests erupt in Bangladesh over Hasina’s return plans
+Rival protesters have mobilised in Bangladesh as Sheikh Hasina plans to return from exile in India.
 
 ## India's path to Viksit Bharat 2047 rests on five key pillars: FM Sitharaman
 Union Finance Minister Nirmala Sitharaman has highlighted five key pillars for making India a developed nation by 2047, saying inclusive growth, self-reliance, financial strength, continuous skill development and preservation of the country's civilisational values.
