@@ -1,115 +1,127 @@
 # AION Intelligence
 
-## Shia militia threatens US embassy in Baghdad and Iraqi PM’s businesses
-Kataib Hizbollah escalates tensions with Ali al-Zaidi as he tries to bring the country’s armed groups under government control
+## Israel kills Hizbollah commander as protests flare against Eisenkot’s government
+Bilal Abu Issa targeted in air strike near Beirut while more than 120 are injured in clashes in Tel Aviv
 
-## Global real house prices suffer longest losing streak since 2008
-Rises in interest rates and strains on household budgets have put pressure on property markets in many economies
+## How many manifesto pledges has Labour met?
+Governing party promised ‘national renewal’ in 2024 but is not on track to meet promises in key areas such as the NHS and housebuilding
 
-## Russia launches missile strikes on Ukraine as ceasefire ends
-At least one person killed and 13 injured as parts of Kyiv were left without power and water
+## As Trump’s watchdogs step back, ambitious AGs step up
+The president promised to gut business regulation but instead he has decentralised it and empowered a group often referred to as “aspiring governors”
 
-## The evolution of music mogul Lyor Cohen
-Former Def Jam boss says proliferation of AI-generated content could make musician-fan relationship more valuable
+## Wall Street’s value stocks beat growth by widest margin in decades
+Stocks seen as protection against downturns have soared as AI rally has unwound
 
-## Exclusive: The secret lives of MI6’s top female spies
-SIS officers reveal why women often make the best spies for our times. First published in 2022
+## New ECB president faces ‘baptism of fire’ over public debt and inflation
+Economists polled by the FT cite a potential sovereign debt crisis among Pablo Hernández de Cos’s biggest challenges when he takes the helm in February
 
-## The Iranian women defying singing ban
-A new generation of female singers is challenging restrictions on artistic freedom
+## ‘Rome did not want this’: how Italy’s banking plan backfired
+The Italian government tried to create a new national banking champion but instead unleashed a dealmaking frenzy
 
-## Long waits for UK travellers at German airports spark claims of treaty breach
-Maximum time spent waiting in line in Frankfurt reached 120 minutes in the summer travel rush, up from 60 minutes the year before
+## Could the NHS pension be its secret weapon to retain staff?
+Better awareness of generous defined-benefit schemes could deter workers leaving the health service
 
-## Anti-fox hunting MP attacked by fox
-Lib Dem Andrew George was prominent in successful campaign to ban hunting with dogs in 2004
+## Private equity deal with corporate climate data group causes investor disquiet
+Critics say Permira’s agreement with CDP introduces a profit-driven business structure that will affect the flow of information
 
-## Forget humanoids for routine factory work, says Japanese robotics boss
-Robots’ ability to shake up manufacturing is far from certain, says Kawasaki Heavy Industries chief
+## Cow monitoring and a ‘chief vibes officer’: how companies are embracing AI
+Businesses spent the year boasting about their use of the technology, from happier chickens to friendlier staff
 
-## German winemakers go teetotal as drinkers shy away from alcohol
-Alcohol-free wine is a rare success story in a centuries-old industry hit by surging costs and falling demand
+## Puddles, pucks and a probe at Britain’s biggest ice rink chain
+Planet Ice’s facilities are used by children and professionals. Behind them is a tax-efficient network of charities and related companies
 
-## Saab: the Swedish defence champion riding Europe’s rearmament wave
-The Gripen jet has made Sweden the envy of Europe as fellow Nato members try to build next-generation fighters
+## Gazans repay loans for destroyed homes
+Palestinian banks are deducting payments for assets that often no longer exist
 
-## Revolut and Monzo account for a quarter of UK bank fraud complaints
-Fintechs have been battling to combat financial crime after winning millions of customers
+## Top trader raises alarm on ‘Balkanisation’ of food supply
+New American and Chinese trading blocs reshape global food market, says Olam Agri boss
 
-## China dominates DR Congo mining despite US drive for share of spoils
-A year after a deal was reached by Trump, America has made scant progress in securing minerals from central Africa
+## EU refuses to surrender frontier AI race to US and China
+Some warn that by focusing on application, Europe risks repeating its experience with other technologies such as cloud computing
 
-## bl.portfolio in 2026: The year it paid to be contrarian
-From flagging stretched valuations to questioning the AI frenzy, we at bl.portfolio spent more of 2026 sharpening the axe than swinging it
+## Volatile ride ahead, but rupee set to navigate global turbulence with more resilience in 2027
+The Indian currency staged a significant recovery in November, gaining more than 4% from its record-low close and emerging as one of Asia's best-performing currencies
 
-## RK, his Nvidia shares and the tax bill he nearly missed
-A resident investor finds out, just before selling, that his US shares come with two calendars, two tax rates and one schedule he cannot afford to skip.
+## Guests who never check-in fuel luxury hotel’s revenue boom
+At some of India’s finest luxury hotels, the economics of hospitality are changing, driven increasingly by guests who never ask for a room key
 
-## HDFC Conservative Hybrid Fund: Blending blue chips with active duration
-HDFC Conservative Hybrid Fund combines a predominantly high-quality debt portfolio with measured equity exposure for medium-term investors
+## Today’s Gold Rate in India December 27: Gold prices steady in Coimbatore, Nagpur, Visakhapatnam, Surat, Jaipur (Other Cities)
+22, 24 carat Gold prices remain steady across other cities on December 27
 
-## The changing face of long-term returns
-Equity-heavy portfolios retain their edge, but the margin of outperformance has shrunk
+## Today’s Gold Rate in India December 27: Gold prices steady in Delhi, Mumbai, Kolkata, Chennai, Bengaluru (Metro Cities)
+22, 24 carat Gold prices remain steady across metro cities on December 27
 
-## What should investors do after CSB Bank’s 50-per cent slide?
-While softer gold prices and tighter RBI norms have weighed on the stock, valuation is attractive for long-term investorsGold’s fall and RBI’s rules may have hit the stock, but valuation is still attractive for long-term investors
+## AI-driven cyberattacks in India cut across sectors in 2026
+From Bajaj Auto and SBI to government infrastructure, cyber incidents exposed vulnerabilities across industries, prompting tighter regulations, AI security advisories and calls for stronger indigenous capabilities.
 
-## Active equity funds make a comeback in 2026
-Nearly 74% beat benchmarks, up from 31% in 2025, led by large- and mid-cap funds
+## From generics to innovation: Indian pharma eyes high-value leap in 2027 amid global headwinds
+The transition marks an effort to move beyond India's traditional strength in affordable generics and establish the country as a global hub for pharmaceutical research, drug discovery and advanced manufacturing
 
-## Santa and stock markets: What’s the nexus?
-Nifty has risen in 18 of the last 20 Santa rallies, but should you count on it?
+## Tax reforms gather pace; investors look to Budget 2027 for LTCG, STT relief
+The reform agenda increasingly shifted from changes in tax rates to simplifying procedures, reducing litigation, limiting unnecessary interaction with tax officials and improving ease of doing business
 
-## F&O Tracker: Correction gathers pace
-Fresh short build-up and weakening price action point to further downside
+## Govt to draw up action plan to boost FTA utilisation, plans month-long outreach from Jan 5
+From January 5 to February 5, the Commerce Department will hold workshops across key export clusters such as Tirupur in Tamil Nadu, Bhadohi in Uttar Pradesh and Ludhiana in Punjab, to help businesses understand tariff concessions, market access and overseas opportunities.
 
-## West Asia crisis, fuel diversification shape India's petroleum sector in 2026
-India's petroleum sector diversified fuel imports and expanded domestic production after West Asia disruptions affected supplies in 2026. The government delivered over 56 crore LPG cylinders, while increasing sourcing countries and arranging more United States supplies. It approved Samudra Manthan f
+## LTCG cuts, R&D tax breaks and easy compliance: What's on wishlist for next Budget
+India’s 2026 tax overhaul replaced the income-tax law and aimed to simplify compliance for taxpayers. GST reforms streamlined procedures, eased registration and refunds, and narrowed criminal enforcement for businesses. Some enforcement changes take effect in April 2027, while digital registration a
 
-## Train-wrecking offences to be brought under NIA Act through proposed Railways Bill
-The Railways (Amendment) Bill, 2026, is set for introduction in Rajya Sabha and proposes safety measures. It would establish rules for operating and maintaining high-speed railways, while accommodating technologies such as maglev and hyperloop. Proposed penalties include Rs 3,000 for stone-pelting o
+## Indian Railways launches new Vande Bharat trains, hydrogen train in 2026; top facts
+A major milestone came in January, when the first Vande Bharat Sleeper service was flagged off between Kamakhya in Assam and Howrah in West Bengal. By the end of 2026, the fleet had grown by another two pairs of trains, serving the New Delhi-Varanasi and Mumbai-Bengaluru routes. Vande Bharat brings 
 
-## H-1B visas: Infosys, TCS approvals jump in FY26, but registrations plunge over 90%
-Infosys and TCS received more initial H-1B approvals in FY26, mostly from applications filed in FY25. After new US fees, FY27 registrations fell 91% at Infosys and 95% at TCS. Amazon led initial-employment approvals with 6,035, followed by Google at 2,204. Continuing approvals declined at five India
+## FTA push: Government plans nationwide outreach to help exporters unlock trade deal benefits
+India will begin outreach in January 2027 to help exporters use concessions offered through its trade agreements. Workshops will reach business clusters, while states, missions and associations connect companies with foreign buyers. Sessions will explain tariffs, origin rules, standards, certificati
 
-## Got gift money, loans from family and relatives? Beware of tax notices and 84% tax
-Section 68 of the Income Tax Act allows an amount credited in a taxpayer’s books to be treated as income if the taxpayer cannot satisfactorily explain its nature and source, or if the assessing officer is not convinced by the explanation offered. Such additions attract a steep tax rate of 84%. Under
+## Stock market outlook: Crude oil, FII flows, IIP data among key cues in final week of 2026
+Markets may remain volatile through 2026’s final trading week as investors weigh domestic and global signals. Crude prices, foreign fund flows, rupee movements, November industrial output and the December 29 derivatives expiry are key drivers. Traders will also track auto sales, loan growth, Japan’s
 
-## India's debt ratio may drop to 53.6% by FY28, but higher spending could pose a challenge
-India's debt-to-GDP ratio could fall to 53.6 per cent by 2027-28 if fiscal consolidation continues. The Centre's fiscal deficit is projected to decline to 4 per cent of GDP by 2027-28. EY says Eighth Central Pay Commission costs and higher energy subsidies could pressure spending and debt-reduction 
+## FPIs dump Rs 1 lakh crore in Indian equities in 2026: Will foreign money return in 2027?
+Foreign portfolio investors pulled Rs 1.06 lakh crore from Indian equities in 2026, extending annual outflows for a second year. Strong November buying and further December purchases narrowed the deficit, raising hopes of a return in 2027. Earlier exits reflected oil prices, a weaker rupee, high val
 
-## India becomes world's third-largest renewable energy producer as capacity crosses 309 GW
-India added 51.69 GW of renewable capacity through November, bringing total installations to 309.70 GW. Additions were up 22% year-on-year and exceeded the same period in 2025. Non-fossil sources reached 318.48 GW, or 55.9% of national electricity capacity. Solar contributed 44.73 GW, wind reached 5
+## Crypto firm Coinbase hacked, attackers steal 'corporate cash' by exploiting system bug
+Coinbase said attackers exploited a deposit bug to steal corporate funds, without affecting customers or operations. Jeff Lunglhofer said the vulnerability was fixed, and Coinbase pursued the attackers while seeking recovery. Reports cited USDC and cbBTC withdrawals, but Coinbase withheld total loss
 
-## AI decisions vs human authority: Economic Survey 2026-27 to focus on safety and oversight, says CEA
-The Economic Survey 2026-27 will explore AI safety, regulation and human oversight nationwide. Chief Economic Adviser V Anantha Nageswaran said rules should balance AI autonomy with human judgement, favouring comprehensive safeguards over sector-specific laws. He stressed that people must review dec
+## Petrol pump owner reports Rs 39.64L income, taxman raises it to Rs 60.73L; what ITAT said
+A man had a petrol pump in Bangalore and in July 2023 he filed his income tax return (ITR), reporting a total income of Rs 39.64 lakh from the sale of petrol and diesel. Among the expenses claimed in the return were Rs 5.08 lakh that he claimed were spent on providing food, tea, coffee and snacks to
 
-## CD sales jump 16% in US: How Taylor Swift, BTS and others are reviving the charm of compact discs
-CDs regained momentum in the United States in 2026, drawing younger listeners who wanted music they could own. Affordable prices, compact formats and collectible sleeves helped the format compete with vinyl and streaming. K-pop made up 16.9% of US CD sales, and BTS’ Arirang sold 643,000 copies to le
+## Loan repaid, recovery calls continue: 5 bank service failures behind most complaints
+The study examined 1,08,178 complaints that were resolved in favour of customers during 2025-26. It found that five recurring service-related issues together accounted for 30.7 per cent of the complaints analysed, indicating shortcomings in processes that should be completed after customers have ful
 
-## 9 pilgrims, including 2 children, killed in SUV crash on Bengaluru-Mysuru highway
-The deceased, comprising three men, four women and two children, were returning from Tirupati to Mysuru.
+## ‘Had Virat Kohli informed us, adequate security would have been provided’: DK Shivakumar on cricketer's privacy appeal
+DK Shivakumar said the government would have arranged security for Virat Kohli had he been informed about his Kabini visit.
 
-## Coimbatore murder case: Victim’s head recovered from Valankulam Lake after 10-hour search
-The murder accused, 26-year-old R Sanjay, who was arrested in Goa on Friday, was handed over to a special team from the Coimbatore police department on Saturday
+## BJP issues 3-line whip to Rajya Sabha MPs ahead of discussion on tribal issues in Parliament
+The discussion comes against the backdrop of the violent protests in Chhattisgarh, which led to vandalism in the Assembly.
 
-## 3 who died while saving lives, 6-yr-old who scaled Mt Elbrus among 22 awarded top kids’ honour
-22 children from 16 states and Union territories were honoured, six of them for bravery. All six bravery awards were for rescues from drowning.
+## Mumbai-based Saraswat Bank temporarily suspends banking services after cyber incident
+The bank said its digital channels, internet banking and website had been put on hold.
 
-## 10 bodies taken to Assam after Meghalaya mine blast
-National Disaster Response Force and state teams searched at least two tunnels on Saturday but did not recover anything.
+## Cricketer Mohammed Shami joins RLD in presence of party chief Jayant Chaudhary in UP's Amroha
+Neither Shami nor Jayant Chaudhary disclosed from which constituency the cricketer would contest the upcoming 2027 UP Assembly elections.
 
-## 'Prompts visible, dates mismatch': HC fines lawyer ₹10,000 for plea generated by AI
-The court cited a complete lack of diligence and care in preparing the petition, while pointing to inaccuracies in synopsis and the list of dates.
+## ‘They’ll be confined to Saifai’: Uttar Pradesh deputy CM jibes Samajwadi Party ahead of state elections
+Maurya said that the BJP will “undoubtedly” retain power in Uttarakhand as well, which is also set to go to polls in a few months.
 
-## Misha Bharti, Pappu Yadav among 9 Oppn MPs who voted for delimitation-linked bills via paper slips
-According to records, Azad voted in favour of the bills twice. Pappu Yadav and Rashid voted using paper slips on four occasions.
+## Karnataka minister warns of legal action for singing Vande Mataram beyond 2 stanzas amid row
+The warning comes amid a growing dispute over the rendition of the national song at public events in different parts of Karnataka.
 
-## BSF tightens security at Petrapole border amid Sheikh Hasina return speculation on December 28
-Former Bangladesh PM Sheikh Hasina is reported to try to return to her country through the Petrapole-Benapole land border on Monday.
+## Online abuse paper: Industry groups and activists flag concerns
+BIF chief TV Ramachandran said the focus on citizens’ safety was timely, but that much of what is proposed “is already addressed in our existing laws”.
 
-## HT Interview | Congress poll promises will have legal backing, AAP's Punjab rule to be probed: Pargat Singh
-Pargat Singh, 61, outlined his party’s vision for Punjab and took aim at both the ruling Aam Aadmi Party and Shiromani Akali Dal-BJP alliance. Read excerpts
+## Chhattisgarh panel discusses tribal demands, assures PESA compliance in land acquisition
+The committee, headed by minister Ramvichar Netam, held its first meeting and discussed issues raised by the Sarva Adivasi Samaj and other tribal groups.
+
+## As new property taxes roll out in UK, Hong Kong and mainland investors face returns risks
+Overseas investors in UK residential property – including buyers from Hong Kong and mainland China – face a wave of tax and regulatory reforms in 2027 and 2028 that analysts warn could further erode returns, particularly in England. Starting April 6, 2027, rental profits in England, Wales and Northe
+
+## Pop Mart plays the long game after Labubu’s big moment fades
+From the display window, a larger-than-life Labubu, flashing the little monster’s signature toothy grin, its rabbitlike ears pointing skyward, greeted the first shoppers queuing outside Pop Mart’s new Gangnam store. Inside were oversized sculptures of the company’s other stars, from Crybaby, a girl 
+
+## Hangzhou Wahaha heiress Kelly Zong Fuli resurfaces after inheritance feud
+Following an inheritance dispute that shocked the public, Hangzhou Wahaha Group heiress Kelly Zong Fuli faces an uphill battle to restore confidence in the family behind the Chinese beverage giant. Wahaha reportedly suspended one of its major production bases in Hangzhou, in east China’s Zhejiang pr
+
+## Luxury complexes leverage Shanghai’s history, heritage as affluent buyers flock
+While property markets across many Chinese cities are still searching for a floor, affluent buyers nationwide are hunting for luxury homes in Shanghai, with a new cohort of sophisticated younger homebuyers today seeking the new within the old in the city. Lujiazui, China’s financial hub, hosts some 
 
 ## Foreign marques are gaining ground in China’s EV war. Can the costly comeback last?
 Foreign carmakers such as Toyota and BMW face a costly battle to regain lost ground in mainland China’s cutthroat electric vehicle (EV) market, where they are pouring billions into new technologies as they struggle to keep pace with their local rivals. Despite signs that some of their battery-powere
@@ -122,18 +134,6 @@ Welsh teacher Huw Alexander has invested in stocks in Hong Kong, his adopted hom
 
 ## Wall St and European financial CEOs adopt Chinese names to build trust with Beijing
 As Wall Street and European financial giants knock on the door of China’s vast capital markets, many executives use Chinese names – and fluency in the language, in some cases – to draw closer personal ties with Beijing’s regulatory officials, industry experts said. Those names were also frequently c
-
-## Repair and insurance obstacles challenge Chinese EV makers overseas
-Chinese electric-vehicle (EV) makers face challenges in their overseas expansion, as limited repair networks and a lack of historical insurance claims data could erode their advantage in international markets, according to industry professionals. While competitive pricing and advanced technology had
-
-## From Citadel CEO’s donation to cyberattacks: 5 figures investors are watching this week
-This week, Citadel Securities CEO Peng Zhao joined prominent finance and technology titans of Chinese descent to back a US$25 million safety fund following the killing of Jacky Liang in New York City. Meanwhile, Hong Kong’s market regulator met four major stockbroker associations and called for stro
-
-## Hong Kong’s IPO wave spreads the wealth as donations to HKEX charity foundation surge
-Hong Kong’s strong initial public offering (IPO) market in 2026 has not only brought bigger bonuses for bankers but also generated more money for charity, according to stock exchange data. The charitable foundation of bourse operator Hong Kong Exchanges and Clearing (HKEX) raised HK$188.5 million (U
-
-## Hong Kong’s strong IPO market driving investment bank hiring spree: Robert Walters
-Hong Kong’s investment banking sector is seeing robust hiring demand and rising year-end bonuses amid the city’s growing initial public offering (IPO) market, attracting talent from other financial service hubs, according to recruitment firm Robert Walters. “The strongest growth in terms of overall 
 
 ## Our Best Profiles of 2026
 The personalities who captivated our writers this year.
@@ -231,29 +231,29 @@ Statesmen's Forum: The Right Honourable Theresa May, MP, Home Secretary, United 
 ## Strategic Opportunities in the Indo-Asia-Pacific with Admiral Harry B. Harris
 Strategic Opportunities in the Indo-Asia-Pacific with Admiral Harry B. Harris Listing Summary Please join us for a discussion with Admiral Harry B. Harris, Commander, U.S. Pacific Command, on the Strategic Opportunities in the Indo-Asia-Pacific. Drupal Admin Tue, 01/26/2016 - 11:20 Featured Image Im
 
-## Beirut airport to suspend flights as Hezbollah stages longest sit-in yet
-Lebanon’s national carrier cancels 36 flights as Hezbollah supporters block access to Beirut airport.
+## Yemen gov’t forces launch air raids on Houthi targets in several provinces
+Yemeni forces, backed by the Saudi coalition, have claimed a series of attacks on the Houthis across Taiz and Lahij.
 
-## Clashes erupt at anti-government protests in Israel
-Thousands joined anti-government protests in Tel Aviv on Saturday.
+## Israel kills Hezbollah commander, Lebanon protests suspended: What we know
+The killing of Bilal Abu Issa comes amid the group's widespread protests against the Lebanese government.
 
-## Arab bus driver attacked by group of yeshiva Jews
-An Arab bus driver was injured after being attacked in an illegal Israeli settlement on Saturday.
+## Photos: Chaos lingers at Beirut airport despite road reopening efforts
+Travellers navigate dusty roadsides while volunteers offer help during chaos near Beirut airport after road closures.
 
-## Dominican Republic seizes Cuba-bound fuel shipment
-Dominican authorities confiscate diesel from Comoros-flagged vessel with help from two US government agencies.
+## City boss Maresca concedes error-prone keeper Donnarumma may need ‘rest’
+Italian goalkeeper's mistake against Newcastle is his sixth error to lead directly to a goal this season.
 
-## Iran war live: Israel claims killing Hezbollah official; Iraq on high alert
-Israel's military claims killing Hezbollah chief of staff as the group's supporters resume protests in Beirut.
+## Las Vegas continues sporting transformation with NBA expansion franchise
+NBA heading to Las Vegas in first league expansion for more than 20 years, as city set to complete Major League lineup.
 
-## Iraq deploys forces, Kataib Hezbollah issues US embassy alert: What we know
-Iraq deploys security forces as Kataib Hezbollah warns residents to avoid the US Embassy and banks linked to the PM.
+## Crowd crushes at Christmas charity events kill dozens in Nigeria
+Crowd crushes at Christmas charity events in Nigeria have killed at least 39 people in two days.
 
-## Netanyahu rallies thousands against Israel’s new government in Tel Aviv
-Police say 31 officers were injured and 29 people arrested after protesters clashed with security forces.
+## Thousands flee Sudan’s Gallabat as army, RSF battle near Ethiopia border
+UN migration agency says 5,000 people flee the town in a single day.
 
-## Man City beat Newcastle despite Donnarumma howler, while Brighton win again
-Manchester City close on Arsenal with 2-1 win against Newcastle, while Brighton beat Fulham, but Liverpool held by Hull.
+## Why Sheikh Hasina wants to return to Bangladesh despite a death sentence
+More than two years after her government was toppled, ex-PM plans return from India as Dhaka warns of immediate arrest.
 
 ## India's path to Viksit Bharat 2047 rests on five key pillars: FM Sitharaman
 Union Finance Minister Nirmala Sitharaman has highlighted five key pillars for making India a developed nation by 2047, saying inclusive growth, self-reliance, financial strength, continuous skill development and preservation of the country's civilisational values.
