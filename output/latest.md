@@ -3,6 +3,9 @@
 ## Israel kills Hizbollah commander as protests flare against Eisenkot’s government
 Bilal Abu Issa targeted in air strike near Beirut while more than 120 are injured in clashes in Tel Aviv
 
+## Kremlin’s war against Ukraine spills across Nato borders
+Poland says suspected Russian drone crashed on its territory after Finland shoots down cruise missile
+
 ## How many manifesto pledges has Labour met?
 Governing party promised ‘national renewal’ in 2024 but is not on track to meet promises in key areas such as the NHS and housebuilding
 
@@ -18,11 +21,14 @@ Economists polled by the FT cite a potential sovereign debt crisis among Pablo H
 ## ‘Rome did not want this’: how Italy’s banking plan backfired
 The Italian government tried to create a new national banking champion but instead unleashed a dealmaking frenzy
 
-## Could the NHS pension be its secret weapon to retain staff?
-Better awareness of generous defined-benefit schemes could deter workers leaving the health service
+## Inside Ukraine’s $12bn scam call centre industry
+In a country at war, Dmytro found work in an ‘office’ with all the trappings of an ordinary corporate job. But he had walked into a criminal underworld
 
-## Private equity deal with corporate climate data group causes investor disquiet
-Critics say Permira’s agreement with CDP introduces a profit-driven business structure that will affect the flow of information
+## Hydropower crunch opens new faultline in US-Canada relations
+New England utilities cry foul after prolonged drought and extreme cold hit Canadian supplies of electricity
+
+## What if we all lived to 120?
+Four extra decades would reshape work, wealth — and the family Christmas
 
 ## Cow monitoring and a ‘chief vibes officer’: how companies are embracing AI
 Businesses spent the year boasting about their use of the technology, from happier chickens to friendlier staff
@@ -30,86 +36,83 @@ Businesses spent the year boasting about their use of the technology, from happi
 ## Puddles, pucks and a probe at Britain’s biggest ice rink chain
 Planet Ice’s facilities are used by children and professionals. Behind them is a tax-efficient network of charities and related companies
 
+## Private equity deal with corporate climate data group causes investor disquiet
+Critics say Permira’s agreement with CDP introduces a profit-driven business structure that will affect the flow of information
+
 ## Gazans repay loans for destroyed homes
 Palestinian banks are deducting payments for assets that often no longer exist
 
-## Top trader raises alarm on ‘Balkanisation’ of food supply
-New American and Chinese trading blocs reshape global food market, says Olam Agri boss
+## PM Modi urges states to adopt district-level strategies to leverage FTAs
+PM Modi highlights the need to overcome the fear of unfamiliar markets among entrepreneurs and explore opportunities for products manufactured by women’s SHGs to reach global consumers
 
-## EU refuses to surrender frontier AI race to US and China
-Some warn that by focusing on application, Europe risks repeating its experience with other technologies such as cloud computing
+## Letters to the Editor dated December 27, 2026
 
-## Volatile ride ahead, but rupee set to navigate global turbulence with more resilience in 2027
-The Indian currency staged a significant recovery in November, gaining more than 4% from its record-low close and emerging as one of Asia's best-performing currencies
 
-## Guests who never check-in fuel luxury hotel’s revenue boom
-At some of India’s finest luxury hotels, the economics of hospitality are changing, driven increasingly by guests who never ask for a room key
+## SMBC eyes majority stake in Yes Bank
+According to reports, SMBC is planning to up its stake in YBL from 24.9 per cent to beyond 51 per cent
 
-## Today’s Gold Rate in India December 27: Gold prices steady in Coimbatore, Nagpur, Visakhapatnam, Surat, Jaipur (Other Cities)
-22, 24 carat Gold prices remain steady across other cities on December 27
+## Editorial. Ease of insurance
+Bima Sugam is a good idea but it is up against a strong lobby
 
-## Today’s Gold Rate in India December 27: Gold prices steady in Delhi, Mumbai, Kolkata, Chennai, Bengaluru (Metro Cities)
-22, 24 carat Gold prices remain steady across metro cities on December 27
+## Design for global change
+A book that encourages you to think differently about innovation, scale, and growth
 
-## AI-driven cyberattacks in India cut across sectors in 2026
-From Bajaj Auto and SBI to government infrastructure, cyber incidents exposed vulnerabilities across industries, prompting tighter regulations, AI security advisories and calls for stronger indigenous capabilities.
+## Inflation, forex reserve pressures to test RBI in 2027, say experts
+A key challenge will be preventing rising food prices from spilling over into broader inflation without unduly constraining economic growth
 
-## From generics to innovation: Indian pharma eyes high-value leap in 2027 amid global headwinds
-The transition marks an effort to move beyond India's traditional strength in affordable generics and establish the country as a global hub for pharmaceutical research, drug discovery and advanced manufacturing
+## A chronicle of power and plunder
+A meticulously researched account of the rivalries that reshaped 18th century South India
 
-## Tax reforms gather pace; investors look to Budget 2027 for LTCG, STT relief
-The reform agenda increasingly shifted from changes in tax rates to simplifying procedures, reducing litigation, limiting unnecessary interaction with tax officials and improving ease of doing business
+## Modi highlights nearly 8% economic growth and 4.5% agriculture growth in 141st ‘Mann Ki Baat’
+The PM says that the annual export of agricultural and allied products has reached nearly ₹5 lakh crore
 
-## Govt to draw up action plan to boost FTA utilisation, plans month-long outreach from Jan 5
-From January 5 to February 5, the Commerce Department will hold workshops across key export clusters such as Tirupur in Tamil Nadu, Bhadohi in Uttar Pradesh and Ludhiana in Punjab, to help businesses understand tariff concessions, market access and overseas opportunities.
+## PM Modi asks states to frame district-level strategies to tap FTA opportunities
+Modi urged states to develop district-level export strategies, pursue new markets and target one trillion dollars. He also asked each state to raise one tourism destination to international standards, using India's global profile. Export facilitation desks and product diversification were encouraged
 
-## LTCG cuts, R&D tax breaks and easy compliance: What's on wishlist for next Budget
-India’s 2026 tax overhaul replaced the income-tax law and aimed to simplify compliance for taxpayers. GST reforms streamlined procedures, eased registration and refunds, and narrowed criminal enforcement for businesses. Some enforcement changes take effect in April 2027, while digital registration a
+## Japan's SMFG eyes 51% stake in Yes Bank in a deal worth over $8 billion
+After RBI approval, SMFG is pursuing a 51% holding in Yes Bank via SMBC and an open offer, with investment potentially topping 1.3 trillion yen. It currently owns 24.99%, following its 2025 purchase from SBI and other shareholders. Yes Bank’s board will weigh a fundraising proposal on December 30, a
 
-## Indian Railways launches new Vande Bharat trains, hydrogen train in 2026; top facts
-A major milestone came in January, when the first Vande Bharat Sleeper service was flagged off between Kamakhya in Assam and Howrah in West Bengal. By the end of 2026, the fleet had grown by another two pairs of trains, serving the New Delhi-Varanasi and Mumbai-Bengaluru routes. Vande Bharat brings 
+## Foreign money, AI and mega deals: What will shape India's financial sector in 2027
+Equirus sees investment, consolidation and technology-led change shaping India’s financial services sector in 2027. Four 2026 deals approached Rs 1 lakh crore, signaling global interest and active capital markets. Global investors may reinforce lenders as deposit competition pushes banks toward effi
 
-## FTA push: Government plans nationwide outreach to help exporters unlock trade deal benefits
-India will begin outreach in January 2027 to help exporters use concessions offered through its trade agreements. Workshops will reach business clusters, while states, missions and associations connect companies with foreign buyers. Sessions will explain tariffs, origin rules, standards, certificati
+## Govt plans aviation policy revamp to boost new airlines; pilot notice, airport slot rules under review
+India is weighing changes to its aviation policy to make it easier for airlines to launch and grow. Options include shorter pilot notice periods, airport slot reservations, and revised rules for international routes. Officials seek views on setting aside up to five percent of slots at capacity-const
 
-## Stock market outlook: Crude oil, FII flows, IIP data among key cues in final week of 2026
-Markets may remain volatile through 2026’s final trading week as investors weigh domestic and global signals. Crude prices, foreign fund flows, rupee movements, November industrial output and the December 29 derivatives expiry are key drivers. Traders will also track auto sales, loan growth, Japan’s
+## How digital borders are changing visa checks and immigration compliance for Indians
+Biometrics, electronic travel authorisations and automated immigration systems are transforming international travel. For Indian travellers and businesses, the changes promise greater efficiency but also bring new compliance expectations.
 
-## FPIs dump Rs 1 lakh crore in Indian equities in 2026: Will foreign money return in 2027?
-Foreign portfolio investors pulled Rs 1.06 lakh crore from Indian equities in 2026, extending annual outflows for a second year. Strong November buying and further December purchases narrowed the deficit, raising hopes of a return in 2027. Earlier exits reflected oil prices, a weaker rupee, high val
+## India's economy grows 8% despite global challenges: PM Modi highlights 2026 milestones
+Despite global headwinds, Prime Minister Narendra Modi said India’s economy grew nearly 8% in 2026, with GDP rising 7.9% from April to September in financial year 2026–27, according to official figures. He highlighted average farm growth of 4.5% over the past decade and annual related exports nearin
 
-## Crypto firm Coinbase hacked, attackers steal 'corporate cash' by exploiting system bug
-Coinbase said attackers exploited a deposit bug to steal corporate funds, without affecting customers or operations. Jeff Lunglhofer said the vulnerability was fixed, and Coinbase pursued the attackers while seeking recovery. Reports cited USDC and cbBTC withdrawals, but Coinbase withheld total loss
+## Gold, silver prices likely to remain volatile this week amid thin holiday trading
+Gold and silver may see changes this week as traders reduce activity around New Year. Investors will track events in West Asia, Fed minutes, US data, and Chinese factory and services reports. MCX gold and silver futures recorded declines during the week, while Comex gold and silver also fell. Dollar
 
-## Petrol pump owner reports Rs 39.64L income, taxman raises it to Rs 60.73L; what ITAT said
-A man had a petrol pump in Bangalore and in July 2023 he filed his income tax return (ITR), reporting a total income of Rs 39.64 lakh from the sale of petrol and diesel. Among the expenses claimed in the return were Rs 5.08 lakh that he claimed were spent on providing food, tea, coffee and snacks to
+## India expects export growth to continue in FY27 as trade deals widen market access
+India's total exports reached $645.07 billion during April-November FY27, rising 15.26% from the previous year. Merchandise shipments rose 20.47% to $350.85 billion, while services exports increased 9.60% to $294.21 billion. November exports reached $79.48 billion, as electronics and engineering goo
 
-## Loan repaid, recovery calls continue: 5 bank service failures behind most complaints
-The study examined 1,08,178 complaints that were resolved in favour of customers during 2025-26. It found that five recurring service-related issues together accounted for 30.7 per cent of the complaints analysed, indicating shortcomings in processes that should be completed after customers have ful
+## BJP likely to field only tribal MPs for debate on Adivasi issues in both houses of Parliament, issues whip
+The Lok Sabha is scheduled to take up a discussion on Monday on ensuring dignity, opportunities and inclusive development of tribals.
 
-## ‘Had Virat Kohli informed us, adequate security would have been provided’: DK Shivakumar on cricketer's privacy appeal
-DK Shivakumar said the government would have arranged security for Virat Kohli had he been informed about his Kabini visit.
+## Thousands of fish found dead in MP’s Bina river, authorities prohibit water use
+Locals spotted a large number of dead fish floating on the river's surface, around 80 km from the district headquarters, in the afternoon.
 
-## BJP issues 3-line whip to Rajya Sabha MPs ahead of discussion on tribal issues in Parliament
-The discussion comes against the backdrop of the violent protests in Chhattisgarh, which led to vandalism in the Assembly.
+## Highway shut, flights cancelled, tourists stranded as heavy snowfall blankets Jammu and Kashmir; Videos
+In Anantnag, the Jammu-Srinagar National Highway remained closed for vehicular movement due to heavy snowfall and inclement weather.
 
-## Mumbai-based Saraswat Bank temporarily suspends banking services after cyber incident
-The bank said its digital channels, internet banking and website had been put on hold.
+## NDRF identifies 3 more interconnected mines at Meghalaya blast site
+Chief minister Conrad K Sangma also directed the district and police administrations to identify those responsible and take immediate stringent legal action
 
-## Cricketer Mohammed Shami joins RLD in presence of party chief Jayant Chaudhary in UP's Amroha
-Neither Shami nor Jayant Chaudhary disclosed from which constituency the cricketer would contest the upcoming 2027 UP Assembly elections.
+## Truck movement at India-Bangladesh border in Petrapole halted day before Sheikh Hasina's proposed return
+Owing to the halt in cargo movement, a few hundred trucks were left stranded on the Indian side of the Benapole-Petrapole border.
 
-## ‘They’ll be confined to Saifai’: Uttar Pradesh deputy CM jibes Samajwadi Party ahead of state elections
-Maurya said that the BJP will “undoubtedly” retain power in Uttarakhand as well, which is also set to go to polls in a few months.
+## US man held in Jaipur child abuse case in police remand, wife sent to judicial custody
+Assistant commissioner of police (ACP) Prateek Singh said investigators had found links between the couple and two NGOs
 
-## Karnataka minister warns of legal action for singing Vande Mataram beyond 2 stanzas amid row
-The warning comes amid a growing dispute over the rendition of the national song at public events in different parts of Karnataka.
+## Main accused in Odisha hooch tragedy that killed 40, arrested in Ranchi: Police
+So far, the Crime Branch has arrested 27 people, including local suppliers, retailers and two drivers, in connection with the case
 
-## Online abuse paper: Industry groups and activists flag concerns
-BIF chief TV Ramachandran said the focus on citizens’ safety was timely, but that much of what is proposed “is already addressed in our existing laws”.
-
-## Chhattisgarh panel discusses tribal demands, assures PESA compliance in land acquisition
-The committee, headed by minister Ramvichar Netam, held its first meeting and discussed issues raised by the Sarva Adivasi Samaj and other tribal groups.
+## Sheikh Hasina in Bengal, to spend night at safe house before heading to Bangladesh: Awami League leader
+Hasina is likely to travel from Kolkata to Petrapole and cross into Bangladesh through the border crossing, the leader told HT.
 
 ## As new property taxes roll out in UK, Hong Kong and mainland investors face returns risks
 Overseas investors in UK residential property – including buyers from Hong Kong and mainland China – face a wave of tax and regulatory reforms in 2027 and 2028 that analysts warn could further erode returns, particularly in England. Starting April 6, 2027, rental profits in England, Wales and Northe
@@ -231,29 +234,29 @@ Statesmen's Forum: The Right Honourable Theresa May, MP, Home Secretary, United 
 ## Strategic Opportunities in the Indo-Asia-Pacific with Admiral Harry B. Harris
 Strategic Opportunities in the Indo-Asia-Pacific with Admiral Harry B. Harris Listing Summary Please join us for a discussion with Admiral Harry B. Harris, Commander, U.S. Pacific Command, on the Strategic Opportunities in the Indo-Asia-Pacific. Drupal Admin Tue, 01/26/2016 - 11:20 Featured Image Im
 
-## Yemen gov’t forces launch air raids on Houthi targets in several provinces
-Yemeni forces, backed by the Saudi coalition, have claimed a series of attacks on the Houthis across Taiz and Lahij.
+## Hezbollah holds funeral for commander killed in Israeli strike
+Hezbollah supporters gathered for the funeral of the military chief of staff killed in an Israeli strike.
 
-## Israel kills Hezbollah commander, Lebanon protests suspended: What we know
-The killing of Bilal Abu Issa comes amid the group's widespread protests against the Lebanese government.
+## El Nino floods cause destruction across Paraguay, Brazil and Ecuador
+Families in Paraguay, Brazil and Ecuador have been evacuating their towns due to severe El Nino-linked floods.
 
-## Photos: Chaos lingers at Beirut airport despite road reopening efforts
-Travellers navigate dusty roadsides while volunteers offer help during chaos near Beirut airport after road closures.
+## ‘US pressure on Cuba is causing enormous mental health crisis’
+A correspondent for The Guardian says increasing US pressure is taking a toll on ordinary people in Havana.
 
-## City boss Maresca concedes error-prone keeper Donnarumma may need ‘rest’
-Italian goalkeeper's mistake against Newcastle is his sixth error to lead directly to a goal this season.
+## Crowd crush kills at least 21 before rapper Tiakola’s concert in Cameroon
+Authorities investigate the deaths a week after crowd disturbances cut short the rapper’s show in Ivory Coast.
 
-## Las Vegas continues sporting transformation with NBA expansion franchise
-NBA heading to Las Vegas in first league expansion for more than 20 years, as city set to complete Major League lineup.
+## Sailors killed and oil spills mount as Iran war engulfs Hormuz
+Al Jazeera’s Malik Traina reports from a boat in the Strait of Hormuz as vessels come under attack.
 
-## Crowd crushes at Christmas charity events kill dozens in Nigeria
-Crowd crushes at Christmas charity events in Nigeria have killed at least 39 people in two days.
+## Jerusalem Daily: Israel kills a Hezbollah leader as protests in Tel Aviv in
+Israel has killed a Hezbollah commander in Lebanon and a Hamas official in Gaza
 
-## Thousands flee Sudan’s Gallabat as army, RSF battle near Ethiopia border
-UN migration agency says 5,000 people flee the town in a single day.
+## ‘The first wish is to feel safe’: Gaza’s youth write their hopes for 2027
+After years of war and displacement, young Palestinians are slowly reclaiming routines and ambitions for the year ahead.
 
-## Why Sheikh Hasina wants to return to Bangladesh despite a death sentence
-More than two years after her government was toppled, ex-PM plans return from India as Dhaka warns of immediate arrest.
+## Stampede kills concertgoers at french rapper Tiakola’s Cameroon show
+A crowd crush has killed at least nine concertgoers in Cameroon.
 
 ## India's path to Viksit Bharat 2047 rests on five key pillars: FM Sitharaman
 Union Finance Minister Nirmala Sitharaman has highlighted five key pillars for making India a developed nation by 2047, saying inclusive growth, self-reliance, financial strength, continuous skill development and preservation of the country's civilisational values.
