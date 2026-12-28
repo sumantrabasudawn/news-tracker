@@ -1,5 +1,11 @@
 # AION Intelligence
 
+## Voters will not wait another decade for change, union chief warns Burnham
+TUC chief Paul Nowak says UK prime minister needs to be ‘more ambitious’ and deliver greater support on energy bills
+
+## Trump says China export controls bill will become law without his signature
+President reverses pledge to sign legislation on the grounds that it is ‘bad and dangerous’ for the US
+
 ## US builds up military presence near Cuba as speculation of strike mounts
 Trump administration escalates rhetoric against island’s communist regime but says deployments are for training exercises
 
@@ -16,13 +22,7 @@ Bilal Abu Issa targeted in air strike near Beirut while more than 120 are injure
 Governing party promised ‘national renewal’ in 2024 but is not on track to meet promises in key areas such as the NHS and housebuilding
 
 ## As Trump’s watchdogs step back, ambitious AGs step up
-The president promised to gut business regulation but instead he has decentralised it and empowered a group often referred to as “aspiring governors”
-
-## Wall Street’s value stocks beat growth by widest margin in decades
-Stocks seen as protection against downturns have soared as AI rally has unwound
-
-## New ECB president faces ‘baptism of fire’ over public debt and inflation
-Economists polled by the FT cite a potential sovereign debt crisis among Pablo Hernández de Cos’s biggest challenges when he takes the helm in February
+The president promised to gut business regulation but has decentralised it and empowered a group often referred to as ‘aspiring governors’
 
 ## Top US litigation boutiques hand rank-and-file lawyers $320,000 in bonuses
 Basic salaries for senior associates and counsel to rise as high as $455,000 in 2027 as private credit woes drive demand
@@ -39,11 +39,20 @@ Four extra decades would reshape work, wealth — and the family Christmas
 ## Cow monitoring and a ‘chief vibes officer’: how companies are embracing AI
 Businesses spent the year boasting about their use of the technology, from happier chickens to friendlier staff
 
+## Wall Street’s value stocks beat growth by widest margin in decades
+Stocks seen as protection against downturns have soared as AI rally has unwound
+
 ## Puddles, pucks and a probe at Britain’s biggest ice rink chain
 Planet Ice’s facilities are used by children and professionals. Behind them is a tax-efficient network of charities and related companies
 
 ## ‘Rome did not want this’: how Italy’s banking plan backfired
 The Italian government tried to create a new national banking champion but instead unleashed a dealmaking frenzy
+
+## Cautious opening seen for Indian stocks
+Analysts see resistance until crude stabilises and foreign buying revives; November IIP data and Q3 earnings in focus as FII buying eases in December
+
+## Sensex today | Stock Market Live Updates: Markets likely to start on a cautious note amid FII outflows
+Sensex, Nifty, Share Prices Live: The final week of 2026 is likely to begin on a positive note for Indian stock markets. However, analysts expect the market to remain cautious amid lack of triggers
 
 ## Ex-Citi banker Pramit Jhaveri onboards Akasa Air as minority investor
 This is the second such capital infusion in two months, taking the total amount raised by Akasa Air to Rs ₹900 crore through compulsorily convertible preference shares
@@ -57,17 +66,26 @@ PM Modi highlights the need to overcome the fear of unfamiliar markets among ent
 ## SMBC eyes majority stake in Yes Bank
 According to reports, SMBC is planning to up its stake in YBL from 24.9 per cent to beyond 51 per cent
 
-## Editorial. Ease of insurance
-Bima Sugam is a good idea but it is up against a strong lobby
+## Speeding up manufacture of high-density battery cathode
 
-## In about turn, Singur landowners line up to sell land for JSW’s ₹45,000-cr EV hub
-Two decades after fierce protests drove Tata Motors out, former agitators are distributing consent forms as the Bengal government offers market rates for nearly 1,000 acres
 
-## Design for global change
-A book that encourages you to think differently about innovation, scale, and growth
+## Can Sheikh Hasina ‘re-enter’ Bangladesh politics?
+The Tarique Rahman govt will do everything to prevent her entry. But that will give her the moral high ground
 
-## Inflation, forex reserve pressures to test RBI in 2027, say experts
-A key challenge will be preventing rising food prices from spilling over into broader inflation without unduly constraining economic growth
+## Saraswat 9th bank hit by cyber incident in 2 months
+
+
+## Yes Bank to weigh fund-raise as SMFG looks to hike stake
+
+
+## Liquidity crunch: Govt to meet PSB chiefs, chalk out funding plan
+
+
+## Tata Trusts’ VC roles under lens after Venu Srinivasan, Vijay Singh exits
+
+
+## Asian markets face new cyber attacks as hackers expand targets
+
 
 ## Kirana overtakes phones in online retail purchases; quick commerce sales hit $20bn
 
@@ -77,21 +95,6 @@ Modi urged states to develop district-level export strategies, pursue new market
 
 ## Japan's SMFG eyes 51% stake in Yes Bank in a deal worth over $8 billion
 After RBI approval, SMFG is pursuing a 51% holding in Yes Bank via SMBC and an open offer, with investment potentially topping 1.3 trillion yen. It currently owns 24.99%, following its 2025 purchase from SBI and other shareholders. Yes Bank’s board will weigh a fundraising proposal on December 30, a
-
-## Foreign money, AI and mega deals: What will shape India's financial sector in 2027
-Equirus sees investment, consolidation and technology-led change shaping India’s financial services sector in 2027. Four 2026 deals approached Rs 1 lakh crore, signaling global interest and active capital markets. Global investors may reinforce lenders as deposit competition pushes banks toward effi
-
-## Govt plans aviation policy revamp to boost new airlines; pilot notice, airport slot rules under review
-India is weighing changes to its aviation policy to make it easier for airlines to launch and grow. Options include shorter pilot notice periods, airport slot reservations, and revised rules for international routes. Officials seek views on setting aside up to five percent of slots at capacity-const
-
-## How digital borders are changing visa checks and immigration compliance for Indians
-Biometrics, electronic travel authorisations and automated immigration systems are transforming international travel. For Indian travellers and businesses, the changes promise greater efficiency but also bring new compliance expectations.
-
-## India's economy grows 8% despite global challenges: PM Modi highlights 2026 milestones
-Despite global headwinds, Prime Minister Narendra Modi said India’s economy grew nearly 8% in 2026, with GDP rising 7.9% from April to September in financial year 2026–27, according to official figures. He highlighted average farm growth of 4.5% over the past decade and annual related exports nearin
-
-## Gold, silver prices likely to remain volatile this week amid thin holiday trading
-Gold and silver may see changes this week as traders reduce activity around New Year. Investors will track events in West Asia, Fed minutes, US data, and Chinese factory and services reports. MCX gold and silver futures recorded declines during the week, while Comex gold and silver also fell. Dollar
 
 ## K Jayakumar's death a loss to Keralam's administrative and cultural fields: Leaders
 K Jayakumar's death a loss to Keralam's administrative and cultural fields: Leaders
@@ -117,6 +120,12 @@ Locals spotted a large number of dead fish floating on the river's surface, arou
 ## Highway shut, flights cancelled, tourists stranded as heavy snowfall blankets Jammu and Kashmir; Videos
 In Anantnag, the Jammu-Srinagar National Highway remained closed for vehicular movement due to heavy snowfall and inclement weather.
 
+## Hong Kong offices with certified digital connectivity command 4.9% rental premium: Colliers
+Hong Kong commercial buildings that are certified to have reliable and efficient digital connectivity are likely to see better rental premiums than assets that have not obtained the rating, according to a study by Colliers. Commercial property assets that secured a digital connectivity certification
+
+## Mainland Chinese firms fundraising in US sinks to multi-year low amid bilateral uncertainty
+The number of mainland Chinese firms seeking initial public offerings (IPOs) in the United States has dropped to a multi-year low, as bilateral uncertainties constrain fundraising activities and Hong Kong provides a clearer alternative. Mainland Chinese companies completed just three IPOs in the US 
+
 ## As new property taxes roll out in UK, Hong Kong and mainland investors face returns risks
 Overseas investors in UK residential property – including buyers from Hong Kong and mainland China – face a wave of tax and regulatory reforms in 2027 and 2028 that analysts warn could further erode returns, particularly in England. Starting April 6, 2027, rental profits in England, Wales and Northe
 
@@ -134,12 +143,6 @@ Foreign carmakers such as Toyota and BMW face a costly battle to regain lost gro
 
 ## Global competition for share of China’s GLP-1 market set to heat up in 2027, report says
 Global pharmaceutical giants are doubling down on their efforts to grab a bigger share of China’s diabetes and obesity drug market, with fiercer competition expected among Eli Lilly, Novo Nordisk and leading Chinese drug makers. The rivalry over GLP-1 was set to grow even fiercer next year, said Jia
-
-## Why Hong Kong-based expats are looking to build up overseas property portfolios
-Welsh teacher Huw Alexander has invested in stocks in Hong Kong, his adopted home of seven years, but said he always felt the pull of adding “some bricks and mortar” to his assets. In October, the 30-year-old took the plunge and paid about £250,000 (US$319,250) for a 456-square-foot flat at the Prio
-
-## Wall St and European financial CEOs adopt Chinese names to build trust with Beijing
-As Wall Street and European financial giants knock on the door of China’s vast capital markets, many executives use Chinese names – and fluency in the language, in some cases – to draw closer personal ties with Beijing’s regulatory officials, industry experts said. Those names were also frequently c
 
 ## Our Best Profiles of 2026
 The personalities who captivated our writers this year.
@@ -237,29 +240,29 @@ Statesmen's Forum: The Right Honourable Theresa May, MP, Home Secretary, United 
 ## Strategic Opportunities in the Indo-Asia-Pacific with Admiral Harry B. Harris
 Strategic Opportunities in the Indo-Asia-Pacific with Admiral Harry B. Harris Listing Summary Please join us for a discussion with Admiral Harry B. Harris, Commander, U.S. Pacific Command, on the Strategic Opportunities in the Indo-Asia-Pacific. Drupal Admin Tue, 01/26/2016 - 11:20 Featured Image Im
 
-## Serbia’s student-backed Saicic projected to win presidential election
-Victory would cement gains by Serbia’s student-led movement, which defeated Aleksandar Vucic’s party in October.
+## Key Malaysian political coalition heeds king, agrees to stay in government
+The king has ordered ministers from the Barisan Nasional coalition to remain in office to ensure stability.
 
-## Trump threatens US remittance ban to stop alleged Somali ‘scammers’
-The president claims Somali immigrants send stolen welfare funds to armed groups back home, without providing evidence.
+## Serbia’s Saicic set to win presidential vote
+Radomir Saicic, a university professor backed by Serbia’s student-led protest movement, has declared victory.
 
-## Houthis launch 14 ballistic missiles, drones towards Yemen’s Taiz
-Fighting has continued to intensify in the besieged city, as officials call for stricter protection.
+## After France, who will shape the Sahel?
+Mali, Burkina Faso and Niger seek greater independence but remain reliant on foreign powers.
 
-## Can Iraq’s PM bring armed factions under government control?
-He has pledged to end their activities within six months.
+## How Trump’s fuel embargo is devastating healthcare in Cuba
+UN warns a deepening healthcare crisis under US sanctions has pushed Cuba into most difficult year in recent history.
 
-## Sudan declares Ethiopia an aggressor state over alleged attacks
-Sudan’s has declared Ethiopia an aggressor state, accusing it of launching attacks from its territory on December 25.
+## Trump refuses to sign US Congress’s effort to restrict chip sales to China
+The president accused the Export Controls Modernization Act of 2026 of harming the US's relationship with China.
 
-## CARICOM offers to mediate between Cuba and the US amid rising tensions
-Caribbean leaders join other governments in calling for restraint as Trump weighs military action against the island.
+## Iran war live: Explosions hit Beirut’s Hay Madi amid Hezbollah protests
+The explosions come a day after Israeli forces assassinated a Hezbollah commander south of Beirut.
 
-## Manchester United beat Nottingham Forest 2-0 to move out of relegation zone
-Youri Tielemans and Marcus Rashford goals help United climb off the bottom of the Premier League; Chelsea beat Coventry.
+## Deadly riots rock Bangladesh ahead of Sheikh Hasina’s anticipated return
+One police officer killed, another injured as Bangladeshi government promises to arrest the former prime minister.
 
-## Rival protests erupt in Bangladesh over Hasina’s return plans
-Rival protesters have mobilised in Bangladesh as Sheikh Hasina plans to return from exile in India.
+## Boat accident in Ecuador kills at least six during El Nino-fuelled storms
+Three more people, including a teenager, remain missing after a capsizing was reported in the Esmeraldas province.
 
 ## India's path to Viksit Bharat 2047 rests on five key pillars: FM Sitharaman
 Union Finance Minister Nirmala Sitharaman has highlighted five key pillars for making India a developed nation by 2047, saying inclusive growth, self-reliance, financial strength, continuous skill development and preservation of the country's civilisational values.
