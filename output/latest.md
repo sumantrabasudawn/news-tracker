@@ -1,13 +1,37 @@
 # AION Intelligence
 
-## Trump says US has launched ‘precision strike’ on Cuba
-Attack targeted drone and missile programme following days of American military build-up
+## Putin admits Russian missile strayed into Finnish airspace
+Projectile supposedly bound for Ukraine entered deep into Finland and Nato territory on December 23
+
+## The Cuban drones that Trump claims threatened the US
+Washington says Havana’s programme posed a threat to national security, but experts suggest the units’ capabilities were limited
+
+## Trump claims Cuba had ‘unbelievably sophisticated’ weapons
+Assault on Havana’s drone and missile programme capped months-long pressure campaign
+
+## How Trump’s Cuba campaign unfolded
+US president has had the communist island in his sights since American forces captured Venezuela’s Maduro in January
+
+## US attacks Havana naval base in escalation of pressure campaign
+Cuba denounces ‘limited but completely unjustified attack’
+
+## US college athletes get a lesson in unequal economics
+Claiming that the spirit of ‘amateur’ sports justifies different rules is hard to square when there is so much money at stake
+
+## Trump’s Cuban fireworks are a gamble
+Will the leadership in Havana retaliate or dig in?
 
 ## Bangladesh’s Sheikh Hasina blocked after attempting return from India
 Former prime minister vows to try again next month despite facing death sentence
 
-## US attack targets Cuba’s drone and missile programme, Trump says
-President said ‘precision strike’ overnight destroyed military facility and naval shipyard in Havana
+## LIV golf star to write off $15mn bankruptcy claim to boost vendor payouts
+Bryson DeChambeau is expected to be among several players to decline recoveries in league shutdown
+
+## Cutting the digital cord in 2027
+One person on social media jokingly compared daily emails about compromised personal data to an Advent calendar
+
+## What the UK’s gin distillers can learn from Scotch
+Reinvention is a time-honoured trick for alcoholic drinks makers
 
 ## Singapore charges Megaspeed over Nvidia chip transfers
 Indictment marks first criminal action against cloud computing group suspected of aiding smuggling to China
@@ -18,50 +42,41 @@ The idea of funnelling more of the UK’s defined contribution schemes into priv
 ## Tories plan pension overhaul to ‘unleash’ investment in UK stocks
 Party wants to give individual pension savers greater choice
 
-## Slopes on the ropes: are Italy’s small ski resorts worth rescuing?
-Business at luxury skiing destinations booms, but Italian families complain they are being priced out
+## Kirloskar Industries opposes another term for Sanjay Kirloskar at KBL
+Kirloskar Industries rejects Sanjay Kirloskar’s MD return, citing no succession plan and high legal costs, as a January 21 ballot deadline looms for a 2027 start
 
-## Politicians need to promise less and deliver more
-The era of offering hope is over — mainstream leaders seeking to stop the far right must adopt the Nike slogan and just do it
+## Indian visitors help Sri Lanka beat 2025 tourism record
+Over 647,000 Indians travelled to Sri Lanka this year aided by easy connectivity and budget friendly options
 
-## Liquidity is not everything in markets
-Is the ease of reshuffling assets between investors really that vital in economic terms?
+## TGCSB Bureau asks banks to step up security amid spate of cyber attacks
+TGCSB advises banks to regularly install security patches, strengthen firewall configurations and improve security monitoring and incident response systems
 
-## London house prices set to fall further in 2027, according to FT poll
-High mortgage rates could weigh on demand in the capital, which other UK regions have outperformed for years
+## India’s rabi sowing tops 90% of normal area, even as wheat acreage trails by 10%
+Oilseeds emerge as the standout performer of the week, while the deficit in nutri-cereals narrows and paddy acreage lags
 
-## Botched mis-selling redress harms UK reputation
-FCA must be seen to be holding those responsible for car finance compensation fiasco to account
+## Rupee fell the most in six months on slower FII inflow
+Market participants cited a low-volume year-end backdrop and tighter liquidity as key drivers, with analysts warning the near-term resistance sits near 94.30 and downside support around 93.15
 
-## Amazon AI health assistant duped into helping list own bugs and errors
-Researchers were able to manipulate the tool to identify vulnerabilities in its code that could be tapped by hackers
+## Tata Trusts told to resolve trustee differences by Jan 15 or face legal action
+The push comes as Sir Ratan Tata Trust and Sir Dorabji Tata Trust juggle governance tensions and an AGM that’s been stuck since August
 
-## The silent epidemic unleashed by heat
-With 2027 set to be the hottest year on record, scientists are beginning to grasp the toll on the body
+## Kotak Mahindra Bank approves appointment of Paritosh Kashyap and Jaideep Hansraj Joint MD
+Kashyap and Hansraj are currently serving as the Whole-time Directors (Executive Directors) in the private sector banks
 
-## Apple flaw being actively exploited, says CERT-In; second high-severity alert in a week
-The vulnerability could allow attackers to execute malicious code, steal sensitive information and bypass security restrictions by luring users to specially crafted webpages.
+## Collection from capital gain tax crossed ₹2 lakh cr in FY26 for second successive years
+Collection from long-term capital gain tax increased to over ₹1.81 lakh crore in FY26
 
-## Sensex today | Stock Market Live: Sensex rises 150 pts, Nifty crosses 25,300 in volatile trade
-Sensex, Nifty, Share Prices Live: Indian stock markets opened on a flat note on Monday, with the benchmark Nifty 50 trading around 25,280, while the BSE Sensex edged up 18.93 points, or 0.02 per cent, to 82,198.13 amid weak global cues and low year-end trading volumes.
+## Tata Trusts given till January 15 to settle disputes or face legal action
 
-## Deendayal Port Authority in Gujarat signs 30 year concession pact with Essar
-The project, to be developed under the PPP model on a BOT basis, will comprise four berths and will be capable of handling Capesize vessels of up to 1,70,000 DWT
 
-## Hasina denied entry into Bangladesh, vows to ‘try again and again’
-Hasina’s attempted return from India ended in an about-turn at Petrapole after Bangladesh authorities denied her entry
+## Bank's gross NPAs fall to multi-decadal low of 1.5% at end-Sep 2026: RBI
 
-## Centre moves a bill to strengthen land acquisition process for roads
-According to the statement and object of the bill, it aims to enhance accountability, transparency, and efficiency in the land acquisition process through innovations through digitisation
 
-## Loan disbursal under PM Surya Ghar hits ₹49,863 crore
-According to PMSG: MBY data, a total of 31,28,892 loans have been sanctioned across the system, of which 24,85,650 loans worth ₹43,917.7 crore have been fully disbursed
+## Divorced daughter denied father's pension; why High Court ruled in her favour
+A government servant retired as Principal of a college. His daughter got married in April 2008. The man died in January 2012, following which his wife began receiving the family pension. However, after her death in February 2014, their daughter was not granted the pension. Seeking to claim her late 
 
-## Today’s Gold Rate in India December 28: Gold prices down in Delhi, Mumbai, Kolkata, Chennai, Bengaluru
-22, 24 carat Gold prices down across metro cities on December 28
-
-## Today’s Gold Rate in India December 28: Gold prices down in Coimbatore, Nagpur, Visakhapatnam, Surat, Jaipur
-22, 24 carat Gold prices down across other cities on December 28
+## AI boom loses steam: South Korea, Taiwan stocks tumble - what's ahead for investors
+Asian markets retreated as AI-related shares surrendered recent gains, with chipmakers pressured by tighter controls and lingering investor doubts. Samsung and SK Hynix posted steep declines, while TSMC slipped amid concerns that memory-chip supply could outpace demand. South Korean and Taiwanese fu
 
 ## Company gifts 1,700g gold on Diwali, taxman questions Rs 15.82 lakh expense; what ITAT ruled
 An electronics company in Mumbai under the Income Tax Department’s scrutiny after it distributed 1,700 grams of gold in the form of 5-gram and 10-gram coins to business associates and other recipients as part of its Diwali celebrations. While the company was handing out gold coins as festive gifts, 
@@ -75,65 +90,95 @@ India’s IPO market raised a record Rs 1.97 lakh crore through 138 mainboard is
 ## Gold price prediction: Where is gold headed in December 28, 2026 week?
 Gold price prediction today: The recent price action suggests consolidation after a sharp correction, rather than a confirmed reversal. Immediate support is around Rs 1,23,000-Rs 1,22,000, followed by Rs 1,20,000. On the upside, Rs 1,26,000-Rs 1,27,000 is the immediate resistance zone; a sustained m
 
-## Rupee slips to 93.10 against US dollar as strong greenback, weak equities weigh
-The rupee fell nine paise to 93.10 against the dollar as global and domestic pressures weighed. Dollar strength, higher US Treasury yields, tight liquidity, Middle East tensions and holiday trading added strain. Analysts anticipated further pressure, with forecasts ranging from 92.70–93.20 to 93.50–
+## Shami hits back at SP leader Azam Khan's ‘honour’ remark: ‘Look at yourself first’
+Khan had earlier alleged Shami “could not protect the honour of his own home”, in a seeming reference to the cricketer's marital dispute.
 
-## Stealing blankets, linen or damaging train seats? Get ready to pay steep fines
-Railway passengers or others found stealing railway linen or intentionally damaging seats, berths and electrical fittings could be fined Rs 2,000 to Rs 3,000 on the spot. Railway Minister Ashwini Vaishnaw said the changes are intended, among other objectives, to strengthen passenger and railway safe
+## 7 killed in gunfire in Manipur's Kamjong district, says police official
+Manipur chief minister N Biren Singh expressed anguish at the loss of civilian lives and said the recurring acts of violence were unacceptable.
 
-## Yes Bank shares jump over 4% as Japan's SMFG plans open offer to raise stake to 51%
-Yes Bank shares climbed after SMFG said it was weighing a move to raise its holding to 51%. Through SMBC, it owns 24.99% and could seek another 26% from minority investors, a transaction potentially worth more than $8 billion. If completed, it would make Yes Bank a subsidiary. Directors will review 
+## Meghalaya mine blast: NDRF finds no human remains or belongings, but search for workers to continue
+Officials said they found no human remains or personal belongings in the underground passages searched so far.
 
-## What are the top stocks to buy on December 28, 2026?
-Stock market recommendations: Engineers India, Astra Microwave Products are the top stocks recommended for buying by Sudeep Shah, Head - Technical Research and Derivatives, SBI Securities on December 28, 2026.
+## Orange alert issued for avalanches in 5 Uttarakhand districts till Tuesday evening
+Uttarakhand disaster management and rehabilitation secretary Vinod Kumar Suman said the district administrations had been directed to monitor vulnerable areas
 
-## Pune man, 86, loses ₹10 lakh in fake police arrest scam
-After sending bank and credit card images to build credibility, they threatened arrest and persuaded him to transfer ₹10 lakh. Police are investigating.
+## ACS officer arrested in ₹7.85cr civic body irregularity case: Assam Police
+Van Lal Limpuia Nampui was detained on Sunday evening and subsequently arrested, said Partha Pratim Saikia, additional superintendent of police
 
-## Lok Sabha extends JPC's report deadline on 'One Nation, One Election' proposal to 2027
-The JPC has conducted hearings in around 10 states and plans to consult civil society representatives and ministries before finalising its recommendations.
+## BRS seeks ED probe into links between sale of hospital chain and CM Reddy’s family
+On August 6, 2016, KKR Capital announced the acquisition of the hospital chain and completed it in November 2026
 
-## Kharge calls delimitation part of BJP’s ‘seat theft’ plan after getting caught in ‘vote theft’
-Mallikarjun Kharge alleged that delimitation is an attempt to redraw political geography in the BJP’s favour
+## Three killed, three injured as car rams into stationary truck on Indore-Ichhapur highway in MP
+Three died and as many were referred to Indore after a car with six Maharashtra residents hit a stationary truck under Balwada police limits, an official said
 
-## Biker, 40, killed as concrete crash barrier falls from flyover in Ghaziabad
-The accident took place when a truck travelling from Delhi on the flyover lost control and hit the cemented side barriers.
+## Himachal cold wave: Schools shut in parts of Chamba, Lahaul-Spiti, over 200 roads blocked
+Educational institutions stayed shut in some subdivisions of Chamba and Lahaul-Spiti as snowfall and rain hit Himachal; two national highways remain blocked.
 
-## Carpenter arrested for killing Damoh trader over stock market losses; 4 others held: Police
-The accused, a carpenter who had worked at the trader’s home for years, allegedly plotted the crime to recover losses of around ₹19 lakh in the stock market
+## Miracle of Istanbul: 45th seed Pranav beats Pragg, ends Magnus Carlsen’s reign to become World Rapid Champion
 
-## Nadda accuses Opposition of ‘hijacking’ House, warns of retaliation after Asansol mine walkout
-Nadda said the Opposition should understand that “if they do not allow the ruling party members to speak, we will not allow any member to speak from the Opposition side”
 
-## MP cops denied transit warrant for viral Kumbh woman's partner over injuries in escape bid
-MP cops denied transit warrant for viral Kumbh woman's partner over injuries in escape bid
+## Seven Naga persons killed as suspected militants ambush vehicles in Manipur
 
-## Delhi court frames charges against ex-Congress MP Bhadana in 2008 police assault case
-Bhadana pleaded not guilty to the charges and sought a trial. The matter has been set for further proceedings on January 8
+
+## Rajeev Khandelwal recalls texting wife’s father at 6 am before dating rumours broke: ‘I want to be man enough’
+
+
+## Experts pitch bigger bus fleet, dedicated corridors, better Metro integration to strengthen Pune’s public transport
+
+
+## More buses, longer Metro lines, but no immediate increase in Pune local trains
+
+
+## Jayakumar faced govt pressure over Sabarimala management before death, CPI(M) and BJP say
+
+
+## Roads that appear to defy gravity to puzzling stone carvings: 5 optical illusions in India
+
+
+## Tour de France winning team to participate in Pune Grand Tour
+
+
+## From family businesses to AI start-ups, Hong Kong’s women entrepreneurs forge new paths
+[The content of this article has been produced by our advertising partner.] From fourth-generation family businesses to innovative start-ups, 24 women entrepreneurs were honoured at the sixth Golden Bauhinia Women Entrepreneur Awards, a celebration that looked as much to the future as the present, w
+
+## Why some star CEOs get away with breaking the rules
+On paper, workplace relationship rules are strictest at the top: companies require disclosure and must remove reporting-line conflicts and treat executive concealment as grounds for dismissal. Yet three recent scandals ended very differently. Accenture applied its rules as written. On December 6, it
+
+## Banks expected to battle for business as Hong Kong mortgage refinancing registrations rise
+As mortgage refinancing registrations in Hong Kong rose for a sixth consecutive month in November to reach their highest level in nearly three years, analysts expected that banks would remain aggressive in competing for residential mortgage business in 2027. Driven by aggressive bank promotions and 
+
+## ‘Unplug the internet’: Chinese firms scramble to halt cyberattacks on bank payment links
+Across mainland China over the weekend, numerous corporate accountants were called back to their offices for an unusual task: disconnecting their computers from the internet. The precaution came amid a fresh wave of artificial intelligence-enabled cyberattacks targeting mainland China’s financial sy
+
+## Starbucks opens more Xinjiang stores as China’s coffee competition heats up
+Starbucks is expanding its footprint in western China’s Xinjiang Uygur autonomous region three months after its debut in the region, opening four stores in the capital Urumqi this month. The expansion comes as the US coffee chain seeks to appeal to local customers by incorporating intangible cultura
 
 ## Hong Kong to target tech firms, Southeast Asian companies for listings in 2027: minister
 Hong Kong will seek ways to attract stock market listings from specialised technology companies and Southeast Asian firms in 2027 to strengthen the city’s leading role as a fundraising centre, Secretary for Financial Services and the Treasury Christopher Hui Ching-yu said on Monday. The city will al
 
 ## BYD software update gives 3 million cars independent navigation on Chinese streets
-BYD, the world’s largest electric vehicle (EV) maker, has offered 3 million of its Chinese customers upgraded self-driving software that enables their cars to navigate city streets independently in its latest effort to spur sales through technological advancement The Shenzhen-based carmaker would co
+BYD, the world’s largest electric vehicle (EV) maker, has offered 3 million of its Chinese customers upgraded self-driving software that enables their cars to navigate city streets independently in its latest effort to spur sales through technological advancement. The Shenzhen-based carmaker would c
 
 ## Hong Kong stocks deepen losses as US strike on Cuba compounds AI chip-curb jitters
-Hong Kong stocks fell on Monday as a state buying-driven rebound in mainland Chinese stocks fizzled out, after geopolitical tensions intensified when the the US initiated an air strike on Cuba and as American legislation aimed at curbing China’s access to artificial intelligence chips was expected t
+Hong Kong stocks fell and a state buying-driven rebound in mainland Chinese stocks fizzled out on Monday after a US-initiated air strike on Cuba and American legislation aimed at curbing China’s access to artificial intelligence chips came closer to becoming law, heightening geopolitical risks. The 
 
-## How Hong Kong’s watchdog aims to tighten IPO oversight without killing market momentum
-Hong Kong’s initial public offering (IPO) market roared back to the top tier of global fundraising hubs in 2026, yet a string of alleged share-rigging scandals has left regulators facing a delicate test: how to clean up the market without killing its momentum. Proceeds surged 57 per cent year on yea
+## What Trump Really Wants From Cuba
+The president is looking to reprise a model of U.S. influence that has already failed on the island.
 
-## AIFC to host AIFC Connect: Hong Kong 2027 in partnership with HKEX
-[The content of this article has been produced by our advertising partner.] The Astana International Financial Centre (AIFC), in partnership with Hong Kong Exchanges and Clearing Limited (HKEX), will host AIFC Connect: Hong Kong 2027 on 28 January 2027.The event will bring together senior representa
+## U.S. Strikes Cuba, Targeting Alleged Drone and Missile Program
+Trump describes attack as limited but leaves door open to further military action.
 
-## Hong Kong offices with certified digital connectivity command 4.9% rental premium: Colliers
-Hong Kong commercial buildings that are certified to have reliable and efficient digital connectivity are likely to see better rental premiums than assets that have not obtained the rating, according to a study by Colliers. Commercial property assets that secured a digital connectivity certification
+## The Movies That Helped Us Make Sense of 2026
+Our best film reviews of the year.
 
-## Mainland Chinese firms fundraising in US sinks to multi-year low amid bilateral uncertainty
-The number of mainland Chinese firms seeking initial public offerings (IPOs) in the United States has dropped to a multi-year low, as bilateral uncertainties constrain fundraising activities and Hong Kong provides a clearer alternative. Mainland Chinese companies completed just three IPOs in the US 
+## Trump’s Corrupt Year
+Will the new Democratic-controlled Congress prompt a reckoning?
 
-## As new property taxes roll out in UK, Hong Kong and mainland investors face returns risks
-Overseas investors in UK residential property – including buyers from Hong Kong and mainland China – face a wave of tax and regulatory reforms in 2027 and 2028 that analysts warn could further erode returns, particularly in England. Starting April 6, 2027, rental profits in England, Wales and Northe
+## 5 Key Stats on Conflict in 2026
+Battle lines blurred, arms sales boomed, and civilians paid the price.
+
+## How the Russia-Ukraine War Has Shifted
+From missile strikes to an escalating hybrid war, these were the year’s key developments.
 
 ## Our Best Profiles of 2026
 The personalities who captivated our writers this year.
@@ -141,47 +186,29 @@ The personalities who captivated our writers this year.
 ## Latin America’s Turbulent 2026
 The U.S. experienced hard-power victory and soft-power defeat in the region.
 
-## The Political Aftermath of This Year’s Energy Shock
-There is no going back to the way things were before the U.S.-Israeli war on Iran.
+## Australia to Settle Free Trade Deal With EU in 2027
+The agreement was negotiated over eight years and is expected to add around $10 billion annually to the Australian economy.
 
-## How Countries Navigated Washington’s Absence in 2026
-Middle powers banded together—but they have also unintentionally driven disorder.
+## China and Central Asia Discuss Afghanistan
+At the seventh China-Central Asia Foreign Ministers’ meeting, Afghanistan was a key agenda item.
 
-## What Has Trump’s Trade War Ever Done For Us?
-Two years of ever-expanding tariffs haven't achieved the administration's goals.
+## China Mobilizes National Data Infrastructure to Power Its AI Economy
+The country’s latest data governance move marks a transition from security and sovereignty regulations toward elevating data as a strategic economic resource for the AI era.
 
-## The Books That Made FP Contributors Reflect This Year
-Our favorite reviews of 2026.
+## China’s AI Rollout: Transformation or Bubble?
+Beijing is investing heavily in AI development and infrastructure, potentially reviving its economic fortunes, but at the risk of replacing a property bubble with an AI-related one.
 
-## Why Anger Boiled Over in Europe This Year
-Frustration over economic conditions drove unrest on the continent and beyond in 2026.
+## Kim Says North Korea Has Strengthened Its Nuclear Posture
+Closing a four-day party meeting, the North Korean leader also said new military units are ready to counter the latest threats.
 
-## In 2026, Israel’s Ties With the United States Peaked—and Plummeted
-Whether a new government can restore relations with Washington remains unclear.
+## Japan’s Record FY2027 Defense Budget Prioritizes ‘New Ways of Warfare’
+Tokyo’s proposed 48.2 percent increase in defense spending puts four "key capabilities" and four "key foundations" at the center of a five-year military buildup.
 
-## Bangladesh Wanted Hasina Back. Why Is It Now Resisting Her Return?
-Hasina says she will return home on December 28. A heavy deployment of Bangladeshi security forces awaits her on the Bangladesh side of the border.
+## Onward to 2027: What’s Next in Asia Geopolitics
+As we embark on a new year, what’s in the cards for Asia?
 
-## What Did Thailand’s War on Cambodian Scams Achieve?
-Thailand’s brief 2025 war and continued occupation of Cambodian border scam compounds have failed to curtail cyberscams as the industry adapts.
-
-## Kazakhstan’s Critical Raw Materials: Kazakh-owned, Chinese-built, but Where is the EU?
-Although the EU is Kazakhstan’s largest buyer of CRM exports, excluding copper, EU companies are entering a market where China already has broad structural weight.
-
-## How Closely Will President Dissanayake Tie Sri Lanka’s Economy to India’s?
-He has been invited as chief guest at India’s Republic Day Parade. Will the two sides sign a free trade agreement with far-reaching implications for India during that visit?
-
-## India in 2026: Despite Sparks of Popular Discontent, Modi’s BJP Expanded Power
-Even as economic insecurity and poor employment prospects fueled one of the most remarkable youth uprisings of Narendra Modi’s tenure, his BJP conquered new territories.
-
-## Where Will the Seized Billions from the Mekong Scam Compounds Go?
-Restitution for the victims of organized crime is seen as a legal issue heading into 2027.
-
-## $2.5 Billion Data Center Proposal in Nepal’s Mountains Invites Scrutiny
-The data centers – to be built by an American company – would sit right next door to China.
-
-## Central Asian Diplomatic Style in 2026: As Many Vectors as Necessary
-The pace at which Central Asian elites have been trotting around the globe and hosting foreign delegations highlights the region’s growing role in world affairs.
+## Philippines Reiterates Its Sabah Claim
+The Philippine government has reiterated its claim over some parts of Sabah, which prompted a rebuff from Malaysian authorities.
 
 ## Ukraine’s Medics Are Innovating on the Battlefield While U.S. Military Medicine Is Missing in Action
 Over four years of total war, Ukraine has become the world’s most compelling and consequential test bed for battlefield medicine. Old-school military tactics have merged with drones and AI to increase battlefield lethality, while attacks on military medics, civilian hospitals, and population centers
@@ -231,29 +258,29 @@ Statesmen's Forum: The Right Honourable Theresa May, MP, Home Secretary, United 
 ## Strategic Opportunities in the Indo-Asia-Pacific with Admiral Harry B. Harris
 Strategic Opportunities in the Indo-Asia-Pacific with Admiral Harry B. Harris Listing Summary Please join us for a discussion with Admiral Harry B. Harris, Commander, U.S. Pacific Command, on the Strategic Opportunities in the Indo-Asia-Pacific. Drupal Admin Tue, 01/26/2016 - 11:20 Featured Image Im
 
-## Political earthquake: Serbia elects student-backed professor as president
-Anticorruption candidate Radomir Saicic elected Serbia's president, ending Aleksandar Vucic’s long grip on power.
+## Thailand’s Supreme Court suspends 25 senators in alleged vote-rigging case
+The Election Commission accused 77 people of colluding to buy and rig votes in the 2024 Senate election.
 
-## Why Netanyahu needs chaos
-The goal is to bring down the new government but not hold new elections.
+## ‘Treacherous attack’: Cuba severs diplomatic ties with US
+Cuba’s foreign minister Bruno Rodriguez says the country’s leaders will not leave the island after a US air strike.
 
-## Hezbollah MP says Beirut shoe factory blast was caused by chemical fire
-Hezbollah MP says a chemical reaction at a shoe factory caused three explosions in Beirut’s Dahiyeh.
+## Damage and destruction at Cuban site after US strikes
+Soldiers inspect damage at a Havana military facility after US strikes hit a Cuban naval shipyard.
 
-## US strikes Cuba live: Trump announces Havana port attacks
-US President Donald Trump has said the United States launched a strike against Cuba.
+## Russian strikes kill 8 in Ukraine as Putin confirms missile entered Finland
+Russian president tells Finnish counterpart a cruise missile crossed into Finland last week in 'unintentional' incident.
 
-## Trump says US launched strike against Cuba
-US president says attack destroyed a military facility and a naval shipyard in Cuba's capital, Havana.
+## Trump: Cuba was ‘a direct threat to our homeland’
+US President Donald Trump says Cuba’s weapons programme threatened US security, Cuba rejects the claim.
 
-## Israeli air strike interrupts live report in eastern Lebanon
-An Israeli air strike hit a building in Nabi Sheet, eastern Lebanon, interrupting a live television report.
+## Building in Istanbul collapses onto highway during demolition
+An 11-storey building collapsed onto a highway in Istanbul while it was undergoing controlled demolition.
 
-## Former Bangladeshi Prime Minister Sheikh Hasina arrives at India border
-Former Bangladeshi Prime Minister Sheikh Hasina arrives at India border
+## Major airlines halt flights to Cuba after US air strikes
+FAA extends airspace restrictions after US attack; airlines reroute flights to avoid Cuban airspace.
 
-## Glimmer of hope for Manchester United amid fan protests
-Protest groups have called for Manchester United fans worldwide to boycott sponsors of the English Premier League club.
+## Greek Migration Minister makes no apologies for ‘protecting its borders’
+Greece's migration minister defends his country’s policy to crackdown on asylum seekers and undocumented migrants.
 
 ## Domestic funding cheaper as hedging costs push up ECB rates: SMFG India Credit CFO
 SMFG India Credit plans 15-20% annual book growth over the next two to three years. It aims for 60% secured lending and 40% unsecured lending, shifting portfolio mix over time. Domestic funding remains preferable as overseas borrowing and hedging costs rise despite India's repo-rate increase. The le
