@@ -1,67 +1,79 @@
 # AION Intelligence
 
+## Putin joins world leaders in condemning US strikes on Cuba
+British Prime Minister Andy Burnham says London ‘can’t support’ attack
+
+## Ethiopia has a new emperor
+Constitutional amendments could keep Abiy Ahmed in power until 2039
+
+## Wall Street banks shrug off IPO trading weakness with fee bonanza
+Investment banks’ revenues from listings soar 55% from the previous year to $3.7bn
+
+## AI-driven megadeals push global M&A above $5tn
+Rush to add artificial intelligence capabilities helps lift dealmaking to second-biggest year on record
+
+## UK parliament to snub Chinese premier during visit
+Li Qiang will not be invited to address MPs and peers during next month’s trip in response to Beijing’s sanctions against several British legislators
+
+## Cuba — and Trump’s craving to appear strong
+The world should be on notice about the US president’s escalating bias for chaos
+
+## Brazil’s corporate defaults reach highest level in a decade
+Elevated interest rates put pressure on companies
+
 ## FirstFT: A look at Cuban drones Trump claims threatened the US
 Also in today’s newsletter: Shell’s court challenges
 
-## UK cannot support US strikes on Cuba, says Miliband
-Foreign secretary said Britain had not seen evidence to ‘justify this military action in international law’
+## What airlines can do to fix the sputtering engine market
+Insourcing by the likes of Ryanair and IndiGo marks an attempt to redraw the boundaries between airlines and their biggest suppliers
 
-## Indonesia levy on miners’ profits hits shares
-President Prabowo Subianto has sought to squeeze commodities export industries for state revenue
+## Liberty Global to sell stake in Belgian unit ahead of Ziggo listing
+Telecoms group to sell majority stake in Wyre to French private equity firm Ardian for €711mn
 
-## Analysts’ views: hopes high for better performance in 2027 after difficult year
-War in Iran hindered accurate forecasts for central bank rate paths
+## Billionaire trader Chris Rokos paid himself £132mn this year
+Hedge fund manager’s payout fell 72% compared with previous year as overall profit pool available for firm’s partners dropped
 
-## The ‘Netanyahu Intifada’
-Gadi Eisenkot’s new Israeli government is facing a domestic crisis spurred on by former premier Benjamin Netanyahu
+## Discount retailer Poundstretcher on brink of collapse
+UK chain says it is close to appointing administrators while efforts to find a buyer continue
 
-## Eight charts that show where the world is heading
-Will AI transform the economy? And what will happen to Manchester City?
+## US takes record share of private capital fundraising despite Trump turbulence
+Funds based in the US received more than three-fifths of new cash allocated to private capital in 2026
 
-## UK banks fight their version of the £100k tax trap
-Rules designed to keep lenders safe are deterring mergers that might otherwise help boost business
+## Alleged extra payments to MSRDC: US Court appoints Dutch investment firm as the lead plaintiff in lawsuit against HDFC Bank
+The case relates to alleged disguising of extra interest payments by India’s largest private sector bank as marketing expenditure
 
-## 11 jolly ways to spend it in January
-Secret saunas, King cakes, the best new winter rugs and more
+## Non-PF assets drive PMS industry’s strongest monthly growth of FY27
+PMS assets rise 2.2 per cent to ₹45.50 lakh crore in November, supported by a 9.3 per cent jump in equity holdings.
 
-## European IPOs buck global trend to shrink in 2026
-Many candidates shifted plans due to volatile geopolitics and turmoil in key sectors such as software and defence
+## Monthly LPG under-recovery rises 32% to ₹339 per cylinder in November; may hit ₹370 in December 2026
+Elevated Saudi contract prices and winter demand are adding to the burden on oil marketing companies, which sell domestic LPG cylinders below market-determined rates
 
-## Everyone wants airport lounge access. That’s a big problem
-Credit cards are mass-marketing exclusivity
+## Sensex, Nifty fall on F&O expiry; rupee weakens to six-week low
+Sell-off in banking stocks, rising crude oil prices and rupee depreciation also weigh on markets
 
-## Tanker profits soar as freight rates hit records amid conflicts and droughts
-Industry players seeing historic levels of wealth generation as attacks on vessels and bad weather hit key shipping routes
+## Charity Commissioner asks Sir Ratan Tata Trust to appoint new trustees, comply with norms
+SRTT must comply with the directive by January 15 and ensure that only one of its six board members has perpetual tenure
 
-## UK urged to stockpile critical minerals from old batteries
-‘Black mass’ from discarded power sources contains metals such as lithium and cobalt and is essential to a range of industries
+## Coca-Cola India posts 15% decline in FY26 net profit to ₹524 crore
+Revenue declined as India’s beverage industry faced a tough year: weak summer demand, early monsoon, and rising competition from regional makers
 
-## Shell targeted in series of climate legal test cases
-Oil and gas group has become ‘central character’ in litigation, say experts
+## Trump’s offshoring review can breathe life into stalled HIRE Act in 2027
+The Act proposes a 25% tax on ‘outsourcing payments’ to foreign firms by US companies and prohibition on tax deductions of such payments
 
-## Premier Explosives bags ₹375 cr contracts to supply decoy flares for IAF
-Through one contract the IAF will procure both, normal infrared (IR) flares and next generation multi-spatial (MS) flares, while the other is just for IR counter measures, sources in Premier Explosives Ltd said
+## India extends sugar stockholding limits for bulk consumers till March 2027, eases norms for imports
+Under the Sugar (Stockholding Limit of Bulk Consumers) Order, 2027, bulk consumers can continue to hold domestically procured sugar up to 15 days’ consumption
 
-## Sensex today | Stock Market Live: Sensex falls 0.75%, Nifty slips 0.61% as crude prices weigh on sentiment in afternoon trade
-Sensex, Nifty, Share Prices LIVE: Market benchmark indices Sensex and Nifty remain in red on Tuesday morning amid fresh foreign fund inflows, buying in bank stocks and a positive trend in Asian equities
+## Parl panel flags gaps in India's approach to crypto regulation, urges safeguards
+India’s parliamentary finance committee said comprehensive cryptocurrency regulation remains difficult, prioritising investor protection and monetary sovereignty amid risks. It urged using existing laws to address customer safeguards, while distinguishing blockchain technology from privately issued 
 
-## Top 3 worst-performing sectors in 2026: What dragged them down?
-Manish Bhandari, Founder, CEO & Portfolio Manager at Vallum Capital, said AI-led pricing pressure in IT, higher tobacco taxes in FMCG, and crude oil volatility in oil and gas
+## Sugar stockholding limit extended by three months, new rules take effect from Jan 1
+From January 2027, consumers may hold sugar stocks for 15 more days under new rules. The order will retain 15-day limit for sugar procured in India through March 31, 2027. DGFT importers may keep sugar beyond 30 days if mills refine it for their use. The ministry says the rule supports operations wh
 
-## Rupee edges closer to 94 against US dollar as oil prices, corporate demand weigh
-The rupee closed at 93.5725 per dollar, barely changed from its close at 93.4950 ‌in the previous session.
+## Services activity expands 9.9% in October as transport, banking and IT drive growth
+India's services sector recorded 9.9% year-on-year growth in October 2026, with expansion across 20 of 22 sub-sectors. Administrative and support services led growth at 20.8%, followed by water transport and road transport. Banking, IT, broadcasting, accommodation, education and professional service
 
-## US expands Tesla door handle probe to 3.7 million vehicles
-The probe now spans Tesla’s Model S, X, 3, Y and Cybertruck, and covers models with ​electronic exterior door handles ‌and no exterior mechanical override
-
-## Death toll rises to 17 in J-K avalanches
-
-
-## Hindustan Construction Company bags ₹375-cr order from Adani Group
-The contract is for the construction of a 2.9 million tonnes per annum cement grinding unit at Kalyan in Maharashtra
-
-## Indian envoy called in by Bangladesh govt; Dhaka expresses anguish over Hasina's attempted return
-Dhaka expressed concern over Hasina’s attempt to cross the Benapole border from India, alleging facilitation by Indian authorities and reiterating its demand for her extradition.
+## Kal, aaj, aur kal: FIIs love story with India
+In 2025 and for a majority of 2026, India was a story that most global investors were seemingly ignoring. The domestic fundamentals were in place - India continued to be the fastest growing major economy in the world. Yet, flight of foreign capital emerged as a real risk, derailing years of equity r
 
 ## Inflation outlook 2027: Will your grocery bills get lighter? What to expect in the new year
 Indian households may face continued cost pressures through early 2027 as food inflation remains elevated despite growth. Retail inflation reached 6.17 per cent in November, while food inflation rose to 9.04 per cent. Weak harvests, delayed sowing and possible El Niño effects could sustain prices un
@@ -75,65 +87,35 @@ According to the Motilal Oswal report, the 8th Central Pay Commission (CPC) has 
 ## Stock market outlook 2027: Can Nifty50 hit 28,000 after a lacklustre 2026? Key factors to watch
 Analysts see the Nifty potentially nearing 28,000 in 2027 as Indian equities rebound and reach new highs. After falling about 3% in 2026, shares recovered some ground with domestic institutional support. Overseas fund withdrawals, higher crude prices, currency worries and rich valuations weighed on 
 
-## Joint locker, 180 sovereigns of gold: Why Court denied survivor’s ownership claim
-A key factor in the Kerala High Court’s reasoning was the difference between a joint bank account and a jointly held locker. While a joint account involves questions about the account holders’ rights over the money deposited, a locker merely provides a facility to keep valuables securely. The fact t
+## India rejects Bangladesh’s allegations over Hasina’s return bid, urges Dhaka to rein in ‘elements vitiating’ ties
+Sheikh Hasina was turned back by Bangladeshi authorities when they attempted to cross the Petrapole-Benapole border crossing in West Bengal on Monday
 
-## Stock market today: BSE Sensex tumbles 500 points, NSE Nifty50 slides to 25,200 levels
+## Congress sets up coordination committees in 4 party-ruled states
+The committees have been formed in Himachal Pradesh, Karnataka, Telangana and Keralam.
 
+## BJP appoints Ritu Khanduri Bhushan as Uttarakhand election campaign committee chairman ahead of 2027 Assembly polls
+The appointment comes as the BJP begins preparations for the upcoming polls in the state, where the party is seeking a third consecutive term in power.
 
-## What's the gold price outlook for December 29, 2026?
-Gold price prediction today: Liquidity remains thin as the year draws to a close, potentially exaggerating short-term price movements.Against this backdrop, gold may trade in a range-bound fashion in the very short term, although the broader near-term outlook remains bearish. Gold, heading for its w
+## Parliamentary panel pulls up MHA for passing cybercrime law proposal to MeitY
+The Committee on the Empowerment of Women tabled its report in Parliament on Tuesday, reviewing the government's action on its March 23 report.
 
-## Delhi-Haridwar travel time cut to just 2.5 hours with new 50.7-km highway stretch
-The National Highways Authority of India (NHAI) on Friday opened the 50.7-km-long, six-lane Haridwar Spur. Developed under the Bharatmala Pariyojana at an estimated cost of Rs 1,500 crore, the highway brings down the journey time between Delhi and Haridwar to approximately two-and-a-half hours. The 
+## From airlifting stranded civilians to dropping supplies: IAF bolsters rescue efforts as avalanches cut off parts of Kashmir, Ladakh
+Snowfall across JK, Ladakh has affected daily life, disrupting road and air travel. More than two dozen avalanches have struck Sonamarg, Gurez and Machil areas.
 
-## BJP, Uttarakhand Kranti Dal workers clash in Chamoli ahead of CM Dhami's visit, 3 injured
-BJP worker Kuldeep Rawat alleged that he and his associates were attacked while travelling towards Gairsain after putting up party banners and posters.
+## Coimbatore murder: Accused R Sanjay’s parents shifted to Salem police department
+The move follows an appeal from the victim's relatives asking that the two police officers be kept away from the case towards ensuring an impartial probe.
 
-## BJP wary of upper-caste dent if SP-Congress talks for Uttar Pradesh elections fail
-The Brahmins constitute one of the state's largest caste blocs and wield considerable influence in over 100 assembly seats.
+## EAM Jaishankar praises Vikram Misri's tenure as foreign secretary
+It is not immediately known what role Misri will be assigned. In July this year, the government gave Misri a one-year extension in service.
 
-## BJP appoints N Biren Singh as chairman of election committee for Manipur
-BJP appoints former Manipur CM Biren Singh as chairman of the party's campaign committee for upcoming assembly polls in the state.
+## Maldivian presidential aide denied entry to India; MEA says govt looking into the matter
+In New Delhi, Ministry of External Affairs spokesperson Randhir Jaiswal on Tuesday said that the government is looking into the matter.
 
-## Bodies of seven Nagas moved to Kamjong town hall after ambush; forces deployed
-Seven Nagas were killed and two wounded in a Kamjong ambush, heightening tensions and prompting calls for an impartial probe.
+## Haote Energy Saving set to launch Hong Kong’s first IPO of 2027: sources
+Chinese energy management company Guangzhou Haote Energy Saving Technology will begin taking investor orders on Wednesday ahead of what could be Hong Kong’s first stock debut of 2027, according to people familiar with the matter. The Guangzhou-based company aims to raise about HK$300 million (US$38.
 
-## Plea in SC challenges Madras HC order striking down quota for Christian fishers
-Plea in SC challenges Madras HC order striking down quota for Christian fishers
-
-## ‘Have you reached heaven?’ Mallikarjun Kharge hits back at Amit Shah over Ambedkar remarks
-Kharge also questioned the use of the term ‘Vanvasi’ for Adivasis and accused the BJP and RSS of undermining their identity.
-
-## 2 tourists from Delhi-NCR killed as car skids on black ice, falls into gorge in Himachal
-Two people were killed and two others injured after a Haryana-registered SUV skidded on black ice and plunged into a gorge near Maling Nala on NH-5.
-
-## Revisit 1959 ruling that forcibly undressing woman is not attempted rape: Supreme Court told
-The proceedings were initiated after the Patna high court’s July 9 verdict held that removing a woman’s salwar and pressing her chest didn’t amount to attempt to rape
-
-## Pritam pens emotional note after mother’s death, recalls her last moments: ‘I lied to her’
-
-
-## UP man gets bail in rape-conversion case after victim alleges Bajrang Dal pressure
-
-
-## 3 Mumbaikars have heart emergencies after a cough and cold: What doctors discovered
-
-
-## Sujatha Mohan sets record straight on alleged ‘rivalry’ with KS Chithra: ‘Very fond of each other’
-
-
-## C Raja Mohan writes | Strike on Cuba is Trump’s warning to China and Russia
-
-
-## Woman officer’s transfer stayed over autistic daughter’s therapy: Chhattisgarh High Court
-
-
-## Insured diamond slips off ring, Delhi couple wins Rs 3.85 lakh after claim rejection
-
-
-## UP man died in car buried under Kashmir snow, now another death in family
-
+## Hong Kong home prices fall for second straight month in November as rents hit record high
+Hong Kong home prices fell for a second consecutive month in November, extending the downward momentum in the residential market as higher borrowing costs and abundant new-home supply weigh on buying sentiment going into 2027. The private residential price index fell 0.72 per cent month-on-month to 
 
 ## Air China’s Cuba flight remains on track despite US strikes. Will it take off?
 As international airlines began cancelling or suspending flights to Cuba following US air strikes on the Caribbean nation, attention turned to a Chinese carrier that had yet to alter its schedule. Air China, the only Chinese airline operating regular services to Cuba, had not announced any changes a
@@ -153,11 +135,20 @@ China’s Tianqi Lithium has raised its annual sales volume cap for Albemarle Ge
 ## Chinese tennis star Zheng Qinwen hits an ace with investment in US$1b AI start-up
 A venture capital platform linked to the family of tennis ace Zheng Qinwen has invested in a high-flying artificial intelligence start-up, as the 24-year-old joins a growing list of Chinese sports stars – from Li Ning to Yao Ming – seeking to build up their own business empires. Hubei Taomi Internat
 
-## Why Hong Kong’s IPO market thrived in 2026 even as the Hang Seng Index tumbled
-Hong Kong finished 2026 in second place in global initial public offering (IPO) rankings despite posting its largest fundraising haul since 2010, underscoring how a flood of mainland “A+H” deals was overshadowed by jumbo Wall Street listings. A total of 132 companies raised US$51.8 billion on the Ho
+## 4 Predictions for China in 2027
+What we’re watching in the new year, from the party congress to the AI race.
 
-## Chip designer Alkaidsemi jumps 94% on Hong Kong debut as Kunlun New Energy falters
-Hong Kong investors showed a strong appetite for semiconductor-related stocks on Tuesday as two mainland Chinese companies made their trading debuts, with shares of chip designer Alkaidsemi opening at double their offering price. Alkaidsemi, a fabless semiconductor designer, closed at HK$51.30, up 9
+## Trump’s Imperial Overstretch Could Be the Last Straw for NATO
+The administration’s chaotic foreign policy is deepening the schism within the alliance.
+
+## Read From This Year’s Buzziest Books
+Our favorite excerpts of 2026.
+
+## The Year That AI Warped the Global Order
+How the technology is affecting countries beyond the United States and China.
+
+## How the Iran War Upended the World
+Geopolitics looks very different today than it did at the start of 2026.
 
 ## How the World Is Reacting to Trump’s Cuba Strikes
 Most governments were quick to condemn the military action—with a few notable exceptions.
@@ -168,44 +159,29 @@ The president is looking to reprise a model of U.S. influence that has already f
 ## U.S. Strikes Cuba, Targeting Alleged Drone and Missile Program
 Trump describes attack as limited but leaves door open to further military action.
 
-## The Movies That Helped Us Make Sense of 2026
-Our best film reviews of the year.
+## How Japan Could Help Solve the Hong Kong Studies Predicament
+The National Security Law has made much research impossible in Hong Kong. Japan could help.
 
-## Trump’s Corrupt Year
-Will the new Democratic-controlled Congress prompt a reckoning?
+## Parsing China’s Protocol
+The principles of left and right differ at home and abroad.
 
-## 5 Key Stats on Conflict in 2026
-Battle lines blurred, arms sales boomed, and civilians paid the price.
+## The Potential and Shortfalls of Myanmar’s Revolutionary Steering Council
+The new institution has been hailed as the resistance’s long-awaited answer to fragmentation, but its concrete achievements remain less clear.
 
-## How the Russia-Ukraine War Has Shifted
-From missile strikes to an escalating hybrid war, these were the year’s key developments.
+## Vietnam Reaffirms Support for Cuba, Condemns US Air Assaults
+Several other Southeast Asian governments also condemned the attack, demanding a full respect for sovereignty and a return to peaceful dialogue.
 
-## Our Best Profiles of 2026
-The personalities who captivated our writers this year.
+## Vietnam: 40 Years of Doi Moi
+The overhyped success of Đổi Mới was merely a matter of giving people back the economic success they had before, under the Communist Party's management.
+
+## Current Malaysian Government to Remain in Place After Monarch’s Intervention
+King Sultan Ibrahim has succeeded in stabilizing the political situation, but talk of a snap general election is likely to intensify.
 
 ## The Year That Was: Assessing India’s ‘Neighborhood First’ Diplomacy in 2026
 Relations with Pakistan and Bangladesh remained fraught with tension. However, ties with Sri Lanka and Nepal improved.
 
 ## Australia to Settle Free Trade Deal With EU in 2027
 The agreement was negotiated over eight years and is expected to add around $10 billion annually to the Australian economy.
-
-## China and Central Asia Discuss Afghanistan
-At the seventh China-Central Asia Foreign Ministers’ meeting, Afghanistan was a key agenda item.
-
-## China Mobilizes National Data Infrastructure to Power Its AI Economy
-The country’s latest data governance move marks a transition from security and sovereignty regulations toward elevating data as a strategic economic resource for the AI era.
-
-## China’s AI Rollout: Transformation or Bubble?
-Beijing is investing heavily in AI development and infrastructure, potentially reviving its economic fortunes, but at the risk of replacing a property bubble with an AI-related one.
-
-## Kim Says North Korea Has Strengthened Its Nuclear Posture
-Closing a four-day party meeting, the North Korean leader also said new military units are ready to counter the latest threats.
-
-## Japan’s Record FY2027 Defense Budget Prioritizes ‘New Ways of Warfare’
-Tokyo’s proposed 48.2 percent increase in defense spending puts four "key capabilities" and four "key foundations" at the center of a five-year military buildup.
-
-## Onward to 2027: What’s Next in Asia Geopolitics
-As we embark on a new year, what’s in the cards for Asia?
 
 ## Most Read Cogs of War Articles of 2026
 2026 was billed as a proving-ground year for the defense tech industry. It was certainly a year in which underinvestment in emerging technologies and the industrial base became apparent.There were major milestones: The department finally began buying low-cost unmanned systems at scale, continued its
@@ -255,29 +231,29 @@ Statesmen's Forum: The Right Honourable Theresa May, MP, Home Secretary, United 
 ## Strategic Opportunities in the Indo-Asia-Pacific with Admiral Harry B. Harris
 Strategic Opportunities in the Indo-Asia-Pacific with Admiral Harry B. Harris Listing Summary Please join us for a discussion with Admiral Harry B. Harris, Commander, U.S. Pacific Command, on the Strategic Opportunities in the Indo-Asia-Pacific. Drupal Admin Tue, 01/26/2016 - 11:20 Featured Image Im
 
-## Africa’s cocoa farmers should not foot Europe’s green bill
-New EU rules demand proof of where cocoa was grown but do not require farmers to be paid for providing it.
+## Brazil, Canada and Mexico issue joint condemnation of US attack on Cuba
+The statement, signed by each country's top diplomat, signals deepening ties amid growing global uncertainty.
 
-## Iran officials denounce US attack on Cuba, warn of ‘urgent threat’ to peace
-Top officials accuse Washington of flouting international law and declare solidarity with Cuba after Havana strikes.
+## UK PM ‘can’t support’ but avoids condemning US attack on Cuba
+Burnham questions evidence to justify US strike as Russia and China stand firmly with their ally in Havana.
 
-## Black Sun, Crusader cross: How far-right symbols spread across borders
-The far right has a shared set of symbols, drawn from Italian fascist slogans, Nazi imagery and Norse mythology.
+## Why has Trump accused Cuba of funding Black Lives Matter?
+The allegations hark back to Cold War-era accusations linking civil rights groups to communist influence, analysts say.
 
-## Seven killed as ethnic violence flares in India’s Manipur
-Former Manipur chief minister demands action after deadly ambush amid ongoing ethnic strife in the state.
+## Why is Trump doubling down on the Monroe Doctrine now?
+Trump imposed the presidential policy in justifying US strikes on Cuba.
 
-## Cristiano Ronaldo makes plea for world peace: ‘Stop the wars’
-Sporting icon Ronaldo says the world needs peace so people, especially younger generations, can live without anxiety.
+## Russian attack on Ukraine kills three people
+At least three people were killed and four injured in Russian attacks on Ukraine's Zaporizhzhia Tuesday morning.
 
-## Salva Kiir seeks to extend 15-year rule in South Sudan election
-South Sudan President Salva Kiir has launched his campaign for another term after more than 15 years in power.
+## 10-year-old Palestinian girl killed by Israeli gunfire in Gaza
+A 10-year-old Palestinian girl, Rawan al-Marnakh, has been killed by Israeli gunfire in northern Gaza.
 
-## Malaysia’s Anwar rules out Zahid return as deputy PM, offers new role
-Leader of the Barisan Nasional coalition offered role as minister in the Prime Minister's Department, Anwar says.
+## Rival leaders manoeuvre for power as Libya unity talks falter
+Analysts say PM Dbeibah and eastern military chief Saddam Haftar are acting to strengthen their own power.
 
-## Children in Yemen’s Sanaa live in fear of going to school
-Parents in Sanaa prioritise safety over education as escalating air strikes heighten fears for their children's lives.
+## Finland boosts air defences after shooting down Russian missile
+NATO member Finland buys $85m advanced drone detection radar after intercepting Russian missile.
 
 ## CFO Churn: India Inc records 543 CFO appointments in 2026; HDFC Bank, Nestlé, SBI among key names
 Banking, manufacturing, pharmaceuticals and consumer businesses witnessed finance leadership changes during the year, with several companies appointing new CFOs and elevating existing executives to board-level positions.
@@ -303,6 +279,9 @@ This week's developments span leadership transitions across the automobile, chem
 ## India's path to Viksit Bharat 2047 rests on five key pillars: FM Sitharaman
 Union Finance Minister Nirmala Sitharaman has highlighted five key pillars for making India a developed nation by 2047, saying inclusive growth, self-reliance, financial strength, continuous skill development and preservation of the country's civilisational values.
 
+## What are RBI’s new digital payment protections? Refund deadlines, compensation, customer rights
+RBI’s consolidated digital payment directions specify refund deadlines, automatic compensation of ₹100 per day for eligible delays, customer rights and grievance redressal obligations for payment providers.
+
 ## RBI in talks with foreign central banks on cross-border digital rupee settlements: Govt
 The Reserve Bank of India (RBI) is holding discussions with central banks of other countries to explore the possibility of using the digital rupee for cross-border wholesale settlements, the government informed Parliament on Monday.
 
@@ -323,7 +302,4 @@ Complaints against digital lending applications have risen sharply to 8,936 in t
 
 ## Govt to draw up action plan to boost FTA utilisation, plans month-long outreach from Jan 5
 Sessions will unpack tariffs, product eligibility, origin criteria, standards, certification, labelling and customs, supported by government bodies, diplomatic missions and industry groups.
-
-## Banking reforms bill proposing 49% FDI in PSBs introduced in Lok Sabha, sent to standing committee
-Finance Minister Nirmala Sitharaman on Thursday introduced the Banking Corporate Governance Reforms Bill, 2026. The bill proposes to raise the foreign investment limit in public sector banks from 20 per cent to 49 per cent.
 
