@@ -1,67 +1,64 @@
 # AION Intelligence
 
-## Putin joins world leaders in condemning US strikes on Cuba
-British Prime Minister Andy Burnham says London ‘can’t support’ attack
+## Canadian miner with Trump-linked investor seeks to restart operations in Cuba
+Sherritt International’s interim chief executive says group is eyeing approval from the US Treasury ‘as soon as possible’
 
-## Ethiopia has a new emperor
-Constitutional amendments could keep Abiy Ahmed in power until 2039
+## FirstFT: Russia, China condemn Trump’s Cuba strikes in emergency UN meeting
+Also in today’s newsletter: FBI investigates cyber attack at Google and Anthropic disables hidden Claude fraud test
 
-## Wall Street banks shrug off IPO trading weakness with fee bonanza
-Investment banks’ revenues from listings soar 55% from the previous year to $3.7bn
+## Death toll climbs as El Niño ravages South America
+State of emergency declared across several nations with health and economic concerns as dengue fever spikes in Peru
 
-## AI-driven megadeals push global M&A above $5tn
-Rush to add artificial intelligence capabilities helps lift dealmaking to second-biggest year on record
+## US attack prompts Cuban clampdown on dissidents
+Prominent human rights defender detained and police patrols deployed as communist regime seeks show of strength
 
-## UK parliament to snub Chinese premier during visit
-Li Qiang will not be invited to address MPs and peers during next month’s trip in response to Beijing’s sanctions against several British legislators
+## Russia and China condemn US strikes on Cuba
+Putin expresses solidarity with Cuban leader during call as UN Security Council holds emergency session
 
-## Cuba — and Trump’s craving to appear strong
-The world should be on notice about the US president’s escalating bias for chaos
+## Tech CEOs to testify in Democrats’ first big hearing on AI safety
+Elon Musk, Mark Zuckerberg and leaders of OpenAI, Anthropic and Google will appear before the new Congress on February 9
 
-## Brazil’s corporate defaults reach highest level in a decade
-Elevated interest rates put pressure on companies
+## Democrats have limited options to quickly halt Trump’s Cuba campaign
+The incoming opposition majority in Congress has no sure-fire way to halt strikes until a budget showdown in mid-March, analysts say
 
-## FirstFT: A look at Cuban drones Trump claims threatened the US
-Also in today’s newsletter: Shell’s court challenges
+## Anthropic disables hidden Claude fraud test after spyware accusations
+The December trial tried to identify users who create fake accounts in bulk and resell to banned regions such as China
+
+## Top luxury customers ‘must have some kind of illness’, Kering chief says at Gucci event
+Remarks by Luca de Meo could increase pressure on the company as it battles to win back wealthy shoppers
+
+## FBI investigates theft of Google’s state of the art AI model
+A hacker stole code from the Gemini 4 Carbon model, with advanced capabilities in cyber security, coding and scientific reasoning
+
+## ‘Doomspending’ gives the US economy a bittersweet boost
+Lower-income households now lead total credit and debit card spending growth despite consumer pessimism
 
 ## What airlines can do to fix the sputtering engine market
 Insourcing by the likes of Ryanair and IndiGo marks an attempt to redraw the boundaries between airlines and their biggest suppliers
 
-## Liberty Global to sell stake in Belgian unit ahead of Ziggo listing
-Telecoms group to sell majority stake in Wyre to French private equity firm Ardian for €711mn
+## Letters to the Editor dated December 29, 2026
 
-## Billionaire trader Chris Rokos paid himself £132mn this year
-Hedge fund manager’s payout fell 72% compared with previous year as overall profit pool available for firm’s partners dropped
 
-## Discount retailer Poundstretcher on brink of collapse
-UK chain says it is close to appointing administrators while efforts to find a buyer continue
+## Google Gemini AI models hit by cyberattack, code copies stolen
+The December 24-25 intrusion targeted a standalone cloud testing environment, with Google blocking access and launching an investigation with law enforcement
 
-## US takes record share of private capital fundraising despite Trump turbulence
-Funds based in the US received more than three-fifths of new cash allocated to private capital in 2026
+## DRDO successfully test-fires advanced Pinaka long-range guided rocket in Odisha
+The successful demonstration met the Indian Army’s provisional staff qualitative requirements, showcasing indigenous guidance and control technologies developed by DRDO
+
+## Sunil Kumar Singh appointed new CBDT chairman
+The Appointments Committee of the Cabinet has cleared Singh’s appointment until his superannuation or further orders, whichever comes earlier
+
+## Luxembourg royal couple to visit India with 100-member delegation in January
+Prime Minister Narendra Modi and the visiting royal delegation are expected to explore fresh opportunities across financial services, technology and business
+
+## Trump weighs resuming major military operations against Iran in coming weeks
+Washington and Jerusalem are strengthening coordination on Tehran’s nuclear and missile programmes, while diplomatic efforts to secure an agreement remain stalled
 
 ## Alleged extra payments to MSRDC: US Court appoints Dutch investment firm as the lead plaintiff in lawsuit against HDFC Bank
 The case relates to alleged disguising of extra interest payments by India’s largest private sector bank as marketing expenditure
 
 ## Non-PF assets drive PMS industry’s strongest monthly growth of FY27
 PMS assets rise 2.2 per cent to ₹45.50 lakh crore in November, supported by a 9.3 per cent jump in equity holdings.
-
-## Monthly LPG under-recovery rises 32% to ₹339 per cylinder in November; may hit ₹370 in December 2026
-Elevated Saudi contract prices and winter demand are adding to the burden on oil marketing companies, which sell domestic LPG cylinders below market-determined rates
-
-## Sensex, Nifty fall on F&O expiry; rupee weakens to six-week low
-Sell-off in banking stocks, rising crude oil prices and rupee depreciation also weigh on markets
-
-## Charity Commissioner asks Sir Ratan Tata Trust to appoint new trustees, comply with norms
-SRTT must comply with the directive by January 15 and ensure that only one of its six board members has perpetual tenure
-
-## Coca-Cola India posts 15% decline in FY26 net profit to ₹524 crore
-Revenue declined as India’s beverage industry faced a tough year: weak summer demand, early monsoon, and rising competition from regional makers
-
-## Trump’s offshoring review can breathe life into stalled HIRE Act in 2027
-The Act proposes a 25% tax on ‘outsourcing payments’ to foreign firms by US companies and prohibition on tax deductions of such payments
-
-## India extends sugar stockholding limits for bulk consumers till March 2027, eases norms for imports
-Under the Sugar (Stockholding Limit of Bulk Consumers) Order, 2027, bulk consumers can continue to hold domestically procured sugar up to 15 days’ consumption
 
 ## Parl panel flags gaps in India's approach to crypto regulation, urges safeguards
 India’s parliamentary finance committee said comprehensive cryptocurrency regulation remains difficult, prioritising investor protection and monetary sovereignty amid risks. It urged using existing laws to address customer safeguards, while distinguishing blockchain technology from privately issued 
@@ -87,6 +84,15 @@ According to the Motilal Oswal report, the 8th Central Pay Commission (CPC) has 
 ## Stock market outlook 2027: Can Nifty50 hit 28,000 after a lacklustre 2026? Key factors to watch
 Analysts see the Nifty potentially nearing 28,000 in 2027 as Indian equities rebound and reach new highs. After falling about 3% in 2026, shares recovered some ground with domestic institutional support. Overseas fund withdrawals, higher crude prices, currency worries and rich valuations weighed on 
 
+## DRDO test-fires advanced version of Pinaka long-range guided rocket; MoD calls it major milestone
+DRDO test-fires advanced version of Pinaka long-range guided rocket; MoD calls it major milestone
+
+## Avalanche alert in Lahaul-Spiti, schools shut; 326 roads closed across Himachal
+Avalanche alert in Lahaul-Spiti, schools shut; 326 roads closed across Himachal
+
+## India remains committed to Kim Davy's extradition: MEA
+India remains committed to Kim Davy's extradition: MEA
+
 ## India rejects Bangladesh’s allegations over Hasina’s return bid, urges Dhaka to rein in ‘elements vitiating’ ties
 Sheikh Hasina was turned back by Bangladeshi authorities when they attempted to cross the Petrapole-Benapole border crossing in West Bengal on Monday
 
@@ -102,14 +108,8 @@ The Committee on the Empowerment of Women tabled its report in Parliament on Tue
 ## From airlifting stranded civilians to dropping supplies: IAF bolsters rescue efforts as avalanches cut off parts of Kashmir, Ladakh
 Snowfall across JK, Ladakh has affected daily life, disrupting road and air travel. More than two dozen avalanches have struck Sonamarg, Gurez and Machil areas.
 
-## Coimbatore murder: Accused R Sanjay’s parents shifted to Salem police department
-The move follows an appeal from the victim's relatives asking that the two police officers be kept away from the case towards ensuring an impartial probe.
-
-## EAM Jaishankar praises Vikram Misri's tenure as foreign secretary
-It is not immediately known what role Misri will be assigned. In July this year, the government gave Misri a one-year extension in service.
-
-## Maldivian presidential aide denied entry to India; MEA says govt looking into the matter
-In New Delhi, Ministry of External Affairs spokesperson Randhir Jaiswal on Tuesday said that the government is looking into the matter.
+## How hedge funds and quant firms may fuel Hong Kong’s two-speed office recovery in 2027
+Hong Kong’s office market is entering 2027 on a wave of financial-sector expansion, with hedge funds and quantitative trading firms aggressively snapping up space amid new tax incentives, even as the recovery remains sharply confined to Central’s premier towers. Citywide new office lettings reached 
 
 ## Haote Energy Saving set to launch Hong Kong’s first IPO of 2027: sources
 Chinese energy management company Guangzhou Haote Energy Saving Technology will begin taking investor orders on Wednesday ahead of what could be Hong Kong’s first stock debut of 2027, according to people familiar with the matter. The Guangzhou-based company aims to raise about HK$300 million (US$38.
@@ -132,8 +132,14 @@ The United States launched air strikes on Cuba’s capital on Monday, targeting 
 ## Tianqi Lithium raises Albemarle supply cap as China battles battery industry overcapacity
 China’s Tianqi Lithium has raised its annual sales volume cap for Albemarle Germany for the next three years as Beijing prepares to tighten capacity controls in the domestic battery industry. The world’s largest producer of mined hard-rock lithium set the projected transaction volume with Albemarle 
 
-## Chinese tennis star Zheng Qinwen hits an ace with investment in US$1b AI start-up
-A venture capital platform linked to the family of tennis ace Zheng Qinwen has invested in a high-flying artificial intelligence start-up, as the 24-year-old joins a growing list of Chinese sports stars – from Li Ning to Yao Ming – seeking to build up their own business empires. Hubei Taomi Internat
+## Trump’s Cuba Strike Raises Taiwan Fears
+The attack comes at a delicate moment.
+
+## What Trump’s Cuba Attack Means for 2027
+Regional leaders are likely to diversify security partnerships away from the United States.
+
+## Republicans Will Pay a Price for Trump’s Legacy Obsession
+His strike on Cuba deals yet another blow to his political base.
 
 ## 4 Predictions for China in 2027
 What we’re watching in the new year, from the party congress to the AI race.
@@ -150,38 +156,32 @@ How the technology is affecting countries beyond the United States and China.
 ## How the Iran War Upended the World
 Geopolitics looks very different today than it did at the start of 2026.
 
-## How the World Is Reacting to Trump’s Cuba Strikes
-Most governments were quick to condemn the military action—with a few notable exceptions.
+## The Taliban’s Systematic Erasure of Afghanistan’s Minorities
+The forced displacement of Hazaras from a West Kabul township is not a land dispute – it is ethnic cleansing. Sunni Hazaras, Uzbeks, and Turkmens are next.
 
-## What Trump Really Wants From Cuba
-The president is looking to reprise a model of U.S. influence that has already failed on the island.
+## Can Japan’s New Security Strategy Keep the Lights On?
+With Japan's new National Security Strategy, how has energy’s role in national security policy evolved?
 
-## U.S. Strikes Cuba, Targeting Alleged Drone and Missile Program
-Trump describes attack as limited but leaves door open to further military action.
+## Who Should Bear the Risk of Luzon’s Freight Railway?
+Manila should establish how much public money the proposed railway would need if the factories its allies hope to attract arrive late or ship less by rail than expected.
 
-## How Japan Could Help Solve the Hong Kong Studies Predicament
-The National Security Law has made much research impossible in Hong Kong. Japan could help.
+## Why China’s Aircraft Carrier Sailed Through the Philippines – Twice
+The Liaoning’s repeated passage through Basilan Strait highlights an emerging southern route through the First Island Chain and Beijing’s growing capacity to sustain prolonged operations at sea.
 
-## Parsing China’s Protocol
-The principles of left and right differ at home and abroad.
+## What to Watch Out For in Central Asia in 2027
+An incomplete survey of predictable expectations and unpredictable currents.
 
-## The Potential and Shortfalls of Myanmar’s Revolutionary Steering Council
-The new institution has been hailed as the resistance’s long-awaited answer to fragmentation, but its concrete achievements remain less clear.
+## As Nepal Updated Its Flood Death Toll, Tibet’s Figures Remained Unchanged
+Once again, the disaster laid bare the disparity in transparency and information access in Nepal versus Tibet.
 
-## Vietnam Reaffirms Support for Cuba, Condemns US Air Assaults
-Several other Southeast Asian governments also condemned the attack, demanding a full respect for sovereignty and a return to peaceful dialogue.
+## Pakistan in 2026: Turmoil at Home, Gains Abroad
+Its mediation efforts elevated its global stature. Forex reserves grew. Yet, these gains failed to have a positive impact on the lives of ordinary Pakistanis.
 
-## Vietnam: 40 Years of Doi Moi
-The overhyped success of Đổi Mới was merely a matter of giving people back the economic success they had before, under the Communist Party's management.
+## Trump Is Taking the ‘Indo’ Out of the Indo-Pacific
+Washington has de-emphasized the importance of the Indian Ocean and focused its attention on defending the First Island Chain. It should think again.
 
-## Current Malaysian Government to Remain in Place After Monarch’s Intervention
-King Sultan Ibrahim has succeeded in stabilizing the political situation, but talk of a snap general election is likely to intensify.
-
-## The Year That Was: Assessing India’s ‘Neighborhood First’ Diplomacy in 2026
-Relations with Pakistan and Bangladesh remained fraught with tension. However, ties with Sri Lanka and Nepal improved.
-
-## Australia to Settle Free Trade Deal With EU in 2027
-The agreement was negotiated over eight years and is expected to add around $10 billion annually to the Australian economy.
+## From Taboo to Talking Point: The Nordic Nuclear Debate
+In early 2026, Johannes Kibsgaard wrote “Is it Time for a Nordic Nuke?” in which he argued the Nordic countries should consider building a shared, NATO-integrated nuclear deterrent. A year later, we asked Johannes to revisit his argument.Image: Nano BananaA year after your original article was writt
 
 ## Most Read Cogs of War Articles of 2026
 2026 was billed as a proving-ground year for the defense tech industry. It was certainly a year in which underinvestment in emerging technologies and the industrial base became apparent.There were major milestones: The department finally began buying low-cost unmanned systems at scale, continued its
@@ -203,9 +203,6 @@ A decade into the deployment of the Air Force MQ-1 Predator, one of its remotely
 
 ## 2026 in 15 Conversations: Our Staff’s Favorite Members-Only Episodes and Newsletters
 What a year. In 2026, War on the Rocks members got exclusive, in-depth analysis as the biggest national security stories unfolded: the capture of Venezuelan President Nicolás Maduro, the wars in Iran and Ukraine, the evolving role of AI in war, nuclear risks, the shifting center of transnational ter
-
-## The First U.S. Army Christmas: Washington and the Hessians
-Editor’s Note: This article was originally published in 2023.It is a story so well known it has become a meme. “Americans: Willing to cross a frozen river to kill you in your sleep on Christmas.” George Washington’s Continental Army, having suffered a series of major setbacks in the fighting around 
 
 ## The Bio-Pharma Industry and Society
 The Bio-Pharma Industry and Society Listing Summary Please join the CSIS Global Health Policy Center on March 17, from 10:00am – 11:30am, for an exploration of how private bio-pharmaceutical firms can better support the critically important societal goals of improved affordability, access, quality, 
@@ -231,29 +228,29 @@ Statesmen's Forum: The Right Honourable Theresa May, MP, Home Secretary, United 
 ## Strategic Opportunities in the Indo-Asia-Pacific with Admiral Harry B. Harris
 Strategic Opportunities in the Indo-Asia-Pacific with Admiral Harry B. Harris Listing Summary Please join us for a discussion with Admiral Harry B. Harris, Commander, U.S. Pacific Command, on the Strategic Opportunities in the Indo-Asia-Pacific. Drupal Admin Tue, 01/26/2016 - 11:20 Featured Image Im
 
-## Brazil, Canada and Mexico issue joint condemnation of US attack on Cuba
-The statement, signed by each country's top diplomat, signals deepening ties amid growing global uncertainty.
+## Iran warns Seoul over expanding naval operations near Strait of Hormuz
+South Korea's parliament voted to extend its naval unit's mandate to waters south of Oman to aid ship transits.
 
-## UK PM ‘can’t support’ but avoids condemning US attack on Cuba
-Burnham questions evidence to justify US strike as Russia and China stand firmly with their ally in Havana.
+## Zelenskyy warns Russia planning significant New Year’s Eve missile attack
+Ukraine says Moscow has about 70 missiles ready before a New Year truce as Kyiv urges residents to stock up on water.
 
-## Why has Trump accused Cuba of funding Black Lives Matter?
-The allegations hark back to Cold War-era accusations linking civil rights groups to communist influence, analysts say.
+## Palestinian-American father held in Israel’s Ofer prison without charge
+Israeli forces arrested Palestinian-American Hatem Mohtaseb after he visited family in Jerusalem.
 
-## Why is Trump doubling down on the Monroe Doctrine now?
-Trump imposed the presidential policy in justifying US strikes on Cuba.
+## Could Havana invoke Cuba’s ‘War of the Whole People’ doctrine?
+After US strikes on Havana, a doctrine that treats every citizen as a defender is back at the centre of Cuban policy.
 
-## Russian attack on Ukraine kills three people
-At least three people were killed and four injured in Russian attacks on Ukraine's Zaporizhzhia Tuesday morning.
+## Hezbollah supporters block Beirut roads over push to disarm group
+Hezbollah supporters blocked Beirut roads with burning tyres as soldiers carrying riot shields deployed nearby.
 
-## 10-year-old Palestinian girl killed by Israeli gunfire in Gaza
-A 10-year-old Palestinian girl, Rawan al-Marnakh, has been killed by Israeli gunfire in northern Gaza.
+## Driver rescued alive after four days buried under snow in Kashmir
+A driver in Indian-administered Drass has been rescued alive after spending four days trapped beneath avalanche debris.
 
-## Rival leaders manoeuvre for power as Libya unity talks falter
-Analysts say PM Dbeibah and eastern military chief Saddam Haftar are acting to strengthen their own power.
+## Over 5,700 people died trying to reach Spain this year, aid group says
+The Atlantic crossing has long stood as one of the world’s most lethal migration corridors.
 
-## Finland boosts air defences after shooting down Russian missile
-NATO member Finland buys $85m advanced drone detection radar after intercepting Russian missile.
+## Why a white man is fighting to keep a Caribbean island Black
+A Bitcoin billionaire wants to build a private city covering almost 12% of the Caribbean island of Nevis.
 
 ## CFO Churn: India Inc records 543 CFO appointments in 2026; HDFC Bank, Nestlé, SBI among key names
 Banking, manufacturing, pharmaceuticals and consumer businesses witnessed finance leadership changes during the year, with several companies appointing new CFOs and elevating existing executives to board-level positions.
