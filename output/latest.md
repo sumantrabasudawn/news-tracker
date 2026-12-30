@@ -1,136 +1,157 @@
 # AION Intelligence
 
-## China warns Mongolia over 11-year-old’s elevation as Buddhist leader
-American-born child was recognised by Dalai Lama in 2023 as 10th reincarnation in Tibetan spiritual tradition
+## British indie films miss out on £1bn cinema revival
+Independent British releases, including Rose of Nevada and I Swear, made up just 6.8% of the UK box office
 
-## Revisiting our estimates for the Fed’s neutral rate
-Rise in AI spending is pushing US equilibrium rate up
+## Germany blames Russia for foiled arson attack on key defence supplier
+Prosecutors say Moscow instructed two Latvian citizens to place explosives near a drone components manufacturer earlier this month
 
-## Trump says US in ‘extremely good talks’ with Cuba
-President gathers Latin American allies in a show of defiance against global criticism of air strikes
+## US debt crisis may be only way to force fiscal reform, warns senator
+Outgoing Republican Ron Johnson says Congress must act as deficit balloons
 
-## Japanese stock market suffers worst year for listings in over a decade
-No companies went public on Tokyo Stock Exchange’s top tier, with the lowest overall total since 2013
+## US solar industry fights back against Trump’s renewables crackdown
+Companies spend millions to lobby allies and undermine opponents
 
-## North Korea uses fences, mines and blockades to militarise border with South
-Kim Jong Un deploys thousands to transform demarcation line into permanent separation
+## Tech investors power record year for sports team takeovers
+Lakers and Seahawks deals lead $62bn M&A boom as the super-rich seek assets immune to AI disruption
 
-## Chinese companies expand R&D despite ‘involution’ crackdown
-Cleantech groups double down on research spending despite government campaign against overcapacity
+## FirstFT: 2028 campaign impact of Trump’s Cuba strikes
+Also in today’s newsletter: big year for large hedge funds
 
-## Canadian miner with Trump-linked investor seeks to restart operations in Cuba
-Sherritt International’s interim chief executive says group is eyeing approval from the US Treasury ‘as soon as possible’
+## Russia hits Ukraine’s power and water supply hours before two-day ceasefire
+Missile barrage plunges parts of country into darkness and traps hundreds of miners underground
 
-## FirstFT: Russia, China condemn Trump’s Cuba strikes in emergency UN meeting
-Also in today’s newsletter: FBI investigates cyber attack at Google and Anthropic disables hidden Claude fraud test
+## UK house prices fell this year for first time since 2023, says Nationwide
+Higher mortgage rates and weak consumer confidence hit property market
 
-## Selling fast access to Trump’s Truth Social posts probably unconstitutional, judge says
-Court says letting Wall Street firms pay $100,000 a month to view market-moving posts early is most likely against the law
+## Denise Coates payout rises to £275mn even as Bet365 growth stalls
+Pay of gambling group’s boss rises as it swings to operating loss
 
 ## Top luxury customers ‘must have some kind of illness’, Kering chief says at Gucci event
 Remarks by Luca de Meo could increase pressure on the company as it battles to win back wealthy shoppers
 
-## FBI investigates theft of Google’s state of the art AI model
-A hacker stole code from the Gemini 4 Carbon model, with advanced capabilities in cyber security, coding and scientific reasoning
+## Kitex to shut Kizhakkambalam fabric processing unit on December 31
+Kitex MD describes Kizhakkambalam facility closure as ‘first step’ towards consolidating production at Kakatiya Mega Textile Park in Warangal, Telangana
 
-## Tech CEOs to testify in Democrats’ first big hearing on AI safety
-Elon Musk, Mark Zuckerberg and leaders of OpenAI, Anthropic and Google will appear before the new Congress on February 9
+## Unimech Aerospace commissions ₹20 crore special process cell at Bengaluru facility
+The facility offers a dedicated infrastructure spanning approximately 30,000 sq ft. within the company's existing manufacturing premises
 
-## IPO Listing LIVE Updates: Supreet Chemicals, Sagar Defence, Krishna Buildspace Share Price
-Supreet Chemicals, Sagar Defence Engineering and Krishna Buildspace are scheduled to make their stock market debut on the NSE and BSE on December 30. The three companies concluded their IPO subscriptions on December 24, with allotments finalised on December 28. Track the latest listing prices, share
+## Indian e-commerce grows on demand from smaller cities, quick commerce jumps 75%: Report
+Tier 2 and Tier 3 cities contribute 66% of incremental demand
 
-## PLI-Auto, PM E-DRIVE boost Tamil Nadu’s electric mobility ecosystem
-MHI says 2.71 lakh EVs incentivised and 498 public charging stations approved, as of December 20, 2026
+## Govt extends textile PLI application deadline by 2 months till Feb 28
+The application window for the fourth round, which opened on November 1, 2026, was earlier scheduled to close on December 31, 2026
 
-## Sensex today | Stock Market Live: Sensex rises nearly 700 pts, Nifty up 200 pts in early trade; Trent, Bajaj Finserv top gainers
-Sensex, Nifty, Share Prices LIVE: Markets rise on Wednesday morning, recovering from the previous session’s fall, as crude oil prices eased and foreign investors bought shares
+## Sensex falls 636 points, Nifty slips below 25,100 as late selling wipes out early gains
+BSE Sensex ended at 81,546.42, down 635.56 points, or 0.77%, after touching a high of 82,940.27; NSE Nifty 50 fell 196.20 points, or 0.78%, to 25,078.65
 
-## Gold faces biggest annual decline since 2013, down over 17% this year
-Expectations of tighter US monetary policy and shifting geopolitical risks continue to influence bullion prices, while other precious metals remain mixed
+## Despite El Nino impacting crops, no shortage of foodgrains: Shivraj Singh Chouhan
+El Niño’s impact tests crops, but official data show no looming foodgrain shortage as state-specific drought plans and export-ready farming strategies take shape
 
-## Atal Pension Yojana crosses 10 crore enrolments, adds 1 crore subscribers at record pace
-The government-backed pension programme offers guaranteed monthly income after 60, with additional financial protection for spouses and nominees of subscribers
+## Chennai Port achieves all-time record in pig iron export handling
+The record shipment, via the IVS Trader at Jawahar Dock – IV, surpassed the 14,778-tonne mark set by Supra Monarch on Sept 14
 
-## Twitter India to get unutilised ITC refunds for providing marketing support to Singapore entity, rules GSTAT
-The ruling is related to 24 appeals, 18 filed by Twitter India, challenging the rejection on merits of its refund claims of accumulated ITC for different tax periods from October 2018 to March 2023
+## Tamil Nadu gets ₹106 crore Centre support for green hydrogen projects
+The projects include a green methanol bunkering facility at V.O. Chidambaranar Port in Thoothukudi, hydrogen generation through seawater electrolysis, biohydrogen production, development of electrolyser technology and hydrogen-powered agricultural equipment
 
-## Sensex up 533 points as Trent leads gains
-At 9.30 am, the BSE Sensex was at 82,714.60, up 532.62 points, or 0.65%; It had closed at 82,181.98 on Tuesday and opened at 82,376.35
+## Yes Bank approves SMBC deal to hike stake to 62% through Rs 70k crore investment
+SMBC plans to invest up to Rs 53,180 crore in Yes Bank through fresh equity. That investment would raise SMBC’s stake from 24.9% to about 62%, making it promoter. SMBC will also launch an offer to acquire up to 26% of expanded equity. The transaction could raise Yes Bank’s net worth to around Rs 1.2
 
-## Oracle borrowing up to $16 billion to buy OpenAI's Jalapeño chips
-Broadcom has agreed to ‌provide Oracle with a loan of up to $15.7 billion to ‌finance the purchases under an arrangement ‌that ⁠could see Oracle own ⁠the chips outright and lease them back to OpenAI
+## Gold outlook 2027: Will the yellow metal shine brighter or stumble? Key indicators to watch
+Gold’s path in 2027 may turn on interest rates, dollar movements, geopolitical risks and central-bank demand. The World Gold Council says persistently high rates and a stronger dollar could cut prices by 10–15 per cent, while weaker growth, falling yields and uncertainty may fuel a 10–20 per cent re
 
-## Which are the top stocks to buy on December 30, 2026?
-Stock market recommendations: PNB Housing Finance, Adani Ports and Special Economic Zone, HCL Technologies - these are the top stocks that have been recommended for buying by Mehul Kothari, DVP of Technical Research at Anand Rathi Shares for December 30, 2026.
+## Indian aviation in 2027: SpiceJet's troubles, fuel blending, new rules and more on radar
+India’s aviation industry enters 2027 amid financial strain, capacity cuts and regulatory shifts, despite plans for expansion. SpiceJet’s outlook is uncertain, with grounded aircraft, unpaid salaries and repossessions. Adani is preparing an airline launch, while proposed reforms address pilot rules,
 
-## RBI eases dollar curbs for oil refiners, shifts 70% buying to open market
-The Reserve Bank of India has shifted most dollar purchases by state-owned oil refiners to the open market, after previously meeting their needs through a special facility at two public-sector lenders. Since the change began in October, refiners have sourced more than half—and reportedly as much as 
+## What is the new deadline for revised ITR? File before this date to avoid up to Rs 5,000 penalty
+A revised ITR is meant for taxpayers who need to correct any information or rectify any errors in their original income tax return. This is provided that their original income tax return was actually filed within the prescribed due date. There is also an important condition that taxpayers should kee
 
-## Oil prices slip despite fresh tensions; WTI falls below $80, Brent trades below $90
-Oil prices fell in early trading as rising US crude inventories outweighed renewed geopolitical concerns across key shipping routes. API data showed inventories rose 8.5 million barrels last week, while traders awaited the EIA's Wednesday storage report. Houthis claimed attacks on Saudi energy sites
+## Infosys revises pay structure; FY27 salary hikes process to undergo big change
+According to an internal HR communication, the company will assess employees’ performance over several review cycles instead of basing increment decisions on a single rating. Employees who consistently perform well and secure higher ratings will be eligible for larger salary increases, the communica
 
-## IBC recoveries drop to just 20% of loan amount in FY26
-
-
-## Government eyes foreign asset disclosures of Rs 25k crore
+## Markets turn red in afternoon trade: Sensex drops over 140 points, nifty below 25,200
 
 
-## Charity office lifts ban on Tata trust board meets, orders revamp
+## What's the gold price outlook on December 30, 2026?
+Gold price prediction today: Gold continued to trade under pressure, hovering near $3,550/oz, after declining around 2.6% over the last two sessions. Bullion was heading towards its fourth consecutive monthly decline, as rising US Treasury yields and inflation concerns weighed on investor sentiment.
+
+## Gold, silver rate: Yellow metal steadies after hitting one-month low
 
 
-## For banks’ digital channel launch, auditors to follow latest rules
+## ‘Dummy CM’: Udhayanidhi targets TVK's Vijay over secret appointment of two advisers
+Stalin called Vijay a “dummy CM” and alleged that details of the appointments had been kept under wraps since May.
+
+## Tamil Nadu moves top court after HC strikes down quota for Christian communities
+The Tamil Nadu government has sought a stay on the high court verdict, contending that it is bad in law and contrary to the Constitution.
+
+## Uttarakhand govt transfers ₹10,000 each to 5.50 lakh women under Baini-Bhuli scheme
+CM Pushkar Singh Dhami disbursed the first instalment under the Baini-Bhuli scheme, while the Congress called it an election gimmick ahead of the 2027 polls.
+
+## New Year’s Dances and Anglo-Indian Cuisine
+Bengaluru’s Anglo-Indian community preserves its heritage through church, music, New Year dances and cuisine blending British techniques with Indian spices.
+
+## Delhi HC grants bail to lawyer accused of disrupting CJI’s court in November
+The high court said bail could be granted since all but one of the offences registered against him under the Bharatiya Nyaya Sanhita were bailable.
+
+## MeitY to hold multi-city outreach on online harms paper, starting with Kolkata
+The meetings on online harms will be concluded before the January 31 deadline for comments on the paper
+
+## Which Bangalore membership club has good food?
+Bengaluru club members recall signature dishes, from lemon chicken to caramel custard, as food woven into family, routine and nostalgia.
+
+## JNUSU seeks ‘transparent probe’, ABVP warns of stir after student found dead on campus
+A third-year engineering student was found dead at the Barak Hostel on the JNU campus on Wednesday morning, police said.
+
+## Construction without landlord’s consent: Bombay High Court backs tenant eviction
 
 
-## Dutch fund to lead HDFC Bank class action suit
+## Reactive hypoglycemia: Why blood sugar can dip a few hours after eating
 
 
-## Bombay HC upholds life sentence handed down to man for raping, impregnating 12-year-old granddaughter
-The court said that the girl’s testimony was reliable and inspiring confidence and was corroborated by medical as well as scientific evidence.
+## When Amitabh Bachchan pushed Tinnu Anand in pool, then gifted him a watch
 
-## Pentagon report points to Beijing’s support to Pakistan during post-Pahalgam attack tension
-The report characterises China's People’s Liberation Army (PLA) as increasingly aggressive and emboldened.
 
-## Maharashtra turns to folk artists to spread awareness about water conservation amid drought
-The Cultural Affairs Department issued six government resolutions on Monday, outlining the scheme's implementation across all six revenue divisions.
+## Shashi Tharoor writes | Two books and a reminder: Saving a republic rests on the courage of its people
 
-## Seek central funds for drought relief without delay, Anbumani tells TN govt
-Seek central funds for drought relief without delay, Anbumani tells TN govt
 
-## Bihar government proposes black SUVs for VVIP convoys
-The home department has given its approval for the purchase of 18 black Toyota Fortuners and around 100 black Mahindra Scorpios.
+## Parliament adjourns sine die, saw 154 Private Members’ Bills in a day: A guide to these terms
 
-## Technical issues in digital Census 2027 being resolved, Centre tells Lok Sabha
-The minister said the first phase of the census had been completed in all states and UTs, except Manipur.
 
-## Centre renews push to unlock J&K’s mineral wealth, puts 10 limestone blocks up for auction
-All 10 blocks are being offered for a second time under the Mineral (Auction) Rules, 2015, as amended
+## Anthropic drops zero-data retention guarantee for select Claude users: Report
 
-## Army trains 743 master trainers across 12 states for civil defence modernisation: Centre
-According to the home ministry data, training of master trainers was held for volunteers in places such as Pulwama, Rajouri , Delhi, Gurdaspur, and Bikaner
 
-## Why young global talent choose to develop their careers in Hong Kong
-For many young professionals, the first few years of their career are about exploring different opportunities, gaining exposure and discovering where their strengths lie. For Khusrau Islam, 26, from the United Kingdom, and Maggie Liu, 29, from mainland China, the search for an environment that offer
+## Why Maharashtra wants every copy of this history book destroyed
 
-## China offers first-time EV buyers 12% subsidy to revive slowing car market
-China has expanded its subsidies for car purchases in a bid to revive its sluggish automotive market, granting first-time buyers of electric vehicles (EVs) discounts of up to 20,000 yuan (US$2,980) per car. The National Development and Reform Commission and Ministry of Finance announced in a circula
 
-## Mainland Chinese chip firms CVA and XTX surge on debut as Hong Kong wraps up IPO calendar
-Two Chinese chip companies made strong Hong Kong debuts on Wednesday, closing out the city’s initial public offering (IPO) calendar for the year after two other firms postponed their listings at the last minute. Fabless chipmaker CVA Innovation, which raised HK$450 million (US$57.4 million), topped 
+## ‘Very hard to ignore him’: Former Indian selector on Yashasvi Jaiswal
 
-## China pushes powerful SOEs to take greater role in stabilising stock market
-China’s state asset watchdog plans to push central state-owned enterprises (SOEs) to step up share buy-backs and stake increases, as well as adjust its performance assessment criteria to encourage listed SOEs to help stabilise the stock market. The State-owned Assets Supervision and Administration C
 
-## From local comfort food to global franchise: Chinese ‘malatang’ king’s South Korea test
-At around 7pm on a recent Monday, more than half of the dozen tables were occupied at a Yangguofu Malatang restaurant in Yeoksam, an office-packed area in Seoul’s upmarket Gangnam district. Vegetables, fish balls, rice cakes and instant noodles lined a refrigerated self-service topping bar, while pi
+## How Etihad’s code-share deal could help China’s C919 jet build its international profile
+China’s home-grown C919 passenger jet is set to gain greater international exposure through a code-share agreement with Etihad Airways, allowing travellers from the Middle Eastern carrier’s global network to experience the aircraft on domestic Chinese routes. The arrangement is part of an expanded p
 
-## How hedge funds and quant firms may fuel Hong Kong’s two-speed office recovery in 2027
-Hong Kong’s office market is entering 2027 on a wave of financial-sector expansion, with hedge funds and quantitative trading firms aggressively snapping up space amid new tax incentives, even as the recovery remains sharply confined to Central’s premier towers. Citywide new office lettings reached 
+## Mainland hotel operator hedges peak demand with lease on Hong Kong student housing: analysts
+The first-ever entry of a mainland Chinese hotel operator into Hong Kong’s student housing market reflects the sector’s strong appeal to investors, even though demand will eventually peak, according to analysts. An unnamed mainland hotel operator leased 22 floors of 163 Hennessy Road, a commercial-r
 
-## Haote Energy Saving set to launch Hong Kong’s first IPO of 2027: sources
-Chinese energy management company Guangzhou Haote Energy Saving Technology will begin taking investor orders on Wednesday ahead of what could be Hong Kong’s first stock debut of 2027, according to people familiar with the matter. The Guangzhou-based company aims to raise about HK$300 million (US$38.
+## China eyes AI breakthrough in chip design, but US models remain crucial to progress
+Chinese researchers are increasingly turning to artificial intelligence agents to write chip-design software in a push to work around tightening US tech curbs, even as new studies reveal that domestic AI models still depend on more capable American rivals to tackle the most demanding tasks. Recent s
 
-## Hong Kong home prices fall for second straight month in November as rents hit record high
-Hong Kong home prices fell for a second consecutive month in November, extending the downward momentum in the residential market as higher borrowing costs and abundant new-home supply weigh on buying sentiment going into 2027. The private residential price index fell 0.72 per cent month-on-month to 
+## Gold on track for bumpy 2027 after steepest annual decline in 13 years
+Gold is heading for a bumpy ride in 2027 after emerging as one of the worst-performing asset classes this year, with the precious metal expected to record its steepest annual decline for 13 years. Spot gold prices have fallen by 18 per cent since the start of the year in a dramatic reversal of the b
+
+## SCMP Plus’ year in review 2026: Chinese firms’ global expansion
+Electric-vehicle (EV) makers led Chinese firms’ global expansion in 2026, adding overseas production capacity as fuel price increases triggered by the US-Israeli war on Iran stoked interest in EVs and hybrid vehicles. Amid intensifying competition at home, retailers, mining companies and tech firms 
+
+## ‘AI vs AI’: Hong Kong plans cyber defence trials as financial security threats grow
+The Hong Kong Monetary Authority (HKMA) plans to test the use of artificial intelligence tools to counter increasingly sophisticated AI-powered online threats next year as it seeks to bolster the financial sector’s defences amid a series of cybersecurity incidents. The city’s de facto central bank w
+
+## China races to contain widening AI cyberattacks as businesses struggle to keep pace
+China is rushing to contain a surging wave of artificial intelligence-assisted cyberattacks spreading beyond financial systems, prompting Beijing to urge businesses to pull the plug on breached networks. Experts warned that mainland Chinese firms lagged behind their Western peers in cybersecurity sp
+
+## Hong Kong records highest number of mandatory delistings in 3 years amid tighter rules
+Hong Kong is on course for its highest level of delistings in three years, as regulators tighten enforcement and raise the bar for companies seeking to resume trading, with the wave of delisting and long suspensions expected to continue into next year. It marks a contrasting scene to the booming ini
+
+## What Comes After the Blue Wave?
+Some ideas for what a Democratic-controlled U.S. Congress should do next.
 
 ## Trump’s Cuba Strike Raises Taiwan Fears
 The attack comes at a delicate moment.
@@ -153,8 +174,8 @@ Our favorite excerpts of 2026.
 ## The Year That AI Warped the Global Order
 How the technology is affecting countries beyond the United States and China.
 
-## How the Iran War Upended the World
-Geopolitics looks very different today than it did at the start of 2026.
+## What AI Competition? China and the US Are Running Different Races.
+The AI companies in each country are generally focusing on developing technologies for rather different purposes.
 
 ## Bangladesh Returns to the Brink
 An entrenched politics of vengeance has long undermined democracy and stability in the country.
@@ -176,9 +197,6 @@ Manila should establish how much public money the proposed railway would need if
 
 ## Why China’s Aircraft Carrier Sailed Through the Philippines – Twice
 The Liaoning’s repeated passage through Basilan Strait highlights an emerging southern route through the First Island Chain and Beijing’s growing capacity to sustain prolonged operations at sea.
-
-## What to Watch Out For in Central Asia in 2027
-An incomplete survey of predictable expectations and unpredictable currents.
 
 ## From Taboo to Talking Point: The Nordic Nuclear Debate
 In early 2026, Johannes Kibsgaard wrote “Is it Time for a Nordic Nuke?” in which he argued the Nordic countries should consider building a shared, NATO-integrated nuclear deterrent. A year later, we asked Johannes to revisit his argument.Image: Nano BananaA year after your original article was writt
@@ -228,29 +246,32 @@ Statesmen's Forum: The Right Honourable Theresa May, MP, Home Secretary, United 
 ## Strategic Opportunities in the Indo-Asia-Pacific with Admiral Harry B. Harris
 Strategic Opportunities in the Indo-Asia-Pacific with Admiral Harry B. Harris Listing Summary Please join us for a discussion with Admiral Harry B. Harris, Commander, U.S. Pacific Command, on the Strategic Opportunities in the Indo-Asia-Pacific. Drupal Admin Tue, 01/26/2016 - 11:20 Featured Image Im
 
-## At least 41 killed in truck crash in central Nigeria
-At least 41 people have been killed after a truck carrying livestock, goods and more than 100 people crashed.
+## Giant hailstones pelt Argentina during severe storm
+Giant hailstones battered the city of Cordoba during a powerful storm, as torrential rain dumped 43mm in 35 minutes.
 
-## Two F-16 fighter jets collide on tarmac at US airport in Arizona
-US Air Force says both pilots escaped with no apparent injuries after one F-16 rear-ended another on the ground.
+## UAE orders trial of flydubai co-pilot for attempted murder and hijacking
+Prosecutors say they discovered video material produced by the man intended to promote al-Qaeda.
 
-## Trump says Rubio holding daily talks with Cuba after US strikes
-Donald Trump said US Secretary of State Marco Rubio is holding hourly talks with Cuban officials to deliver US terms.
+## Fan violence halts football game in Mogadishu
+According to local media reports, young Somali footballer Ahmed Zakariye has died following fan violence at a game.
 
-## Yemen’s Houthis claim attacks on Saudi energy sites, warn Red Sea ports
-Saudi-led coalition says it has targeted Houthi ballistic missile and drone workshops inside Yemen.
+## Iraq says progress made in al-Zaidi’s talks with Iran-aligned armed group
+Kataib Hezbollah reports 'positive outcomes' but has not agreed to disarm, as Baghdad targets June 30 deadline.
 
-## Nigerian presidential candidate pledges to restore fuel subsidies
-Atiku Abubakar, 80, backs simpler taxes, state police and tougher security ahead of Nigeria's election.
+## Bangladesh launches security crackdown after Sheikh Hasina’s failed return
+Authorities say the operation is aimed at eliminating 'terrorism' after former PM's attempted return triggered violence.
 
-## US arrests businessman with alleged ties to Venezuela’s Nicolas Maduro
-The US Department of Justice has accused Walid Badih El Hage of bribery to acquire contracts during Maduro's tenure.
+## Why Iran has warned South Korea over naval operations near Hormuz
+Iran warns that South Korea will face 'consequences' for expanding naval operations to areas nearer its shores.
 
-## Muslims in German town to lose prayer space after AfD resolution
-Velten's Muslim and Christian leaders criticise the town council's decision to drop the group's prayer lease.
+## Amsterdam protesters condemn US military strikes on Cuba
+Amsterdam became the latest city to see protests against US military intervention in Cuba
 
-## ‘Keeps hope alive’: A year of seeking accountability for US foreign policy
-As 2026 saw escalations of US military actions abroad, some groups have pursued domestic justice.
+## UN warns heavy rain worsening Gaza crisis as tents flood for second day
+Flooding at 16 displacement sites affects more than 3,100 people as crews struggle with shortages of pumps and fuel.
+
+## DPDP, GST, Ind AS 118: CFOs see high compliance costs and ops hurdles in 2027
+Indian companies face several compliance changes in 2027, including data protection, accounting, sustainability reporting and GST requirements. CFOs identify the DPDP Act as the most demanding change, requiring investment in cybersecurity, consent systems and staff training. Its substantive provisio
 
 ## Centre appoints SK Singh as CBDT Chairman
 The government on Tuesday appointed senior Indian Revenue Service (IRS) officer Sunil Kumar Singh as Chairman of the Central Board of Direct Taxes (CBDT), the apex body for direct tax administration.
@@ -273,8 +294,8 @@ A charity regulator in India has told two trusts that control Tata Sons to resol
 ## Top 10 IPOs of 2026: Jio Platforms, NSE dominate India's primary market
 Companies raised a total of Rs 1,96,628 crore through 138 issues during 2026, according to Prime Database
 
-## Weekly CFO churn: Hyundai Motor India, Scimplify, Bharat Biotech name new finance chiefs; Endurance Technologies CFO to step down
-This week's developments span leadership transitions across the automobile, chemicals and biotechnology sectors, and a planned CFO exit at Endurance Technologies.
+## Bad loans in Indian banking system to stay stable in March 2028: RBI
+The RBI projects banks’ bad-loan ratio will stay at 1.6% by March 2028. Under stress, it could rise to 2.9%, or 3.8% if conflicts continue. Banks’ core capital ratio is forecast to ease from 15.6% to 14.1%. In adverse scenarios, it may fall to 12.2% or 11.5%, but remain above minimum requirements. T
 
 ## India has flagged issues of exporters with China: Prasada
 India raised Chinese market-access barriers with Beijing, while officials said measures reduced imports across several sectors. India’s imports of iron and steel fell 34 per cent, while paint and drug inputs also declined. Officials said Chinese shipments mainly comprise capital goods, intermediate 
@@ -296,7 +317,4 @@ The Reserve Bank of India (RBI) is holding discussions with central banks of oth
 
 ## RBI's rate reversal puts borrowers under pressure, offers better returns for depositors as 2027 approaches
 After a year that began with interest rate cuts, India's borrowers are heading into 2027 facing higher borrowing costs, while bank depositors could benefit from improved returns as the Reserve Bank of India (RBI) shifted towards monetary tightening in response to rising inflation.
-
-## RBI calls for stronger governance, risk management as NBFCs grow in importance
-The Reserve Bank of India (RBI) has called on non-banking financial companies (NBFCs) to strengthen governance, risk management and customer service as their growing importance and increasing dependence on banks pose potential risks to the financial system.
 
