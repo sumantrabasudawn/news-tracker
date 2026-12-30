@@ -1,58 +1,91 @@
 # AION Intelligence
 
-## British indie films miss out on £1bn cinema revival
-Independent British releases, including Rose of Nevada and I Swear, made up just 6.8% of the UK box office
+## Law firm fired lawyer accused of targeting US diplomats for China
+WilmerHale says it is co-operating with an official investigation
 
-## Germany blames Russia for foiled arson attack on key defence supplier
-Prosecutors say Moscow instructed two Latvian citizens to place explosives near a drone components manufacturer earlier this month
+## Cuba’s president says he will not ‘kneel before the empire’ after US strikes
+Remarks are a defiant indication that the communist government will not capitulate to Washington’s demands
 
-## US debt crisis may be only way to force fiscal reform, warns senator
-Outgoing Republican Ron Johnson says Congress must act as deficit balloons
-
-## US solar industry fights back against Trump’s renewables crackdown
-Companies spend millions to lobby allies and undermine opponents
-
-## Tech investors power record year for sports team takeovers
-Lakers and Seahawks deals lead $62bn M&A boom as the super-rich seek assets immune to AI disruption
-
-## FirstFT: 2028 campaign impact of Trump’s Cuba strikes
-Also in today’s newsletter: big year for large hedge funds
+## Cuba’s ‘reopening’ trade is not for the faint of heart
+Country’s unpaid debts show how much harder rebuilding its economy will be, despite gestures by the government towards privatisation this year
 
 ## Russia hits Ukraine’s power and water supply hours before two-day ceasefire
 Missile barrage plunges parts of country into darkness and traps hundreds of miners underground
 
-## UK house prices fell this year for first time since 2023, says Nationwide
-Higher mortgage rates and weak consumer confidence hit property market
+## Iran accuses Israel of assassinating scientist
+Alleged attack would, if confirmed, mark the first known Israeli killing on Iranian soil since April
 
-## Denise Coates payout rises to £275mn even as Bet365 growth stalls
-Pay of gambling group’s boss rises as it swings to operating loss
+## US strikes won’t deliver a brighter future for Cuba
+The Trump administration appears bent on regime change but has no plan for what comes afterwards
 
-## Top luxury customers ‘must have some kind of illness’, Kering chief says at Gucci event
-Remarks by Luca de Meo could increase pressure on the company as it battles to win back wealthy shoppers
+## Oil shocks, AI jitters and a crypto crash — 2026 in charts
+War in Iran upended bonds, gold and currencies, while investors grew nervous of the AI boom
 
-## Kitex to shut Kizhakkambalam fabric processing unit on December 31
-Kitex MD describes Kizhakkambalam facility closure as ‘first step’ towards consolidating production at Kakatiya Mega Textile Park in Warangal, Telangana
+## China advanced options to assault Taiwan, says Pentagon
+Report warns PLA made strides towards modernising its military and bolstering ability to take island by force
 
-## Unimech Aerospace commissions ₹20 crore special process cell at Bengaluru facility
-The facility offers a dedicated infrastructure spanning approximately 30,000 sq ft. within the company's existing manufacturing premises
+## Kering CEO apologises after describing top Gucci customers as ‘cows to be milked’
+Luca de Meo says he is ‘truly sorry’ after calling luxury brand’s clients ‘crazies’ and its staff ‘depressed’
 
-## Indian e-commerce grows on demand from smaller cities, quick commerce jumps 75%: Report
-Tier 2 and Tier 3 cities contribute 66% of incremental demand
+## UAE to try Flydubai co-pilot for terrorism
+Aviator who is accused of trying to crash Israel-bound flight in September prepared videos to promote al-Qaeda ideology, investigators say
 
-## Govt extends textile PLI application deadline by 2 months till Feb 28
-The application window for the fourth round, which opened on November 1, 2026, was earlier scheduled to close on December 31, 2026
+## George Soros gives Open Society Foundations control of family office
+Billionaire investor says he plans to rename Soros Fund Management in first big change at his organisation in more than a decade
+
+## Wall Street’s elite investment banks leave rivals in the dust
+Goldman Sachs captured a record share of the M&A market during a bumper year for dealmaking
+
+## Reckitt settles majority of baby formula claims for $425mn
+Consumer group paves way for sale of division after clearing 15,000 US claims over allegations formula caused potentially life-threatening intestinal disease
+
+## Turkey removes Russian missiles in bid to secure US F-35 jets
+Move aims to end years-long source of friction with Washington over S-400 missile system
+
+## Japan’s SMFG to take control of India’s Yes Bank in $5.7bn deal
+Largest foreign takeover of an Indian lender in history will boost SMFG’s stake to 62%
+
+## Japan’s SMBC to up stake in YES BANK from 24.90% to 62%
+The issue and offer price imply 1.30x YES BANK’s reported book value per share as at September 30, 2026; open offer of up to 26% of expanded share capital, subject to applicable regulations
 
 ## Sensex falls 636 points, Nifty slips below 25,100 as late selling wipes out early gains
 BSE Sensex ended at 81,546.42, down 635.56 points, or 0.77%, after touching a high of 82,940.27; NSE Nifty 50 fell 196.20 points, or 0.78%, to 25,078.65
 
-## Despite El Nino impacting crops, no shortage of foodgrains: Shivraj Singh Chouhan
-El Niño’s impact tests crops, but official data show no looming foodgrain shortage as state-specific drought plans and export-ready farming strategies take shape
+## Centre takes lead in finding investor for cash-strapped SpiceJet
+Potential fund infusion contingent on an agreement between prospective investors and the airline’s stakeholders
 
-## Chennai Port achieves all-time record in pig iron export handling
-The record shipment, via the IVS Trader at Jawahar Dock – IV, surpassed the 14,778-tonne mark set by Supra Monarch on Sept 14
+## M&A deals hots up with top-10 deals adding up to ₹12.23 lakh crore
+Acquisitions were led by cash-rich firms like Sun Pharma, Tata Motors, and Adani Group. The top-10 deals this year totaled ₹12.23 lakh crore
 
-## Tamil Nadu gets ₹106 crore Centre support for green hydrogen projects
-The projects include a green methanol bunkering facility at V.O. Chidambaranar Port in Thoothukudi, hydrogen generation through seawater electrolysis, biohydrogen production, development of electrolyser technology and hydrogen-powered agricultural equipment
+## A rough 2026 for investors as major asset classes deliver indifferent returns
+Indian equity markets were extremely volatile through 2026, recording steep corrections in March and again in August and September
+
+## 27 debt mutual fund schemes with ₹4.18 lakh crore AUM breach risk thresholds: RBI
+The report also highlights liquidity risks in mid-cap and small-cap equity MF schemes
+
+## FSR flags gold loan stress, cyber risks and external shocks to financial stability
+The half-year assessment flags rising cyber and AI-related risks and early stress in some gold loan portfolios, underscoring the need for continued vigilance.
+
+## 2026: SEBI loosens the reins for easier business
+Ease of doing business dominated the regulatory agenda in 2026, even as policy implementation and enforcement remained areas of concern
+
+## AI may displace 15-20 lakh tech jobs in India by 2031, create up to 40 lakh new roles
+AI may displace 15–20 lakh technology jobs by 2031, while creating up to 40 lakh opportunities. Niti Aayog’s report says automation may affect tasks, while AI could augment work and reshape roles. Government cited labour protections, including notice, compensation, re-employment preference and a fun
+
+## Why has the RBI reportedly asked banks to simulate cyberattack scenarios
+The RBI directed banks to simulate cyberattacks, submitting results within ten days after completing tests. Tests cover credentials, OTPs, IMPS and RTGS, alongside automated detection systems and decoy honeypot systems. The directive follows rising incidents, including bank losses, service suspensio
+
+## India launches first overseas lithium exploration project in Argentina
+KABIL began drilling for lithium in Argentina during December 2026 after receiving required environmental permits. The agreement grants rights across five brine blocks spanning 15,703 hectares in southern Catamarca Province. Initial non-invasive exploration and assessment were completed before drill
+
+## Nitin Gadkari: Barrier-free tolls on all highways in 6 months; FASTag to be used
+The government plans to introduce barrier-less toll collection using multi-lane free flow technology across all national highways within the next six months, a move expected to generate an additional Rs 15,000 crore in annual revenue for the National Highways Authority of India (NHAI), Gadkari. Gadk
+
+## Want a better money year in 2027? Start with these 10 financial fixes
+A systematic investment plan (SIP) can grow along with your income. Raise it by 10% every year, and over 10 years you would have invested nearly 60% more than with a fixed amount. A good time to do this is when your salary goes up, before the extra income becomes part of your regular spending. While
+
+## Tata Trusts row: Charity commissioner seeks Neville Tata's appointment records
+Commissioner Amogh Kaloti ordered trustees to submit complete records of a Sir Dorabji Tata Trust meeting. Records concern Neville Tata’s appointment, including minutes, notice and agenda from the November 2025 meeting. Two trustees filed complaints, and records are due January 18, while amicable re
 
 ## Yes Bank approves SMBC deal to hike stake to 62% through Rs 70k crore investment
 SMBC plans to invest up to Rs 53,180 crore in Yes Bank through fresh equity. That investment would raise SMBC’s stake from 24.9% to about 62%, making it promoter. SMBC will also launch an offer to acquire up to 26% of expanded equity. The transaction could raise Yes Bank’s net worth to around Rs 1.2
@@ -60,71 +93,29 @@ SMBC plans to invest up to Rs 53,180 crore in Yes Bank through fresh equity. Tha
 ## Gold outlook 2027: Will the yellow metal shine brighter or stumble? Key indicators to watch
 Gold’s path in 2027 may turn on interest rates, dollar movements, geopolitical risks and central-bank demand. The World Gold Council says persistently high rates and a stronger dollar could cut prices by 10–15 per cent, while weaker growth, falling yields and uncertainty may fuel a 10–20 per cent re
 
-## Indian aviation in 2027: SpiceJet's troubles, fuel blending, new rules and more on radar
-India’s aviation industry enters 2027 amid financial strain, capacity cuts and regulatory shifts, despite plans for expansion. SpiceJet’s outlook is uncertain, with grounded aircraft, unpaid salaries and repossessions. Adani is preparing an airline launch, while proposed reforms address pilot rules,
+## Delimitation Commission formed to redraw Lok Sabha, Assembly constituencies; CEC Gyanesh Kumar to serve as ex officio member
+According to an official notification, retired judge of the Supreme Court, Satish Chandra Sharma, will be its chairperson.
 
-## What is the new deadline for revised ITR? File before this date to avoid up to Rs 5,000 penalty
-A revised ITR is meant for taxpayers who need to correct any information or rectify any errors in their original income tax return. This is provided that their original income tax return was actually filed within the prescribed due date. There is also an important condition that taxpayers should kee
+## Medical condition of three Indians injured in Saudi missile attack improves: Embassy
+The mission also thanked the Saudi authorities and the hospital for their assistance and care.
 
-## Infosys revises pay structure; FY27 salary hikes process to undergo big change
-According to an internal HR communication, the company will assess employees’ performance over several review cycles instead of basing increment decisions on a single rating. Employees who consistently perform well and secure higher ratings will be eligible for larger salary increases, the communica
+## Police remand of US national arrested in Jaipur for child pornography extended by three days
+A senior police official said that his present and previous rented accommodations in Jaipur will be searched for concealed cameras and other evidence.
 
-## Markets turn red in afternoon trade: Sensex drops over 140 points, nifty below 25,200
+## PM Modi asks ministers to step up outreach on women's quota, counter Opposition on delimitation
+At a meeting of the union council of ministers at Seva Teerth, Modi directed ministers to publicise the provision for 33 per cent reservation for women.
 
+## 7 convicted for kidnapping, sexually exploiting 12-year-old girl in Delhi
+The child was allegedly subjected to illegal confinement, repeated sexual assault, trafficking and forced prostitution, police said.
 
-## What's the gold price outlook on December 30, 2026?
-Gold price prediction today: Gold continued to trade under pressure, hovering near $3,550/oz, after declining around 2.6% over the last two sessions. Bullion was heading towards its fourth consecutive monthly decline, as rising US Treasury yields and inflation concerns weighed on investor sentiment.
+## Delhi’s air quality slips to ‘poor’ at 213 amid cold wave, Jahangirpuri worst hit
+The city's air quality remained in the "very poor" category for seven consecutive days, from December 20 to 26, with the AQI ranging between 304 and 373.
 
-## Gold, silver rate: Yellow metal steadies after hitting one-month low
+## HC orders review of autopsy report of Bengal truck driver killed in police firing
+A division bench of Calcutta HC raised questions about the three doctors who conducted the autopsy of the truck driver.
 
-
-## ‘Dummy CM’: Udhayanidhi targets TVK's Vijay over secret appointment of two advisers
-Stalin called Vijay a “dummy CM” and alleged that details of the appointments had been kept under wraps since May.
-
-## Tamil Nadu moves top court after HC strikes down quota for Christian communities
-The Tamil Nadu government has sought a stay on the high court verdict, contending that it is bad in law and contrary to the Constitution.
-
-## Uttarakhand govt transfers ₹10,000 each to 5.50 lakh women under Baini-Bhuli scheme
-CM Pushkar Singh Dhami disbursed the first instalment under the Baini-Bhuli scheme, while the Congress called it an election gimmick ahead of the 2027 polls.
-
-## New Year’s Dances and Anglo-Indian Cuisine
-Bengaluru’s Anglo-Indian community preserves its heritage through church, music, New Year dances and cuisine blending British techniques with Indian spices.
-
-## Delhi HC grants bail to lawyer accused of disrupting CJI’s court in November
-The high court said bail could be granted since all but one of the offences registered against him under the Bharatiya Nyaya Sanhita were bailable.
-
-## MeitY to hold multi-city outreach on online harms paper, starting with Kolkata
-The meetings on online harms will be concluded before the January 31 deadline for comments on the paper
-
-## Which Bangalore membership club has good food?
-Bengaluru club members recall signature dishes, from lemon chicken to caramel custard, as food woven into family, routine and nostalgia.
-
-## JNUSU seeks ‘transparent probe’, ABVP warns of stir after student found dead on campus
-A third-year engineering student was found dead at the Barak Hostel on the JNU campus on Wednesday morning, police said.
-
-## Construction without landlord’s consent: Bombay High Court backs tenant eviction
-
-
-## Reactive hypoglycemia: Why blood sugar can dip a few hours after eating
-
-
-## When Amitabh Bachchan pushed Tinnu Anand in pool, then gifted him a watch
-
-
-## Shashi Tharoor writes | Two books and a reminder: Saving a republic rests on the courage of its people
-
-
-## Parliament adjourns sine die, saw 154 Private Members’ Bills in a day: A guide to these terms
-
-
-## Anthropic drops zero-data retention guarantee for select Claude users: Report
-
-
-## Why Maharashtra wants every copy of this history book destroyed
-
-
-## ‘Very hard to ignore him’: Former Indian selector on Yashasvi Jaiswal
-
+## Tribal students walk out of Jharkhand hostel, allege harassment by warden, teachers
+The Class 8 and 9 students walked out after school authorities allegedly failed to act on their December 23 complaint against the warden and teachers.
 
 ## How Etihad’s code-share deal could help China’s C919 jet build its international profile
 China’s home-grown C919 passenger jet is set to gain greater international exposure through a code-share agreement with Etihad Airways, allowing travellers from the Middle Eastern carrier’s global network to experience the aircraft on domestic Chinese routes. The arrangement is part of an expanded p
@@ -150,6 +141,21 @@ China is rushing to contain a surging wave of artificial intelligence-assisted c
 ## Hong Kong records highest number of mandatory delistings in 3 years amid tighter rules
 Hong Kong is on course for its highest level of delistings in three years, as regulators tighten enforcement and raise the bar for companies seeking to resume trading, with the wave of delisting and long suspensions expected to continue into next year. It marks a contrasting scene to the booming ini
 
+## New Year’s Resolutions for World Leaders in 2027
+This year’s annual resolutions and a look back at last year’s.
+
+## Trump Can Still Strike a Deal With Cuba
+But only if he’s willing to give up on toppling the government.
+
+## 5 Things to Watch in South Asia Next Year
+The stories we’re following, from elections in the Indian state of Uttar Pradesh to Afghanistan-Pakistan tensions.
+
+## The Middle Power Moment
+In 2026, the call to shift the global order was more aspirational than practical.
+
+## Our Most Read Stories of 2026
+In a turbulent year, readers kept returning to analysis of the United States’ changing global role.
+
 ## What Comes After the Blue Wave?
 Some ideas for what a Democratic-controlled U.S. Congress should do next.
 
@@ -159,44 +165,29 @@ The attack comes at a delicate moment.
 ## What Trump’s Cuba Attack Means for 2027
 Regional leaders are likely to diversify security partnerships away from the United States.
 
-## Republicans Will Pay a Price for Trump’s Legacy Obsession
-His strike on Cuba deals yet another blow to his political base.
+## Uzbekistan to Launch Agricultural Land Privatization Pilot in 2027
+Three possible scenarios and what’s at stake for farmers.
 
-## 4 Predictions for China in 2027
-What we’re watching in the new year, from the party congress to the AI race.
+## Assessing Beijing’s ‘China First’ Strategy
+Insights from Patricia M. Kim.
 
-## Trump’s Imperial Overstretch Could Be the Last Straw for NATO
-The administration’s chaotic foreign policy is deepening the schism within the alliance.
+## Weapons of Majority Rule: Hate Speech as Governance in Southeast Asia
+Political, religious, and other influential actors increasingly leverage hostile narratives to define national identity along majoritarian lines.
 
-## Read From This Year’s Buzziest Books
-Our favorite excerpts of 2026.
+## Bangladesh Kept Sheikh Hasina Out. Can It Keep Her Supporters Out of Politics?
+Hasina’s attempt at returning home may have made the Awami League’s return to legitimate political activity more difficult.
 
-## The Year That AI Warped the Global Order
-How the technology is affecting countries beyond the United States and China.
+## Recapping India-Pakistan Bilateral Ties in 2026
+While certain institutional mechanisms were maintained, mutual mistrust continued to shape bilateral relations.
 
-## What AI Competition? China and the US Are Running Different Races.
-The AI companies in each country are generally focusing on developing technologies for rather different purposes.
+## Kazakhstan’s Ruling Party Suggests Snap Presidential Election
+Nearly every presidential election in Kazakhstan since independence in 1991 has been held early, usually in the wake of constitutional referendums. That pattern is repeating.
 
-## Bangladesh Returns to the Brink
-An entrenched politics of vengeance has long undermined democracy and stability in the country.
+## Kim Signals Goodwill to Trump and Total Rejection of South Korea
+The North Korean leader offered Washington a narrow opening on his own terms while “unconditionally” rejecting Seoul.
 
-## 3 Central Asian Cities Hit Top 10 for Pollution Amid Winter Energy Strain
-Bishkek, Almaty, and Tashkent are the only Central Asian cities in IQAir’s curated live major city air quality list. They’re all in the top 10 today.
-
-## Mongolia’s Relations With Russia and China
-In an era of geopolitical changes, how is Ulaanbaatar approaching its giant neighbors?
-
-## The Taliban’s Systematic Erasure of Afghanistan’s Minorities
-The forced displacement of Hazaras from a West Kabul township is not a land dispute – it is ethnic cleansing. Sunni Hazaras, Uzbeks, and Turkmens are next.
-
-## Can Japan’s New Security Strategy Keep the Lights On?
-With Japan's new National Security Strategy, how has energy’s role in national security policy evolved?
-
-## Who Should Bear the Risk of Luzon’s Freight Railway?
-Manila should establish how much public money the proposed railway would need if the factories its allies hope to attract arrive late or ship less by rail than expected.
-
-## Why China’s Aircraft Carrier Sailed Through the Philippines – Twice
-The Liaoning’s repeated passage through Basilan Strait highlights an emerging southern route through the First Island Chain and Beijing’s growing capacity to sustain prolonged operations at sea.
+## India Avoids Condemning the US for Violating Cuba’s Sovereignty
+India could find itself isolated in BRICS and among Global South countries.
 
 ## From Taboo to Talking Point: The Nordic Nuclear Debate
 In early 2026, Johannes Kibsgaard wrote “Is it Time for a Nordic Nuke?” in which he argued the Nordic countries should consider building a shared, NATO-integrated nuclear deterrent. A year later, we asked Johannes to revisit his argument.Image: Nano BananaA year after your original article was writt
@@ -246,29 +237,29 @@ Statesmen's Forum: The Right Honourable Theresa May, MP, Home Secretary, United 
 ## Strategic Opportunities in the Indo-Asia-Pacific with Admiral Harry B. Harris
 Strategic Opportunities in the Indo-Asia-Pacific with Admiral Harry B. Harris Listing Summary Please join us for a discussion with Admiral Harry B. Harris, Commander, U.S. Pacific Command, on the Strategic Opportunities in the Indo-Asia-Pacific. Drupal Admin Tue, 01/26/2016 - 11:20 Featured Image Im
 
-## Giant hailstones pelt Argentina during severe storm
-Giant hailstones battered the city of Cordoba during a powerful storm, as torrential rain dumped 43mm in 35 minutes.
+## Jerusalem Daily: Israel joins UNICEF after killing children in Gaza
+Israel is set to join UNICEF’s Executive Board despite its military killing more than 20,000 Palestinian children in Gaz
 
-## UAE orders trial of flydubai co-pilot for attempted murder and hijacking
-Prosecutors say they discovered video material produced by the man intended to promote al-Qaeda.
+## Trump’s proposed Somalia remittance ban threatens a vital lifeline
+Somalia received $3.13 billion in remittances in 2025, supporting families through decades of conflict.
 
-## Fan violence halts football game in Mogadishu
-According to local media reports, young Somali footballer Ahmed Zakariye has died following fan violence at a game.
+## Snap agrees to pay up to $500m over teen safety and usage limits
+Snapchat's parent company agrees to multi-million dollar settlement and introduces new safeguards.
 
-## Iraq says progress made in al-Zaidi’s talks with Iran-aligned armed group
-Kataib Hezbollah reports 'positive outcomes' but has not agreed to disarm, as Baghdad targets June 30 deadline.
+## Netanyahu denies knowledge of Israel intel-sharing on Iran drones in Cuba
+A report says Israel shared intelligence with Trump in June 2025, indicating that Iran had provided drones to Cuba.
 
-## Bangladesh launches security crackdown after Sheikh Hasina’s failed return
-Authorities say the operation is aimed at eliminating 'terrorism' after former PM's attempted return triggered violence.
+## Trump says the US made billions in Venezuela. Is Cuba next?
+Havana's state-owned cobalt and nickel reserves are among the resources Trump could target for investment.
 
-## Why Iran has warned South Korea over naval operations near Hormuz
-Iran warns that South Korea will face 'consequences' for expanding naval operations to areas nearer its shores.
+## Spain’s king nominates right-wing leader to face parliamentary PM vote
+The leader of the far-right Vox party has pledged its full support for the right-wing People’s Party's candidate.
 
-## Amsterdam protesters condemn US military strikes on Cuba
-Amsterdam became the latest city to see protests against US military intervention in Cuba
+## Aston Villa vs Liverpool LIVE: Premier League
+Follow updates from the Premier League clash, including the build-up, analysis, and live text commentary of the game.
 
-## UN warns heavy rain worsening Gaza crisis as tents flood for second day
-Flooding at 16 displacement sites affects more than 3,100 people as crews struggle with shortages of pumps and fuel.
+## Record crises, eroding rules: Is the world becoming more unstable?
+After a year of record-breaking humanitarian crises, experts talk peace, politics and the laws of war.
 
 ## DPDP, GST, Ind AS 118: CFOs see high compliance costs and ops hurdles in 2027
 Indian companies face several compliance changes in 2027, including data protection, accounting, sustainability reporting and GST requirements. CFOs identify the DPDP Act as the most demanding change, requiring investment in cybersecurity, consent systems and staff training. Its substantive provisio
