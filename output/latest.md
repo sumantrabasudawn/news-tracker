@@ -1,7 +1,19 @@
 # AION Intelligence
 
+## Trump to hit Canadian cars and parts with 35% tariff
+President’s decision to increase import taxes on crucial trade partner will add fresh pressure to supply chains
+
 ## Oil and Treasury yields jump as Trump weighs new strikes on Iran
-US short-term borrowing costs hit highest level in more than two years as rising crude prices bolster Fed rate rise bets
+Traders fret over spectre of fresh flare-up of hostilities in the Middle East
+
+## US stocks post slim gains in worst year since 2022
+Rising interest rates and worries over AI spending have brought a storming rally to a screeching halt
+
+## Copper surges after Trump imposes new tariff
+15% levy on refined metal imports due to take effect from January 1
+
+## Groq seeks to dismiss lawsuit over $20bn Nvidia licensing deal
+Semiconductor start-up says ‘acqui-hire’ deal was a windfall to which traditional M&A law is inapplicable
 
 ## My top 10 investing ‘duhs’ of 2026
 Always obvious in retrospect, these universal notes to self are still good to remember
@@ -12,18 +24,6 @@ The Mongols, the British empire and the Soviet Union historically tried to weapo
 ## Energy bills forecast to drop by just 1% in spring after big rise in January
 Estimates from Cornwall Insight add to pressure on Andy Burnham’s pledge to cut living costs
 
-## Channel this dinosaur if you want to compete with China and the US
-The Ankylosaurus was a large, heavily armoured herbivore that T Rex did not generally pick fights with
-
-## Copper surges after Trump imposes new tariff
-15% levy on refined metal to take effect in January
-
-## Australia’s biggest retailer takes $650mn Christmas sales hit after hacks
-Cyber attacks at Woolworths forced the shutdown of online sales and left many produce sections empty
-
-## Year in a word: hawkish
-2026 has seen a sharply higher interest rate outlook in the US and beyond
-
 ## Happy families make better businesses
 The Del Vecchio struggle at EssilorLuxottica shows the need for corporate dynasties to work together
 
@@ -33,38 +33,41 @@ BC Partners saw opportunity in Saudi Arabia’s $5bn misadventure but could not 
 ## Q&A: What happens next if you’re in line for car finance compensation?
 The FCA will not defend legal challenges to its motor finance compensation scheme, leaving consumers to seek redress directly from individual lenders.
 
+## Australia’s biggest retailer takes $650mn Christmas sales hit after hacks
+Cyber attacks at Woolworths forced the shutdown of online sales and left many produce sections empty
+
 ## Sixth Street and Bayview frontrunners for Aldermore acquisition
 US private capital duo in exclusive talks to buy mortgage and motor finance lender from FirstRand
 
-## UK stocks’ biggest winners and losers of 2026
-‘Picks and shovels’ suppliers to AI companies shone, along with the FTSE’s champions in oil and gas
+## Editorial. Hope amidst chaos
+Entering 2027, we may be leaving the worst behind
 
-## Test your knowledge of this year’s biggest corporate stories
-It was a year for blockbuster IPOs, AI disruption and high energy prices. How much attention were you paying to some of the biggest corporate news stories?
+## Baroda BNP Paribas MF mops up ₹828 cr via Balanced Hybrid NFO
+Over 16,000 investors participate, with 40% first-time and 45% from B-30 cities; fund house claims second-largest share in category after SBI MF
 
-## Over 75% of non-housing retail loans taken for consumption: RBI
-Nearly 59% of consumption borrowers have three live loans; RBI flags elevated stress in unsecured lending
+## Stress in rural India
+The sharp lag in reservoir storage levels vis-à-vis the historical average across several parts of the country would weigh on the yields of rabi crops as well
 
-## RBI raises WMA limit for states and UTs to ₹67,839 crore
-Revised limit effective Friday to address temporary cash mismatches; overdraft rules and SDF facility remain in place with rates linked to repo rate
+## Israel aims to revive India-Middle East-Europe economic corridor plan
+New cabinet panel to draft plan within 120 days as long-delayed IMEC project, signed in 2023, aims to link Asia and Europe via West Asia
 
-## PE-VC investments reach a four-year high at $48.5 billion in 2026
-Fintech led the sector with about $9.3 billion across 163 deals, while AI infrastructure and enterprise software also saw substantial funding
+## Institutional, foreign investors acquire 8% stake in TAC InfoSec
+The development comes as cybersecurity continues to gain importance globally
 
-## Capex grows by over 14.6% in April-Nov
-Fiscal deficit touches 63% of the Budget Estimates during 8-month period
+## DCB Bank detects cybersecurity incident, says no financial impact on customers
+Services remain functional; disclosure follows similar incidents at Bandhan, Axis and Bank of India as RBI-regulated entity cases rise to 384 in 2026
 
-## SEBI’s 2027 reforms to lower investment thresholds, tighten scrutiny of IPO funds
-Changes to trading mechanisms, mutual fund settlements and foreign participation in commodity derivatives will also take effect in the first half of the year
+## India’s reservoirs’ storage situation turns grim as water level drops below 40% in North and South
+Overall, the level in the 178 major reservoirs down to 52 per cent of the capacity even as IMD predicts better prospects for the northern region
 
-## NSE’s electricity futures market share plunges from 75% to 3% in 2026
-Monthly turnover falls from ₹1,573 crore in September to just ₹17 crore in December
+## RBI offices to have customer interface for forex services from Friday
+Dedicated help desks, email support and monthly virtual meetings to provide clarifications; quarterly engagement with trade bodies also planned
 
-## Robust demand lifts Indian coffee exports to a new high in 2026
-Shipment volumes up 20% at record 4.58 lakh tonnes, value up 7% at $2.18 billion
+## US to impose 15% tariff on refined copper imports from 2027: What it means for India
 
-## Consumer durables loans fastest growing segment in NBFC in Nov 2026: RBI
-Overall retail loans grow 21.8% to ₹27.8 lakh crore, with gold loans up 55% and commercial real estate leading services growth
+
+## 2026: When Airbus delivered most planes globally to India's IndiGo
+IndiGo received 58 aircraft during 2026 and returned 35, expanding its fleet while transporting over 12 crore passengers. The airline marked 20 years of operations and expects its fleet to reach 550 aircraft by April 2030. That expansion could support 3,000 daily departures and raise annual passenge
 
 ## Dalal Street's 2026 story: An 11-year winning run ends as investors look to recovery
 Indian equities ended 2026 lower for the first time in eleven years, despite a year-end rebound. Sensex and Nifty declined amid geopolitical tensions, higher crude prices, foreign investor outflows, inflation and artificial intelligence concerns. Pharmaceuticals and healthcare gained, while informat
@@ -84,11 +87,11 @@ Flipkart reversed its planned CFO departure, confirming Sriram Venkataraman will
 ## UP's 2026 infra push: Ganga Expressway, Noida airport, Delhi-Meerut RRTS & more
 Developed by the Uttar Pradesh Expressways Industrial Development Authority (UPEIDA) at an investment of Rs 36,230 crore, the Ganga Expressway was inaugurated on April 29. Stretching 594 km, the six-lane, access-controlled greenfield expressway links Meerut and Prayagraj, cutting across 12 districts
 
-## Infosys rolls out 3-6% salary hikes; why take-home pay may rise less
-Some employees in junior and entry-level roles who received strong performance ratings have reportedly been awarded double-digit increments. Infosys assesses employees under four performance categories: “met expectations”, “commendable performance”, “outstanding performance” and “needs improvement”.
+## India rings in 2027 with fireworks and New Year celebrations across the country
+New Zealand and Australia were among the first countries to enter 2027.
 
-## What's the gold and silver price outlook on December 31, 2026?
-Gold and silver price prediction today: Gold has stabilized near its recent lows, with prices trading sideways and showing no clear direction. Precious metals remain influenced by central-bank policy decisions around the world, though holiday-related declines in market activity may reduce volatility
+## 31 dead, 25 missing in remote Kashmir village as reports of avalanche emerge after 3 days
+Police said 31 bodies had been recovered and one boy, Suhail, was pulled out alive.
 
 ## CPI(M) accuses Keralam CM VD Satheesan of giving Sree Narayana Guru's philosophy a religious colour
 The CPI(M) accused Keralam CM VD Satheesan of giving Sree Narayana Guru's universal humanist philosophy religious colour through his Sivagiri pilgrimage speech
@@ -107,12 +110,6 @@ Delhi Police arrested his 20-year-old roommate, who allegedly confessed to killi
 
 ## Bangladesh police stop march to Indian High Commission over Hasina in Dhaka
 The protest came three days after former Bangladesh prime minister Sheikh Hasina and hundreds of members of her Awami League party tried to return home.
-
-## 3 more bodies recovered from blast-hit illegal coal mine in Meghalaya, toll rises to 13
-Five people, one from Assam, have been arrested over the 24 December Tlangmoi explosion; police seized more than 10,000 electric detonators in Khliehriat.
-
-## 'Everything in god's hands': Rajnath Singh takes dig at Congress-SP alliance talks
-Singh claimed Congress is demanding 125 seats but may not get even 40-45, saying the alliance's fate was in god's hands.
 
 ## Mainland China, Hong Kong stocks end bruising year after stimulus hopes fade. What’s next?
 Mainland Chinese and Hong Kong stocks endured a frustrating 2026 as Beijing held back from introducing large-scale stimulus measures and tighter global liquidity triggered capital outflows. The CSI 300 Index, which tracks yuan-denominated onshore stocks, ended the year with a 14 per cent decline, wh
@@ -162,29 +159,32 @@ Five top stories on the continent that are sure to shape the new year.
 ## New Year’s Resolutions for World Leaders in 2027
 This year’s annual resolutions and a look back at last year’s.
 
-## Can Indonesia Learn From Its Nickel Experience as It Enters the AI Era?
-Jakarta's policy of industrial downstreaming boosted nickel production, but has mostly failed to develop the country's technological capabilities.
+## China-US Relations in 2026: Surprises and the Status Quo
+The state of the China-U.S. relationship was among the highlights of the year, according to China's foreign minister.
 
-## Myanmar Concludes Regional Peace Conferences, Major Armed Groups Stay Away
-The three-day meetings, which were held in nine states and regions, were intended as preparations for a nationwide peace conference in early February.
+## China’s Expanding Hollywood Censorship, From ‘Kundun’ to ‘Dune’
+Beijing’s efforts to dictate what the world can see, hear, and know about the present Dalai Lama should serve as a warning.
 
-## Indonesian Minister Denies Allowing the Re-export of Frontier Nvidia AI Chips
-Airlangga Hartarto has attempted to calm U.S. suspicions that the country is being used as a "transshipment" point for cutting-edge chips.
+## What the US Strike on Cuba Means for Taiwan
+Trump's Cuba misadventure should worry much of Asia.
 
-## In Malaysia, Anwar and Zahid’s Uneasy Political Marriage Dissolves
-Over the past two weeks, the two Malaysian politicians have gone from unlikely bedfellows to estranged partners.
+## Why Pakistan Established the Defense Industrial Production and Regulatory Authority
+The May 2025 conflict with India was the driving force behind Pakistan’s defense industry shake-up. But it's not the only motivation.
 
-## Nuclear Power Alone Won’t Solve Taiwan’s Energy Security Woes
-What does yet another “yes” vote on a nuclear energy referendum really mean for Taiwan?
+## Trump’s China-Friendly Remarks May Be Less Than Meets the Eye
+Trump has made some concerning statements on Taiwan lately, but actions speak louder than words.
 
-## A Quiet Buddhist Ceremony Signals Restraint Before Mongolia’s Presidential Election
-The enthronement of the 10th Jebtsundamba Khutuktu and the arrival of China’s new ambassador fell on the same day. Both Ulaanbaatar and Beijing chose to keep the volume low.
+## The Middle Corridor to Further Strengthen Sino-Kazakh Relations
+Following multiple negotiations and deals throughout 2026, 2027 is set to become a record year for the Trans-Caspian International Transport Route.
 
-## Uzbekistan to Launch Agricultural Land Privatization Pilot in 2027
-Three possible scenarios and what’s at stake for farmers.
+## Is the China-US Trade War About to Restart?
+Washington’s chip restrictions might induce China to reinstitute its rare earth controls.
 
-## Assessing Beijing’s ‘China First’ Strategy
-Insights from Patricia M. Kim.
+## Australia Wakes to Middle Power Potential
+Foreign Minister Penny Wong recently laid out the logic of Australia’s middle power push.
+
+## Most Read War on the Rocks Articles of 2026
+As we bid farewell to 2026, it’s time to pause and reflect on which stories resonated most with War on the Rocks readers this year. 2026 opened with the American seizure of Nicolás Maduro in Venezuela, soon followed by war with Iran. It closed out with a new conflict in the Caribbean, with American 
 
 ## From Taboo to Talking Point: The Nordic Nuclear Debate
 In early 2026, Johannes Kibsgaard wrote “Is it Time for a Nordic Nuke?” in which he argued the Nordic countries should consider building a shared, NATO-integrated nuclear deterrent. A year later, we asked Johannes to revisit his argument.Image: Nano BananaA year after your original article was writt
@@ -206,9 +206,6 @@ Editor’s Note: In honor of Christmas, we proudly publish the text of Brig. Gen
 
 ## Modular Aircrew for Modular Aircraft: Getting Ahead of Air Force Machine Teaming
 A decade into the deployment of the Air Force MQ-1 Predator, one of its remotely piloted aircraft squadrons was practically in revolt. Squadron aircrew had been working six days a week, up to 12 hours a day, for months. The pilots were mostly involuntary transfers from manned aircraft and were suppo
-
-## 2026 in 15 Conversations: Our Staff’s Favorite Members-Only Episodes and Newsletters
-What a year. In 2026, War on the Rocks members got exclusive, in-depth analysis as the biggest national security stories unfolded: the capture of Venezuelan President Nicolás Maduro, the wars in Iran and Ukraine, the evolving role of AI in war, nuclear risks, the shifting center of transnational ter
 
 ## The Bio-Pharma Industry and Society
 The Bio-Pharma Industry and Society Listing Summary Please join the CSIS Global Health Policy Center on March 17, from 10:00am – 11:30am, for an exploration of how private bio-pharmaceutical firms can better support the critically important societal goals of improved affordability, access, quality, 
@@ -234,29 +231,29 @@ Statesmen's Forum: The Right Honourable Theresa May, MP, Home Secretary, United 
 ## Strategic Opportunities in the Indo-Asia-Pacific with Admiral Harry B. Harris
 Strategic Opportunities in the Indo-Asia-Pacific with Admiral Harry B. Harris Listing Summary Please join us for a discussion with Admiral Harry B. Harris, Commander, U.S. Pacific Command, on the Strategic Opportunities in the Indo-Asia-Pacific. Drupal Admin Tue, 01/26/2016 - 11:20 Featured Image Im
 
-## Al Jazeera staff honour colleague killed in Sudan drone strike
-Al Jazeera staff have paid tribute to cameraman Eltayib Hassan, who was killed in a drone strike on a hotel in Gedaref,
+## UN Condemns drone strike that killed Al Jazeera cameraman in Sudan
+UN spokesperson Stephane Dujarric condemned a drone strike on a hotel in Sudan that killed Al Jazeera cameraman
 
-## Russia, Ukraine accuse each other of truce breaches, swap 700 prisoners
-Russia reports a reduction in fighting along the front line, but efforts to end the war remain stalled.
+## Lula excludes former environment minister from new cabinet
+The Brazilian president said environmentalist Marina Silva was 'tired', an assessment she disputes.
 
-## 700 prisoners freed in final Russia-Ukraine exchange of 2026
-Russia and Ukraine have completed a major prisoner-of-war exchange, with 700 servicemen released over two days
+## Pakistan says 23 soldiers, 45 fighters killed in two provinces
+Eighteen soldiers died in a drone attack on a security post in Balochistan near the Afghan border, military says.
 
-## MSF France president calls Israel’s UNICEF board seat ‘unacceptable’
-Isabelle Defourny says the appointment contradicts the UN's mission, as Israel prepares to begin yearlong term.
+## Colombian president warns of ‘intensified offensive’ after new drone attack
+President Abelardo de la Espriella said two soldiers were killed by an armed faction linked to FARC splinter group.
 
-## Palestinian-American detained by Israel on hunger strike, says family
-Hatem Mohtaseb's family have had no contact with him since Sunday and say they have been left in the dark.
+## Gurez avalanche in Kashmir region reported days after it struck
+Rescue efforts continue in India-administered Kashmir’s Gurez valley after avalanches reportedly hit on December 27.
 
-## US unemployment claims rise slightly as states recover from system breaches
-US jobless claims rise 6,000 to 188,000 while continuing claims remain at 1.6 million.
+## Cities across the world are welcoming 2027
+From fireworks over Sydney Harbour to ringing bells in Japan, people are celebrating the arrival of 2027.
 
-## New report on Epstein abuses at his Zorro Ranch: Key takeaways
-Revelations include that Epstein exploited sex offender registry loopholes.
+## Thai devotees embrace symbolic rebirth inside coffins for 2027
+Devotees in Thailand gathered at Wat Takien temple to take part in a Buddhist New Year ritual, lying in coffins
 
-## Iraq to Sudan: 27 Al Jazeera journalists killed since 1996
-Iraq to Sudan: 27 Al Jazeera journalists killed since 1996
+## Cuba opposition leader released after 57-hour detention, NGO says
+Cuban authorities have moved dissident Cuesta Morua from detention to indefinite house arrest, according to NGO.
 
 ## CFO exits in 2026: Five high-profile departures that created ripples
 CFO exits at HDFC Bank, LIC, Flipkart, Vedanta and Ola Electric marked some of the key finance leadership changes across India Inc in 2026.
