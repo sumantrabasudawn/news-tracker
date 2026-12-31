@@ -1,163 +1,139 @@
 # AION Intelligence
 
-## What next for India’s ‘cockroach’ youth movement
-Many wonder whether Gen Z students can capitalise on their summer success and transform into a force for change
+## Copper surges after Trump imposes new tariff
+15% levy on refined metal to take effect in January
 
-## Top nickel producer Indonesia facing ‘difficult’ choice over output curbs
-Quota cuts to try to shore up prices risk hitting investors that have spent billions on processing facilities
+## Oil rises on fears of fresh Iran attack
+Trump reported to be seriously weighing return to major military strikes
 
-## Head of ONS and Lloyds chief executive receive New Year honours
-Ministry of Defence’s top civil servant also among the business and political figures recognised
+## Australia’s biggest retailer takes $650mn Christmas sales hit after hacks
+Cyber attacks at Woolworths forced the shutdown of online sales and left many produce sections empty
 
-## US urges companies to accelerate efforts to upgrade encryption
-Latest National Security Agency warning highlights rising concerns that AI will crack technology underpinning internet security
+## Year in a word: hawkish
+2026 has seen a sharply higher interest rate outlook in the US and beyond
 
-## US stocks slip after Fed minutes hint at further rate rises
-Tech shares come under selling pressure as worries over high borrowing costs prevail in thin year-end trading
+## Communist Cuba isolated as Latin allies turn rightwing
+Traditional supporters in the region have given the island little more than warm words and rhetoric
 
-## Law firm fired lawyer accused of targeting US diplomats for China
-WilmerHale says it is co-operating with an official investigation
+## UK stocks’ biggest winners and losers of 2026
+‘Picks and shovels’ suppliers to AI companies shone, along with the FTSE’s champions in oil and gas
 
-## Cuba’s president says he will not ‘kneel before the empire’ after US strikes
-Remarks are a defiant indication that the communist government will not capitulate to Washington’s demands
+## It’s time to give maverick climate technologies a chance
+Sci-fi solutions are no replacement for decarbonisation, but they might help buy some time
 
-## Cuba’s ‘reopening’ trade is not for the faint of heart
-Country’s unpaid debts show how much harder rebuilding its economy will be, despite gestures by the government towards privatisation this year
+## Test your knowledge of this year’s biggest corporate stories
+It was a year for blockbuster IPOs, AI disruption and high energy prices. How much attention were you paying to some of the biggest corporate news stories?
 
-## Kering CEO apologises after describing top Gucci customers as ‘cows to be milked’
-Luca de Meo says he is ‘truly sorry’ after calling luxury brand’s clients ‘crazies’ and its staff ‘depressed’
+## Sixth Street and Bayview frontrunners for Aldermore acquisition
+US private capital duo in exclusive talks to buy mortgage and motor finance lender from FirstRand
 
-## UAE to try Flydubai co-pilot for terrorism
-Aviator who is accused of trying to crash Israel-bound flight in September prepared videos to promote al-Qaeda ideology, investigators say
+## Humans are still needed as AI credit analysis accelerates
+Even the best tool cannot replace the need for a reader’s own understanding of local documents
 
-## George Soros gives Open Society Foundations control of family office
-Billionaire investor says he plans to rename Soros Fund Management in first big change at his organisation in more than a decade
+## 2027 will be the year of the AI gadget
+OpenAI, Apple and a range of start-ups are set to unveil devices that bring AI assistants into the physical world
 
-## Wall Street’s elite investment banks leave rivals in the dust
-Goldman Sachs captured a record share of the M&A market during a bumper year for dealmaking
+## ‘Beaten and exhausted’: hedge funds suffer in AI rout
+Managers are on track for their worst year since 2022 tech stock sell-off
 
-## Reckitt settles majority of baby formula claims for $425mn
-Consumer group paves way for sale of division after clearing 15,000 US claims over allegations formula caused potentially life-threatening intestinal disease
+## Offshore wind developers threaten to cancel or delay European projects
+Companies including BP and TotalEnergies that previously won development rights are reviewing their projects after a surge in costs
 
-## Sensex today | Stock Market Live Updates: Stock to buy today: Gabriel India (₹1,530) – BUY
-Sensex, Nifty, Share Prices Live: The short-term outlook is bullish for Gabriel India. The stock has been moving up consistently this week when the broader markets are getting beaten down
+## Sensex today | Stock Market Live: Sensex surges 510 points, Nifty gains 150 points
+Sensex, Nifty, Share Prices Live: Indian markets start last session of 2026 on a subdued note
 
-## Popular sugar substitute linked to brain cell damage, increased stroke risk: Study
-Lab research shows sugar substitute equivalent to one sugar-free drink reduces nitric oxide and impairs clot-dissolving ability in human cells
+## RBI clears B K Divakara’s three-year reappointment at CSB Bank
+The three-year tenure extension follows his elevation to the bank’s Executive Director position in March 2024 after holding key leadership roles
 
-## Japan’s SMBC to up stake in YES BANK from 24.90% to 62%
-The issue and offer price imply 1.30x YES BANK’s reported book value per share as at September 30, 2026; open offer of up to 26% of expanded share capital, subject to applicable regulations
+## Centre sets up two-year delimitation panel under retired Justice Satish Chandra Sharma
+Chief Election Commissioner Gyanesh Kumar and State Election Commissioners will serve as ex officio members as the panel prepares to redraw Lok Sabha and Assembly constituencies across India.
 
-## Sensex falls 636 points, Nifty slips below 25,100 as late selling wipes out early gains
-BSE Sensex ended at 81,546.42, down 635.56 points, or 0.77%, after touching a high of 82,940.27; NSE Nifty 50 fell 196.20 points, or 0.78%, to 25,078.65
+## Stocks to Watch, Dec 31: Zydus Life, Bajaj Steel, IndoStar, Uravi Defence
+Stock rally continues as pharma, steel and energy names chart notable orders, partnerships and capacity additions across Europe and India
 
-## Centre takes lead in finding investor for cash-strapped SpiceJet
-Potential fund infusion contingent on an agreement between prospective investors and the airline’s stakeholders
+## Motor insurance renewals, rollovers now available on Bima Sugam
+The marketplace’s next phases will add standardised health and term life products, alongside digital policy servicing and claims intimation capabilities
 
-## M&A deals hots up with top-10 deals adding up to ₹12.23 lakh crore
-Acquisitions were led by cash-rich firms like Sun Pharma, Tata Motors, and Adani Group. The top-10 deals this year totaled ₹12.23 lakh crore
+## Today’s Gold Rate in India December 31: Gold prices up in Coimbatore, Nagpur, Visakhapatnam, Surat, Jaipur
+22, 24 carat Gold prices up across other cities on December 31
 
-## A rough 2026 for investors as major asset classes deliver indifferent returns
-Indian equity markets were extremely volatile through 2026, recording steep corrections in March and again in August and September
+## Today’s Gold Rate in India December 31: Gold prices up in Delhi, Mumbai, Kolkata, Chennai, Bengaluru
+22, 24 carat Gold prices up across metro cities on December 31
 
-## 27 debt mutual fund schemes with ₹4.18 lakh crore AUM breach risk thresholds: RBI
-The report also highlights liquidity risks in mid-cap and small-cap equity MF schemes
+## Yes Bank shares slip 5% after SMBC deal announcement
+The stock opened at ₹22.02, unchanged, and slid up to 8.22% to ₹20.21. About 39.42 cr shares worth ₹818.01 cr traded. Market cap: ₹65,639.75 cr
+
+## Infosys rolls out 3-6% salary hikes; why take-home pay may rise less
+Some employees in junior and entry-level roles who received strong performance ratings have reportedly been awarded double-digit increments. Infosys assesses employees under four performance categories: “met expectations”, “commendable performance”, “outstanding performance” and “needs improvement”.
+
+## What's the gold and silver price outlook on December 31, 2026?
+Gold and silver price prediction today: Gold has stabilized near its recent lows, with prices trading sideways and showing no clear direction. Precious metals remain influenced by central-bank policy decisions around the world, though holiday-related declines in market activity may reduce volatility
+
+## Rupee falls 14 paise to 93.85 against US dollar as oil prices, dollar strength weigh
+The rupee slipped 14 paise to 93.85 against the dollar in early Thursday trade. A firmer US currency, higher crude prices and elevated Treasury yields weighed on it, as traders monitored possible capital outflows and bets on a Federal Reserve rate hike next month. Brent rose 3.23% to $87.04 per barr
+
+## Which are the top stocks to buy on December 31, 2026?
+Top stock market recommendations: Meesho, Kalyan Jewellers, and Krishna Institute Of Medical Sciences are the top stocks to buy on December 31, 2026 as recommended by Aakash K Hindocha, Vice President - Research, Nuvama Professional Clients Group/Nuvama Wealth.
+
+## Husband builds house on wife's land, claims Rs 66 lakh tax break; what ITAT ruled
+The tribunal held that the Income Tax Department could not deny his entire claim for exemption under Section 54 of the Income-tax Act, 1961, simply because the plot had been acquired before the original house was sold. However, it did not permit the taxpayer to include the cost of the land in the am
+
+## Russian oil, UAE gold trade fuel India’s 4-fold jump in rupee import payments
+In the first seven months of FY27, the value of imports paid for in rupees was almost double the Rs 1.73 lakh crore recorded across the entire previous financial year. India has entered into formal arrangements for trade in local currencies with four countries: the UAE, Indonesia, Maldives and Mauri
+
+## Lakhs of bedsheets, pillow covers & blankets stolen from trains; stricter penalties coming
+Passengers found stealing railway linen or intentionally damaging seats, berths and electrical fittings could be asked to pay an immediate penalty of Rs 2,000 to Rs 3,000 to the RPF. Those who fail to pay the amount could face imprisonment of up to 24 hours or a fine of up to Rs 10,000, according to
 
 ## Japan’s SMBC to take control of Yes Bank in Rs 70,000 crore deal
 
 
-## Cyberattacks threaten financial stability, PSBs least prepared: RBI flags AI risks
+## Delhi Traffic Police lists heavy footfall spots, announces restrictions around Connaught Place on New Year's Eve
+The Delhi Traffic Police has urged commuters to stay away from affected roads and use alternative routes wherever possible.
 
+## Massive avalanche hits Jammu and Kashmir’s Gurez, many feared trapped
+A massive avalanche struck Gurez in Jammu and Kashmir's Bandipora, prompting rescue operations, said the CM's office
 
-## SMBC deal to help Yes Bank grow faster: CEO Vinay Tonse
+## On-duty CRPF head constable hit by moving train in Delhi, dies in hospital
+The deceased was identified as Pagar Kishor Bheemrao, a head constable with the 191 Battalion's A Company of the Central Reserve Police Force (CRPF),
 
+## ‘Extremely unfortunate’: Delhi HC imposes ₹25,000 cost on DoPT over medical re-test plea for UPSC ranker
+The court said it was an “extremely unfortunate case,” observing that a meritorious differently-abled candidate had been unnecessarily dragged into litigation
 
-## Tata Trusts row: Charity office seeks record of meet that appointed Neville
+## Karnataka constable under probe over singing devotional song on duty seeks suspension withdrawal
+Priyank Kharge defended the action, arguing police personnel cannot set aside their responsibilities on duty
 
+## Sanjay Raut demands ban on 'Bunch of Thoughts', asks RSS-BJP to condemn Golwalkar’s remarks on Sambhaji
+The Shiv Sena (UBT) MP accused the BJP of initiating the controversy and said it was now the party's responsibility to bring it to an end.
 
-## Japanese investors bet on India as China loses charm
+## Why shot in chest twice after thigh hit, asks Calcutta High Court on trucker’s encounter
+Rubel Sheikh’s family has approached the Calcutta high court to seek orders to exhume his body and conduct a second autopsy.
 
+## Khandu calls for preserving indigenous faith Donyi Polo, ancestral wisdom
+Khandu calls for preserving indigenous faith Donyi Polo, ancestral wisdom
 
-## Electronics exports surge 47% to $46 billion in April-November
+## SCMP Plus previews what’s ahead in 2027
+Subscribers: The Daily Pulse will not be published on Friday, January 1, New Year’s Day. We resume publication on Monday, January 4. Happy New Year! The biggest event on China’s calendar next year is the national congress of the Communist Party, to be held in the second half of the year, which will 
 
+## ‘A new set of eyes’: crypto-asset reporting rules to take effect in Hong Kong
+A new tax reporting framework taking effect in Hong Kong on Friday is set to give authorities greater visibility into cryptocurrency transactions, as global regulators move to strengthen transparency in digital assets. Under the Crypto-Asset Reporting Framework (CARF), a range of financial instituti
 
-## Sensex extends losses, falls 630 points on inflation fears
+## ‘Good news’ coming: China teases chip gains at Z.ai amid tightening US curbs
+Tightening US export controls will not guarantee victory over China in the artificial intelligence race, as domestic substitution efforts continue to make progress, with further breakthroughs expected soon, according to a state media commentary. Chinese AI model developers including Z.ai, also known
 
+## Cash is king again? AI cyberattacks give physical money a new lease of life
+After decades of moving towards an increasingly cashless society, the world is being reminded of the value of physical money as artificial intelligence-powered cyberattacks raise the risk of disruptions to digital banking and payment systems. French Prime Minister Sebastien Lecornu warned on Wednesd
 
-## Looking ahead to 2027: Need to keep a watch on inflation, consumption
+## Boom and bust: China’s civil servant exam giant faces delisting risk amid debt woes
+China’s former education training giant is teetering on the verge of delisting after losing 98 per cent of its market value to trade below the stock’s par value. Offcn Education Technology, which was previously known for its recruitment examinations for civil servants and teachers, closed 9.3 per ce
 
+## Wan Chai rooftop sells for US$19m as firm eyes prime Hong Kong advertising spot
+A rooftop advertising site at Times Tower in Wan Chai has changed hands for HK$150 million (US$19 million), with its commanding position overlooking Victoria Harbour making the spot an attractive proposition even amid wider uncertainties in Hong Kong’s commercial property market. The rooftop of the 
 
-## Delimitation Commission formed to redraw Lok Sabha, Assembly constituencies; CEC Gyanesh Kumar to serve as ex officio member
-According to an official notification, retired judge of the Supreme Court, Satish Chandra Sharma, will be its chairperson.
+## Demand surges, but bottlenecks persist. How far can China’s chip supply chain go in 2027?
+China’s semiconductor self-sufficiency drive is entering a pivotal phase in 2027, as tightening US export controls force local tech firms to rely more heavily on domestic chips. While Beijing’s push is helping local suppliers capture a larger market share in sectors including artificial intelligence
 
-## Medical condition of three Indians injured in Saudi missile attack improves: Embassy
-The mission also thanked the Saudi authorities and the hospital for their assistance and care.
-
-## Police remand of US national arrested in Jaipur for child pornography extended by three days
-A senior police official said that his present and previous rented accommodations in Jaipur will be searched for concealed cameras and other evidence.
-
-## PM Modi asks ministers to step up outreach on women's quota, counter Opposition on delimitation
-At a meeting of the union council of ministers at Seva Teerth, Modi directed ministers to publicise the provision for 33 per cent reservation for women.
-
-## 7 convicted for kidnapping, sexually exploiting 12-year-old girl in Delhi
-The child was allegedly subjected to illegal confinement, repeated sexual assault, trafficking and forced prostitution, police said.
-
-## Delhi’s air quality slips to ‘poor’ at 213 amid cold wave, Jahangirpuri worst hit
-The city's air quality remained in the "very poor" category for seven consecutive days, from December 20 to 26, with the AQI ranging between 304 and 373.
-
-## HC orders review of autopsy report of Bengal truck driver killed in police firing
-A division bench of Calcutta HC raised questions about the three doctors who conducted the autopsy of the truck driver.
-
-## Tribal students walk out of Jharkhand hostel, allege harassment by warden, teachers
-The Class 8 and 9 students walked out after school authorities allegedly failed to act on their December 23 complaint against the warden and teachers.
-
-## Ahmedabad Civil Hospital gets 2 new facilities to provide free accommodation and meals for patients’ kin
-
-
-## Dear Editor, I Disagree: A trade gamble that may not pay off
-
-
-## Beyond quota, nari shakti needs whole-of-society reform
-
-
-## The quiet hope in TM Krishna’s music
-
-
-## When two hearts are linked(in)
-
-
-## In Manipur, politics needs to become a bridge
-
-
-## ‘How can I tell whether shortness of breath is related to a heart problem?’
-
-
-## Nine Pune constables dismissed over fake Kurash certificates used to secure jobs under sports quota
-
-
-## The US is turning children into shareholders. Should China follow?
+## The US is turning children into shareholders. Should China follow suit?
 Four days before Christmas, more than 9 million American children became shareholders in a rocket company. Two SpaceX shares, worth about US$300 combined, landed on December 21 in each child’s government-backed “Trump Account”, a gift from the company and its CEO Elon Musk, who also runs Tesla. As W
-
-## All change? Hong Kong faces upheaval with 8 head regulators due to finish terms in 2027
-Eight top bosses at Hong Kong financial regulatory bodies – including four CEOs and four chairpeople – are set to end their current terms in office in 2027, with some possibly staying on and others needing to step down, sources told the South China Morning Post. Janey Lai Chui-pik, CEO of the Accoun
-
-## How Etihad’s code-share deal could help China’s C919 jet build its international profile
-China’s home-grown C919 passenger jet is set to gain greater international exposure through a code-share agreement with Etihad Airways, allowing travellers from the Middle Eastern carrier’s global network to experience the aircraft on domestic Chinese routes. The arrangement is part of an expanded p
-
-## Mainland hotel operator hedges peak demand with lease on Hong Kong student housing: analysts
-The first-ever entry of a mainland Chinese hotel operator into Hong Kong’s student housing market reflects the sector’s strong appeal to investors, even though demand will eventually peak, according to analysts. An unnamed mainland hotel operator leased 22 floors of 163 Hennessy Road, a commercial-r
-
-## China eyes AI breakthrough in chip design, but US models remain crucial to progress
-Chinese researchers are increasingly turning to artificial intelligence agents to write chip-design software in a push to work around tightening US tech curbs, even as new studies reveal that domestic AI models still depend on more capable American rivals to tackle the most demanding tasks. Recent s
-
-## Gold on track for bumpy 2027 after steepest annual decline in 13 years
-Gold is heading for a bumpy ride in 2027 after emerging as one of the worst-performing asset classes this year, with the precious metal expected to record its steepest annual decline for 13 years. Spot gold prices have fallen by 18 per cent since the start of the year in a dramatic reversal of the b
-
-## SCMP Plus’ year in review 2026: Chinese firms’ global expansion
-Electric-vehicle (EV) makers led Chinese firms’ global expansion in 2026, adding overseas production capacity as fuel price increases triggered by the US-Israeli war on Iran stoked interest in EVs and hybrid vehicles. Amid intensifying competition at home, retailers, mining companies and tech firms 
-
-## ‘AI vs AI’: Hong Kong plans cyber defence trials as financial security threats grow
-The Hong Kong Monetary Authority (HKMA) plans to test the use of artificial intelligence tools to counter increasingly sophisticated AI-powered online threats next year as it seeks to bolster the financial sector’s defences amid a series of cybersecurity incidents. The city’s de facto central bank w
 
 ## Trump Collects Cuba Endorsements at Mar-a-Lago
 Latin American leaders offered rare praise for U.S. strikes on the island.
@@ -183,6 +159,12 @@ In 2026, the call to shift the global order was more aspirational than practical
 ## Our Most Read Stories of 2026
 In a turbulent year, readers kept returning to analysis of the United States’ changing global role.
 
+## Nuclear Power Alone Won’t Solve Taiwan’s Energy Security Woes
+What does yet another “yes” vote on a nuclear energy referendum really mean for Taiwan?
+
+## A Quiet Buddhist Ceremony Signals Restraint Before Mongolia’s Presidential Election
+The enthronement of the 10th Jebtsundamba Khutuktu and the arrival of China’s new ambassador fell on the same day. Both Ulaanbaatar and Beijing chose to keep the volume low.
+
 ## Uzbekistan to Launch Agricultural Land Privatization Pilot in 2027
 Three possible scenarios and what’s at stake for farmers.
 
@@ -200,12 +182,6 @@ While certain institutional mechanisms were maintained, mutual mistrust continue
 
 ## Kazakhstan’s Ruling Party Suggests Snap Presidential Election
 Nearly every presidential election in Kazakhstan since independence in 1991 has been held early, usually in the wake of constitutional referendums. That pattern is repeating.
-
-## Kim Signals Goodwill to Trump and Total Rejection of South Korea
-The North Korean leader offered Washington a narrow opening on his own terms while “unconditionally” rejecting Seoul.
-
-## India Avoids Condemning the US for Violating Cuba’s Sovereignty
-India could find itself isolated in BRICS and among Global South countries.
 
 ## From Taboo to Talking Point: The Nordic Nuclear Debate
 In early 2026, Johannes Kibsgaard wrote “Is it Time for a Nordic Nuke?” in which he argued the Nordic countries should consider building a shared, NATO-integrated nuclear deterrent. A year later, we asked Johannes to revisit his argument.Image: Nano BananaA year after your original article was writt
@@ -255,29 +231,32 @@ Statesmen's Forum: The Right Honourable Theresa May, MP, Home Secretary, United 
 ## Strategic Opportunities in the Indo-Asia-Pacific with Admiral Harry B. Harris
 Strategic Opportunities in the Indo-Asia-Pacific with Admiral Harry B. Harris Listing Summary Please join us for a discussion with Admiral Harry B. Harris, Commander, U.S. Pacific Command, on the Strategic Opportunities in the Indo-Asia-Pacific. Drupal Admin Tue, 01/26/2016 - 11:20 Featured Image Im
 
-## Israeli drone strikes Syrian passenger bus in north Lebanon
-An Israeli drone struck a Syrian passenger bus in northern Lebanon, allegedly carrying weapons destined for Hezbollah.
+## Al Jazeera mourns cameraman Eltayib Hassan killed in Sudan strike
+Al Jazeera mourns cameraman Eltayib Hassan killed in Sudan strike
 
-## Al Jazeera cameraman killed in drone strike on hotel in eastern Sudan
-This is a breaking news story.
+## Upheaval in literary world as online sleuths hunt for AI-generated works
+AI-detection tools are flagging numerous short stories and poems, prompting divisions within literary circles.
 
-## California hit with record breaking storm, impacting millions
-A powerful winter storm is battering California, bringing blizzards and flash floods.
+## Heaviest snowfall in decades kills at least 25 people in Kashmir
+Avalanches kill at ‌least 21 ​people, including 4 Indian army personnel, while 4 more killed after boulder hit a car.
 
-## Why does Gadarif matter in Sudan’s war?
-Its farms, grain reserves and border location give Gadarif major economic and military importance.
+## Who can hold the US accountable for the Havana strike?
+The UN must not allow a permanent member of the Security Council to use the veto as a licence for impunity.
 
-## Hong Kong lights up skies with its largest-ever drone show
-Hong Kong staged a record 5,000 drones over the skies at Victoria Harbour waterfront.
+## Bus crash in eastern Turkiye kills at least 23 people, injures 25
+Bus plunged off a highway in the Tortum district of Erzurum province and overturned.
 
-## Iran war live: More tankers catch fire after hitting Strait of Hormuz mines
-More tankers catch fire after hitting mines in the Strait of Hormuz as Trump prepares to meet his team on Iran combat.
+## On the streets of Sudan, hopes of unity fade as war barrels into 2027
+Sudanese families want to return home, reopen businesses and get their children back to school.
 
-## Israeli president condemns racism after attacks on Palestinian citizens
-Herzog tells Palestinian citizens of Israel that there is ‘zero tolerance’ for racism in any form.
+## Man United end year on a high as confidence returns with back-to-back wins
+Wins over Sunderland and Nottingham Forest have helped Manchester United climb to 15th after struggling at the bottom.
 
-## Liverpool come back to rout 10-man Aston Villa 5-2 in thriller
-Liverpool were 2-0 down at Villa Park after 26 minutes but were revitalised by Mings's dismissal late in the first half.
+## Shamans in Peru urge peace, warn of natural disasters in 2027
+A group of Shamans in Peru called for peace particularly between the United States and Cuba.
+
+## CFO exits in 2026: Five high-profile departures that created ripples
+CFO exits at HDFC Bank, LIC, Flipkart, Vedanta and Ola Electric marked some of the key finance leadership changes across India Inc in 2026.
 
 ## DPDP, GST, Ind AS 118: CFOs see high compliance costs and ops hurdles in 2027
 Indian companies face several compliance changes in 2027, including data protection, accounting, sustainability reporting and GST requirements. CFOs identify the DPDP Act as the most demanding change, requiring investment in cybersecurity, consent systems and staff training. Its substantive provisio
@@ -300,8 +279,14 @@ A charity regulator in India has told two trusts that control Tata Sons to resol
 ## Bandhan Bank reports cybersecurity incident, says operations remain unaffected
 “Based on the preliminary assessment at this stage, there is no impact on the Bank’s operations / business continuity,” Bandhan Bank informed exchanges late evening on Monday.
 
-## Top 10 IPOs of 2026: Jio Platforms, NSE dominate India's primary market
-Companies raised a total of Rs 1,96,628 crore through 138 issues during 2026, according to Prime Database
+## 110 chip design startups, MSMEs receive support under semiconductor incentive scheme: Govt
+As many as 110 fabless chip design startups and micro, small and medium enterprises (MSMEs) have received support under the government's Design Linked Incentive (DLI) scheme to develop indigenous semiconductor chips, the Lok Sabha was informed on Wednesday.
+
+## India receives 22 FDI proposals in space sector, approves 10; average clearance takes 10 months: Govt
+India has received 22 foreign direct investment (FDI) proposals in its space sector following the liberalisation of the investment policy, of which 10 have been approved, while four remain under process, the government informed the Lok Sabha on Wednesday.
+
+## Govt grants licences to 3 Satcom firms, no spectrum assigned yet
+The Union government has approved satellite communications licences for OneWeb India Communications Private Limited, Jio Satellite Communications Limited, and Elon Musk's Starlink Satellite Communications Private Limited, but the three companies have still not been assigned spectrum for rolling out 
 
 ## Bad loans in Indian banking system to stay stable in March 2028: RBI
 The RBI projects banks’ bad-loan ratio will stay at 1.6% by March 2028. Under stress, it could rise to 2.9%, or 3.8% if conflicts continue. Banks’ core capital ratio is forecast to ease from 15.6% to 14.1%. In adverse scenarios, it may fall to 12.2% or 11.5%, but remain above minimum requirements. T
@@ -317,13 +302,4 @@ The Winter Session of Parliament is scheduled to conclude on Wednesday after wit
 
 ## "Reserve all options to defend our countries": Trump issues fresh threat to Cuba over retaliatory actions
 US President Donald Trump on Tuesday (local time) issued a fresh warning to Cuba, saying Washington would "reserve all options" to defend countries in the Western Hemisphere, while suggesting that military technology allegedly possessed by Havana could have originated from Iran, amid mounting intern
-
-## What are RBI’s new digital payment protections? Refund deadlines, compensation, customer rights
-RBI’s consolidated digital payment directions specify refund deadlines, automatic compensation of ₹100 per day for eligible delays, customer rights and grievance redressal obligations for payment providers.
-
-## RBI in talks with foreign central banks on cross-border digital rupee settlements: Govt
-The Reserve Bank of India (RBI) is holding discussions with central banks of other countries to explore the possibility of using the digital rupee for cross-border wholesale settlements, the government informed Parliament on Monday.
-
-## RBI's rate reversal puts borrowers under pressure, offers better returns for depositors as 2027 approaches
-After a year that began with interest rate cuts, India's borrowers are heading into 2027 facing higher borrowing costs, while bank depositors could benefit from improved returns as the Reserve Bank of India (RBI) shifted towards monetary tightening in response to rising inflation.
 
