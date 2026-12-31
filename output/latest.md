@@ -1,5 +1,20 @@
 # AION Intelligence
 
+## What next for India’s ‘cockroach’ youth movement
+Many wonder whether Gen Z students can capitalise on their summer success and transform into a force for change
+
+## Top nickel producer Indonesia facing ‘difficult’ choice over output curbs
+Quota cuts to try to shore up prices risk hitting investors that have spent billions on processing facilities
+
+## Head of ONS and Lloyds chief executive receive New Year honours
+Ministry of Defence’s top civil servant also among the business and political figures recognised
+
+## US urges companies to accelerate efforts to upgrade encryption
+Latest National Security Agency warning highlights rising concerns that AI will crack technology underpinning internet security
+
+## US stocks slip after Fed minutes hint at further rate rises
+Tech shares come under selling pressure as worries over high borrowing costs prevail in thin year-end trading
+
 ## Law firm fired lawyer accused of targeting US diplomats for China
 WilmerHale says it is co-operating with an official investigation
 
@@ -8,21 +23,6 @@ Remarks are a defiant indication that the communist government will not capitula
 
 ## Cuba’s ‘reopening’ trade is not for the faint of heart
 Country’s unpaid debts show how much harder rebuilding its economy will be, despite gestures by the government towards privatisation this year
-
-## Russia hits Ukraine’s power and water supply hours before two-day ceasefire
-Missile barrage plunges parts of country into darkness and traps hundreds of miners underground
-
-## Iran accuses Israel of assassinating scientist
-Alleged attack would, if confirmed, mark the first known Israeli killing on Iranian soil since April
-
-## US strikes won’t deliver a brighter future for Cuba
-The Trump administration appears bent on regime change but has no plan for what comes afterwards
-
-## Oil shocks, AI jitters and a crypto crash — 2026 in charts
-War in Iran upended bonds, gold and currencies, while investors grew nervous of the AI boom
-
-## China advanced options to assault Taiwan, says Pentagon
-Report warns PLA made strides towards modernising its military and bolstering ability to take island by force
 
 ## Kering CEO apologises after describing top Gucci customers as ‘cows to be milked’
 Luca de Meo says he is ‘truly sorry’ after calling luxury brand’s clients ‘crazies’ and its staff ‘depressed’
@@ -39,11 +39,11 @@ Goldman Sachs captured a record share of the M&A market during a bumper year for
 ## Reckitt settles majority of baby formula claims for $425mn
 Consumer group paves way for sale of division after clearing 15,000 US claims over allegations formula caused potentially life-threatening intestinal disease
 
-## Turkey removes Russian missiles in bid to secure US F-35 jets
-Move aims to end years-long source of friction with Washington over S-400 missile system
+## Sensex today | Stock Market Live Updates: Stock to buy today: Gabriel India (₹1,530) – BUY
+Sensex, Nifty, Share Prices Live: The short-term outlook is bullish for Gabriel India. The stock has been moving up consistently this week when the broader markets are getting beaten down
 
-## Japan’s SMFG to take control of India’s Yes Bank in $5.7bn deal
-Largest foreign takeover of an Indian lender in history will boost SMFG’s stake to 62%
+## Popular sugar substitute linked to brain cell damage, increased stroke risk: Study
+Lab research shows sugar substitute equivalent to one sugar-free drink reduces nitric oxide and impairs clot-dissolving ability in human cells
 
 ## Japan’s SMBC to up stake in YES BANK from 24.90% to 62%
 The issue and offer price imply 1.30x YES BANK’s reported book value per share as at September 30, 2026; open offer of up to 26% of expanded share capital, subject to applicable regulations
@@ -63,35 +63,29 @@ Indian equity markets were extremely volatile through 2026, recording steep corr
 ## 27 debt mutual fund schemes with ₹4.18 lakh crore AUM breach risk thresholds: RBI
 The report also highlights liquidity risks in mid-cap and small-cap equity MF schemes
 
-## FSR flags gold loan stress, cyber risks and external shocks to financial stability
-The half-year assessment flags rising cyber and AI-related risks and early stress in some gold loan portfolios, underscoring the need for continued vigilance.
+## Japan’s SMBC to take control of Yes Bank in Rs 70,000 crore deal
 
-## 2026: SEBI loosens the reins for easier business
-Ease of doing business dominated the regulatory agenda in 2026, even as policy implementation and enforcement remained areas of concern
 
-## AI may displace 15-20 lakh tech jobs in India by 2031, create up to 40 lakh new roles
-AI may displace 15–20 lakh technology jobs by 2031, while creating up to 40 lakh opportunities. Niti Aayog’s report says automation may affect tasks, while AI could augment work and reshape roles. Government cited labour protections, including notice, compensation, re-employment preference and a fun
+## Cyberattacks threaten financial stability, PSBs least prepared: RBI flags AI risks
 
-## Why has the RBI reportedly asked banks to simulate cyberattack scenarios
-The RBI directed banks to simulate cyberattacks, submitting results within ten days after completing tests. Tests cover credentials, OTPs, IMPS and RTGS, alongside automated detection systems and decoy honeypot systems. The directive follows rising incidents, including bank losses, service suspensio
 
-## India launches first overseas lithium exploration project in Argentina
-KABIL began drilling for lithium in Argentina during December 2026 after receiving required environmental permits. The agreement grants rights across five brine blocks spanning 15,703 hectares in southern Catamarca Province. Initial non-invasive exploration and assessment were completed before drill
+## SMBC deal to help Yes Bank grow faster: CEO Vinay Tonse
 
-## Nitin Gadkari: Barrier-free tolls on all highways in 6 months; FASTag to be used
-The government plans to introduce barrier-less toll collection using multi-lane free flow technology across all national highways within the next six months, a move expected to generate an additional Rs 15,000 crore in annual revenue for the National Highways Authority of India (NHAI), Gadkari. Gadk
 
-## Want a better money year in 2027? Start with these 10 financial fixes
-A systematic investment plan (SIP) can grow along with your income. Raise it by 10% every year, and over 10 years you would have invested nearly 60% more than with a fixed amount. A good time to do this is when your salary goes up, before the extra income becomes part of your regular spending. While
+## Tata Trusts row: Charity office seeks record of meet that appointed Neville
 
-## Tata Trusts row: Charity commissioner seeks Neville Tata's appointment records
-Commissioner Amogh Kaloti ordered trustees to submit complete records of a Sir Dorabji Tata Trust meeting. Records concern Neville Tata’s appointment, including minutes, notice and agenda from the November 2025 meeting. Two trustees filed complaints, and records are due January 18, while amicable re
 
-## Yes Bank approves SMBC deal to hike stake to 62% through Rs 70k crore investment
-SMBC plans to invest up to Rs 53,180 crore in Yes Bank through fresh equity. That investment would raise SMBC’s stake from 24.9% to about 62%, making it promoter. SMBC will also launch an offer to acquire up to 26% of expanded equity. The transaction could raise Yes Bank’s net worth to around Rs 1.2
+## Japanese investors bet on India as China loses charm
 
-## Gold outlook 2027: Will the yellow metal shine brighter or stumble? Key indicators to watch
-Gold’s path in 2027 may turn on interest rates, dollar movements, geopolitical risks and central-bank demand. The World Gold Council says persistently high rates and a stronger dollar could cut prices by 10–15 per cent, while weaker growth, falling yields and uncertainty may fuel a 10–20 per cent re
+
+## Electronics exports surge 47% to $46 billion in April-November
+
+
+## Sensex extends losses, falls 630 points on inflation fears
+
+
+## Looking ahead to 2027: Need to keep a watch on inflation, consumption
+
 
 ## Delimitation Commission formed to redraw Lok Sabha, Assembly constituencies; CEC Gyanesh Kumar to serve as ex officio member
 According to an official notification, retired judge of the Supreme Court, Satish Chandra Sharma, will be its chairperson.
@@ -117,6 +111,36 @@ A division bench of Calcutta HC raised questions about the three doctors who con
 ## Tribal students walk out of Jharkhand hostel, allege harassment by warden, teachers
 The Class 8 and 9 students walked out after school authorities allegedly failed to act on their December 23 complaint against the warden and teachers.
 
+## Ahmedabad Civil Hospital gets 2 new facilities to provide free accommodation and meals for patients’ kin
+
+
+## Dear Editor, I Disagree: A trade gamble that may not pay off
+
+
+## Beyond quota, nari shakti needs whole-of-society reform
+
+
+## The quiet hope in TM Krishna’s music
+
+
+## When two hearts are linked(in)
+
+
+## In Manipur, politics needs to become a bridge
+
+
+## ‘How can I tell whether shortness of breath is related to a heart problem?’
+
+
+## Nine Pune constables dismissed over fake Kurash certificates used to secure jobs under sports quota
+
+
+## The US is turning children into shareholders. Should China follow?
+Four days before Christmas, more than 9 million American children became shareholders in a rocket company. Two SpaceX shares, worth about US$300 combined, landed on December 21 in each child’s government-backed “Trump Account”, a gift from the company and its CEO Elon Musk, who also runs Tesla. As W
+
+## All change? Hong Kong faces upheaval with 8 head regulators due to finish terms in 2027
+Eight top bosses at Hong Kong financial regulatory bodies – including four CEOs and four chairpeople – are set to end their current terms in office in 2027, with some possibly staying on and others needing to step down, sources told the South China Morning Post. Janey Lai Chui-pik, CEO of the Accoun
+
 ## How Etihad’s code-share deal could help China’s C919 jet build its international profile
 China’s home-grown C919 passenger jet is set to gain greater international exposure through a code-share agreement with Etihad Airways, allowing travellers from the Middle Eastern carrier’s global network to experience the aircraft on domestic Chinese routes. The arrangement is part of an expanded p
 
@@ -135,11 +159,14 @@ Electric-vehicle (EV) makers led Chinese firms’ global expansion in 2026, addi
 ## ‘AI vs AI’: Hong Kong plans cyber defence trials as financial security threats grow
 The Hong Kong Monetary Authority (HKMA) plans to test the use of artificial intelligence tools to counter increasingly sophisticated AI-powered online threats next year as it seeks to bolster the financial sector’s defences amid a series of cybersecurity incidents. The city’s de facto central bank w
 
-## China races to contain widening AI cyberattacks as businesses struggle to keep pace
-China is rushing to contain a surging wave of artificial intelligence-assisted cyberattacks spreading beyond financial systems, prompting Beijing to urge businesses to pull the plug on breached networks. Experts warned that mainland Chinese firms lagged behind their Western peers in cybersecurity sp
+## Trump Collects Cuba Endorsements at Mar-a-Lago
+Latin American leaders offered rare praise for U.S. strikes on the island.
 
-## Hong Kong records highest number of mandatory delistings in 3 years amid tighter rules
-Hong Kong is on course for its highest level of delistings in three years, as regulators tighten enforcement and raise the bar for companies seeking to resume trading, with the wave of delisting and long suspensions expected to continue into next year. It marks a contrasting scene to the booming ini
+## With Its Cuba Strikes, the U.S. Is Hastening Its Own Decline
+The stated reasons for the campaign reveal a lot about Washington’s global standing.
+
+## What to Follow in Africa in 2027
+Five top stories on the continent that are sure to shape the new year.
 
 ## New Year’s Resolutions for World Leaders in 2027
 This year’s annual resolutions and a look back at last year’s.
@@ -155,15 +182,6 @@ In 2026, the call to shift the global order was more aspirational than practical
 
 ## Our Most Read Stories of 2026
 In a turbulent year, readers kept returning to analysis of the United States’ changing global role.
-
-## What Comes After the Blue Wave?
-Some ideas for what a Democratic-controlled U.S. Congress should do next.
-
-## Trump’s Cuba Strike Raises Taiwan Fears
-The attack comes at a delicate moment.
-
-## What Trump’s Cuba Attack Means for 2027
-Regional leaders are likely to diversify security partnerships away from the United States.
 
 ## Uzbekistan to Launch Agricultural Land Privatization Pilot in 2027
 Three possible scenarios and what’s at stake for farmers.
@@ -237,29 +255,29 @@ Statesmen's Forum: The Right Honourable Theresa May, MP, Home Secretary, United 
 ## Strategic Opportunities in the Indo-Asia-Pacific with Admiral Harry B. Harris
 Strategic Opportunities in the Indo-Asia-Pacific with Admiral Harry B. Harris Listing Summary Please join us for a discussion with Admiral Harry B. Harris, Commander, U.S. Pacific Command, on the Strategic Opportunities in the Indo-Asia-Pacific. Drupal Admin Tue, 01/26/2016 - 11:20 Featured Image Im
 
-## Jerusalem Daily: Israel joins UNICEF after killing children in Gaza
-Israel is set to join UNICEF’s Executive Board despite its military killing more than 20,000 Palestinian children in Gaz
+## Israeli drone strikes Syrian passenger bus in north Lebanon
+An Israeli drone struck a Syrian passenger bus in northern Lebanon, allegedly carrying weapons destined for Hezbollah.
 
-## Trump’s proposed Somalia remittance ban threatens a vital lifeline
-Somalia received $3.13 billion in remittances in 2025, supporting families through decades of conflict.
+## Al Jazeera cameraman killed in drone strike on hotel in eastern Sudan
+This is a breaking news story.
 
-## Snap agrees to pay up to $500m over teen safety and usage limits
-Snapchat's parent company agrees to multi-million dollar settlement and introduces new safeguards.
+## California hit with record breaking storm, impacting millions
+A powerful winter storm is battering California, bringing blizzards and flash floods.
 
-## Netanyahu denies knowledge of Israel intel-sharing on Iran drones in Cuba
-A report says Israel shared intelligence with Trump in June 2025, indicating that Iran had provided drones to Cuba.
+## Why does Gadarif matter in Sudan’s war?
+Its farms, grain reserves and border location give Gadarif major economic and military importance.
 
-## Trump says the US made billions in Venezuela. Is Cuba next?
-Havana's state-owned cobalt and nickel reserves are among the resources Trump could target for investment.
+## Hong Kong lights up skies with its largest-ever drone show
+Hong Kong staged a record 5,000 drones over the skies at Victoria Harbour waterfront.
 
-## Spain’s king nominates right-wing leader to face parliamentary PM vote
-The leader of the far-right Vox party has pledged its full support for the right-wing People’s Party's candidate.
+## Iran war live: More tankers catch fire after hitting Strait of Hormuz mines
+More tankers catch fire after hitting mines in the Strait of Hormuz as Trump prepares to meet his team on Iran combat.
 
-## Aston Villa vs Liverpool LIVE: Premier League
-Follow updates from the Premier League clash, including the build-up, analysis, and live text commentary of the game.
+## Israeli president condemns racism after attacks on Palestinian citizens
+Herzog tells Palestinian citizens of Israel that there is ‘zero tolerance’ for racism in any form.
 
-## Record crises, eroding rules: Is the world becoming more unstable?
-After a year of record-breaking humanitarian crises, experts talk peace, politics and the laws of war.
+## Liverpool come back to rout 10-man Aston Villa 5-2 in thriller
+Liverpool were 2-0 down at Villa Park after 26 minutes but were revitalised by Mings's dismissal late in the first half.
 
 ## DPDP, GST, Ind AS 118: CFOs see high compliance costs and ops hurdles in 2027
 Indian companies face several compliance changes in 2027, including data protection, accounting, sustainability reporting and GST requirements. CFOs identify the DPDP Act as the most demanding change, requiring investment in cybersecurity, consent systems and staff training. Its substantive provisio
