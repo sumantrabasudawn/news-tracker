@@ -1,64 +1,73 @@
 # AION Intelligence
 
+## UK withdraws diplomats from Iran as fears rise of new US military strikes
+Donald Trump has been weighing renewed attacks against the Islamic republic
+
+## US spy chiefs outline Cuban drone programme as Trump pressed to justify strikes
+Heads of US intelligence agencies say Havana’s accelerated drone development is partly defensive and lacks advanced components
+
+## Hakeem Jeffries calls for pause of advanced AI models
+Incoming US House speaker tells FT that the priority should be the ‘safety of the American people and humanity’
+
+## Trump, Cuba and a recipe for global conflict
+Dividing the world into spheres of influence and ignoring international law will backfire on the US and the western alliance
+
+## Farage and Badenoch back away from predictions of 2027 election
+Leaders of Reform UK and Conservatives change their tone on likelihood PM Burnham will seek an early mandate from voters
+
+## AI giants must rapidly report safety breaches under US states’ new laws
+Legislation in New York and Illinois takes effect as incoming Congress looks to tighten regulations governing the industry
+
+## US auto suppliers seek a future beyond the car industry as Trump tariffs bite
+Rising costs and fears of weak demand undermine the president’s drive to revive manufacturing
+
 ## China calls on AI developers to ‘control extreme risks’
 Beijing publishes draft of its first comprehensive law governing the technology
+
+## Fiji to turn cemeteries into solar farms
+City graveyards offer promising sites for power generation for industry, says minister
+
+## The promise of AI in 2027
+Frontier models are transforming science, if we can manage the risks
 
 ## Chinese court declares Evergrande onshore unit bankrupt
 Property developer, which defaulted on its offshore bonds in 2021, came to embody struggles of sector that drove much of China’s economy
 
-## Trump rekindles a decades-old dream for Miami’s Cuban exiles
-Air strikes on Havana revive hopes that the island’s communist government can be overthrown
-
-## Farage is down but he is not yet out
-The prospect of him becoming prime minister may have receded, but he can still dance on the British political stage
-
-## The cheap parts behind Cuba’s ‘very crude’ drone programme
-Experts question the scale of the threat cited by Donald Trump to justify US strikes on Havana
-
-## Robotaxis to arrive in London in 2027
-Long-awaited Transport for London guidance will pave the way for commercial driverless services early in the new year
-
-## Burnham must raise taxes in 2027 to achieve policy goals, warn economists
-Improved UK outlook will not be enough to spare the prime minister tough choices, FT poll finds
-
-## Big economies set to withstand AI jobs disruption in 2027, FT poll finds
-Survey shows economists believe younger workers are vulnerable, and a pullback in AI investment poses a risk to global growth
-
 ## Kering chief’s comments could breach code of ethics, experts say
 Luca de Meo called Gucci’s customers ‘crazies’ and its staff ‘depressed’ in a recent town hall
 
-## Gucci puts a posh spin on the ‘prawn sandwich’ crisis
-Chief executive Luca de Meo has let the cat out of the bag in bad-mouthing customers
+## IFSCA notifies IPO-free direct listing framework for unlisted firms at GIFT City
+The new framework sets financial eligibility, valuation, disclosure and public shareholding requirements for companies seeking access to GIFT City’s international financial markets
 
-## What’s next in fashion in 2027?
-From the race to dress AI’s newly minted billionaires to the return of the knee-length skirt and analogue, our writers on the big shifts set to define the year ahead
+## Passenger vehicles sales grow 18% in 2026
+FOUR-WHEELERS SLIP. Monthly sales, however, fell 4.4% in December on account of supply-side stumble for market leader; two-wheeler companies saw higher sales
 
-## Switzerland’s surplus bankers: unemployment in sector hits record high
-Collapse of Credit Suisse and adoption of AI reshape jobs market in one of world’s leading financial centres
+## Gross GST collections rise 24% to over ₹2.16 lakh crore in December
+Net collections up 20% to ₹1.74 lakh crore as festive and wedding demand boosts revenue; experts expect buoyancy to continue into January 2027
 
-## NTPC appoints Virendra Malik as CFO
-Malik was holding the post of Executive Director (Finance), the power giant said in an exchange filing
+## GST mop-up jumps 24%, UPI hits new peak; auto sales send mixed signals
+Strong consumption lifts tax revenues, while automobile dispatches and digital payment activity reflect sustained demand
 
-## Hero MotoCorp posts 19% growth in December sales
-Domestic dispatches grew 22 per cent to 5.12 lakh units in December from 4.19 lakh units in the year-ago period
+## UPI transactions hit record 25.85 billion in December
+UPI transactions grew 4.5% from 24.72 billion in November, when the platform processed payments worth ₹31.13 lakh crore
 
-## T K Sridhar assumes charge as ABB India Country Managing Director
-Having joined ABB in 1994, Sridhar has spent over three decades with the company, holding several leadership roles across finance and business functions
+## Commerce and textiles ministries working on revamped RoDTEP after scheme expiry
+Sources say focus on fair rates, simpler procedures and MSME support; allocation cut to ₹10,000 crore for FY27 as exporters seek five-year extension
 
-## Honda Rebel 300: A cheeky, unconventional new rebel in India
-The Rebel 300 is unlike any mass-market Honda you’ve ever known. Is it really as cool as it appears, or is it a case of creative licence taken a step too far?
+## Ramkrishna Titagarh Rail Wheels commences production at forged wheel unit in Tamil Nadu
+₹2,181 crore JV plant has capacity of 2.28 lakh wheels a year under ₹12,227 crore, 20-year Railways contract for 15.40 lakh wheels
 
-## Kia Sorento: Old School Cool
-Should you pick the Kia Sorento with a good old diesel engine over the sophisticated petrol hybrid? We drive one to find the answer
+## Amid cyber threats, RBI starts hiring chiefs for AI, tech, information security
+All the positions will be based in Mumbai. The hiring comes amid a sharp increase in cyber incidents at entities within the Indian banking, financial services and insurance sector
 
-## Zepto raises ₹444 crore in pre-IPO placement ahead of IPO
-The shares were allotted at ₹30.63 apiece, a discount of nearly 19% to the ₹37.74 per share at which the Bengaluru-based company raised capital in October 2025
+## New Rs 100 notes to have glossy finish as RBI adds protective varnish
+The Reserve Bank of India will issue Rs 100 banknotes with varnish in existing design. The coating will protect notes from dirt, moisture and extreme weather, helping extend lifespan. The varnished notes will look glossy and earlier Rs 100 banknotes will remain legal tender. RBI announced Rs 10 and 
 
-## MK Rajesh assumes charge as CPCRI Director
-He was earlier Principal Scientist (Biotechnology) and Head of the institute’s regional station at Vittal in Karnataka
+## In 2026, gold crashed 30% from Rs 1.8 lakh high; silver plunged 63% from Rs 4 lakh peak
+Gold and silver climbed to unprecedented levels early in the year as geopolitical tensions, demand for safe-haven assets and central bank purchases boosted prices. However, the metals subsequently lost some of those gains as conditions in global financial markets became less favourable. Gold began 2
 
-## Indonesia order cushions Tata Motors as domestic CV sales growth moderates
-Tata Motors’ 70,000-vehicle Indonesia order is emerging as a key growth driver as domestic commercial vehicle sales growth moderates from 31% in the September quarter to 11% in the December quarter
+## No record high for over 2 years: Will Sensex finally hit 1 lakh in 2027?
+If 2025 was a bad year for the stock market, 2026 proved to be worse with indices breaking their winning streak of delivering positive returns. The global outlook remains fragile, and 2027 comes with its set of economic uncertainties. The US is raising interest rates, prompting investors to rush to 
 
 ## RBI to issue new Rs 10, Rs 20 notes with enhanced security features: 3 changes to know
 The Reserve Bank of India will issue Rs 10 and Rs 20 banknotes with their existing designs and enhanced security features, including three-coloured ultraviolet fibres, clearer Gandhi watermarks and thicker, more durable paper. Existing notes will remain legal tender. The update applies to paper curr
@@ -75,38 +84,29 @@ UPI recorded 25.85 billion transactions worth Rs 32.4 lakh crore in December, se
 ## Rupee tumbles 44 paise against dollar on first trading day of 2027 as crude jumps 7%
 The rupee fell 44 paise to 93.90 against the dollar as oil prices surged amid Iran concerns. Brent crude rose more than seven per cent, raising concerns about possible disruptions through the Strait of Hormuz. Higher import costs could pressure India's current account and increase dollar demand, whi
 
-## India’s bullet train project to cost Rs 399 crore per km; cheaper than these countries
-Railway Minister Ashwini Vaishnaw recently defended the expenditure on the Mumbai-Ahmedabad bullet train project in Parliament, stating that its cost works out to Rs 399 crore per km. In comparison, Indonesia's high-speed rail project costs Rs 444 crore per km, while South Korea's project costs Rs 4
+## NEET-PG cut-off lowered by 10 percentile for all categories to fill vacant PG seats
+The move came as nearly 20,000 postgraduate medical seats remain vacant across the country.
 
-## Bank holiday today: Where banks will remain closed on January 1, 2027 - check statewise list
-Bank branches will shut in eight states on January 1, while banks in other regions will open as usual for New Year’s Day. Further state-specific holidays in January include Mannam Jayanthi, Makar Sankranti, Pongal, and Magh Bihu, with Republic Day closing banks nationwide on January 26. ATMs and dig
+## ‘Change of govt can’t end trial’: Rajasthan HC reopens 1988 case against BJP state president, ex MLA
+The Rajasthan High Court set aside a 2004 order that let the government withdraw a 1988 Pali case against 28 accused, including Madan Rathore.
 
-## Which are the top stocks to buy on January 1, 2027?
-Stock market recommendations: Bajaj Finance, Eternal, and Groww - these are the top stock picks for January 1, 2027 as recommended by Hitesh Rathi, Technical Analyst (Equity & Derivatives) at Angel One.
+## Kerala court sentences man to 10 years in jail for sexually abusing daughter
+Thiruvananthapuram Fast Track Special Court judge Anju Meera Birla also imposed a fine of ₹27,000 on the accused.
 
-## Four killed, two injured as pickup truck collides with SUV in Rajasthan’s Jhunjhunu: Police
-Four people were killed and two injured after a pickup truck carrying four people collided with a Scorpio SUV on Bagad Road in Rajasthan’s Jhunjhunu.
+## TV, radio broadcasters can face suspension of up to 7 days for first breach as Centre's new telecom rules kick in
+A second breach can bring up to 14 days off air and a sixth can mean cancellation, but action is not automatic and the Centre decides after a hearing.
 
-## Bangladesh PM Tarique Rahman calls for 'reset' in ties with India in New Year wish to PM Modi
-“Wishing you Excellency Prime Minister of India (PMO India), H.E. Mr Narendra Modi a Happy New Year 2027," Rahman said.
+## Akhilesh Yadav takes dig at Congress, stresses winnability as rift over UP poll pact simmers
+"First, we have to wipe out the BJP. If our candidates do not win, how will anyone move forward?" Akhilesh Yadav said.
 
-## Bank of Maharashtra fraud: Cops find Chinese link; woman accused ‘converted’ crypto into cash
-Bank of Maharashtra fraud: Cops find Chinese link; woman accused ‘converted’ crypto into cash
+## 7 charred to death as truck collides with two cars on Andhra highway, CM Naidu condoles demise
+The truck reportedly lost control following a tyre burst and rammed into two cars and a motorcycle on the national highway.
 
-## KTR's wife Shailima faces lookout notice in Telangana oocyte extraction racket
-Shailima had earlier approached the Telangana high court challenging the police that has named her an accused in the IVF racket
+## 72 killed as multiple villages hit by avalanches in J-K’s Gurez and Tulail; bad weather hinders rescue ops
+A total of 120 people were evacuated as search and rescue operations were carried out over Thursday and Friday amid extremely bad weather conditions.
 
-## Around 20 injured in bee attack along Pullumedu forest route to Sabarimala
-As a precautionary measure, the movement of pilgrims along the Pullumedu route between Sathram and Sannidhanam was temporarily suspended, officials stated.
-
-## Flash floods kill 4, leave 13 missing in Indonesia’s Sulawesi; 8 bridges destroyed, village cut off
-The floods affected the villages of Pebounang, Bobalo and Ogoansam, leaving dozens of families displaced and cutting off access to some communities.
-
-## Kumaoni folk singer, mother and sister-in-law killed as dumper rams car in Uttarakhand: Police
-Kumaoni folk singer Chandraprakash was travelling from Kathgodam to Didihat with his family when a dumper rammed into their car near Khatima.
-
-## Centre brings iron and steel sector under carbon credit trading scheme
-India is the world's second-largest steel producer, making this a key sector for decarbonisation.
+## Rescue called off at illegal Meghalaya coal mine days after blast killed 13; five arrested
+Ten of the 13 victims came from Assam, and two belonged to Meghalaya; one is yet to be identified. The last three bodies were recovered on December 31.
 
 ## Luxury rebound? Western brands face challenges from local peers, changing consumer habits
 At the basement level of China World Mall, a luxury hub in downtown Beijing, hoardings cover the future store for Los Angeles yoga apparel brand Alo Yoga. The large space became vacant three months ago, following the closure of three adjacent luxury boutiques, Givenchy, Maison Margiela and Jil Sande
@@ -132,6 +132,15 @@ The Hong Kong Gold Exchange (HKGX) is exploring a connect scheme to link up main
 ## Japan’s yen may finally rebound in 2027, but the US dollar could make it a bumpy ride
 After losing more than 3.5 per cent against the US dollar in 2026, the Japanese yen could stage a recovery in 2027, according to analysts, although a hawkish US Federal Reserve and sustained strength in the American currency could keep it under pressure in the early months. A wide interest rate gap 
 
+## The Deeper Roots of Trump’s Cuban Folly
+This was much more than just the flailing of a waning president.
+
+## The Most Anticipated Books of the Year
+The 30 biggest releases in foreign affairs, history, and political science.
+
+## A World Spinning Out of Control
+Global risks are growing faster than any capacity to manage them.
+
 ## Will 2027 Be an AI Inflection Point?
 What the artificial intelligence breakthroughs from this year mean for next year.
 
@@ -146,15 +155,6 @@ From actors to ayatollahs, a look back on the global legacies of those who died 
 
 ## Elections to Watch in 2027
 The year’s most important votes, from Argentina to France.
-
-## Trump Collects Cuba Endorsements at Mar-a-Lago
-Latin American leaders offered rare praise for U.S. strikes on the island.
-
-## With Its Cuba Strikes, the U.S. Is Hastening Its Own Decline
-The stated reasons for the campaign reveal a lot about Washington’s global standing.
-
-## What to Follow in Africa in 2027
-Five top stories on the continent that are sure to shape the new year.
 
 ## A Page in the History Book Kazakhstan Would Have Us Forget
 Five years ago more than 230 were killed amid nationwide protests. The violence of that period has never been fully addressed, and government repression continues.
@@ -228,29 +228,29 @@ Statesmen's Forum: The Right Honourable Theresa May, MP, Home Secretary, United 
 ## Strategic Opportunities in the Indo-Asia-Pacific with Admiral Harry B. Harris
 Strategic Opportunities in the Indo-Asia-Pacific with Admiral Harry B. Harris Listing Summary Please join us for a discussion with Admiral Harry B. Harris, Commander, U.S. Pacific Command, on the Strategic Opportunities in the Indo-Asia-Pacific. Drupal Admin Tue, 01/26/2016 - 11:20 Featured Image Im
 
-## Stolen cars, lost livelihoods: Sudanese pledge to recover losses from war
-War-displaced owners face fraud and extortion while trying to recover stolen vehicles in Sudan.
+## What might happen if the global cost of living crisis continues?
+Governments grapple with domestic impact of international crises.
 
-## Ukraine reports six civilians killed during new year truce with Russia
-Fighting continued on parts of the front line, but the truce largely held for civilians in Ukrainian and Russian cities.
+## Government accuses Houthis of shelling mosque in Yemen’s Taiz
+Yemen’s army says it has launched a counterattack in Mashraa and Hadnan, in the mountains overlooking Taiz.
 
-## Cuba ready for ‘serious’ US talks after attack: What do Havana, Trump want?
-Cuba has stressed that the US should respect Havana's sovereignty and international law.
+## Cuba relying on China to develop drones, US intel assessment claims
+The new report reveals Havana's growing military ties with Beijing amid growing questions over the US attack.
 
-## Why is Trump invoking a Cold War-era anti-communist law after Cuba attack?
-The Communist Control Act has rarely been used. Critics fear Trump might use it to target opponents on the left.
+## Rescues continue as 72 die in two avalanches in Indian-administered Kashmir
+Many people remain missing after avalanches left Gund Gul Sheikh and Abdulahan villages cut off.
 
-## New Year protests erupt in Berlin over house evictions
-Protests erupted in Berlin, Germany on New Year's Eve over the eviction of people from a long-running squatter site.
+## New Year floods and landslides hit Indonesia
+Floods and landslides have affected at least six provinces in Indonesia, with at least five people killed
 
-## Groundbreaking law to create ‘smoke-free’ generation in the UK comes into force
-It is now illegal to sell tobacco products in the UK to anyone born on or after 1 January 2009.
+## Two Palestinian children injured during Israeli settler attack in West Bank
+Palestine Red Crescent Society says small children sustained injuries after being pepper-sprayed by Israeli settlers.
 
-## ‘Snow graves’: Families mourn relatives killed in deadly Kashmir avalanche
-As rescue efforts continue, residents accuse the government of a slow response and abandoning people in remote areas.
+## Israeli tanks advance in southern Syria on first day of 2027
+Israeli tanks advanced into the Wadi al-Raqad area of Daraa on the first day of 2027
 
-## Israeli attacks in Gaza kill 15, including two children
-The dead include seven members of the same family, all of whom were cousins of a Gaza-based Al Jazeera correspondent.
+## Chinese astronauts ring in 2027 from orbit
+China’s three astronauts aboard the Tiangong Space Station welcomed 2027 from 400km above Earth.
 
 ## CFO Outlook 2027: Not Without Cybersecurity
 While traditional areas such as compliance, governance and risk will remain firmly on the CFO's radar, cybersecurity is becoming an equally pressing priority. CFOs are increasingly keen to understand how other finance leaders are dealing with cyber risks and putting safeguards in place for payments,
