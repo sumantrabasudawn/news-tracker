@@ -1,109 +1,127 @@
 # AION Intelligence
 
-## Why China is worried about AI’s encryption threat
-Alarm bells in Beijing follow unexpected strength in cryptographic research shown by MiniMax’s latest model
+## China calls on AI developers to ‘control extreme risks’
+Beijing publishes draft of its first comprehensive law governing the technology
 
-## Lighter beer hits the spot as Australians cut back on booze
-Coopers, the country’s biggest locally owned brewer, is thriving despite a decline in alcohol consumption
+## Chinese court declares Evergrande onshore unit bankrupt
+Property developer, which defaulted on its offshore bonds in 2021, came to embody struggles of sector that drove much of China’s economy
 
-## Law firm fired lawyer accused of targeting US diplomats for China
-WilmerHale says it is co-operating with an official investigation
+## Trump rekindles a decades-old dream for Miami’s Cuban exiles
+Air strikes on Havana revive hopes that the island’s communist government can be overthrown
 
-## Trump to hit Canadian cars with 35% tariff in escalation of trade war
-US president’s decision draws rebuke from Mark Carney and threatens to inflame an affordability crisis
+## Farage is down but he is not yet out
+The prospect of him becoming prime minister may have receded, but he can still dance on the British political stage
 
-## Oil and Treasury yields jump as Trump weighs new strikes on Iran
-Traders fret over spectre of fresh flare-up of hostilities in the Middle East
+## The cheap parts behind Cuba’s ‘very crude’ drone programme
+Experts question the scale of the threat cited by Donald Trump to justify US strikes on Havana
 
-## US stocks post slim gains in worst year since 2022
-Rising interest rates and worries over AI spending have brought a storming rally to a screeching halt
+## Robotaxis to arrive in London in 2027
+Long-awaited Transport for London guidance will pave the way for commercial driverless services early in the new year
 
-## Copper surges after Trump imposes new tariff
-15% levy on refined metal imports due to take effect from January 1
+## Burnham must raise taxes in 2027 to achieve policy goals, warn economists
+Improved UK outlook will not be enough to spare the prime minister tough choices, FT poll finds
 
-## Groq seeks to dismiss lawsuit over $20bn Nvidia licensing deal
-Semiconductor start-up says ‘acqui-hire’ deal was a windfall to which traditional M&A law is inapplicable
+## Big economies set to withstand AI jobs disruption in 2027, FT poll finds
+Survey shows economists believe younger workers are vulnerable, and a pullback in AI investment poses a risk to global growth
 
-## Energy bills forecast to drop by just 1% in spring after big rise in January
-Estimates from Cornwall Insight add to pressure on Andy Burnham’s pledge to cut living costs
+## Kering chief’s comments could breach code of ethics, experts say
+Luca de Meo called Gucci’s customers ‘crazies’ and its staff ‘depressed’ in a recent town hall
 
-## Happy families make better businesses
-The Del Vecchio struggle at EssilorLuxottica shows the need for corporate dynasties to work together
+## Gucci puts a posh spin on the ‘prawn sandwich’ crisis
+Chief executive Luca de Meo has let the cat out of the bag in bad-mouthing customers
 
-## Missing the cut: how Wall Street’s bid to revive LIV Golf unravelled
-BC Partners saw opportunity in Saudi Arabia’s $5bn misadventure but could not overcome the sport’s cauldron of rivalries
+## What’s next in fashion in 2027?
+From the race to dress AI’s newly minted billionaires to the return of the knee-length skirt and analogue, our writers on the big shifts set to define the year ahead
 
-## Sensex today | Stock Market Live Updates: Sensex, Nifty likely to open lower on first trading day of 2027 as oil surges above $90
-Sensex, Nifty, Stock Price Live Updates: Shares set for weak start to 2027 as Brent tops $90 amid Iran war fears
+## Switzerland’s surplus bankers: unemployment in sector hits record high
+Collapse of Credit Suisse and adoption of AI reshape jobs market in one of world’s leading financial centres
 
-## Indian shares to open lower as Mideast worries push oil above $90
-Nifty and Sensex fell for the first time in 11 years in 2026, down 3.1% and 3.5%, as FIIs chased the AI trade and inflation pressured the rupee
+## NTPC appoints Virendra Malik as CFO
+Malik was holding the post of Executive Director (Finance), the power giant said in an exchange filing
 
-## ATF price cut by ₹19.68 per litre; no change in LPG rates
-ATF prices were reduced to ₹95.327 per litre from ₹115.008 per litre
+## Hero MotoCorp posts 19% growth in December sales
+Domestic dispatches grew 22 per cent to 5.12 lakh units in December from 4.19 lakh units in the year-ago period
 
-## Trump says 'nothing imminent' planned for Iran
+## T K Sridhar assumes charge as ABB India Country Managing Director
+Having joined ABB in 1994, Sridhar has spent over three decades with the company, holding several leadership roles across finance and business functions
 
+## Honda Rebel 300: A cheeky, unconventional new rebel in India
+The Rebel 300 is unlike any mass-market Honda you’ve ever known. Is it really as cool as it appears, or is it a case of creative licence taken a step too far?
 
-## USTR Greer lists trade deal with India among concrete wins in 2026
-Greer called the deals with 10 countries, major trade talks with India, Vietnam, and Thailand, and new frameworks with North Macedonia and Colombia “concrete wins” for Trump’s America First policy
+## Kia Sorento: Old School Cool
+Should you pick the Kia Sorento with a good old diesel engine over the sophisticated petrol hybrid? We drive one to find the answer
 
-## World welcomes 2027 with fireworks, celebrations and hopes for peace
-From spectacular fireworks to traditional celebrations, people across continents marked the arrival of a new year amid global uncertainties
+## Zepto raises ₹444 crore in pre-IPO placement ahead of IPO
+The shares were allotted at ₹30.63 apiece, a discount of nearly 19% to the ₹37.74 per share at which the Bengaluru-based company raised capital in October 2025
 
-## UP Cabinet clears infrastructure projects, semiconductor policy to generate 40,000 jobs
-The Cabinet also cleared infrastructure, healthcare and investment proposals, including a Ganga bridge, Gorakhpur flyover and semiconductor policy
+## MK Rajesh assumes charge as CPCRI Director
+He was earlier Principal Scientist (Biotechnology) and Head of the institute’s regional station at Vittal in Karnataka
 
-## Aadhaar email update remains free through mobile app until December 2027
-The extension follows an encouraging response to the earlier waiver, which allowed Aadhaar holders to update registered email details without charges
+## Indonesia order cushions Tata Motors as domestic CV sales growth moderates
+Tata Motors’ 70,000-vehicle Indonesia order is emerging as a key growth driver as domestic commercial vehicle sales growth moderates from 31% in the September quarter to 11% in the December quarter
 
-## Gold and silver face a crucial 2027 as investors await a recovery after a bruising year
+## RBI to issue new Rs 10, Rs 20 notes with enhanced security features: 3 changes to know
+The Reserve Bank of India will issue Rs 10 and Rs 20 banknotes with their existing designs and enhanced security features, including three-coloured ultraviolet fibres, clearer Gandhi watermarks and thicker, more durable paper. Existing notes will remain legal tender. The update applies to paper curr
 
+## Earnings, private investment to shape India's equity market outlook in 2027: HSBC MF
+With valuations near historical averages, HSBC sees earnings—not further valuation gains—as the main driver for Indian stocks in 2027. Corporate capital spending rose 25% in FY27’s first half, and investment in power, electronics, defence and manufacturing could help offset slower public investment 
 
-## Man gets Rs 75 lakh from builder for surrendering land rights, gets tax notice; what ITAT said
-In December 2003, a man entered into a memorandum of understanding (MOU) with a builder to purchase a plot of land in Nashik for Rs 4 lakh. The man paid the builder an advance of Rs 25,000, with the remaining Rs 3.75 lakh to be paid once the final layout received approval and possession of the plot 
+## ‘Real King of 2026’: Piyush Goyal hails India’s trade deals in 2026 and $859 billion exports
+In December 2026, India advanced trade agreements with Canada, the United States and the European Union. Piyush Goyal described the progress as a “December trade hat-trick,” citing rising exports and stronger partnerships. Goods exports reached $859.3 billion in FY26, while first-half FY27 exports s
 
-## Gucci parent Kering dumped 1.57 lakh luxury bags, shoes, clothes worth $78 million in 2025: Here's why
-Mounting scrutiny over waste puts Kering’s inventory practices in focus: Reuters reported that the luxury group discarded 157,000 unsold items in 2025, worth an estimated $78.5 million. The stock spanned leather goods, footwear and apparel, including products held for years. Kering said the goods we
+## UPI transactions hit record Rs 32.4 lakh crore in December as year-end spending picks up
+UPI recorded 25.85 billion transactions worth Rs 32.4 lakh crore in December, setting new monthly records. The total surpassed November figures and October’s transaction volume, with year-on-year growth in both volume and value. For 2026, UPI processed 281.27 billion transactions worth Rs 356.66 lak
 
-## Trump raises tariffs on Canadian cars and auto parts to 35%, escalating trade war
-Trump’s decision to raise tariffs on cars and parts imported from Canada to 35% drew condemnation from Ottawa. The duties target non-US content in USMCA-covered vehicles and take effect after federal publication. Prime Minister Mark Carney warned of possible retaliation, while Ontario Premier Doug F
+## Rupee tumbles 44 paise against dollar on first trading day of 2027 as crude jumps 7%
+The rupee fell 44 paise to 93.90 against the dollar as oil prices surged amid Iran concerns. Brent crude rose more than seven per cent, raising concerns about possible disruptions through the Strait of Hormuz. Higher import costs could pressure India's current account and increase dollar demand, whi
 
-## Qatar regains top LNG supplier spot, accounts for 1/3 of imports
+## India’s bullet train project to cost Rs 399 crore per km; cheaper than these countries
+Railway Minister Ashwini Vaishnaw recently defended the expenditure on the Mumbai-Ahmedabad bullet train project in Parliament, stating that its cost works out to Rs 399 crore per km. In comparison, Indonesia's high-speed rail project costs Rs 444 crore per km, while South Korea's project costs Rs 4
 
+## Bank holiday today: Where banks will remain closed on January 1, 2027 - check statewise list
+Bank branches will shut in eight states on January 1, while banks in other regions will open as usual for New Year’s Day. Further state-specific holidays in January include Mannam Jayanthi, Makar Sankranti, Pongal, and Magh Bihu, with Republic Day closing banks nationwide on January 26. ATMs and dig
 
-## 'Focus on price stability, impact of rate hike on growth low, economy robust': RBI governor
-RBI Governor Sanjay Malhotra expects India's economy to grow around 7.5% in FY27, while prioritising price stability, financial inclusion and cyber security. He said rate cuts were off the table under the calibrated tightening stance, but the impact on growth and private investment would be limited.
+## Which are the top stocks to buy on January 1, 2027?
+Stock market recommendations: Bajaj Finance, Eternal, and Groww - these are the top stock picks for January 1, 2027 as recommended by Hitesh Rathi, Technical Analyst (Equity & Derivatives) at Angel One.
 
-## US to impose 15% tariff on refined copper imports from 2027: What it means for India
+## Four killed, two injured as pickup truck collides with SUV in Rajasthan’s Jhunjhunu: Police
+Four people were killed and two injured after a pickup truck carrying four people collided with a Scorpio SUV on Bagad Road in Rajasthan’s Jhunjhunu.
 
+## Bangladesh PM Tarique Rahman calls for 'reset' in ties with India in New Year wish to PM Modi
+“Wishing you Excellency Prime Minister of India (PMO India), H.E. Mr Narendra Modi a Happy New Year 2027," Rahman said.
 
-## 2026: When Airbus delivered most planes globally to India's IndiGo
-IndiGo received 58 aircraft during 2026 and returned 35, expanding its fleet while transporting over 12 crore passengers. The airline marked 20 years of operations and expects its fleet to reach 550 aircraft by April 2030. That expansion could support 3,000 daily departures and raise annual passenge
+## Bank of Maharashtra fraud: Cops find Chinese link; woman accused ‘converted’ crypto into cash
+Bank of Maharashtra fraud: Cops find Chinese link; woman accused ‘converted’ crypto into cash
 
-## Noida, Navi Mumbai, Mopa: India's newer airports are seeing different growth trajectories
-Navi Mumbai International Airport and Manohar International Airport (Mopa) in Goa have recorded higher initial passenger traffic than Noida Airport.
+## KTR's wife Shailima faces lookout notice in Telangana oocyte extraction racket
+Shailima had earlier approached the Telangana high court challenging the police that has named her an accused in the IVF racket
 
-## Preview 2027: Delimitation, key electoral battles set to shape political landscape
-As we head into 2027, with a regime now entering its 14th year in office, there are real and palpable governance deficits.
+## Around 20 injured in bee attack along Pullumedu forest route to Sabarimala
+As a precautionary measure, the movement of pilgrims along the Pullumedu route between Sathram and Sannidhanam was temporarily suspended, officials stated.
 
-## Two Indian seafarers missing after oil tanker hit near Strait of Hormuz
-Sarbananda Sonowal said the incident involving the very large crude carrier (VLCC) MT AL FAYA occurred on Thursday.
+## Flash floods kill 4, leave 13 missing in Indonesia’s Sulawesi; 8 bridges destroyed, village cut off
+The floods affected the villages of Pebounang, Bobalo and Ogoansam, leaving dozens of families displaced and cutting off access to some communities.
 
-## 2026 was warmest year on record in India since 1901: IMD
-Above-normal minimum and maximum temperatures are likely across most of the country, despite isolated cooler areas.
+## Kumaoni folk singer, mother and sister-in-law killed as dumper rams car in Uttarakhand: Police
+Kumaoni folk singer Chandraprakash was travelling from Kathgodam to Didihat with his family when a dumper rammed into their car near Khatima.
 
-## India to update threatened species list, revise national inventory of invasive species, parliament told
-Several biodiversity-rich states, including Arunachal Pradesh, Sikkim and Maharashtra, are yet to be featured on the list, the report showed.
+## Centre brings iron and steel sector under carbon credit trading scheme
+India is the world's second-largest steel producer, making this a key sector for decarbonisation.
 
-## Samajwadi Party may offer 10-12 more seats to Congress in 48 hours for UP 2027 polls
-Leaders say talks will resume after January 2 and express confidence the alliance will reach a consensus.
+## Luxury rebound? Western brands face challenges from local peers, changing consumer habits
+At the basement level of China World Mall, a luxury hub in downtown Beijing, hoardings cover the future store for Los Angeles yoga apparel brand Alo Yoga. The large space became vacant three months ago, following the closure of three adjacent luxury boutiques, Givenchy, Maison Margiela and Jil Sande
 
-## Preview 2027: India’s foreign policy navigates turbulence on multiple fronts
-On the broader global stage, the relationship with the US will continue to be a challenge, despite an apparent breakthrough by the two sides.
+## Police place BYD Electronic executive in custody; firm says not related to business
+A senior executive at BYD Electronic, the Hong Kong-listed subsidiary of Chinese electric vehicle giant BYD, has been placed in criminal custody by Chinese police, with the company saying the matter was unrelated to its business affairs. The company identified the executive as Jiang Xiangrong, an ex
 
-## Defence ministry clears Sudarshan Chakra missile shield project
-Further Project Kusha and AD-1 interceptor tests are planned, while India is preparing to seek approval to acquire five additional S-400 systems.
+## Hong Kong expects more rate rises in 2027, cost of funding to get higher: analysts
+Hong Kong commercial banks could increase interest rates again in 2027, while the US Federal Reserve is expected to press ahead with an interest-rate increase of up to half a percentage point this year, which is set to raise the city’s cost of funding, according to analysts. The Fed and the Hong Kon
+
+## What are the 5 Hong Kong IPOs highly anticipated this year?
+Hong Kong’s IPO market has a backlog of more than 600 companies waiting to list, setting up a decisive test of investor appetite after a slowdown late last year. Analysts have said they expect listings to moderate and become more balanced as investors become more cautious about AI valuations and piv
+
+## What’s the next step for Hong Kong as it grows into an offshore yuan hub?
+As Hong Kong enters 2027 as the world’s leading offshore yuan hub, sustaining the city’s momentum will depend on whether it can evolve from a trade-settlement pool into a deep, self-sustaining investment market, analysts say. While corporate invoicing and borrowing continued to swell offshore liquid
 
 ## Rich Chinese expected to increase their investment in overseas assets: report
 Rich Chinese are expected to increase their investment in overseas assets, with Hong Kong remaining the top destination, according to a recent report. They hold an average of 18.3 per cent of their investible assets in offshore or cross-border holdings, and expect the share to rise to 22.5 per cent 
@@ -114,20 +132,8 @@ The Hong Kong Gold Exchange (HKGX) is exploring a connect scheme to link up main
 ## Japan’s yen may finally rebound in 2027, but the US dollar could make it a bumpy ride
 After losing more than 3.5 per cent against the US dollar in 2026, the Japanese yen could stage a recovery in 2027, according to analysts, although a hawkish US Federal Reserve and sustained strength in the American currency could keep it under pressure in the early months. A wide interest rate gap 
 
-## Mainland China, Hong Kong stocks end bruising year after stimulus hopes fade. What’s next?
-Mainland Chinese and Hong Kong stocks endured a frustrating 2026 as Beijing held back from introducing large-scale stimulus measures and tighter global liquidity triggered capital outflows. The CSI 300 Index, which tracks yuan-denominated onshore stocks, ended the year with a 14 per cent decline, wh
-
-## SCMP Plus previews what’s ahead in 2027
-Subscribers: The Daily Pulse will not be published on Friday, January 1, New Year’s Day. We resume publication on Monday, January 4. Happy New Year! The biggest event on China’s calendar next year is the national congress of the Communist Party, to be held in the second half of the year, which will 
-
-## ‘A new set of eyes’: crypto-asset reporting rules to take effect in Hong Kong
-A new tax reporting framework taking effect in Hong Kong on Friday is set to give authorities greater visibility into cryptocurrency transactions, as global regulators move to strengthen transparency in digital assets. Under the Crypto-Asset Reporting Framework (CARF), a range of financial instituti
-
-## ‘Good news’ coming: China teases chip gains at Z.ai amid tightening US curbs
-Tightening US export controls will not guarantee victory over China in the artificial intelligence race, as domestic substitution efforts continue to make progress, with further breakthroughs expected soon, according to a state media commentary. Chinese AI model developers including Z.ai, also known
-
-## Cash is king again? AI cyberattacks give physical money a new lease of life
-After decades of moving towards an increasingly cashless society, the world is being reminded of the value of physical money as artificial intelligence-powered cyberattacks raise the risk of disruptions to digital banking and payment systems. French Prime Minister Sebastien Lecornu warned on Wednesd
+## Will 2027 Be an AI Inflection Point?
+What the artificial intelligence breakthroughs from this year mean for next year.
 
 ## What in the World?
 Test yourself on the top headlines of 2026.
@@ -149,9 +155,6 @@ The stated reasons for the campaign reveal a lot about Washington’s global sta
 
 ## What to Follow in Africa in 2027
 Five top stories on the continent that are sure to shape the new year.
-
-## New Year’s Resolutions for World Leaders in 2027
-This year’s annual resolutions and a look back at last year’s.
 
 ## A Page in the History Book Kazakhstan Would Have Us Forget
 Five years ago more than 230 were killed amid nationwide protests. The violence of that period has never been fully addressed, and government repression continues.
@@ -177,6 +180,9 @@ Trump's Cuba misadventure should worry much of Asia.
 ## Why Pakistan Established the Defense Industrial Production and Regulatory Authority
 The May 2025 conflict with India was the driving force behind Pakistan’s defense industry shake-up. But it's not the only motivation.
 
+## Old Advice on Technology for a New Year
+Editor’s Note: Cogs of War proudly deals in the specifics of defense technology and the defense industrial base. Our authors dive into legislation, technical specifications, engineering challenges, funding lines, finance, trade regulations, and more. We believe that these details, and the tensions a
+
 ## Most Read War on the Rocks Articles of 2026
 As we bid farewell to 2026, it’s time to pause and reflect on which stories resonated most with War on the Rocks readers this year. 2026 opened with the American seizure of Nicolás Maduro in Venezuela, soon followed by war with Iran. It closed out with a new conflict in the Caribbean, with American 
 
@@ -197,9 +203,6 @@ As currently configured, the U.S. military would waste a $12 million dollar inte
 
 ## “NUTS!” — McAuliffe’s 1944 Christmas Letter
 Editor’s Note: In honor of Christmas, we proudly publish the text of Brig. Gen. Anthony McAuliffe’s 1944 Christmas letter to the U.S. 101st Airborne Division at Bastogne. An image of the letter can be found here. Read the story behind this famous letter.MERRY CHRISTMASHEADQUARTERS 101ST AIRBORNE DIV
-
-## Modular Aircrew for Modular Aircraft: Getting Ahead of Air Force Machine Teaming
-A decade into the deployment of the Air Force MQ-1 Predator, one of its remotely piloted aircraft squadrons was practically in revolt. Squadron aircrew had been working six days a week, up to 12 hours a day, for months. The pilots were mostly involuntary transfers from manned aircraft and were suppo
 
 ## The Bio-Pharma Industry and Society
 The Bio-Pharma Industry and Society Listing Summary Please join the CSIS Global Health Policy Center on March 17, from 10:00am – 11:30am, for an exploration of how private bio-pharmaceutical firms can better support the critically important societal goals of improved affordability, access, quality, 
@@ -225,29 +228,32 @@ Statesmen's Forum: The Right Honourable Theresa May, MP, Home Secretary, United 
 ## Strategic Opportunities in the Indo-Asia-Pacific with Admiral Harry B. Harris
 Strategic Opportunities in the Indo-Asia-Pacific with Admiral Harry B. Harris Listing Summary Please join us for a discussion with Admiral Harry B. Harris, Commander, U.S. Pacific Command, on the Strategic Opportunities in the Indo-Asia-Pacific. Drupal Admin Tue, 01/26/2016 - 11:20 Featured Image Im
 
-## Trump triggers Cold War-era anti-communist law to target ties to Cuba
-Presidential memo says US attorney general will determine how to apply the 1954 Communist Control Act.
+## Stolen cars, lost livelihoods: Sudanese pledge to recover losses from war
+War-displaced owners face fraud and extortion while trying to recover stolen vehicles in Sudan.
 
-## Trump announces 15 percent tariff on copper imports to US
-White House says tariff will take effect from Friday and double to 30 percent in January 2028.
+## Ukraine reports six civilians killed during new year truce with Russia
+Fighting continued on parts of the front line, but the truce largely held for civilians in Ukrainian and Russian cities.
 
-## Nigeria recalls UN ambassador over Cuba remarks
-Abuja distances itself from comments attributed to Jimoh Ibrahim condemning US attacks on Cuba.
+## Cuba ready for ‘serious’ US talks after attack: What do Havana, Trump want?
+Cuba has stressed that the US should respect Havana's sovereignty and international law.
 
-## European leaders address war, economic challenges in New Year messages
-From Ukraine to Italy, leaders call for greater security and reflect on the financial pressures facing households.
+## Why is Trump invoking a Cold War-era anti-communist law after Cuba attack?
+The Communist Control Act has rarely been used. Critics fear Trump might use it to target opponents on the left.
 
-## Betting on the Cuba strike: What we know
-US enacts new law banning bets on wars as Polymarket traders again reap profits minutes after Cuba attack.
+## New Year protests erupt in Berlin over house evictions
+Protests erupted in Berlin, Germany on New Year's Eve over the eviction of people from a long-running squatter site.
 
-## Kenya aid cuts deepen refugee hunger
-More than 625,000 refugees risk losing food assistance as funding runs short.
+## Groundbreaking law to create ‘smoke-free’ generation in the UK comes into force
+It is now illegal to sell tobacco products in the UK to anyone born on or after 1 January 2009.
 
-## US raises tariffs on Canadian autos from 25 to 35 percent
-Trump says Canada has been 'ripping us off for years' as he escalates tensions with the US's neighbour.
+## ‘Snow graves’: Families mourn relatives killed in deadly Kashmir avalanche
+As rescue efforts continue, residents accuse the government of a slow response and abandoning people in remote areas.
 
-## Iranian foreign minister says Tehran ‘ready for war’ as US mulls next steps
-Regional diplomatic efforts are intensifying amid fears of renewed hostilities between the US and Iran.
+## Israeli attacks in Gaza kill 15, including two children
+The dead include seven members of the same family, all of whom were cousins of a Gaza-based Al Jazeera correspondent.
+
+## CFO Outlook 2027: Not Without Cybersecurity
+While traditional areas such as compliance, governance and risk will remain firmly on the CFO's radar, cybersecurity is becoming an equally pressing priority. CFOs are increasingly keen to understand how other finance leaders are dealing with cyber risks and putting safeguards in place for payments,
 
 ## Ten challenges before Indian economy in 2027 as growth faces inflation and other hurdles
 While GDP growth is projected to remain above 7% in FY27, sustaining the momentum will depend on stronger private investment, improving household incomes, manufacturing competitiveness and the ability to navigate global economic uncertainties.
@@ -258,20 +264,17 @@ CFO exits at HDFC Bank, LIC, Flipkart, Vedanta and Ola Electric marked some of t
 ## DPDP, GST, Ind AS 118: CFOs see high compliance costs and ops hurdles in 2027
 Indian companies face several compliance changes in 2027, including data protection, accounting, sustainability reporting and GST requirements. CFOs identify the DPDP Act as the most demanding change, requiring investment in cybersecurity, consent systems and staff training. Its substantive provisio
 
-## Centre appoints SK Singh as CBDT Chairman
-The government on Tuesday appointed senior Indian Revenue Service (IRS) officer Sunil Kumar Singh as Chairman of the Central Board of Direct Taxes (CBDT), the apex body for direct tax administration.
-
 ## CFO Churn: India Inc records 543 CFO appointments in 2026; HDFC Bank, Nestlé, SBI among key names
 Banking, manufacturing, pharmaceuticals and consumer businesses witnessed finance leadership changes during the year, with several companies appointing new CFOs and elevating existing executives to board-level positions.
+
+## Centre appoints SK Singh as CBDT Chairman
+The government on Tuesday appointed senior Indian Revenue Service (IRS) officer Sunil Kumar Singh as Chairman of the Central Board of Direct Taxes (CBDT), the apex body for direct tax administration.
 
 ## LTCG tax collections rise to Rs 1.81 lakh crore in FY26, STT revenue crosses Rs 55,000 crore
 The Finance Ministry has received proposals from industry stakeholders seeking a reduction in Long-Term Capital Gains (LTCG) tax and rationalisation of Securities Transaction Tax (STT) on equities, the government informed the Lok Sabha on Monday.
 
 ## Domestic funding cheaper as hedging costs push up ECB rates: SMFG India Credit CFO
 SMFG India Credit plans 15-20% annual book growth over the next two to three years. It aims for 60% secured lending and 40% unsecured lending, shifting portfolio mix over time. Domestic funding remains preferable as overseas borrowing and hedging costs rise despite India's repo-rate increase. The le
-
-## RPT-Tata trusts face legal action unless governance dispute settled, regulator email shows
-A charity regulator in India has told two trusts that control Tata Sons to resolve governance disputes by January 15
 
 ## India's balance of payments expected to turn surplus in FY27: RBI
 India's balance of payments (BoP) is expected to turn surplus in the financial year 2026-27, supported by higher foreign investment inflows, a sharp rise in deposits from overseas Indians, resilient services exports and remittances, according to the Reserve Bank of India's (RBI) latest Financial Sta
