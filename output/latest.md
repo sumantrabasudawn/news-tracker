@@ -3,31 +3,34 @@
 ## Trump gambles against battle-hardened Iran
 Regime has become more dogmatic and militaristic since the killing of the late supreme leader
 
+## What is the ‘Mother of all bombs’?
+The GBU-43/B weighs almost 10,000kg and has a payload so powerful it creates a blast wave that stretches for a mile in every direction
+
+## Trump’s Iran strikes deepen rift with western allies
+European and Asian leaders call for restraint as they brace for renewed disruption to shipping and a fresh energy price shock
+
+## US and Israel launch strikes against Iran to reignite Middle East conflict
+Tehran retaliates with strikes against Israel and Gulf countries after Supreme Leader Mojtaba Khamenei is targeted
+
+## Submit your questions to FT Editor Roula Khalaf: How does the FT choose its news?
+Take part in a live Ask an Expert Q&A with the FT’s Editor on Thursday January 14, at 1pm GMT
+
+## Attacks severely disrupt Gulf air travel
+Emirates and other carriers cancel dozens of flights at height of holiday season
+
+## Middle East conflict as it happened: US and Israel launch strikes against Iran
+Tehran retaliates with strikes against Israel and Gulf countries after Supreme Leader Mojtaba Khamenei is targeted
+
 ## High earners could pay employers’ legal costs if they reject settlement offer
 Contentious plan is among ministers’ proposed reforms to speed up tribunal hearings
-
-## Australia is losing its love for the British backpacker
-If Canberra gets its way, young Poms may have something to actually whinge about when travelling Down Under
 
 ## Lessons from the manager of a giant active mutual fund
 Takeaways for investors from a 40-year career as a star stockpicker at Fidelity
 
-## Gen Z at 30: the new economics of growing up
-The generation has not given up on traditional money goals — it is finding new ways of pursuing them
-
-## Trump’s $12bn critical minerals scheme struggles to land import deals
-Project Vault has had limited impact on metals markets despite worry over strategic supplies
-
-## Abu Dhabi’s multibillion-dollar arts strategy overshadowed by war
-Guggenheim is the latest museum opening in UAE’s ambitious cultural development plans. But regional conflict risks deterring would-be visitors
-
-## How a London school works with employers to avoid pupils becoming Neets
-Specialist design and engineering college involves companies including Thames Water and Costain in its teaching
-
 ## Science is showing us a way out of the darkness of dementia
 Although the global burden of dementia is rising, our own individual risk of getting it is nudging down
 
-## Why I’m not more optimistic about first-time buyers in 2027
+## Why I’m not optimistic for first-time buyers in 2027
 The mortgage market is the most supportive it’s been since the financial crisis, but the outlook for rates and jobs is not
 
 ## I’m accidentally sober — it’s worse/better than you think
@@ -36,32 +39,38 @@ Giving up alcohol has been surprisingly easy. For me, at least
 ## Peter Hargreaves’ Blue Whale fund to reduce Nvidia holding
 Uncertainty over chipmaker’s future performance prompts reassessment at UK fund
 
-## Brands and political groups turn to AI to predict consumer sentiment
-Start-ups such as Aaru and Electric Twin say AI polling groups are faster and more accurate than traditional surveys
+## Gen Z at 30: the new economics of growing up
+The generation has not given up on traditional money goals — it is finding new ways of pursuing them
 
-## Renewed attacks in West Asia: PM Modi urges all to exercise restraint, prevent further escalation
-PM reiterates the safety and security of Indians across the region, including our seafarers, remain India’s highest priority
+## Apparel industry seeks extension of RoSCTL scheme beyond December 2026
+Industry representatives warn that uncertainty over remission benefits and delayed payments could strain manufacturers’ working capital and affect employment across the sector
 
-## Indian alternative to WhatsApp and Telegram could emerge in 2027: Ashwini Vaishnaw
-Vaishnaw also emphasises need to build sovereign digital stacks across artificial intelligence and basic IT infrastructure
+## Guwahati Tea Auction Centre turnover rises 19% to ₹4,201 crore in April-December
+Higher sales volumes and average prices across key tea categories contributed to the improved performance, with Orthodox tea recording particularly strong growth.
 
-## Big tech platforms could face criminal and financial consequences over online harm: Union Minister Ashwini Vaishnaw
-Vaishnaw highlights the power imbalance between technology giants and everyday internet users
+## Sathlokhar Synergys bags ₹50-crore EPC orders, to complete projects by June 2027
+The Chennai-based company will execute civil, mechanical, electrical, plumbing and pre-engineered building works across projects awarded by the three entities
 
-## India's trade deals mean markets abroad, jobs at home: PM Modi
-He said the country's development journey was gathering pace and the latest economic figures reflected India's growing capabilities
+## Jute unions demand ₹836.80 daily wage, 5% annual increment in new settlement
+The Joint Platform of Jute Workers has approached industry representatives and governments, flagging delays in implementing earlier agreements and unresolved labour issues
 
-## Japan leads travel index as global tourism hits post-pandemic high: World Economic Forum
-The United States, Spain, Australia, France, Germany, the United Kingdom, China, Switzerland and Italy followed Japan in the top 10
+## US strikes on Iran disrupts flights, over 200 flights cancelled
+Air India diverts 19 aircraft; IndiGo and Air India Express cancel over 100 and 78 flights, respectively
 
-## US strikes on Iran disrupts flights, Air India warns of delays and cancellations
-“The safety of our guests and crew remains our highest priority. We are closely monitoring the situation in the region and will share updates as it evolves,” Air India said
+## Every 1% rise in economic output translated into 1.11% employment gains in 2014-24: Mandaviya
+The 21st Rozgar Mela also saw the disbursement of employment-linked incentives to first-time workers and private-sector employers across the country
 
-## US restricts China's access to AI chips following Nvidia scandal
-Beijing weighs rare-earth ‌retaliation despite trade truce
+## Former Foreign Secretary Vikram Misri appointed Additional National Security Advisor for two years
+The appointment brings Misri back to the national security establishment, where he had earlier served as Deputy National Security Advisor from January 2022 to June 2024, under National Security Advisor Ajit Doval
 
-## Indian national killed by interception debris in Dubai as US-Israel strikes and Iranian retaliation spread across Gulf
-Indian diplomatic missions issue urgent guidance as regional hostilities escalated
+## Craftsman Automation and its subsidiary DR Axion India hit by a ransomware attack
+The said incident occurred on 1st January 2027 at 6.00 pm (IST), the company said
+
+## 10 money moments of 2026 that made our jaws drop
+Financial headlines in 2026 spanned soaring fortunes, market doubts and household pressures. Musk’s wealth crossed $1 trillion after SpaceX raised $75 billion in its Nasdaq debut, then fell later. Nvidia shares slid as investors questioned AI spending, while Anthropic raised $81.3 billion through it
+
+## More than half of India's power capacity to come from renewables by FY2031: Crisil
+CRISIL estimates that renewables could make up 52–57 per cent of India’s generation capacity by FY2031, with 264–274 GW of additions representing more than 80 per cent of new capacity. Electricity demand is projected to rise 5.5–6 per cent annually, strengthening the need for storage and dependable 
 
 ## NRI visits India for 26 days, deposits Rs 4.35 lakh & gets tax notice; what ITAT ruled
 An NRI visited India in 2010 and converted foreign currency into Indian rupees. He then deposited a total of Rs 4.35 lakh in cash into his non-resident ordinary (NRO) savings account with a bank. The deposits, however, flagged the Income Tax Department's system, prompting the Assessing Officer (AO) 
@@ -81,38 +90,62 @@ RBI Governor Sanjay Malhotra unveiled four initiatives to streamline reporting a
 ## 24 new Amrit Bharat trains in 2027; Delhi-Howrah fare may be one-third of Rajdhani
 Faster rail travel at a more affordable fare is the promise behind the proposed daily Amrit Bharat service between Delhi and Howrah. The service aims to bring journey times closer to those of the Rajdhani Express while offering a more economical option for ordinary passengers. The trains are expecte
 
-## RBI forex swap collections swell to $167 billion
+## Telangana, Andhra Pradesh post strong growth in commercial tax revenues
+In December 2026, Telangana collected ₹4,401 crore in GST revenue, registering a 27% increase over ₹3,459 crore collected in December 2025
+
+## Congress sets up seven-member task force to track delimitation exercise
+The Lok Sabha Speaker will nominate five MPs representing the state or Union territory concerned, while the speaker of legislative assemblies will nominate five MLAs
+
+## Toddler falls into 220-foot open borewell in Rajasthan's Chittorgarh, rescue ops underway
+The SDRF team is engaged in the rescue operation, while the child is being continuously monitored through a camera and supplied with oxygen.
+
+## Man shot dead by co-passenger inside cab in Kolkata, police suspect business rivalry
+CCTV footage available with the police show that the incident took place around 4.53am at Ghoshpara in Nagerbazar in North 24 Parganas
+
+## Tamil Nadu will not compromise on Cauvery rights, says TVK
+Tamil Nadu will not compromise on Cauvery rights, says TVK
+
+## BIS introduces India’s first national standard for school shoes
+The standard, IS 20256:2026 – School Shoes for Boys and Girls Specification, published in December 2026, establishes common benchmarks for manufacturers
+
+## Manipur CM hopeful all communities will work together for peace, prosperity
+Manipur CM hopeful all communities will work together for peace, prosperity
+
+## ABVP's new general secretary vows to focus on student interests, education sector challenges
+ABVP's new general secretary vows to focus on student interests, education sector challenges
+
+## Amit Shah inaugurates Rs 662-crore park in Delhi, attacks Arvind Kejriwal for failing to clean Yamuna
 
 
-## Small exporters hit as govt scraps duty refund
-The Centre has allowed export duty refund schemes RoDTEP and RoSCTL to lapse, triggering concerns among exporters, particularly MSMEs. Around 97% of RoDTEP's 1.1 lakh beneficiaries were MSMEs, with small businesses receiving 65% of refunds. The sudden withdrawal, without prior notice, could hurt exp
+## ‘Carry the momentum to Test matches’: Yashasvi Jaiswal signs off for BGT with record fifth ton in VHT
 
-## VACB arrests 43 in 35 trap cases in 2026; 69 convicted in 56 cases in Keralam
-VACB arrests 43 in 35 trap cases in 2026; 69 convicted in 56 cases in Keralam
 
-## 162 Roads, two highways remain closed as snow disruptions persist in Himachal Pradesh
-Disruptions to electricity and water supplies eased from Friday, with 79 transformers and seven water schemes affected, down from 94 and 22.
+## Your French fries turn soggy within minutes because of this one mistake
 
-## ‘Stability at risk’: Modi urges restraint amid West Asia tension, says India ready to help restore peace
-PM Modi said the safety and security of Indian citizens across the region, including seafarers, remained the government’s highest priority.
 
-## Lawyers’ body objects to Justice Sharma’s appointment as Delimitation Commission chairperson
-The Lawyers Association for Constitution has urged CJI Surya Kant to oppose Justice Sharma’s appointment and impose a two-year bar on post-retirement government jobs.
+## Mahira Khan recalls mopping floors at a US pharmacy: ‘I couldn’t hold the mop correctly’
 
-## Technical snag hits services on Delhi Metro's Yellow Line for three hours
-Normal operations were restored around 10 am. However, officials did not divulge details of the technical problem.
 
-## PM Modi to chair high-level Cabinet Committee meet amid escalating West Asia conflict today
-This comes after the US and Israel launched fresh airstrikes across Iran, plunging the region back into turmoil.
+## West Asia tensions hit Chandigarh flights; Dubai, Abu Dhabi services affected
 
-## NHRC orders probe into alleged illegal human egg harvesting case in Telangana
-The NHRC has directed the Centre and Telangana government to probe an alleged racket involving the exploitation of economically weaker women for human eggs.
 
-## High-level committee formed in Tripura for Uniform Civil Code
-The committee would conduct an in-depth study of the constitutional, legal, social, and administrative matters related to UCC implementation in the state.
+## From pomegranate orchards to 19 fruit varieties : How Dhumalwadi became Maharashtra’s first fruit village
+
+
+## 50 lakh private jobs created in 16 months of PM-Viksit Bharat Rozgar Yojana: PM Modi
+
+
+## Harman Baweja recalls living in a chawl; Ajay Devgn’s Dilwale changed family’s fortunes
+
+
+## Food delivery riders deserve proper work protection, not just sympathy
+When heavy snow fell in Wuhan in mid-December, a video of traffic police helping a delivery rider who had fallen on a slippery road struck a chord. Some netizens urged people to stop ordering food rather than send riders out into the cold. Yet some riders said they wanted more orders. Both responses
+
+## China’s car industry braces for perilous 2027 with no demand spark in sight
+China’s car market, battered by narrowing government support and weak consumer interest, will remain stuck in a vicious cycle this year as price competition appears inevitable, according to industry officials and analysts. Deliveries of electric vehicles (EVs) and petrol vehicles across mainland Chi
 
 ## Escalation ‘upended outlook’: oil surges, bitcoin tumbles after fresh US strikes on Iran
-Global oil prices jumped and bitcoin tumbled after fresh US and Israeli strikes on Iran at the start of 2027, jolting energy and risk assets even as observers said the broader impact on China’s economy would likely remain limited. West Texas Intermediate crude futures surged nearly 8 per cent in wee
+Global oil prices jumped and bitcoin tumbled after fresh US and Israeli strikes on Iran at the start of 2027, jolting energy and risk assets even as observers said the broader impact on China’s economy would likely remain limited. While regular oil markets were closed for the New Year holiday, after
 
 ## China’s Li Shufu becomes second automotive magnate to own a satellite constellation
 With last month’s launch of 12 satellites, Geely Holding Group chairman Li Shufu has become the second automotive magnate to own a satellite constellation, pressing ahead with his goal to build an international business empire with “a century-long legacy”. While US billionaire Elon Musk, the CEO of 
@@ -128,12 +161,6 @@ A senior executive at BYD Electronic, the Hong Kong-listed subsidiary of Chinese
 
 ## Hong Kong expects more rate rises in 2027, cost of funding to get higher: analysts
 Hong Kong commercial banks could increase interest rates again in 2027, while the US Federal Reserve is expected to press ahead with an interest-rate increase of up to half a percentage point this year, which is set to raise the city’s cost of funding, according to analysts. The Fed and the Hong Kon
-
-## What are the 5 Hong Kong IPOs highly anticipated this year?
-Hong Kong’s IPO market has a backlog of more than 600 companies waiting to list, setting up a decisive test of investor appetite after a slowdown late last year. Analysts have said they expect listings to moderate and become more balanced as investors become more cautious about AI valuations and piv
-
-## What’s the next step for Hong Kong as it grows into an offshore yuan hub?
-As Hong Kong enters 2027 as the world’s leading offshore yuan hub, sustaining the city’s momentum will depend on whether it can evolve from a trade-settlement pool into a deep, self-sustaining investment market, analysts say. While corporate invoicing and borrowing continued to swell offshore liquid
 
 ## The Deeper Roots of Trump’s Cuban Folly
 This was much more than just the flailing of a waning president.
@@ -231,29 +258,29 @@ Statesmen's Forum: The Right Honourable Theresa May, MP, Home Secretary, United 
 ## Strategic Opportunities in the Indo-Asia-Pacific with Admiral Harry B. Harris
 Strategic Opportunities in the Indo-Asia-Pacific with Admiral Harry B. Harris Listing Summary Please join us for a discussion with Admiral Harry B. Harris, Commander, U.S. Pacific Command, on the Strategic Opportunities in the Indo-Asia-Pacific. Drupal Admin Tue, 01/26/2016 - 11:20 Featured Image Im
 
-## Condemn loudly, act never: Why the US gets away with striking Cuba
-China and Russia's reluctance to challenge Washington is giving Trump a free hand in Latin America.
+## Jerusalem Daily: Israel kills people in Gaza and Iran
+Israelis partied in a car park as sirens sounded. Earlier in the day, Israel killed at least 20 people in Gaza.
 
-## Trump wants all of Latin America to do as he says
-The bombing of Cuba is the latest attempt to enforce a 200-year-old vision of US dominance over the Americas.
+## US-Israeli strikes hit Karbala religious site, killing 11 worshippers
+A reported US-Israeli strike hit a religious site in the Iraqi city of Karbala killing 11
 
-## Democrats pledge congressional push against new US-Israeli attacks on Iran
-Representatives Khanna and Gonzales-Torres to introduce impeachment articles as Congress eyes blocking war funding.
+## Turkiye tells Iran ready to help restart diplomacy after US-Israeli strikes
+Turkish foreign minister expresses concern about attacks by all sides, pushes for dialogue to prevent escalation.
 
-## Mamelodi Sundowns’ Arthur Sales dies aged 24 after training-ground injury
-Sales made his last appearance for Sundowns in their 2-0 defeat by PSG last month at the Intercontinental Cup in Qatar.
+## US embassies in Saudi Arabia, Qatar, Iraq targeted in Iranian attacks
+No deaths or injuries reported at any of the US embassy buildings as Tehran retaliates against US-Israeli strikes.
 
-## Why did Trump attack Iran now?
-Al Jazeera’s John Holman examines the possible reasons behind the timing of Trump’s latest strikes on Iran
+## An old enemy and new war: Israel returns to its decades old fight with Iran
+Eisenkot pledges to cripple Iran's nuclear and military capabilities as Israel renews its campaign against Tehran
 
-## Lamine Yamal available for Barcelona derby after month out with injury
-Teenage prodigy Lamine Yamal has 15 goals and 16 assists in 19 games in all competitions for Barcelona this season.
+## Missiles over occupied West Bank as Iran retaliates for US-Israeli strikes
+As Iran retaliates, Palestinians in the occupied West Bank face missile and debris threats with few shelters.
 
-## US and Israel attack Iran again: What we know so far
-Israel reportedly tried to kill Iran's supreme leader as Tehran fires missiles and Gulf states brace for attacks.
+## How Trump calculated it was time to launch strikes against Iran again
+Trump enters 'lame duck' era of his presidency - bringing an anticlimactic end to his last two years in the White House.
 
-## Eyewitness captures moment US-Israel strike hits Iran
-Eyewitness footage from Iran’s northeastern city of Mashhad captures the moment US-Israeli strike hits Iran.
+## Rafael Benitez appointed relegation-threatened Ipswich Town’s new manager
+Ex-Real Madrid boss Benitez will be tasked with navigating Ipswich out of the Premier League relegation zone.
 
 ## Gross GST collection jumps 24% to over Rs 2.16 lakh cr in Dec on strong domestic demand
 India’s gross GST collection rose 24 per cent to over Rs 2.16 lakh crore in December. Domestic transactions contributed about Rs 1.44 lakh crore, while imports generated Rs 71,887 crore in revenue. Refunds increased 44 per cent, and net GST revenues climbed 20 per cent to Rs 1.74 lakh crore. Nine-mo
