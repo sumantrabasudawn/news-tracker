@@ -1,10 +1,16 @@
 # AION Intelligence
 
-## UK withdraws diplomats from Iran as fears rise of new US military strikes
-Donald Trump has been weighing renewed attacks against the Islamic republic
+## US and Israel launch new strikes on Iran as Middle East war reignites
+Tehran says it has retaliated against American and Israeli targets, tipping the region into turmoil
+
+## Explosions rock Tehran and other Iranian cities
+Oil price has risen in anticipation of a fresh US assault on Islamic republic
 
 ## US spy chiefs outline Cuban drone programme as Trump pressed to justify strikes
 Heads of US intelligence agencies say Havana’s accelerated drone development is partly defensive and lacks advanced components
+
+## UK withdraws diplomats from Iran as fears rise of new US military strikes
+Donald Trump has been weighing renewed attacks against the Islamic republic
 
 ## Hakeem Jeffries calls for pause of advanced AI models
 Incoming US House speaker tells FT that the priority should be the ‘safety of the American people and humanity’
@@ -18,23 +24,29 @@ Leaders of Reform UK and Conservatives change their tone on likelihood PM Burnha
 ## AI giants must rapidly report safety breaches under US states’ new laws
 Legislation in New York and Illinois takes effect as incoming Congress looks to tighten regulations governing the industry
 
-## US auto suppliers seek a future beyond the car industry as Trump tariffs bite
-Rising costs and fears of weak demand undermine the president’s drive to revive manufacturing
-
-## China calls on AI developers to ‘control extreme risks’
-Beijing publishes draft of its first comprehensive law governing the technology
-
 ## Fiji to turn cemeteries into solar farms
 City graveyards offer promising sites for power generation for industry, says minister
 
+## US auto suppliers seek a future beyond the car industry as Trump tariffs bite
+Rising costs and fears of weak demand undermine the president’s drive to revive manufacturing
+
 ## The promise of AI in 2027
 Frontier models are transforming science, if we can manage the risks
+
+## China calls on AI developers to ‘control extreme risks’
+Beijing publishes draft of its first comprehensive law governing the technology
 
 ## Chinese court declares Evergrande onshore unit bankrupt
 Property developer, which defaulted on its offshore bonds in 2021, came to embody struggles of sector that drove much of China’s economy
 
 ## Kering chief’s comments could breach code of ethics, experts say
 Luca de Meo called Gucci’s customers ‘crazies’ and its staff ‘depressed’ in a recent town hall
+
+## Trump announces major US-Israel strikes on Iran; explosions rock Tehran
+The renewed military campaign raises fears of wider regional escalation, with Tehran reporting explosions and Israel preparing for possible missile attacks
+
+## US-Iran conflict: Here’s what has changed and what lies ahead
+Political changes in Washington and Israel, mounting economic pressure and regional diplomatic efforts are reshaping the prospects for renewed fighting
 
 ## IFSCA notifies IPO-free direct listing framework for unlisted firms at GIFT City
 The new framework sets financial eligibility, valuation, disclosure and public shareholding requirements for companies seeking access to GIFT City’s international financial markets
@@ -54,35 +66,32 @@ UPI transactions grew 4.5% from 24.72 billion in November, when the platform pro
 ## Commerce and textiles ministries working on revamped RoDTEP after scheme expiry
 Sources say focus on fair rates, simpler procedures and MSME support; allocation cut to ₹10,000 crore for FY27 as exporters seek five-year extension
 
-## Ramkrishna Titagarh Rail Wheels commences production at forged wheel unit in Tamil Nadu
-₹2,181 crore JV plant has capacity of 2.28 lakh wheels a year under ₹12,227 crore, 20-year Railways contract for 15.40 lakh wheels
+## RBI forex swap collections swell to $167 billion
 
-## Amid cyber threats, RBI starts hiring chiefs for AI, tech, information security
-All the positions will be based in Mumbai. The hiring comes amid a sharp increase in cyber incidents at entities within the Indian banking, financial services and insurance sector
 
-## New Rs 100 notes to have glossy finish as RBI adds protective varnish
-The Reserve Bank of India will issue Rs 100 banknotes with varnish in existing design. The coating will protect notes from dirt, moisture and extreme weather, helping extend lifespan. The varnished notes will look glossy and earlier Rs 100 banknotes will remain legal tender. RBI announced Rs 10 and 
+## Small exporters hit as govt scraps duty refund
+The Centre has allowed export duty refund schemes RoDTEP and RoSCTL to lapse, triggering concerns among exporters, particularly MSMEs. Around 97% of RoDTEP's 1.1 lakh beneficiaries were MSMEs, with small businesses receiving 65% of refunds. The sudden withdrawal, without prior notice, could hurt exp
 
-## In 2026, gold crashed 30% from Rs 1.8 lakh high; silver plunged 63% from Rs 4 lakh peak
-Gold and silver climbed to unprecedented levels early in the year as geopolitical tensions, demand for safe-haven assets and central bank purchases boosted prices. However, the metals subsequently lost some of those gains as conditions in global financial markets became less favourable. Gold began 2
+## Succession battles to keep India Inc on edge
+India's prominent business families, including the Tatas, Kalyanis, TVS and Kapurs, face crucial succession and inheritance battles in 2027, with courts increasingly being called upon to settle disputes over ownership, control and family wealth. Failed mediation efforts have pushed key cases towards
 
-## No record high for over 2 years: Will Sensex finally hit 1 lakh in 2027?
-If 2025 was a bad year for the stock market, 2026 proved to be worse with indices breaking their winning streak of delivering positive returns. The global outlook remains fragile, and 2027 comes with its set of economic uncertainties. The US is raising interest rates, prompting investors to rush to 
+## Maruti hits bump in December as Tata & Mahindra accelerate
 
-## RBI to issue new Rs 10, Rs 20 notes with enhanced security features: 3 changes to know
-The Reserve Bank of India will issue Rs 10 and Rs 20 banknotes with their existing designs and enhanced security features, including three-coloured ultraviolet fibres, clearer Gandhi watermarks and thicker, more durable paper. Existing notes will remain legal tender. The update applies to paper curr
 
-## Earnings, private investment to shape India's equity market outlook in 2027: HSBC MF
-With valuations near historical averages, HSBC sees earnings—not further valuation gains—as the main driver for Indian stocks in 2027. Corporate capital spending rose 25% in FY27’s first half, and investment in power, electronics, defence and manufacturing could help offset slower public investment 
+## GST collections rise 24% in December, 3rd straight month of over 20% growth
 
-## ‘Real King of 2026’: Piyush Goyal hails India’s trade deals in 2026 and $859 billion exports
-In December 2026, India advanced trade agreements with Canada, the United States and the European Union. Piyush Goyal described the progress as a “December trade hat-trick,” citing rising exports and stronger partnerships. Goods exports reached $859.3 billion in FY26, while first-half FY27 exports s
 
-## UPI transactions hit record Rs 32.4 lakh crore in December as year-end spending picks up
-UPI recorded 25.85 billion transactions worth Rs 32.4 lakh crore in December, setting new monthly records. The total surpassed November figures and October’s transaction volume, with year-on-year growth in both volume and value. For 2026, UPI processed 281.27 billion transactions worth Rs 356.66 lak
+## In a 1st, online FMCG sales top supermarts in 8 metros
+Online sales of FMCG products overtook supermarkets and hypermarkets in India's eight largest metros in the July-September 2026 quarter, accounting for 23.4% of sales, according to NielsenIQ. Quick commerce contributed 80-85% of online FMCG sales. Smaller manufacturers are also gaining ground, with 
 
-## Rupee tumbles 44 paise against dollar on first trading day of 2027 as crude jumps 7%
-The rupee fell 44 paise to 93.90 against the dollar as oil prices surged amid Iran concerns. Brent crude rose more than seven per cent, raising concerns about possible disruptions through the Strait of Hormuz. Higher import costs could pressure India's current account and increase dollar demand, whi
+## Irdai to reform policy wording, claim settlement & disclosures
+
+
+## ATF price for domestic flights cut by Rs 19.6/litre
+
+
+## BJP earned 5.8 times over Cong, spent 3.3 times more in FY26
+BJP reported ₹3,178 crore income and ₹1,789 crore spending in 2025-26, far above Congress, as both parties’ finances fell from election-year highs.
 
 ## NEET-PG cut-off lowered by 10 percentile for all categories to fill vacant PG seats
 The move came as nearly 20,000 postgraduate medical seats remain vacant across the country.
@@ -105,8 +114,8 @@ The truck reportedly lost control following a tyre burst and rammed into two car
 ## 72 killed as multiple villages hit by avalanches in J-K’s Gurez and Tulail; bad weather hinders rescue ops
 A total of 120 people were evacuated as search and rescue operations were carried out over Thursday and Friday amid extremely bad weather conditions.
 
-## Rescue called off at illegal Meghalaya coal mine days after blast killed 13; five arrested
-Ten of the 13 victims came from Assam, and two belonged to Meghalaya; one is yet to be identified. The last three bodies were recovered on December 31.
+## Shanghai and Hong Kong expanding efforts to build cross-border gold trading ecosystem
+When Shanghai outlined its newest five-year plan, commodity pricing power – particularly that of strategically important gold – was placed on the centre stage alongside ambitions to create a global yuan asset hub. The mission statement reads clearly: develop the international board of the Shanghai G
 
 ## Luxury rebound? Western brands face challenges from local peers, changing consumer habits
 At the basement level of China World Mall, a luxury hub in downtown Beijing, hoardings cover the future store for Los Angeles yoga apparel brand Alo Yoga. The large space became vacant three months ago, following the closure of three adjacent luxury boutiques, Givenchy, Maison Margiela and Jil Sande
@@ -128,9 +137,6 @@ Rich Chinese are expected to increase their investment in overseas assets, with 
 
 ## Golden hour: HKGX chairman says exchange can bridge mainland refineries, global firms
 The Hong Kong Gold Exchange (HKGX) is exploring a connect scheme to link up mainland China’s gold refineries with overseas firms to raise the refineries’ global profile and strengthen the city’s role as a gold trading hub, according to the exchange’s chairman. Haywood Cheung Tak-hay told the South C
-
-## Japan’s yen may finally rebound in 2027, but the US dollar could make it a bumpy ride
-After losing more than 3.5 per cent against the US dollar in 2026, the Japanese yen could stage a recovery in 2027, according to analysts, although a hawkish US Federal Reserve and sustained strength in the American currency could keep it under pressure in the early months. A wide interest rate gap 
 
 ## The Deeper Roots of Trump’s Cuban Folly
 This was much more than just the flailing of a waning president.
@@ -228,29 +234,29 @@ Statesmen's Forum: The Right Honourable Theresa May, MP, Home Secretary, United 
 ## Strategic Opportunities in the Indo-Asia-Pacific with Admiral Harry B. Harris
 Strategic Opportunities in the Indo-Asia-Pacific with Admiral Harry B. Harris Listing Summary Please join us for a discussion with Admiral Harry B. Harris, Commander, U.S. Pacific Command, on the Strategic Opportunities in the Indo-Asia-Pacific. Drupal Admin Tue, 01/26/2016 - 11:20 Featured Image Im
 
-## What might happen if the global cost of living crisis continues?
-Governments grapple with domestic impact of international crises.
+## Explosions reported in Tel Aviv and Jerusalem
+Loud explosions have been heard in Tel Aviv, Jerusalem after the US and Israel resumed strikes on Iran.
 
-## Government accuses Houthis of shelling mosque in Yemen’s Taiz
-Yemen’s army says it has launched a counterattack in Mashraa and Hadnan, in the mountains overlooking Taiz.
+## Iran war live: US, Israel launch fresh air strikes as blasts rock Iran
+The US and Israel launch fresh air strikes on Iran as explosions rock cities across the country, including Tehran.
 
-## Cuba relying on China to develop drones, US intel assessment claims
-The new report reveals Havana's growing military ties with Beijing amid growing questions over the US attack.
+## Trump says US and Israel have resumed strikes on Iran
+US President Donald Trump says the US and Israel have resumed strikes on Iran.
 
-## Rescues continue as 72 die in two avalanches in Indian-administered Kashmir
-Many people remain missing after avalanches left Gund Gul Sheikh and Abdulahan villages cut off.
+## Missile alerts issued across Ukraine after New Year ceasefire ends
+Both Russia and Ukraine have accused each other of thousands of violations of the US-brokered ceasefire.
 
-## New Year floods and landslides hit Indonesia
-Floods and landslides have affected at least six provinces in Indonesia, with at least five people killed
+## Celebration and fear collide on Cuba’s revolutionary anniversary
+Cubans mark the anniversary of the 1959 revolution amid economic hardship, US sanctions and fears of further attacks.
 
-## Two Palestinian children injured during Israeli settler attack in West Bank
-Palestine Red Crescent Society says small children sustained injuries after being pepper-sprayed by Israeli settlers.
+## US and Israel launch joint attack on Iran, Tehran retaliates with missiles
+Trump says 'the long wait is over' as explosions are heard in Iran, Jerusalem and Tel Aviv.
 
-## Israeli tanks advance in southern Syria on first day of 2027
-Israeli tanks advanced into the Wadi al-Raqad area of Daraa on the first day of 2027
+## UK migrant crossings fall to lowest level in six years in 2026
+About 25,600 people crossed in small boats, 38 percent fewer than in 2025, as smugglers use larger boats and new routes.
 
-## Chinese astronauts ring in 2027 from orbit
-China’s three astronauts aboard the Tiangong Space Station welcomed 2027 from 400km above Earth.
+## Did Iran supply Cuba with drones? What we know about US claims
+The claims linking Iran to a Cuban drone programme date back to a July 2025 State Department report.
 
 ## CFO Outlook 2027: Not Without Cybersecurity
 While traditional areas such as compliance, governance and risk will remain firmly on the CFO's radar, cybersecurity is becoming an equally pressing priority. CFOs are increasingly keen to understand how other finance leaders are dealing with cyber risks and putting safeguards in place for payments,
