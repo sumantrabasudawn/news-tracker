@@ -1,70 +1,85 @@
 # AION Intelligence
 
-## US and Israel launch new strikes on Iran as Middle East war reignites
-Tehran says it has retaliated against American and Israeli targets, tipping the region into turmoil
+## Trump gambles against battle-hardened Iran
+Regime has become more dogmatic and militaristic since the killing of the late supreme leader
 
-## Explosions rock Tehran and other Iranian cities
-Oil price has risen in anticipation of a fresh US assault on Islamic republic
+## High earners could pay employers’ legal costs if they reject settlement offer
+Contentious plan is among ministers’ proposed reforms to speed up tribunal hearings
 
-## US spy chiefs outline Cuban drone programme as Trump pressed to justify strikes
-Heads of US intelligence agencies say Havana’s accelerated drone development is partly defensive and lacks advanced components
+## Australia is losing its love for the British backpacker
+If Canberra gets its way, young Poms may have something to actually whinge about when travelling Down Under
 
-## UK withdraws diplomats from Iran as fears rise of new US military strikes
-Donald Trump has been weighing renewed attacks against the Islamic republic
+## Lessons from the manager of a giant active mutual fund
+Takeaways for investors from a 40-year career as a star stockpicker at Fidelity
 
-## Hakeem Jeffries calls for pause of advanced AI models
-Incoming US House speaker tells FT that the priority should be the ‘safety of the American people and humanity’
+## Gen Z at 30: the new economics of growing up
+The generation has not given up on traditional money goals — it is finding new ways of pursuing them
 
-## Trump, Cuba and a recipe for global conflict
-Dividing the world into spheres of influence and ignoring international law will backfire on the US and the western alliance
+## Trump’s $12bn critical minerals scheme struggles to land import deals
+Project Vault has had limited impact on metals markets despite worry over strategic supplies
 
-## Farage and Badenoch back away from predictions of 2027 election
-Leaders of Reform UK and Conservatives change their tone on likelihood PM Burnham will seek an early mandate from voters
+## Abu Dhabi’s multibillion-dollar arts strategy overshadowed by war
+Guggenheim is the latest museum opening in UAE’s ambitious cultural development plans. But regional conflict risks deterring would-be visitors
 
-## AI giants must rapidly report safety breaches under US states’ new laws
-Legislation in New York and Illinois takes effect as incoming Congress looks to tighten regulations governing the industry
+## How a London school works with employers to avoid pupils becoming Neets
+Specialist design and engineering college involves companies including Thames Water and Costain in its teaching
 
-## Fiji to turn cemeteries into solar farms
-City graveyards offer promising sites for power generation for industry, says minister
+## Science is showing us a way out of the darkness of dementia
+Although the global burden of dementia is rising, our own individual risk of getting it is nudging down
 
-## US auto suppliers seek a future beyond the car industry as Trump tariffs bite
-Rising costs and fears of weak demand undermine the president’s drive to revive manufacturing
+## Why I’m not more optimistic about first-time buyers in 2027
+The mortgage market is the most supportive it’s been since the financial crisis, but the outlook for rates and jobs is not
 
-## The promise of AI in 2027
-Frontier models are transforming science, if we can manage the risks
+## I’m accidentally sober — it’s worse/better than you think
+Giving up alcohol has been surprisingly easy. For me, at least
 
-## China calls on AI developers to ‘control extreme risks’
-Beijing publishes draft of its first comprehensive law governing the technology
+## Peter Hargreaves’ Blue Whale fund to reduce Nvidia holding
+Uncertainty over chipmaker’s future performance prompts reassessment at UK fund
 
-## Chinese court declares Evergrande onshore unit bankrupt
-Property developer, which defaulted on its offshore bonds in 2021, came to embody struggles of sector that drove much of China’s economy
+## Brands and political groups turn to AI to predict consumer sentiment
+Start-ups such as Aaru and Electric Twin say AI polling groups are faster and more accurate than traditional surveys
 
-## Kering chief’s comments could breach code of ethics, experts say
-Luca de Meo called Gucci’s customers ‘crazies’ and its staff ‘depressed’ in a recent town hall
+## Renewed attacks in West Asia: PM Modi urges all to exercise restraint, prevent further escalation
+PM reiterates the safety and security of Indians across the region, including our seafarers, remain India’s highest priority
 
-## Trump announces major US-Israel strikes on Iran; explosions rock Tehran
-The renewed military campaign raises fears of wider regional escalation, with Tehran reporting explosions and Israel preparing for possible missile attacks
+## Indian alternative to WhatsApp and Telegram could emerge in 2027: Ashwini Vaishnaw
+Vaishnaw also emphasises need to build sovereign digital stacks across artificial intelligence and basic IT infrastructure
 
-## US-Iran conflict: Here’s what has changed and what lies ahead
-Political changes in Washington and Israel, mounting economic pressure and regional diplomatic efforts are reshaping the prospects for renewed fighting
+## Big tech platforms could face criminal and financial consequences over online harm: Union Minister Ashwini Vaishnaw
+Vaishnaw highlights the power imbalance between technology giants and everyday internet users
 
-## IFSCA notifies IPO-free direct listing framework for unlisted firms at GIFT City
-The new framework sets financial eligibility, valuation, disclosure and public shareholding requirements for companies seeking access to GIFT City’s international financial markets
+## India's trade deals mean markets abroad, jobs at home: PM Modi
+He said the country's development journey was gathering pace and the latest economic figures reflected India's growing capabilities
 
-## Passenger vehicles sales grow 18% in 2026
-FOUR-WHEELERS SLIP. Monthly sales, however, fell 4.4% in December on account of supply-side stumble for market leader; two-wheeler companies saw higher sales
+## Japan leads travel index as global tourism hits post-pandemic high: World Economic Forum
+The United States, Spain, Australia, France, Germany, the United Kingdom, China, Switzerland and Italy followed Japan in the top 10
 
-## Gross GST collections rise 24% to over ₹2.16 lakh crore in December
-Net collections up 20% to ₹1.74 lakh crore as festive and wedding demand boosts revenue; experts expect buoyancy to continue into January 2027
+## US strikes on Iran disrupts flights, Air India warns of delays and cancellations
+“The safety of our guests and crew remains our highest priority. We are closely monitoring the situation in the region and will share updates as it evolves,” Air India said
 
-## GST mop-up jumps 24%, UPI hits new peak; auto sales send mixed signals
-Strong consumption lifts tax revenues, while automobile dispatches and digital payment activity reflect sustained demand
+## US restricts China's access to AI chips following Nvidia scandal
+Beijing weighs rare-earth ‌retaliation despite trade truce
 
-## UPI transactions hit record 25.85 billion in December
-UPI transactions grew 4.5% from 24.72 billion in November, when the platform processed payments worth ₹31.13 lakh crore
+## Indian national killed by interception debris in Dubai as US-Israel strikes and Iranian retaliation spread across Gulf
+Indian diplomatic missions issue urgent guidance as regional hostilities escalated
 
-## Commerce and textiles ministries working on revamped RoDTEP after scheme expiry
-Sources say focus on fair rates, simpler procedures and MSME support; allocation cut to ₹10,000 crore for FY27 as exporters seek five-year extension
+## NRI visits India for 26 days, deposits Rs 4.35 lakh & gets tax notice; what ITAT ruled
+An NRI visited India in 2010 and converted foreign currency into Indian rupees. He then deposited a total of Rs 4.35 lakh in cash into his non-resident ordinary (NRO) savings account with a bank. The deposits, however, flagged the Income Tax Department's system, prompting the Assessing Officer (AO) 
+
+## SpiceJet delays June quarter results for second time, January 30 is new deadline
+SpiceJet has postponed its June 2026 quarter results for a second time, now targeting January 30, 2027. The delay follows auditor Kalyaniwalla & Mistry LLP’s resignation and SRGA & Co.’s appointment. The new auditors are reviewing June statements, keeping September results pending. The airline is pu
+
+## Oil prices soared 48% in 2026, is 2027 another year of rally?
+US and Israeli strikes on Iran have revived concerns about energy infrastructure, tanker routes and rising crude prices. WTI futures jumped nearly 8% in weekend trading as markets awaited Tehran’s response. Although Strait of Hormuz flows neared prewar levels, inventories remained depleted. Brent an
+
+## Trump's fresh strikes on Iran bring oil back in focus: What it means for India
+Markets are now focused on the possibility of Iranian retaliation targeting energy infrastructure across the region. The Strait of Hormuz is one of the world's most critical oil transit routes. A large share of the crude oil produced by Saudi Arabia, Iraq, the UAE and Kuwait passes through this narr
+
+## RBI launches 4 initiatives to simplify banking: What changes for banks and customers
+RBI Governor Sanjay Malhotra unveiled four initiatives to streamline reporting and improve public access to information. The Unified Lead Bank Scheme Portal replaces 36 platforms with consolidated operational reporting, while UDGAM 2.0 enables searches for unclaimed deposits across 40 banks, with br
+
+## 24 new Amrit Bharat trains in 2027; Delhi-Howrah fare may be one-third of Rajdhani
+Faster rail travel at a more affordable fare is the promise behind the proposed daily Amrit Bharat service between Delhi and Howrah. The service aims to bring journey times closer to those of the Rajdhani Express while offering a more economical option for ordinary passengers. The trains are expecte
 
 ## RBI forex swap collections swell to $167 billion
 
@@ -72,47 +87,35 @@ Sources say focus on fair rates, simpler procedures and MSME support; allocation
 ## Small exporters hit as govt scraps duty refund
 The Centre has allowed export duty refund schemes RoDTEP and RoSCTL to lapse, triggering concerns among exporters, particularly MSMEs. Around 97% of RoDTEP's 1.1 lakh beneficiaries were MSMEs, with small businesses receiving 65% of refunds. The sudden withdrawal, without prior notice, could hurt exp
 
-## Succession battles to keep India Inc on edge
-India's prominent business families, including the Tatas, Kalyanis, TVS and Kapurs, face crucial succession and inheritance battles in 2027, with courts increasingly being called upon to settle disputes over ownership, control and family wealth. Failed mediation efforts have pushed key cases towards
+## VACB arrests 43 in 35 trap cases in 2026; 69 convicted in 56 cases in Keralam
+VACB arrests 43 in 35 trap cases in 2026; 69 convicted in 56 cases in Keralam
 
-## Maruti hits bump in December as Tata & Mahindra accelerate
+## 162 Roads, two highways remain closed as snow disruptions persist in Himachal Pradesh
+Disruptions to electricity and water supplies eased from Friday, with 79 transformers and seven water schemes affected, down from 94 and 22.
 
+## ‘Stability at risk’: Modi urges restraint amid West Asia tension, says India ready to help restore peace
+PM Modi said the safety and security of Indian citizens across the region, including seafarers, remained the government’s highest priority.
 
-## GST collections rise 24% in December, 3rd straight month of over 20% growth
+## Lawyers’ body objects to Justice Sharma’s appointment as Delimitation Commission chairperson
+The Lawyers Association for Constitution has urged CJI Surya Kant to oppose Justice Sharma’s appointment and impose a two-year bar on post-retirement government jobs.
 
+## Technical snag hits services on Delhi Metro's Yellow Line for three hours
+Normal operations were restored around 10 am. However, officials did not divulge details of the technical problem.
 
-## In a 1st, online FMCG sales top supermarts in 8 metros
-Online sales of FMCG products overtook supermarkets and hypermarkets in India's eight largest metros in the July-September 2026 quarter, accounting for 23.4% of sales, according to NielsenIQ. Quick commerce contributed 80-85% of online FMCG sales. Smaller manufacturers are also gaining ground, with 
+## PM Modi to chair high-level Cabinet Committee meet amid escalating West Asia conflict today
+This comes after the US and Israel launched fresh airstrikes across Iran, plunging the region back into turmoil.
 
-## Irdai to reform policy wording, claim settlement & disclosures
+## NHRC orders probe into alleged illegal human egg harvesting case in Telangana
+The NHRC has directed the Centre and Telangana government to probe an alleged racket involving the exploitation of economically weaker women for human eggs.
 
+## High-level committee formed in Tripura for Uniform Civil Code
+The committee would conduct an in-depth study of the constitutional, legal, social, and administrative matters related to UCC implementation in the state.
 
-## ATF price for domestic flights cut by Rs 19.6/litre
+## Escalation ‘upended outlook’: oil surges, bitcoin tumbles after fresh US strikes on Iran
+Global oil prices jumped and bitcoin tumbled after fresh US and Israeli strikes on Iran at the start of 2027, jolting energy and risk assets even as observers said the broader impact on China’s economy would likely remain limited. West Texas Intermediate crude futures surged nearly 8 per cent in wee
 
-
-## BJP earned 5.8 times over Cong, spent 3.3 times more in FY26
-BJP reported ₹3,178 crore income and ₹1,789 crore spending in 2025-26, far above Congress, as both parties’ finances fell from election-year highs.
-
-## NEET-PG cut-off lowered by 10 percentile for all categories to fill vacant PG seats
-The move came as nearly 20,000 postgraduate medical seats remain vacant across the country.
-
-## ‘Change of govt can’t end trial’: Rajasthan HC reopens 1988 case against BJP state president, ex MLA
-The Rajasthan High Court set aside a 2004 order that let the government withdraw a 1988 Pali case against 28 accused, including Madan Rathore.
-
-## Kerala court sentences man to 10 years in jail for sexually abusing daughter
-Thiruvananthapuram Fast Track Special Court judge Anju Meera Birla also imposed a fine of ₹27,000 on the accused.
-
-## TV, radio broadcasters can face suspension of up to 7 days for first breach as Centre's new telecom rules kick in
-A second breach can bring up to 14 days off air and a sixth can mean cancellation, but action is not automatic and the Centre decides after a hearing.
-
-## Akhilesh Yadav takes dig at Congress, stresses winnability as rift over UP poll pact simmers
-"First, we have to wipe out the BJP. If our candidates do not win, how will anyone move forward?" Akhilesh Yadav said.
-
-## 7 charred to death as truck collides with two cars on Andhra highway, CM Naidu condoles demise
-The truck reportedly lost control following a tyre burst and rammed into two cars and a motorcycle on the national highway.
-
-## 72 killed as multiple villages hit by avalanches in J-K’s Gurez and Tulail; bad weather hinders rescue ops
-A total of 120 people were evacuated as search and rescue operations were carried out over Thursday and Friday amid extremely bad weather conditions.
+## China’s Li Shufu becomes second automotive magnate to own a satellite constellation
+With last month’s launch of 12 satellites, Geely Holding Group chairman Li Shufu has become the second automotive magnate to own a satellite constellation, pressing ahead with his goal to build an international business empire with “a century-long legacy”. While US billionaire Elon Musk, the CEO of 
 
 ## Shanghai and Hong Kong expanding efforts to build cross-border gold trading ecosystem
 When Shanghai outlined its newest five-year plan, commodity pricing power – particularly that of strategically important gold – was placed on the centre stage alongside ambitions to create a global yuan asset hub. The mission statement reads clearly: develop the international board of the Shanghai G
@@ -131,12 +134,6 @@ Hong Kong’s IPO market has a backlog of more than 600 companies waiting to lis
 
 ## What’s the next step for Hong Kong as it grows into an offshore yuan hub?
 As Hong Kong enters 2027 as the world’s leading offshore yuan hub, sustaining the city’s momentum will depend on whether it can evolve from a trade-settlement pool into a deep, self-sustaining investment market, analysts say. While corporate invoicing and borrowing continued to swell offshore liquid
-
-## Rich Chinese expected to increase their investment in overseas assets: report
-Rich Chinese are expected to increase their investment in overseas assets, with Hong Kong remaining the top destination, according to a recent report. They hold an average of 18.3 per cent of their investible assets in offshore or cross-border holdings, and expect the share to rise to 22.5 per cent 
-
-## Golden hour: HKGX chairman says exchange can bridge mainland refineries, global firms
-The Hong Kong Gold Exchange (HKGX) is exploring a connect scheme to link up mainland China’s gold refineries with overseas firms to raise the refineries’ global profile and strengthen the city’s role as a gold trading hub, according to the exchange’s chairman. Haywood Cheung Tak-hay told the South C
 
 ## The Deeper Roots of Trump’s Cuban Folly
 This was much more than just the flailing of a waning president.
@@ -234,29 +231,32 @@ Statesmen's Forum: The Right Honourable Theresa May, MP, Home Secretary, United 
 ## Strategic Opportunities in the Indo-Asia-Pacific with Admiral Harry B. Harris
 Strategic Opportunities in the Indo-Asia-Pacific with Admiral Harry B. Harris Listing Summary Please join us for a discussion with Admiral Harry B. Harris, Commander, U.S. Pacific Command, on the Strategic Opportunities in the Indo-Asia-Pacific. Drupal Admin Tue, 01/26/2016 - 11:20 Featured Image Im
 
-## Explosions reported in Tel Aviv and Jerusalem
-Loud explosions have been heard in Tel Aviv, Jerusalem after the US and Israel resumed strikes on Iran.
+## Condemn loudly, act never: Why the US gets away with striking Cuba
+China and Russia's reluctance to challenge Washington is giving Trump a free hand in Latin America.
 
-## Iran war live: US, Israel launch fresh air strikes as blasts rock Iran
-The US and Israel launch fresh air strikes on Iran as explosions rock cities across the country, including Tehran.
+## Trump wants all of Latin America to do as he says
+The bombing of Cuba is the latest attempt to enforce a 200-year-old vision of US dominance over the Americas.
 
-## Trump says US and Israel have resumed strikes on Iran
-US President Donald Trump says the US and Israel have resumed strikes on Iran.
+## Democrats pledge congressional push against new US-Israeli attacks on Iran
+Representatives Khanna and Gonzales-Torres to introduce impeachment articles as Congress eyes blocking war funding.
 
-## Missile alerts issued across Ukraine after New Year ceasefire ends
-Both Russia and Ukraine have accused each other of thousands of violations of the US-brokered ceasefire.
+## Mamelodi Sundowns’ Arthur Sales dies aged 24 after training-ground injury
+Sales made his last appearance for Sundowns in their 2-0 defeat by PSG last month at the Intercontinental Cup in Qatar.
 
-## Celebration and fear collide on Cuba’s revolutionary anniversary
-Cubans mark the anniversary of the 1959 revolution amid economic hardship, US sanctions and fears of further attacks.
+## Why did Trump attack Iran now?
+Al Jazeera’s John Holman examines the possible reasons behind the timing of Trump’s latest strikes on Iran
 
-## US and Israel launch joint attack on Iran, Tehran retaliates with missiles
-Trump says 'the long wait is over' as explosions are heard in Iran, Jerusalem and Tel Aviv.
+## Lamine Yamal available for Barcelona derby after month out with injury
+Teenage prodigy Lamine Yamal has 15 goals and 16 assists in 19 games in all competitions for Barcelona this season.
 
-## UK migrant crossings fall to lowest level in six years in 2026
-About 25,600 people crossed in small boats, 38 percent fewer than in 2025, as smugglers use larger boats and new routes.
+## US and Israel attack Iran again: What we know so far
+Israel reportedly tried to kill Iran's supreme leader as Tehran fires missiles and Gulf states brace for attacks.
 
-## Did Iran supply Cuba with drones? What we know about US claims
-The claims linking Iran to a Cuban drone programme date back to a July 2025 State Department report.
+## Eyewitness captures moment US-Israel strike hits Iran
+Eyewitness footage from Iran’s northeastern city of Mashhad captures the moment US-Israeli strike hits Iran.
+
+## Gross GST collection jumps 24% to over Rs 2.16 lakh cr in Dec on strong domestic demand
+India’s gross GST collection rose 24 per cent to over Rs 2.16 lakh crore in December. Domestic transactions contributed about Rs 1.44 lakh crore, while imports generated Rs 71,887 crore in revenue. Refunds increased 44 per cent, and net GST revenues climbed 20 per cent to Rs 1.74 lakh crore. Nine-mo
 
 ## CFO Outlook 2027: Not Without Cybersecurity
 While traditional areas such as compliance, governance and risk will remain firmly on the CFO's radar, cybersecurity is becoming an equally pressing priority. CFOs are increasingly keen to understand how other finance leaders are dealing with cyber risks and putting safeguards in place for payments,
@@ -279,8 +279,8 @@ The government on Tuesday appointed senior Indian Revenue Service (IRS) officer 
 ## LTCG tax collections rise to Rs 1.81 lakh crore in FY26, STT revenue crosses Rs 55,000 crore
 The Finance Ministry has received proposals from industry stakeholders seeking a reduction in Long-Term Capital Gains (LTCG) tax and rationalisation of Securities Transaction Tax (STT) on equities, the government informed the Lok Sabha on Monday.
 
-## Domestic funding cheaper as hedging costs push up ECB rates: SMFG India Credit CFO
-SMFG India Credit plans 15-20% annual book growth over the next two to three years. It aims for 60% secured lending and 40% unsecured lending, shifting portfolio mix over time. Domestic funding remains preferable as overseas borrowing and hedging costs rise despite India's repo-rate increase. The le
+## Commerce, textile ministry understood to be working on new RoDTEP framework for exporters: Sources
+India's commerce and textiles departments are revising RoDTEP rates, procedures and online e-scrip trading arrangements. RoDTEP and RoSCTL ended on December 31, 2026, as officials consider a replacement scheme for exporters. Exporters have requested five-year extensions, while sources say stable fun
 
 ## India's balance of payments expected to turn surplus in FY27: RBI
 India's balance of payments (BoP) is expected to turn surplus in the financial year 2026-27, supported by higher foreign investment inflows, a sharp rise in deposits from overseas Indians, resilient services exports and remittances, according to the Reserve Bank of India's (RBI) latest Financial Sta
@@ -302,7 +302,4 @@ India raised Chinese market-access barriers with Beijing, while officials said m
 
 ## Rajya Sabha passes bill to extend GI rights to producers
 The Rajya Sabha passed a bill extending geographical indication protections to producers without separate authorised-user registration requirements. The amendment bars imitation terms such as kind, type and style, and removes ten-year renewal requirements for registrations. Commerce Minister Piyush 
-
-## Parliament's Winter Session set to conclude today
-The Winter Session of Parliament is scheduled to conclude on Wednesday after witnessing heated exchanges between the ruling BJP and the Opposition over tribal rights, discussions on key legislation and concerns over the impact of climate conditions on agriculture.
 
